@@ -75,6 +75,18 @@
       name keeps its longest word whole (min-width: min-content), so a past
       row's longer price tag no longer squeezes a word in two at 320 px.
 
+   9. A SETTLED DISPUTE IS NO OPEN QUESTION. codex28's floor block draws
+      every dispute that names the card under "Two sources disagree", the
+      two sides with their figures. A dispute that carries a resolution is
+      settled: it leaves that heading and draws once, under "Settled", as
+      the resolution the pack carries and nothing else, so a card never
+      shows the old figure of a settled price. An open dispute draws as
+      before; a card with settled disputes only draws no "Two sources
+      disagree"; a card with no settled dispute is byte for byte as before.
+      The floor block is the only reader of the house's disputes in the
+      chain (codex54's card draws its body), so the rule holds on every
+      card.
+
    House rules observed: a new layer, no edits to earlier files; top-level
    declarations are var and function only; no pictorial glyph and no mark
    at or above U+2190 in anything this file writes; no dash of any
@@ -98,7 +110,8 @@ var V60_WORDS = {
   dishMany: '{n} dishes',
   drinkOne: '1 drink',
   drinkMany: '{n} drinks',
-  asPrinted: 'Prices as printed on {date}. Confirm before quoting.'
+  asPrinted: 'Prices as printed on {date}. Confirm before quoting.',
+  settled: 'Settled'
 };
 
 function v60W(key, vars) {
@@ -861,6 +874,46 @@ if (typeof v29Open === 'function') {
   v29Open = function () {
     v60LetGo(true);
     return _v60Open29.apply(this, arguments);
+  };
+}
+
+/* =========== 6. a settled dispute =========== */
+
+/* A dispute that carries a resolution is settled. */
+function v60Settled(d) { return !!d && typeof d === 'object' && v60Str(d.resolution) !== ''; }
+function v60SettledHtml(list) {
+  return '<h4 class="v28-eyebrow">' + v60Esc(v60W('settled')) + '</h4><ul class="v28-list">'
+    + list.map(function (d) { return '<li>' + v60Esc(v60Str(d.resolution)) + '</li>'; }).join('') + '</ul>';
+}
+/* Where codex28 drew the disputes: before the mix ups, the more notes and the earlier answers, else at the block's end. */
+function v60SettleAt(html) {
+  var at = html.lastIndexOf('</section>');
+  [html.indexOf('<h4 class="v28-eyebrow">' + v28W('mixUp') + '</h4>'),
+    html.lastIndexOf('<details class="v28-q"><summary>' + v28W('more') + ' ('),
+    html.lastIndexOf('<details class="v28-q"><summary>' + v28W('earlier') + ' (')].forEach(function (m) { if (m >= 0 && m < at) at = m; });
+  return at;
+}
+/* The floor block draws a settled dispute under Settled, as its resolution, never under Two sources disagree. */
+if (typeof v28FloorBlock === 'function') {
+  var _v60FloorBlock = v28FloorBlock;
+  v28FloorBlock = function (h, item) {
+    var out = _v60FloorBlock.apply(this, arguments);
+    try {
+      if (typeof out !== 'string' || !h || !Array.isArray(h.disputes) || !item || typeof v28Lineup !== 'function') return out;
+      var settled = v28Lineup(h, item.id).disputes.filter(v60Settled);
+      if (!settled.length) return out;
+      var open = {};
+      Object.keys(h).forEach(function (k) { open[k] = h[k]; });
+      open.disputes = h.disputes.filter(function (d) { return settled.indexOf(d) < 0; });
+      var args = Array.prototype.slice.call(arguments);
+      args[0] = open;
+      var rest = _v60FloorBlock.apply(this, args);
+      if (typeof rest !== 'string' || rest === out) return out;
+      var block = v60SettledHtml(settled);
+      if (!rest) return v28Block(v28W('floor'), block);
+      var at = v60SettleAt(rest);
+      return at < 0 ? out : rest.slice(0, at) + block + rest.slice(at);
+    } catch (e) { return out; }
   };
 }
 

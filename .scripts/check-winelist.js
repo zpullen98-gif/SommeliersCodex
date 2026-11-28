@@ -728,11 +728,12 @@ async function main60Dates() {
   const XO = bootDevice('offline', { pack: PAST.served });
   await settle(X4); await settle(N4); await settle(XO);
   [X4, N4, XO].forEach((X) => X.G('V28_QUOTE = function () { return ""; }'));
-  const ids = JSON.parse(N4.G('JSON.stringify(v28Wines(v28House()).map(function (w) { return w.id; }))'));
+  /* a card with a settled dispute draws it under Settled (the next section's rule), so it is left to that section */
+  const ids = JSON.parse(N4.G('JSON.stringify(v28Wines(v28House()).filter(function (w) { return !v28Lineup(v28House(), w.id).disputes.some(function (d) { return d && d.resolution; }); }).map(function (w) { return w.id; }))'));
   ids.forEach((id) => { card(X4, id); card(XO, id); });
   await X4.G('V29_LIST.promise'); await XO.G('V29_LIST.promise'); await tick(10);
   const differ = ids.filter((id) => card(X4, id) !== card(N4, id) || card(XO, id) !== card(N4, id));
-  check('with no list file every card reads exactly as before', ids.length > 10 && differ.length === 0 && X4.G('V29_LIST.status') === 'none' && XO.G('V29_LIST.status') === 'failed'
+  check('with no list file every card reads exactly as before (a card with a settled dispute is the settled rule\'s)', ids.length > 10 && differ.length === 0 && X4.G('V29_LIST.status') === 'none' && XO.G('V29_LIST.status') === 'failed'
     && card(X4, 'w-cxfloor1').indexOf(menus) > 0, differ.slice(0, 3).join(', '));
   const probs = [];
   drawn.forEach((html) => voiceProblems(html.replace(/<[^>]+>/g, ' ')).forEach((pr) => probs.push(pr)));
@@ -759,6 +760,79 @@ async function main60Dates() {
   const kept = R.G('v29State().past') === true;
   R.G('v29Open("cellar")');
   check('the full list opened afresh from a door starts with Past let go', kept && R.G('v29State().past') === false && /data-v29="past" aria-pressed="false"/.test(R.G('v29ViewHtml()')));
+}
+
+/* ---------- codex60's settled dispute fixtures ----------
+   The served fixture with three served glass wines no dispute of the pack names: one with a settled price dispute
+   (the old figure $61.50, the list's $63), one with an open vintage dispute, and one with both, an open name dispute
+   and a settled price dispute (the old figure $47.25, the list's $49). Built when asked, never at load. */
+const SET_A = 'Settled by the fixture list of 28 November 2026, which prints $63 a glass, as the menu does.';
+const SET_C = 'Settled by the fixture list of 28 November 2026, which prints $49 a glass, as the menu does.';
+function settledFixtures() {
+  const p = JSON.parse(PAST.served);
+  const h = p.house;
+  const named = new Set((h.disputes || []).map((d) => d && d.itemId).filter(Boolean));
+  const glass = h.wines.filter((w) => w.list !== 'bottle' && !named.has(w.id) && w.lines && w.lines.value && w.lines.value.s10);
+  const [A, B, C] = glass;
+  const ts = (h.disputes && h.disputes[0] && h.disputes[0].ts) || A.ts;
+  const side = (text, source) => ({ text, source, date: '2026-10-03' });
+  h.disputes = (h.disputes || []).concat([
+    { id: 'u-cxset001', itemId: A.id, field: 'glass', a: side('$61.50', 'the fixture list of 3 October'), b: side('$63', 'the fixture menu'), ts, resolution: SET_A },
+    { id: 'u-cxopen01', itemId: B.id, field: 'vintage', a: side('2019', 'the fixture list of 3 October'), b: side('2020', 'the fixture menu'), ts },
+    { id: 'u-cxopen02', itemId: C.id, field: 'name', a: side('Clos Fixture', 'the fixture list of 3 October'), b: side('Clos Fixe', 'the fixture menu'), ts },
+    { id: 'u-cxset002', itemId: C.id, field: 'glass', a: side('$47.25', 'the fixture list of 3 October'), b: side('$49', 'the fixture menu'), ts, resolution: SET_C }
+  ]);
+  return { pack: JSON.stringify(p), A: A.id, B: B.id, C: C.id };
+}
+
+/* codex60: a settled dispute is no open question, on the shipped card (codex54's) and on codex28's. */
+async function main60Settled() {
+  if (!fs.existsSync(path.join(JS, 'codex60.js'))) return;
+  section('a settled dispute is no open question (codex60)');
+  const F = settledFixtures();
+  const files = wholeFiles();
+  const X = bootDevice('404', { pack: F.pack, files }), N = bootDevice('404', { pack: F.pack, files, no60: true });
+  const X28 = bootDevice('404', { pack: F.pack });
+  await settle(X); await settle(N); await settle(X28);
+  [X, N, X28].forEach((D) => D.G('V28_QUOTE = function () { return ""; }'));
+  const card = (D, id) => String(D.G('v28CardHtml(' + JSON.stringify(id) + ')'));
+  const esc = (s) => String(X.G('v28Esc(' + JSON.stringify(s) + ')'));
+  const DIS = '<h4 class="v28-eyebrow">Two sources disagree</h4>';
+  const block = (r) => '<h4 class="v28-eyebrow">Settled</h4><ul class="v28-list"><li>' + esc(r) + '</li></ul>';
+  const count = (s, x) => String(s).split(x).length - 1;
+  const a = card(X, F.A), aN = card(N, F.A), b = card(X, F.B), c = card(X, F.C), cN = card(N, F.C);
+  check('a settled dispute is never under Two sources disagree (a card with settled disputes only draws no such heading)',
+    count(aN, DIS) === 1 && count(a, DIS) === 0 && count(c, DIS) === 1, JSON.stringify([count(aN, DIS), count(a, DIS), count(c, DIS)]));
+  check('a settled dispute draws its resolution once, under Settled, and nothing else',
+    count(a, esc(SET_A)) === 1 && count(a, block(SET_A)) === 1 && count(a, '<h4 class="v28-eyebrow">Settled</h4>') === 1
+    && count(c, block(SET_C)) === 1 && count(c, esc(SET_C)) === 1, JSON.stringify([count(a, esc(SET_A)), count(a, block(SET_A)), count(c, block(SET_C))]));
+  check('no old figure of a settled price dispute is on the card, nor either side as a disputed figure',
+    a.indexOf('$61.50') < 0 && a.indexOf('"$63" (') < 0 && c.indexOf('$47.25') < 0 && c.indexOf('"$49" (') < 0 && aN.indexOf('$61.50') > 0 && cN.indexOf('$47.25') > 0);
+  check('an open dispute draws exactly as before', b === card(N, F.B) && count(b, DIS) === 1 && b.indexOf('"2019" (') > 0 && b.indexOf('Settled') < 0);
+  const settledLi = /<li>Glass: "\$47\.25"[^<]*<\/li>/;
+  check('a card with an open and a settled dispute draws both rightly: the open one as before, the settled one under Settled',
+    settledLi.test(cN) && c.replace(block(SET_C), '') === cN.replace(settledLi, '') && c.indexOf(DIS) < c.indexOf(block(SET_C)) && c.indexOf('"Clos Fixture" (') > 0,
+    JSON.stringify([settledLi.test(cN), c.indexOf(DIS), c.indexOf(block(SET_C))]));
+  const ids = JSON.parse(N.G('JSON.stringify(v28Wines(v28House()).map(function (w) { return w.id; }))'));
+  const unsettled = JSON.parse(N.G('JSON.stringify(v28Wines(v28House()).filter(function (w) { return !v28Lineup(v28House(), w.id).disputes.some(function (d) { return d.resolution; }); }).map(function (w) { return w.id; }))'));
+  const differ = unsettled.filter((id) => card(X, id) !== card(N, id));
+  check('every card with no settled dispute draws as before, byte for byte', ids.length > 10 && unsettled.indexOf(F.A) < 0 && unsettled.indexOf(F.C) < 0 && unsettled.indexOf(F.B) >= 0 && unsettled.length > 10 && differ.length === 0, differ.slice(0, 3).join(', '));
+  const at54 = a.indexOf('v54-floor');
+  check('the shipped card (codex54) draws the rule inside its On the floor block', at54 > 0 && a.indexOf(block(SET_A)) > at54 && a.indexOf(block(SET_A)) < a.indexOf('</section>', at54));
+  const a28 = card(X28, F.A);
+  check('codex28\'s card on the gate\'s chain draws the rule too', count(a28, DIS) === 0 && count(a28, block(SET_A)) === 1 && a28.indexOf('$61.50') < 0);
+  /* every reader of the house's disputes in the chain: codex28's lineup, which the floor block draws, and this layer */
+  const readers = fs.readdirSync(JS).filter((f) => /\.js$/.test(f) && !/^data-/.test(f))
+    .filter((f) => /by\('disputes'|\.disputes\b|\[\s*['"]disputes['"]\s*\]/.test(fs.readFileSync(path.join(JS, f), 'utf8'))).sort();
+  check('every reader of the house\'s disputes in the chain is codex28\'s lineup, drawn by the floor block, or codex60', JSON.stringify(readers) === JSON.stringify(['codex28.js', 'codex60.js']), readers.join(', '));
+  const src60 = fs.readFileSync(path.join(JS, 'codex60.js'), 'utf8');
+  const wm = src60.match(/var V60_WORDS = (\{[\s\S]*?\n\});/);
+  let w60 = {};
+  try { w60 = wm ? vm.runInNewContext('(' + wm[1] + ')') : {}; } catch (e) { w60 = {}; }
+  const drawnSet = (a + c).match(/<h4 class="v28-eyebrow">[^<]*<\/h4><ul class="v28-list">(?:<li>[^<]*<\/li>)+<\/ul>/g) || [];
+  const probs = [];
+  [String(w60.settled || '')].concat(drawnSet).forEach((s) => voiceProblems(String(s).replace(/<[^>]+>/g, ' ')).forEach((pr) => probs.push(pr)));
+  check('the word over a settled dispute is V60_WORDS.settled, Settled, in the voice of the house', w60.settled === 'Settled' && drawnSet.length >= 2 && !probs.length, probs.join(', ') || String(w60.settled));
 }
 
 async function main() {
@@ -923,6 +997,7 @@ async function main() {
   await main60();
   await main60Chain();
   await main60Dates();
+  await main60Settled();
 
   /* ================================================================ */
   section('the worker, the shell and the gates');
@@ -1088,6 +1163,17 @@ function mutations() {
     ['Past let go on the way to a past row\'s card', C60, "    if (!fresh && (S.view === 'fulllist' || st.restore)) return;", "    if (!fresh && S.view === 'fulllist') return;", 'Back from a past row\'s card finds Past pressed'],
     ['Past kept when the full list is opened afresh', C60, '    v60LetGo(true);\n', '', 'the full list opened afresh from a door starts with Past let go'],
     ['a long name broken inside a word', C60, "    '.wrap .v29-row .v28-name{overflow-wrap:break-word;word-break:normal;hyphens:manual;min-width:min-content}',\n", '', 'a row of the full list breaks a long name at its spaces first'],
+    ['a settled dispute left under the open heading', C60, '      open.disputes = h.disputes.filter(function (d) { return settled.indexOf(d) < 0; });\n', '', 'a settled dispute is never under Two sources disagree'],
+    ['the resolution drawn twice', C60, '      var block = v60SettledHtml(settled);', '      var block = v60SettledHtml(settled.concat(settled));', 'a settled dispute draws its resolution once'],
+    ['the resolution never drawn', C60, '      var block = v60SettledHtml(settled);', "      var block = '';", 'a settled dispute draws its resolution once'],
+    ['the old figures drawn beside the resolution', C60, "'<li>' + v60Esc(v60Str(d.resolution)) + '</li>'", "'<li>' + v60Esc(v60Str(d.a && d.a.text) + ' or ' + v60Str(d.b && d.b.text) + ': ' + v60Str(d.resolution)) + '</li>'", 'no old figure of a settled price dispute is on the card'],
+    ['an open dispute taken for settled', C60, "function v60Settled(d) { return !!d && typeof d === 'object' && v60Str(d.resolution) !== ''; }", "function v60Settled(d) { return !!d && typeof d === 'object'; }", 'an open dispute draws exactly as before'],
+    ['the open disputes dropped beside a settled one', C60, '      open.disputes = h.disputes.filter(function (d) { return settled.indexOf(d) < 0; });', '      open.disputes = [];', 'a card with an open and a settled dispute draws both rightly'],
+    ['a Settled heading on every card', C60, '      if (!settled.length) return out;\n', "      if (!settled.length) return out.replace('</section>', v60SettledHtml([]) + '</section>');\n", 'every card with no settled dispute draws as before, byte for byte'],
+    ['the Settled block drawn outside the floor block', C60, '      return at < 0 ? out : rest.slice(0, at) + block + rest.slice(at);', '      return rest + block;', 'the shipped card (codex54) draws the rule inside its On the floor block'],
+    ['the rule kept to codex54\'s card', C60, '      var settled = v28Lineup(h, item.id).disputes.filter(v60Settled);', "      if (typeof v54FloorHtml !== 'function') return out;\n      var settled = v28Lineup(h, item.id).disputes.filter(v60Settled);", 'codex28\'s card on the gate\'s chain draws the rule too'],
+    ['a new reader of the house\'s disputes', 'js/codex59.js', "if (typeof graderDisputes === 'function') {", "function v59OpenQuestions(h) { return h && h.disputes; }\nif (typeof graderDisputes === 'function') {", 'every reader of the house\'s disputes in the chain'],
+    ['a dash over a settled dispute', C60, "  settled: 'Settled'", "  settled: 'Settled \\u2013 closed'", 'the word over a settled dispute is V60_WORDS.settled'],
     ['a let in the layer', C60, "var V60_PREFIX = 'Past ';", "let V60_PREFIX = 'Past ';", 'codex60.js declares with var and function only'],
     ['an unguarded wrapper', C60, "if (typeof v28NotesFor === 'function') {", 'if (true) {', 'codex60.js edits no earlier layer'],
     ['a dash in the words', C60, "  pastCard: 'No longer on the list: kept to be read, never dealt.',", "  pastCard: 'No longer on the list \\u2014 kept to be read, never dealt.',", 'codex60.js: no long dash'],

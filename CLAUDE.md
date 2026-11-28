@@ -76,7 +76,7 @@ like we did with the food." The list of 28 November moves seven floor bottles an
 the two tasting pours already there); the pack files them under sections that begin "Past " (Past wines by the glass,
 Past tasting pours, Past bottles) and the list file gains `past`, an array of groups, each the bottles last printed on
 one date (WorldTable's spec, section 5a). codex60 is one layer, `js/codex60.js`, loaded after codex59 and before boot.
-It edits no earlier layer, no data file and no published gate's facts; var and function only; every wrapper (23) typeof
+It edits no earlier layer, no data file and no published gate's facts; var and function only; every wrapper (24) typeof
 guarded and outermost, none of a function codex57, codex58 or codex59 wraps; every shown string in `V60_WORDS` (read by
 `v60W`); its CSS in its own `v60-style` element, every selector under `.wrap`, every colour a house token.
 
@@ -142,6 +142,25 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   so a row breaks at its spaces first and its name keeps its longest word whole (the fault was a past row, whose
   longer price tag squeezed CHARDONNAY in two; the name's min-width was 0); the walk reads every row of the list and
   every past row at 320 px, day and night, with no word broken and no row or page wider than the screen.
+- **A settled dispute is no open question** (the recheck's FIX 1 of 28 November: the pack settles the house
+  Champagne glass at $30 and the Damien Martin at $18, each dispute carrying a `resolution`, yet codex28's
+  `v28FloorBlock` drew every dispute that names a card under "Two sources disagree" with both old figures, so the two
+  glass cards still showed "$28" or "$30" and "$17" or "$18.00"). The layer wraps `v28FloorBlock`, outermost (typeof
+  guarded, 24 wrappers): a dispute that carries a resolution is settled; it leaves "Two sources disagree" and draws
+  once, under `V60_WORDS.settled` ("Settled"), as the resolution the pack carries and nothing else, where codex28
+  drew the disputes (before Not to be confused with, More notes and Earlier answers), inside On the floor, so
+  codex54's card, which draws that block's body, keeps it. An open dispute draws exactly as before; a card with
+  settled disputes only draws no "Two sources disagree"; a card with no settled dispute is byte for byte as before. The
+  floor block is the only reader of the house's disputes in the chain: `v28Lineup` gathers them for it alone (codex54's
+  floor, Here and Practise read its terms and scenarios only); codex8, codex25, codex32 and codex53 to codex59 read the
+  grader's disputes, the marking ledger, not the house's; the engine only normalises, validates and stores them; the
+  Maitre d's house block is a whitelist of dishes, wines and drinks with no disputes; no deck, drill, compass or ask at
+  lineup reader deals one. On the cut five cards draw Settled (the house Champagne glass, the Damien Martin, the
+  Durban, the Moulin d'Issan and the Courcel) and two stay open (the Rare's vintage and the Durand's producer and
+  vintage). The pack's own words are untouched: the Durban's resolution and notes still name the $19.00 the menu page of
+  3 October printed, the Moulin d'Issan's the 2021 the menu printed (its resolution leaves the open bottle's vintage to
+  the owner), as history; and the cellar compass's guide (`js/data-cellar-compass.js`, a data file) still says the
+  public pages disagree on the house Piper glass price, the Rare vintage and the Moulin vintage.
 - **A list file with no past key and a pack with no past section draw exactly as before**: the gate holds the views,
   rows, details, decks, header sentence and served cards equal to the chain without codex60, save the whole list door.
 - **The gate**: `.scripts/check-winelist.js` gains six codex60 sections on its fixtures (the bottled pack with three
@@ -153,14 +172,22 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   our wine list, Our List's videos, a past card without Practise this wine, and a pack with no past section against the
   whole chain without codex60). The fixture also files one dish as past, and the served fixture takes every past item
   off, the edition's past dishes and drinks with the three wines and that dish. `node .scripts/check-winelist.js
-  --mutations` then seeds 65 faults in a scratch copy, each caught by the check that names it
-  (`WINELIST_MUTATION=word|word` runs only those). 159 checks: two sections more for the second cut, the date a
+  --mutations` then seeds 76 faults in a scratch copy, each caught by the check that names it
+  (`WINELIST_MUTATION=word|word` runs only those). 169 checks: two sections more for the second cut, the date a
   card's prices were printed (11 checks, over the past list read on a later day: a served card by its card, a glass by
   its vintage, price and producer, a served card and a glass under another producer the list does not print, the date
   read at run time, a past card's newest group, a past card no group prints, a dish, a drink and her own bottle, no
   list by 404 and offline against the chain without codex60, a card drawn before the list is read, the voice rule)
   and Past let go (3 checks), the row rule in the style element, and the check that drawing Our List reads the list
-  held on a device that has drawn no card (a card reads it too now); 16 mutations more.
+  held on a device that has drawn no card (a card reads it too now); 16 mutations more. And one section for a settled
+  dispute (10 checks, on the whole chain over the served fixture with three served glass wines given disputes, one
+  settled price dispute, one open vintage dispute, and an open name dispute beside a settled price dispute, the old
+  figures $61.50 and $47.25 against the chain without codex60: a settled dispute is never under Two sources disagree;
+  it draws its resolution once, under Settled; no old figure of a settled price dispute is on the card; an open dispute
+  draws exactly as before; a card with both draws both rightly; every card with no settled dispute draws as before;
+  codex54's card keeps it inside On the floor; codex28's card on the gate's chain draws it too; every reader of the
+  house's disputes in the chain is codex28's lineup or codex60; the voice rule on the word); 11 mutations more. The
+  check that with no list file every card reads exactly as before leaves a card with a settled dispute to that section.
 - **The pins that moved with the layer and the shell**: `index.html` (`js/codex60.js?v=1` after codex59.js), `sw.js`
   (`codex-v124`, `./js/codex60.js` in ASSETS), the literal order lists of `check-atlas-ui.js`, `check-brennans.js`,
   `check-cms.js` (its tail, its chain list and two descriptions), `check-components.js`, `check-nav.js`,
@@ -223,6 +250,19 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   row's card and let go when the full list is left; every row and every past row whole at 320 px). The same walk on
   46646ed fails 20 of those steps, the faults this repair names. The worker stays `codex-v125` and codex60 `?v=1`:
   neither has been published since codex59's `codex-v123`, so no installed client holds them.
+- **Results for the settled disputes** (SITE_ROOT site-cut, the pack and list of the second cut, unchanged):
+  every gate 53 run, 0 failed; check-winelist all 169 checks pass on site-cut and on the 2 November layer, 76 of 76
+  mutations caught by name. The reviewer's equality probe (eq2.body.cjs, every card drawn before and after the list
+  is read, the decks, the rows and the full list) on the whole chain of index.html against codex60 at 580ed2e: the 2
+  November pack and list, and that pack with no list (404), byte for byte the same; the cut pack, with its list and
+  with none, differs in five cards alone, the five with a settled dispute, and each of them in its dispute block alone
+  (the old card without Two sources disagree is the new card without Settled). The phone walk at 320, 375 and 390 px,
+  day and night: 294 ok, 0 failed (the five settled cards with no "Two sources disagree", the resolution once under
+  Settled inside On the floor, neither old side drawn, no $28 on the house Champagne glass and no $17 on the Damien
+  Martin anywhere; the house Champagne bottle with no dispute and no $28; the Rare and the Durand still under Two
+  sources disagree with both sides). The same walk on 580ed2e fails 30 steps, the five settled cards at every width
+  and mode. The recheck's own walk (walk2.mjs, a byte copy run on port 8972): 46 ok, 0 failed, where it gave 42 ok and
+  4 failed. The worker stays `codex-v125` and codex60 `?v=1`: neither has been published, so no gate asked a move.
 
 The shell loads `js/codex60.js?v=1` after codex59.js and before boot.js; the source worker is `codex-v125`. The next
 layer is codex61.
