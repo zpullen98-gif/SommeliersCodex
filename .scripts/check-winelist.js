@@ -40,6 +40,18 @@
  *      with no past key and a pack with no past section drawing exactly as
  *      the chain without codex60 draws them; the layer's file and its place
  *      in the shell and in every gate's chain
+ *   7. the date a card's prices were printed (codex60), over the same
+ *      fixtures with the list read on a later day: a served card the list
+ *      prints names the list's readOn, read at run time (by its card, or a
+ *      glass by its vintage, price and producer); a served card the list does
+ *      not print, a glass under another producer and a past card no group
+ *      prints keep the date they had; a past card names the newest group
+ *      that prints it; a dish, a drink and her own bottle draw as before; with
+ *      no list file (404 or offline) every card draws as the chain without
+ *      codex60 draws it; a card drawn before the list is read reads it and
+ *      takes the date in place; and Past in the full list let go when the
+ *      full list is left, kept for Back from a past row's card, and a row's
+ *      long name broken at its spaces first
  *
  *   node .scripts/check-winelist.js [jsDir]                every check above
  *   node .scripts/check-winelist.js [jsDir] --mutations    then seeds faults in a scratch copy, one at a time, each to
@@ -457,7 +469,13 @@ async function main60() {
     wholeAt > 0 && wholeAt < studyA.indexOf('<div class="v28-progrow"') && /<div class="v60-whole"><button type="button" class="btn v60-wholebtn" data-v28="fulllist"><span class="v60-wholename" data-v60-whole="1">The whole list<\/span>/.test(studyA));
   GA('v28StudyView()'); GA('v28StudyView()');
   await GA('V29_LIST.promise'); await tick(10);
-  check('drawing Our List reads the list once, in the background', A.fetched.filter((u) => /winelist/.test(u)).length === 1 && GA('V29_LIST.status') === 'ready');
+  /* a card drawn reads the list too (codex60's price date), so the read from Our List is held on a device that has drawn none */
+  const O = bootDevice('ok', { pack: PAST.pack, list: PAST_LIST_TEXT });
+  await settle(O);
+  O.G('v28StudyView()'); O.G('v28StudyView()');
+  await O.G('V29_LIST.promise'); await tick(10);
+  check('drawing Our List reads the list once, in the background', A.fetched.filter((u) => /winelist/.test(u)).length === 1 && GA('V29_LIST.status') === 'ready'
+    && O.fetched.filter((u) => /winelist/.test(u)).length === 1 && O.G('V29_LIST.status') === 'ready');
   check('and the door says the size read from the file', /data-v60-whole="1">The whole list \(130 bottles\)</.test(GA('v28StudyHtml()')));
   GA('v28Act("fulllist", null)');
   check('the door opens the full list', GA('S.view') === 'fulllist');
@@ -622,6 +640,127 @@ async function main60Chain() {
     noDoor(st[0]) === st[1] && dk[0] === dk[1] && vd[0] === vd[1] && cd[0] === cd[1]);
 }
 
+/* ---------- codex60's price date fixtures ----------
+   The past list read on a later day (28 November); a served glass wine the list prints by its vintage, price and
+   producer with no card naming it; a glass at another served glass wine's price and vintage under another producer;
+   and the September group's bottle printed again in August, so the newest group is the one named. */
+function longDate(iso) { return new Date(String(iso).slice(0, 10) + 'T00:00:00Z').toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }); }
+function asPrinted(iso) { return '<p class="v28-soft">Prices as printed on ' + longDate(iso) + '. Confirm before quoting.</p>'; }
+function dateFixtures() {
+  const h = JSON.parse(PAST.pack).house;
+  const money = (s) => { const m = /\$\s*([0-9][0-9,]*(?:\.[0-9]+)?)/.exec(String(s || '')); return m ? Number(m[1].replace(/,/g, '')) : NaN; };
+  const priced = (w) => (w.prices || []).filter((p) => p && typeof p.printed === 'string' && p.printed.trim());
+  const glasses = h.wines.filter((w) => w.list !== 'bottle' && !/^\s*Past /.test(w.section || '') && w.lines && priced(w).length === 1
+    && /glass/i.test(String(priced(w)[0].meal) + priced(w)[0].printed) && isFinite(money(priced(w)[0].printed)) && w.producer && w.vintage);
+  const one = glasses[0];
+  const words = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter((x) => x.length >= 3);
+  const two = glasses.find((w) => w !== one && !words(w.producer).some((x) => words(one.producer).indexOf(x) >= 0) && words(w.producer).indexOf('decoy') < 0);
+  const l = JSON.parse(PAST_LIST_TEXT);
+  l.readOn = '2026-11-28';
+  l.entries.push([131, 'Champagne', '', one.name, String(one.vintage), money(priced(one)[0].printed), '750ml', 'p-glass', 'g']);
+  l.entries.push([132, 'Champagne', '', 'Decoy Glass', String(two.vintage), money(priced(two)[0].printed), '750ml', 'p-decoy', 'g']);
+  l.producers['p-glass'] = { name: one.producer, region: 'Champagne', country: 'France', line: 'A house of the glass list.', tell: 'Say it is the house glass.' };
+  l.producers['p-decoy'] = { name: 'Maison Decoy', region: 'Champagne', country: 'France', line: 'A house of another glass.', tell: 'Say it is another glass.' };
+  l.past[1].entries.push([4, 'Champagne', '41003', 'Maison Testa Brut', 'NV', 70, '750ml', 'p-3', '']);
+  l.past[1].cards = { 4: 'w-cxfloor3' };
+  const later = JSON.parse(JSON.stringify(l));
+  later.readOn = '2026-12-05';
+  return { list: JSON.stringify(l), later: JSON.stringify(later), glass: one.id, other: two.id, menus: h.menusReadOn };
+}
+
+/* codex60: the date a card's prices were printed, and Past let go when the full list is left. */
+async function main60Dates() {
+  if (!fs.existsSync(path.join(JS, 'codex60.js'))) return;
+  section('the date a card\'s prices were printed (codex60)');
+  const F = dateFixtures();
+  const P = PAST.ids;
+  const drawn = [];
+  const E = bootDevice('ok', { pack: PAST.pack, list: F.list });
+  await settle(E);
+  const N = bootDevice('ok', { pack: PAST.served, list: F.list, no60: true });
+  await settle(N);
+  [E, N].forEach((X) => X.G('var __q60d = V28_QUOTE; V28_QUOTE = function () { return ""; }; ST.cellar = (ST.cellar || []).concat([{ id: "own-v60d", producer: "Her Own", name: "Cellar Bottle", vintage: "2015", glass: "", bottle: "$50", style: "A bottle of her own." }]);'));
+  const card = (X, id) => X.G('v28CardHtml(' + JSON.stringify(id) + ')');
+  const menus = asPrinted(F.menus), listed = asPrinted('2026-11-28');
+  /* drawn before the list is read: the card says what it said, and reads the list */
+  E.G('S.view = "cellar"; v28State().open = "w-cxfloor1"');
+  const pElem = '{ textContent: ' + JSON.stringify(menus.replace(/<[^>]+>/g, '')) + ' }';
+  E.G('var __v60p = ' + pElem + '; var __v60card = { id: "v28-card", querySelectorAll: function (s) { return s === "p.v28-soft" ? [__v60p] : []; } }; var __v60gid = document.getElementById; document.getElementById = function (x) { return x === "v28-card" ? __v60card : __v60gid(x); };');
+  const before = card(E, 'w-cxfloor1');
+  const beforeFetched = E.fetched.filter((u) => /winelist/.test(u)).length;
+  await E.G('V29_LIST.promise'); await tick(20);
+  check('a card drawn before the list is read says what it said, reads the list and takes the date in place once it is read',
+    before.indexOf(menus) > 0 && beforeFetched === 1 && E.G('V29_LIST.status') === 'ready' && E.G('__v60p.textContent') === listed.replace(/<[^>]+>/g, ''),
+    JSON.stringify([before.indexOf(menus), beforeFetched, E.G('__v60p.textContent')]));
+  E.G('document.getElementById = __v60gid');
+  const served = card(E, 'w-cxfloor1');
+  drawn.push(served);
+  check('a served card names the date of the list its price was read from', served.indexOf(listed) > 0 && served.indexOf(menus) < 0 && served === before.replace(menus, listed),
+    (served.match(/Prices as printed on [^<]*/) || [''])[0]);
+  const glassCard = card(E, F.glass);
+  drawn.push(glassCard);
+  check('a served glass the list prints at its vintage, price and producer, with no card naming it, names the list\'s date', glassCard.indexOf(listed) > 0 && glassCard.indexOf(menus) < 0,
+    (glassCard.match(/Prices as printed on [^<]*/) || [''])[0]);
+  const keepFloor = card(E, 'w-cxfloor2'), keepOther = card(E, F.other);
+  check('a served card whose price the list does not print keeps the date it had', keepFloor.indexOf(menus) > 0 && keepFloor.indexOf(listed) < 0 && keepFloor === card(N, 'w-cxfloor2'),
+    (keepFloor.match(/Prices as printed on [^<]*/) || [''])[0]);
+  check('a glass the list prints under another producer dates no card', keepOther.indexOf(menus) > 0 && keepOther.indexOf(listed) < 0 && keepOther === card(N, F.other),
+    (keepOther.match(/Prices as printed on [^<]*/) || [''])[0]);
+  const L = bootDevice('ok', { pack: PAST.pack, list: F.later });
+  await settle(L);
+  L.G('V28_QUOTE = function () { return ""; }');
+  card(L, 'w-cxfloor1'); await L.G('V29_LIST.promise'); await tick(10);
+  check('the date is the list file\'s own, read at run time', card(L, 'w-cxfloor1').indexOf(asPrinted('2026-12-05')) > 0 && card(L, 'w-cxfloor1').indexOf(listed) < 0);
+  const pastB = card(E, P.bottle), pastG = card(E, P.glass), pastP = card(E, P.pour);
+  drawn.push(pastB, pastG, pastP);
+  check('a past card names the date its price was last printed, the newest group that prints it', pastB.indexOf(asPrinted('2026-09-01')) > 0 && pastB.indexOf(menus) < 0 && pastB.indexOf(listed) < 0
+    && pastB.indexOf(asPrinted('2026-08-01')) < 0, (pastB.match(/Prices as printed on [^<]*/) || [''])[0]);
+  const keptDate = (c) => c.indexOf(listed) < 0 && (c.match(/Prices as printed on /g) || []).length === (c.indexOf(menus) > 0 ? 1 : 0);
+  check('a past card no past group prints keeps the date it had (its own record carries none)', pastG.indexOf(menus) > 0 && keptDate(pastG) && keptDate(pastP),
+    (pastG.match(/Prices as printed on [^<]*/) || [''])[0]);
+  const dish = E.G('v28House().dishes.filter(function (d) { return !v60IsPast(d); })[0].id'), drink = E.G('(v28House().cocktails[0] || {}).id || ""');
+  check('a dish card, a drink and her own bottle draw as before', card(E, 'own-v60d') !== '' && card(E, 'own-v60d') === card(N, 'own-v60d') && card(E, 'own-v60d').indexOf('Prices as printed') < 0
+    && card(E, dish) === card(N, dish) && card(E, drink) === card(N, drink)
+    && E.G('v60PriceDate(v28House().dishes.filter(function (d) { return d.id === ' + JSON.stringify(dish) + '; })[0])') === ''
+    && E.G('v60PriceDate(v28House().cocktails[0] || null)') === '');
+  /* no list file (a house that ships none, or offline): every card exactly as the chain without codex60 draws it */
+  const X4 = bootDevice('404', { pack: PAST.served }), N4 = bootDevice('404', { pack: PAST.served, no60: true });
+  const XO = bootDevice('offline', { pack: PAST.served });
+  await settle(X4); await settle(N4); await settle(XO);
+  [X4, N4, XO].forEach((X) => X.G('V28_QUOTE = function () { return ""; }'));
+  const ids = JSON.parse(N4.G('JSON.stringify(v28Wines(v28House()).map(function (w) { return w.id; }))'));
+  ids.forEach((id) => { card(X4, id); card(XO, id); });
+  await X4.G('V29_LIST.promise'); await XO.G('V29_LIST.promise'); await tick(10);
+  const differ = ids.filter((id) => card(X4, id) !== card(N4, id) || card(XO, id) !== card(N4, id));
+  check('with no list file every card reads exactly as before', ids.length > 10 && differ.length === 0 && X4.G('V29_LIST.status') === 'none' && XO.G('V29_LIST.status') === 'failed'
+    && card(X4, 'w-cxfloor1').indexOf(menus) > 0, differ.slice(0, 3).join(', '));
+  const probs = [];
+  drawn.forEach((html) => voiceProblems(html.replace(/<[^>]+>/g, ' ')).forEach((pr) => probs.push(pr)));
+  check('every date line codex60 draws passes the voice rule', !probs.length, probs.join(', '));
+
+  section('Past let go when the full list is left (codex60)');
+  const R = bootDevice('ok', { pack: PAST.pack, list: PAST_LIST_TEXT });
+  await settle(R);
+  const press = (act, attrs) => R.G('v29Act(' + JSON.stringify(act) + ', { getAttribute: function (k) { var a = ' + JSON.stringify(attrs || {}) + '; return a[k] || ""; }, setAttribute: function () { } }, document)');
+  R.G('v29Open("cellar")'); await R.G('V29_LIST.promise'); await tick(10);
+  press('past'); press('prow', { 'data-g': '2026-09-01', 'data-n': '3' });
+  press('card', { 'data-id': 'w-cxfloor3' });
+  const onCard = R.G('S.view') === 'cellar' && R.G('v29State().past') === true;
+  R.G('v29OnPop({ state: { v29: "list" } })');
+  const back = R.G('v29ViewHtml()');
+  check('Back from a past row\'s card finds Past pressed and the row open', onCard && R.G('S.view') === 'fulllist' && R.G('v29State().past') === true && R.G('v29State().open') === '2026-09-01-3'
+    && /data-v29="past" aria-pressed="true"/.test(back) && /<div class="v29-detail" id="v60-d2026-09-01-3">/.test(back), JSON.stringify([onCard, R.G('S.view'), R.G('v29State().open')]));
+  press('back');
+  const left = R.G('S.view') !== 'fulllist' && R.G('v29State().past') === false && R.G('v29State().open') === null;
+  R.G('v29Open("cellar")');
+  check('leaving the full list for another room lets Past go', left && /data-v29="past" aria-pressed="false"/.test(R.G('v29ViewHtml()')) && R.G('v29Filtered(v29State()).length') === 130);
+  press('past'); press('card', { 'data-id': 'w-cxfloor3' });
+  R.G('S.view = "producers"; render()');
+  const kept = R.G('v29State().past') === true;
+  R.G('v29Open("cellar")');
+  check('the full list opened afresh from a door starts with Past let go', kept && R.G('v29State().past') === false && /data-v29="past" aria-pressed="false"/.test(R.G('v29ViewHtml()')));
+}
+
 async function main() {
   const drawn = [];
 
@@ -783,6 +922,7 @@ async function main() {
 
   await main60();
   await main60Chain();
+  await main60Dates();
 
   /* ================================================================ */
   section('the worker, the shell and the gates');
@@ -861,6 +1001,7 @@ async function main() {
   rules60.forEach((r) => { const b = /^@media[^{]*\{(.*)\}$/.exec(r); const rule = b ? b[1] : r; rule.slice(0, rule.indexOf('{')).split(',').forEach((x) => { if (!/^\.wrap\s/.test(x.trim())) selBad60.push(x.trim()); }); });
   check('every selector of the v60-style element is under .wrap', rules60.length >= 8 && selBad60.length === 0, selBad60.join(' | '));
   check('codex60.js names nobody', !/Lizzy/.test(src60));
+  check('a row of the full list breaks a long name at its spaces first, never inside a word', rules60.indexOf('.wrap .v29-row .v28-name{overflow-wrap:break-word;word-break:normal;hyphens:manual;min-width:min-content}') >= 0);
 
   console.log('');
   if (failed) { console.log('check-winelist: ' + failed + ' of ' + (passed + failed) + ' checks FAILED'); process.exit(1); }
@@ -931,6 +1072,22 @@ function mutations() {
     ['the served house copied anew when it is read again', C60, '  if (V60_LIVE.out === h) return h;\n', '', 'one object per house'],
     ['the videos naming past wines', C60, '    return _v60Videos30.call(this, V60_WHOLE > 0 ? h : v60Live(h));', '    return _v60Videos30.call(this, h);', 'its videos naming served wines only'],
     ['a past card keeping Practise this wine', C60, "  out = out.replace(/<section class=\"v28-block v54-block v54-practise\"[\\s\\S]*?<\\/section>/g, '');\n", '', 'a past card offers no practice'],
+    ['a served card keeping the menus\' date', C60, "    var on = String(data.readOn || '');", "    var on = String((v60House() || {}).menusReadOn || '');", 'a served card names the date of the list its price was read from'],
+    ['the date written in, not read', C60, "    var on = String(data.readOn || '');", "    var on = '2026-11-28';", 'the date is the list file\'s own, read at run time'],
+    ['a served card dated though the list does not print its price', C60, '    return V60_ISO_RE.test(on) && v60Prints(item, data.entries, data.cards && typeof data.cards === \'object\' ? data.cards : {}, producers) ? on : \'\';', "    return V60_ISO_RE.test(on) ? on : '';", 'a served card whose price the list does not print keeps the date it had'],
+    ['a glass matched on its price and vintage alone', C60, '      return mine.some(function (w) { return theirs.indexOf(w) >= 0; });', '      return true;', 'a glass the list prints under another producer dates no card'],
+    ['a glass matched by its card only', C60, "      if (cards && cards[e[0]] === item.id) return true;\n", "      if (cards && cards[e[0]] === item.id) return true;\n      return false;\n", 'a served glass the list prints at its vintage, price and producer'],
+    ['a past card named with the list\'s date', C60, '  if (!v60IsPast(item)) {', '  if (true) {', 'a past card names the date its price was last printed'],
+    ['the oldest past group named', C60, "(best && last.slice(0, 10) <= best.slice(0, 10))", "(best && last.slice(0, 10) >= best.slice(0, 10))", 'a past card names the date its price was last printed'],
+    ['a past card dated though no group prints it', C60, '    if (v60Prints(item, g.entries, g.cards && typeof g.cards === \'object\' ? g.cards : {}, producers)) best = last;', '    best = last;', 'a past card no past group prints keeps the date it had'],
+    ['a date line drawn on a card with no house wine', C60, '  var r = v60Redated(id);\n  if (!r) return html;', "  var r = v60Redated(id);\n  if (!r) return html.indexOf('Prices as printed') < 0 && v60ListData() ? html + '<p class=\"v28-soft\">' + v60Esc(v60W('asPrinted', { date: v28Date(v60ListData().readOn) })) + '</p>' : html;", 'a dish card, a drink and her own bottle draw as before'],
+    ['the line dropped while no list is read', C60, '  var r = v60Redated(id);\n  if (!r) return html;', "  var r = v60Redated(id);\n  if (!r) return v60ListData() ? html : html.split('<p class=\"v28-soft\">Prices as printed').join('<p class=\"v28-soft v60-unread\">Prices as printed');", 'with no list file every card reads exactly as before'],
+    ['a card drawn early never taking the date', C60, '      v60RedateOpen();\n', '', 'a card drawn before the list is read says what it said'],
+    ['a card never reading the list', C60, "    if (typeof html === 'string' && html.indexOf('<p class=\"v28-soft\">') >= 0 && !v60ListData()) v60ReadWhole();\n", '', 'a card drawn before the list is read says what it said'],
+    ['Past kept when the full list is left', C60, '    v60LetGo(false);\n', '', 'leaving the full list for another room lets Past go'],
+    ['Past let go on the way to a past row\'s card', C60, "    if (!fresh && (S.view === 'fulllist' || st.restore)) return;", "    if (!fresh && S.view === 'fulllist') return;", 'Back from a past row\'s card finds Past pressed'],
+    ['Past kept when the full list is opened afresh', C60, '    v60LetGo(true);\n', '', 'the full list opened afresh from a door starts with Past let go'],
+    ['a long name broken inside a word', C60, "    '.wrap .v29-row .v28-name{overflow-wrap:break-word;word-break:normal;hyphens:manual;min-width:min-content}',\n", '', 'a row of the full list breaks a long name at its spaces first'],
     ['a let in the layer', C60, "var V60_PREFIX = 'Past ';", "let V60_PREFIX = 'Past ';", 'codex60.js declares with var and function only'],
     ['an unguarded wrapper', C60, "if (typeof v28NotesFor === 'function') {", 'if (true) {', 'codex60.js edits no earlier layer'],
     ['a dash in the words', C60, "  pastCard: 'No longer on the list: kept to be read, never dealt.',", "  pastCard: 'No longer on the list \\u2014 kept to be read, never dealt.',", 'codex60.js: no long dash'],

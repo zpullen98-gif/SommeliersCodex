@@ -57,6 +57,24 @@
       count read from the list file once it is read (the read starts when
       Our List is drawn, never at load), the door plain until then.
 
+   6. THE DATE A CARD'S PRICES WERE PRINTED. codex28 and codex54 draw
+      "Prices as printed on <date>" from the house's menusReadOn on every
+      wine card. Once the list file is read: a served wine whose every
+      printed price the list prints for it (the entry its cards names, or
+      an entry of the same vintage, kind of pour, size and producer at that
+      price) names the list's readOn; a past wine names the lastPrinted of
+      the newest past group that prints its price the same way; any other
+      card, and every card while the list is unread, absent or failed,
+      draws exactly as before. A card drawn before the list is read takes
+      the date in place once it is.
+
+   7. Past in the full list is let go when the person leaves the full list
+      for another room; Back from a past row's card keeps it pressed.
+
+   8. A row of the full list breaks a long name at its spaces first: the
+      name keeps its longest word whole (min-width: min-content), so a past
+      row's longer price tag no longer squeezes a word in two at 320 px.
+
    House rules observed: a new layer, no edits to earlier files; top-level
    declarations are var and function only; no pictorial glyph and no mark
    at or above U+2190 in anything this file writes; no dash of any
@@ -79,7 +97,8 @@ var V60_WORDS = {
   dishOne: '1 dish',
   dishMany: '{n} dishes',
   drinkOne: '1 drink',
-  drinkMany: '{n} drinks'
+  drinkMany: '{n} drinks',
+  asPrinted: 'Prices as printed on {date}. Confirm before quoting.'
 };
 
 function v60W(key, vars) {
@@ -398,6 +417,7 @@ function v60ReadWhole() {
         var label = v60WholeLabel();
         Array.prototype.forEach.call(document.querySelectorAll('[data-v60-whole]'), function (node) { node.textContent = label; });
       } catch (e) { }
+      v60RedateOpen();
     });
   } catch (e) { }
 }
@@ -678,6 +698,172 @@ if (typeof v29Act === 'function') {
   };
 }
 
+/* =========== 4. the date a card's prices were printed =========== */
+
+/* The list file, once it is read for this house; null while it is unread, absent or failed. */
+function v60ListData() {
+  try {
+    if (typeof V29_LIST === 'undefined' || !V29_LIST || V29_LIST.status !== 'ready' || !V29_LIST.data || typeof v29ListUrl !== 'function') return null;
+    return V29_LIST.url === v29ListUrl(v60House()) ? V29_LIST.data : null;
+  } catch (e) { return null; }
+}
+
+var V60_ISO_RE = /^\d{4}-\d{2}-\d{2}/;
+var V60_STOP = ['and', 'the', 'des', 'del', 'les', 'domaine', 'chateau', 'famille', 'maison', 'vineyards', 'vineyard', 'winery',
+  'wines', 'wine', 'estate', 'estates', 'cellars', 'champagne', 'tenuta', 'bodegas', 'weingut', 'cantina', 'clos'];
+function v60Fold(s) {
+  var t = String(s == null ? '' : s);
+  try { t = t.normalize('NFD').replace(/[̀-ͯ]/g, ''); } catch (e) { }
+  return t.toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+function v60Words(s) {
+  return v60Fold(s).split(' ').filter(function (w) { return w.length >= 3 && V60_STOP.indexOf(w) < 0; });
+}
+function v60Money(s) {
+  var m = /\$\s*([0-9][0-9,]*(?:\.[0-9]+)?)/.exec(String(s == null ? '' : s));
+  return m ? Number(m[1].replace(/,/g, '')) : NaN;
+}
+function v60SizeKey(s) { return String(s == null ? '' : s).toLowerCase().replace(/\s+/g, ''); }
+/* the bottle a card is: its size, else the size its name carries, else a standard bottle */
+function v60CardSize(item) {
+  if (v60Str(item.size)) return v60SizeKey(item.size);
+  var m = /\((\d+(?:\.\d+)?)\s*(ml|l)\b/i.exec(String(item.name || ''));
+  return m ? (m[1] + m[2]).toLowerCase() : '750ml';
+}
+
+/* True when the list prints every price the card prints, each for this wine: at the entry
+   the list's cards names for it, or at an entry of the same vintage, the same kind of pour
+   (a glass for a glass price), the same size for a bottle and a producer word in common. */
+function v60Prints(item, entries, cards, producers) {
+  var prices = (item && Array.isArray(item.prices) ? item.prices : []).filter(function (p) { return p && v60Str(p.printed); });
+  if (!prices.length || !Array.isArray(entries)) return false;
+  var mine = v60Words(item.producer);
+  var vintage = v60Str(String(item.vintage == null ? '' : item.vintage));
+  var size = v60CardSize(item);
+  return prices.every(function (p) {
+    var x = v60Money(p.printed);
+    if (!isFinite(x)) return false;
+    var glass = /glass/i.test(String(p.meal || '')) || /glass/i.test(String(p.printed));
+    return entries.some(function (e) {
+      if (!Array.isArray(e) || e.length < 9 || Number(e[5]) !== x) return false;
+      if (cards && cards[e[0]] === item.id) return true;
+      if ((String(e[8] || '').indexOf('g') >= 0) !== glass) return false;
+      if (v60Str(String(e[4] == null ? '' : e[4])) !== vintage) return false;
+      if (!glass && v60SizeKey(e[6]) !== size) return false;
+      var pr = producers && producers[e[7]];
+      var theirs = v60Words((pr && pr.name ? pr.name : '') + ' ' + e[3]);
+      return mine.some(function (w) { return theirs.indexOf(w) >= 0; });
+    });
+  });
+}
+
+/* The date the card's prices were printed, read from the list file: the list's readOn for a
+   served wine it prints, the newest lastPrinted of the past groups that print a past wine.
+   '' for anything else, and while the list is unread: the card then says what it said. */
+function v60PriceDate(item) {
+  var data = v60ListData();
+  if (!data || !item || typeof item.id !== 'string') return '';
+  var h = v60House();
+  var held = v60AllWines(h).some(function (w) { return w === item || w.id === item.id; });
+  if (!held) return '';
+  var producers = data.producers && typeof data.producers === 'object' ? data.producers : {};
+  if (!v60IsPast(item)) {
+    var on = String(data.readOn || '');
+    return V60_ISO_RE.test(on) && v60Prints(item, data.entries, data.cards && typeof data.cards === 'object' ? data.cards : {}, producers) ? on : '';
+  }
+  var best = '';
+  (Array.isArray(data.past) ? data.past : []).forEach(function (g) {
+    if (!g || typeof g !== 'object') return;
+    var last = String(g.lastPrinted || '');
+    if (!V60_ISO_RE.test(last) || (best && last.slice(0, 10) <= best.slice(0, 10))) return;
+    if (v60Prints(item, g.entries, g.cards && typeof g.cards === 'object' ? g.cards : {}, producers)) best = last;
+  });
+  return best;
+}
+
+/* The line codex28 and codex54 draw, and the line with the list's date. */
+function v60AsPrinted(h, iso, mine) {
+  if (typeof v28Date !== 'function') return '';
+  var date = v28Date(iso);
+  if (!date) return '';
+  return mine ? v60W('asPrinted', { date: date }) : (typeof v28W === 'function' ? v28W('asPrinted', { date: date }) : '');
+}
+function v60Redated(id) {
+  var h = v60House();
+  if (!h || !h.menusReadOn) return null;
+  var item = null;
+  v60AllWines(h).some(function (w) { if (w.id === id) { item = w; return true; } return false; });
+  if (!item) return null;
+  var iso = v60PriceDate(item);
+  if (!iso) return null;
+  var was = v60AsPrinted(h, h.menusReadOn, false), now = v60AsPrinted(h, iso, true);
+  return was && now && was !== now ? { was: was, now: now } : null;
+}
+function v60DateHtml(html, id) {
+  if (typeof html !== 'string' || !html) return html;
+  var r = v60Redated(id);
+  if (!r) return html;
+  var was = '<p class="v28-soft">' + v60Esc(r.was) + '</p>';
+  var at = html.indexOf(was);
+  if (at < 0) return html;
+  return html.slice(0, at) + '<p class="v28-soft">' + v60Esc(r.now) + '</p>' + html.slice(at + was.length);
+}
+
+/* The card drawn before the list was read takes the date in place once it is. */
+function v60RedateOpen() {
+  try {
+    if (typeof document === 'undefined' || !document || typeof document.getElementById !== 'function') return;
+    var st = (typeof v28State === 'function') ? v28State() : null;
+    var r = st && st.open ? v60Redated(st.open) : null;
+    if (!r) return;
+    var card = document.getElementById('v28-card');
+    if (!card || card.id !== 'v28-card' || typeof card.querySelectorAll !== 'function') return;
+    Array.prototype.forEach.call(card.querySelectorAll('p.v28-soft'), function (node) { if (node.textContent === r.was) node.textContent = r.now; });
+  } catch (e) { }
+}
+
+/* Every wine card names the date its prices were printed; the list is read for it if unread. */
+if (typeof v28CardHtml === 'function') {
+  var _v60CardDate = v28CardHtml;
+  v28CardHtml = function (id) {
+    var html = _v60CardDate.apply(this, arguments);
+    try { html = v60DateHtml(html, id); } catch (e) { }
+    if (typeof html === 'string' && html.indexOf('<p class="v28-soft">') >= 0 && !v60ListData()) v60ReadWhole();
+    return html;
+  };
+}
+
+/* =========== 5. Past let go when the full list is left =========== */
+
+/* Leaving the full list for another room lets Past go. A door from a row (a past row's
+   card, its producer) keeps the list's place for the way back, and keeps Past with it, so
+   Back finds it pressed and the row open; the full list opened afresh from a door starts
+   with Past let go, as a cold start does. */
+function v60LetGo(fresh) {
+  try {
+    var st = (typeof S !== 'undefined' && S) ? S._v29 : null;
+    if (!st || !st.past) return;
+    if (!fresh && (S.view === 'fulllist' || st.restore)) return;
+    st.past = false;
+    if (typeof st.open === 'string') st.open = null;
+    st.shown = (typeof V29_PAGE === 'number' ? V29_PAGE : 40);
+  } catch (e) { }
+}
+if (typeof render === 'function') {
+  var _v60Render = render;
+  render = function () {
+    v60LetGo(false);
+    return _v60Render.apply(this, arguments);
+  };
+}
+if (typeof v29Open === 'function') {
+  var _v60Open29 = v29Open;
+  v29Open = function () {
+    v60LetGo(true);
+    return _v60Open29.apply(this, arguments);
+  };
+}
+
 /* =========== the style =========== */
 
 (function () {
@@ -697,6 +883,7 @@ if (typeof v29Act === 'function') {
     '.wrap .v60-why{border-left:2px solid var(--gold-soft);padding-left:12px}',
     '.wrap .v60-why .secgroup{margin-top:4px}',
     '.wrap .v60-printed{margin-top:18px}',
+    '.wrap .v29-row .v28-name{overflow-wrap:break-word;word-break:normal;hyphens:manual;min-width:min-content}',
     '.wrap .v60-sechead{font-family:var(--house-display,\'Cinzel\',Georgia,serif);font-size:14px;letter-spacing:.05em;font-weight:500;color:var(--gold-soft);margin:14px 0 4px}'
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
