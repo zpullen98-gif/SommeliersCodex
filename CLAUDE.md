@@ -76,7 +76,7 @@ like we did with the food." The list of 28 November moves seven floor bottles an
 the two tasting pours already there); the pack files them under sections that begin "Past " (Past wines by the glass,
 Past tasting pours, Past bottles) and the list file gains `past`, an array of groups, each the bottles last printed on
 one date (WorldTable's spec, section 5a). codex60 is one layer, `js/codex60.js`, loaded after codex59 and before boot.
-It edits no earlier layer, no data file and no published gate's facts; var and function only; every wrapper (20) typeof
+It edits no earlier layer, no data file and no published gate's facts; var and function only; every wrapper (23) typeof
 guarded and outermost, none of a function codex57, codex58 or codex59 wraps; every shown string in `V60_WORDS` (read by
 `v60W`); its CSS in its own `v60-style` element, every selector under `.wrap`, every colour a house token.
 
@@ -117,6 +117,31 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   in place on the chips already drawn when Past is pressed (the owner's ruling of 28 November on the reviewer's first
   open fault). A past row's element id carries its group's date (`v60-d2026-10-03-15`), since n is unique only within
   a group.
+- **The date a card's prices were printed** (the verifier's third fault of 28 November: every wine card said "Prices
+  as printed on 3 October 2026", the line codex28 and codex54 draw from the house's `menusReadOn`, even on cards the
+  list of 28 November first printed). The layer wraps `v28CardHtml` once more, outermost, and words the line from
+  `V60_WORDS.asPrinted`. Once the list file is read for the house: a served wine whose every printed price the list
+  prints for it (at the entry its `cards` names for the card, or, for a menu wine no card names, at an entry of the
+  same vintage, the same kind of pour, a glass for a glass price, the same size for a bottle, and a producer word in
+  common) names the list's `readOn`, read at run time and never written in; a past wine names the `lastPrinted` of the
+  newest past group that prints its price the same way; every other card says what it said (a menu wine the list does
+  not print, such as the Bubbles rosés at their happy hour prices and the two Birthday Bubbles half bottles the list
+  lacks; a past wine no group prints; her own bottle, which draws no such line). The Codex draws no dish or drink
+  card (its dishes link to the Table), and `v60PriceDate` answers nothing for one. While the list is unread, absent
+  (404) or failed, every card is byte for byte as before; a card drawn before the list is read starts the read and
+  takes the date in place once it is. On the cut: 269 of the 276 served wines with a printed price name 28 November
+  2026 (the 246 floor cards and the 23 menu wines the list prints, the 17 glasses among them), 7 keep 3 October 2026,
+  and the 9 past wines with a price name 3 October 2026, the day their group was last printed; the two past tasting
+  pours print no price.
+- **Past let go when the full list is left** (the reviewer's second open fault): leaving the full list for another
+  room lets the Past chip go (`render`, wrapped outermost), and the full list opened afresh from a door starts with it
+  let go (`v29Open`), as a cold start does; a door from a row (a past row's card, its producer) keeps the list's place
+  and Past with it, so Back finds Past pressed and the row open.
+- **A long name in a list row** (the reviewer's third open fault, at 320 px "CHARDONNA / Y"): one rule under `.wrap`
+  in the layer's style element, `.wrap .v29-row .v28-name{overflow-wrap:break-word;word-break:normal;hyphens:manual;min-width:min-content}`,
+  so a row breaks at its spaces first and its name keeps its longest word whole (the fault was a past row, whose
+  longer price tag squeezed CHARDONNAY in two; the name's min-width was 0); the walk reads every row of the list and
+  every past row at 320 px, day and night, with no word broken and no row or page wider than the screen.
 - **A list file with no past key and a pack with no past section draw exactly as before**: the gate holds the views,
   rows, details, decks, header sentence and served cards equal to the chain without codex60, save the whole list door.
 - **The gate**: `.scripts/check-winelist.js` gains six codex60 sections on its fixtures (the bottled pack with three
@@ -128,8 +153,14 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   our wine list, Our List's videos, a past card without Practise this wine, and a pack with no past section against the
   whole chain without codex60). The fixture also files one dish as past, and the served fixture takes every past item
   off, the edition's past dishes and drinks with the three wines and that dish. `node .scripts/check-winelist.js
-  --mutations` then seeds 49 faults in a scratch copy, each caught by the check that names it
-  (`WINELIST_MUTATION=word|word` runs only those). 144 checks.
+  --mutations` then seeds 65 faults in a scratch copy, each caught by the check that names it
+  (`WINELIST_MUTATION=word|word` runs only those). 159 checks: two sections more for the second cut, the date a
+  card's prices were printed (11 checks, over the past list read on a later day: a served card by its card, a glass by
+  its vintage, price and producer, a served card and a glass under another producer the list does not print, the date
+  read at run time, a past card's newest group, a past card no group prints, a dish, a drink and her own bottle, no
+  list by 404 and offline against the chain without codex60, a card drawn before the list is read, the voice rule)
+  and Past let go (3 checks), the row rule in the style element, and the check that drawing Our List reads the list
+  held on a device that has drawn no card (a card reads it too now); 16 mutations more.
 - **The pins that moved with the layer and the shell**: `index.html` (`js/codex60.js?v=1` after codex59.js), `sw.js`
   (`codex-v124`, `./js/codex60.js` in ASSETS), the literal order lists of `check-atlas-ui.js`, `check-brennans.js`,
   `check-cms.js` (its tail, its chain list and two descriptions), `check-components.js`, `check-nav.js`,
@@ -176,6 +207,22 @@ guarded and outermost, none of a function codex57, codex58 or codex59 wraps; eve
   0 failed (The whole list (3,560 bottles), Past wine list (11), Past (60) with Every section 60 and the section chips
   counting the past rows, Every section 3560 again unpressed, the decks dealing no past wine with 246 floor bottles
   and 23 glass wines served).
+- **Results at the second cut** (SITE_ROOT site-cut rebuilt with WorldTable brennans-nov f4af953: the pack md5
+  20a4fbae7a546259ce6c503a2b250d81, 5,902,708 bytes, edition 2026-11-28T20:24:00.000Z; the list md5
+  5b87b6d139b5c39fd0e178c5253a8d55, the first cut's bytes; the counts unchanged, 293 wines, 40 and 253, 11 past, 86
+  dishes, 20 past): every gate on 46646ed before the repair 53 run, 0 failed, so the new pack moved no pin; after it,
+  53 run, 0 failed; check-winelist all 159 checks pass on site-cut and on the 2 November layer, 65 of 65 mutations
+  caught by name; check-flagships' worker mutation 1 of 1, check-grapes-table's mutations 31 of 31. The reviewer's
+  equality probe (rv/eq.body.cjs, drawing every card again once the list is read) on the whole chain of index.html:
+  the 2 November pack and list, and the 2 November pack with no list (404), byte for byte the same with codex60 at
+  46646ed, with this layer and without codex60; the cut pack with no list byte for byte as at 46646ed; the cut pack
+  and list differ from 46646ed in 269 cards and in their price date line alone. The phone walk at 320, 375 and 390
+  px, day and night: 198 ok, 0 failed (a new served card, Lemelson Thea's Selection, and the house Champagne glass
+  dated 28 November 2026; Pommery Rosé, a Bubbles price the list does not print, dated 3 October 2026; a past card
+  dated 3 October 2026, its group's day; her own bottle with no date line; Past still pressed on Back from a past
+  row's card and let go when the full list is left; every row and every past row whole at 320 px). The same walk on
+  46646ed fails 20 of those steps, the faults this repair names. The worker stays `codex-v125` and codex60 `?v=1`:
+  neither has been published since codex59's `codex-v123`, so no installed client holds them.
 
 The shell loads `js/codex60.js?v=1` after codex59.js and before boot.js; the source worker is `codex-v125`. The next
 layer is codex61.
