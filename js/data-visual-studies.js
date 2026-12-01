@@ -229,6 +229,22 @@ var CODEX_VISUAL_STUDIES = {
       "service-bottle-check",
       "service-still-opening"
     ],
+    "w-u0ey048y": [
+      "service-bottle-check",
+      "service-still-opening"
+    ],
+    "w-1u815f2m": [
+      "service-bottle-check",
+      "service-still-opening"
+    ],
+    "w-fksreaic": [
+      "service-bottle-check",
+      "service-still-opening"
+    ],
+    "w-x9xoz0tf": [
+      "service-bottle-check",
+      "service-still-opening"
+    ],
     "w-zhjzzikm": [
       "service-bottle-check",
       "service-sparkling-control"
@@ -1048,11 +1064,35 @@ var CODEX_VISUAL_STUDIES = {
     "w-ay6nux07": [
       "service-bottle-check"
     ],
+    "w-zj0plbpg": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
+    "w-05q45ggp": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
+    "w-7tnd9eza": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
+    "w-zefr77re": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
+    "w-i42p5mtu": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
     "w-4cjw44md": [
       "service-bottle-check",
       "service-still-opening"
     ],
     "w-u1gmkouj": [
+      "service-bottle-check",
+      "service-still-opening"
+    ],
+    "w-ct0xf33z": [
       "service-bottle-check",
       "service-still-opening"
     ],
