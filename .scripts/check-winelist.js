@@ -455,8 +455,14 @@ async function main60() {
   check('a past card is read only: no Flash cards, no Say the pour, no drill, no edit', [cardG, cardB, cardP].every((c) => !/data-v28="(cardsone|say|drillsec|drill|edit)"/.test(c)));
   const opens = (c) => (c.match(/data-v28="open" data-id="w-[a-z0-9]+" data-step="1"/g) || []).map((x) => x.replace(/.*data-id="/, '').replace(/" data-step="1"$/, ''));
   check('a past card\'s neighbours are its own section\'s', [cardG, cardB, cardP].every((c) => opens(c).every((id) => pastIds.indexOf(id) >= 0)) && /1 of 1 in Past wines by the glass/.test(cardG), JSON.stringify([opens(cardG), opens(cardB)]));
+  /* a card with a settled dispute draws it under Settled (codex60's rule), and codex28's card names every dish that
+     names the wine as its second choice, a past dish or not, and a mix-up draws a button to a wine filed as past; so the
+     chain comparison takes a served wine with none of the three */
+  const unsettled = deckA[0].find((id) => !GA('v28Lineup(v28House(), ' + JSON.stringify(id) + ').disputes.some(function (d) { return d && d.resolution; })')
+    && !GA('v28House().dishes.some(function (d) { var p = v28KV(d, "pairing"); return /^\\s*Past /.test(d.section || "") && p && (p.secondId === ' + JSON.stringify(id) + ' || p.wineId === ' + JSON.stringify(id) + '); })')
+    && !GA('v28House().mixUps.some(function (m) { var o = m.aId === ' + JSON.stringify(id) + ' ? m.bId : m.aId; return (m.aId === ' + JSON.stringify(id) + ' || m.bId === ' + JSON.stringify(id) + ') && v28House().wines.some(function (w) { return w.id === o && /^\\s*Past /.test(w.section || ""); }); })'));
   GB('var __q60 = V28_QUOTE; V28_QUOTE = function () { return ""; }'); GA('var __q60 = V28_QUOTE; V28_QUOTE = function () { return ""; }');
-  check('a served card draws as the chain without codex60 draws it', GA('v28CardHtml("w-cxfloor1")') === GB('v28CardHtml("w-cxfloor1")') && GA('v28CardHtml(' + JSON.stringify(deckA[0][1]) + ')') === GB('v28CardHtml(' + JSON.stringify(deckA[0][1]) + ')'));
+  check('a served card draws as the chain without codex60 draws it', GA('v28CardHtml("w-cxfloor1")') === GB('v28CardHtml("w-cxfloor1")') && GA('v28CardHtml(' + JSON.stringify(unsettled) + ')') === GB('v28CardHtml(' + JSON.stringify(unsettled) + ')'));
   GA('V28_QUOTE = __q60'); GB('V28_QUOTE = __q60');
   GA('v28Open(' + JSON.stringify(P.bottle) + ')');
   check('a past row opened keeps the door open for the way back', GA('S._v28.open') === P.bottle && /<details class="v28-q v60-past" id="v60-past" open>/.test((GA('S._v28.open = null'), GA('v28StudyHtml()'))));
@@ -651,7 +657,9 @@ function dateFixtures() {
   const money = (s) => { const m = /\$\s*([0-9][0-9,]*(?:\.[0-9]+)?)/.exec(String(s || '')); return m ? Number(m[1].replace(/,/g, '')) : NaN; };
   const priced = (w) => (w.prices || []).filter((p) => p && typeof p.printed === 'string' && p.printed.trim());
   const glasses = h.wines.filter((w) => w.list !== 'bottle' && !/^\s*Past /.test(w.section || '') && w.lines && priced(w).length === 1
-    && /glass/i.test(String(priced(w)[0].meal) + priced(w)[0].printed) && isFinite(money(priced(w)[0].printed)) && w.producer && w.vintage);
+    && /glass/i.test(String(priced(w)[0].meal) + priced(w)[0].printed) && isFinite(money(priced(w)[0].printed)) && w.producer && w.vintage
+    && !(h.disputes || []).some((d) => d && d.itemId === w.id && d.resolution)
+    && !(h.mixUps || []).some((m) => m && (m.aId === w.id || m.bId === w.id) && h.wines.some((x) => /^\s*Past /.test(x.section || '') && (x.id === m.aId || x.id === m.bId))));
   const one = glasses[0];
   const words = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().split(/[^a-z0-9]+/).filter((x) => x.length >= 3);
   const two = glasses.find((w) => w !== one && !words(w.producer).some((x) => words(one.producer).indexOf(x) >= 0) && words(w.producer).indexOf('decoy') < 0);
