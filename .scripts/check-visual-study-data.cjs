@@ -32,11 +32,17 @@ check('every house wine gets the bottle verification guide', wineIds.every(id =>
 // generator or name-matching rules. Unknown sections require editorial review.
 const sparklingSections = new Set(['Champagne & sparkling', 'Birthday Bubbles: Champagne half bottles', 'Birthday Bubbles: Champagne large formats', "Bubbles at Brennan's: rosé bottles", "Bubbles at Brennan's: Champagne bottles"]);
 const stillSections = new Set(['Riesling & aromatic whites', 'Dry & crisp whites', 'Chardonnay & fuller whites', 'Dry rosé', 'Light reds, Pinot Noir', 'Medium-bodied reds', 'Full-bodied reds', 'Dessert wines', 'Past wines by the glass', 'Past tasting pours']);
+// A mixed section names each of its wines once the editor has read it.
+const reviewedSparkling = new Set(['w-jocgwxht', 'w-40apaxsq', 'w-c12rqa6r', 'w-bhlh412d']);
+const reviewedStill = new Set(['w-u49o02ii']);
+const mixedSections = new Set(['Past menu items']);
+const isSparkling = w => mixedSections.has(w.section) ? reviewedSparkling.has(w.id) : sparklingSections.has(w.section);
+const isReviewed = w => mixedSections.has(w.section) ? reviewedSparkling.has(w.id) || reviewedStill.has(w.id) : sparklingSections.has(w.section) || stillSections.has(w.section);
 const menu = wines.filter(w => w.list !== 'bottle');
 check('the focused menu and featured selection contains 50 wines', menu.length === 50);
-check('all menu sections have a reviewed still or sparkling classification', menu.every(w => sparklingSections.has(w.section) || stillSections.has(w.section)));
+check('all menu sections have a reviewed still or sparkling classification', menu.every(isReviewed));
 for (const wine of menu) {
-  const sparkling = sparklingSections.has(wine.section), expected = sparkling ? 'service-sparkling-control' : 'service-still-opening';
+  const sparkling = isSparkling(wine), expected = sparkling ? 'service-sparkling-control' : 'service-still-opening';
   const opposite = sparkling ? 'service-still-opening' : 'service-sparkling-control';
   check(wine.name + ': correct service guide without the opposite opening method', data.wineGuides[wine.id].includes(expected) && !data.wineGuides[wine.id].includes(opposite));
 }
