@@ -106,8 +106,9 @@ const BASE = process.env.GRAPES_BASE || '';
 const BASE_LATER = (function () { try { return CH.chainFiles(JS).indexOf('codex58.js') >= 0; } catch (e) { return false; } })();
 const BASE_LATER59 = (function () { try { return CH.chainFiles(JS).indexOf('codex59.js') >= 0; } catch (e) { return false; } })();
 const BASE_LATER60 = (function () { try { return CH.chainFiles(JS).indexOf('codex60.js') >= 0; } catch (e) { return false; } })();
-const BASE_SKIP = ['data-grapes-table.js', 'codex57.js'].concat(BASE_LATER ? ['data-flagships.js', 'codex58.js'] : [], BASE_LATER59 ? ['data-champagne.js', 'codex59.js'] : [], BASE_LATER60 ? ['codex60.js'] : []);
-const BASE_NAME = process.env.GRAPES_BASE_DIR ? 'the base at ' + process.env.GRAPES_BASE_DIR : (BASE ? 'the base ' + BASE : 'the base (this chain without codex57' + (BASE_LATER60 ? ' and the three layers after it' : (BASE_LATER59 ? ' and the two layers after it' : (BASE_LATER ? ' and the layer after it' : ''))) + ')');
+const BASE_LATER61 = (function () { try { return CH.chainFiles(JS).indexOf('codex61.js') >= 0; } catch (e) { return false; } })();
+const BASE_SKIP = ['data-grapes-table.js', 'codex57.js'].concat(BASE_LATER ? ['data-flagships.js', 'codex58.js'] : [], BASE_LATER59 ? ['data-champagne.js', 'codex59.js'] : [], BASE_LATER60 ? ['codex60.js'] : [], BASE_LATER61 ? ['codex61.js'] : []);
+const BASE_NAME = process.env.GRAPES_BASE_DIR ? 'the base at ' + process.env.GRAPES_BASE_DIR : (BASE ? 'the base ' + BASE : 'the base (this chain without codex57' + (BASE_LATER61 ? ' and the four layers after it' : BASE_LATER60 ? ' and the three layers after it' : (BASE_LATER59 ? ' and the two layers after it' : (BASE_LATER ? ' and the layer after it' : ''))) + ')');
 const PLAN = S.loadPlan();
 const ROSTER = PLAN.grapes.map((g) => g.slug);
 const ROW = {}; PLAN.grapes.forEach((g) => { ROW[g.slug] = g; });
@@ -452,7 +453,7 @@ async function main() {
   const i56 = FILES.indexOf('codex56.js');
   /* one layer on (codex58, the producers and their flagships): its data and the layer stand between codex57.js and boot.js where the chain carries them;
      two on (codex59, the Champagne houses): its data and the layer stand after codex58.js */
-  const want56 = ['codex56.js', 'data-grapes-table.js', 'codex57.js'].concat(FILES.indexOf('codex58.js') >= 0 ? ['data-flagships.js', 'codex58.js'] : [], FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], ['boot.js']);
+  const want56 = ['codex56.js', 'data-grapes-table.js', 'codex57.js'].concat(FILES.indexOf('codex58.js') >= 0 ? ['data-flagships.js', 'codex58.js'] : [], FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], FILES.indexOf('codex61.js') >= 0 ? ['codex61.js'] : [], ['boot.js']);
   check('the chain index.html loads holds data-grapes-table.js then codex57.js straight after codex56.js, then ' + want56.slice(3).join(', then '), i56 > 0 && JSON.stringify(FILES.slice(i56, i56 + want56.length)) === JSON.stringify(want56), FILES.slice(i56, i56 + want56.length).join(' '));
   check('codex57 ran: V57_WORDS, v57W, the three views registered and the join decorated once', D.G('typeof V57_WORDS === "object" && typeof v57W === "function" && ["grapeworlds", "grapecompare", "grapepresent"].every(function (k) { return !!V57_VIEWS[k] && typeof V25_VIEWS[k] === "function"; }) && v53GrapeJoin().v57 === 1') === true);
   const SRC = fs.readFileSync(path.join(JS, 'codex57.js'), 'utf8');

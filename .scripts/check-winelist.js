@@ -1039,7 +1039,7 @@ async function main() {
   check('codex29.js and its stylesheet are in ASSETS', sw.indexOf("'./js/codex29.js'") > 0 && sw.indexOf("'./css/house-fulllist.css'") > 0);
   const index = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
   const scripts = [...index.matchAll(/<script src="js\/([^"?]+)\?v=\d+"><\/script>/g)].map((m) => m[1]);
-  const expected = ['codex28.js', 'codex29.js', 'codex30.js', 'data-atlas-v2.js', 'atlas-cache.js', 'codex31.js', 'codex32.js', 'data-teaching-images.js', 'teaching-cache.js', 'codex33.js', 'codex34.js', 'codex35.js', 'data-visual-studies.js', 'codex36.js', 'data-culinary-studies.js', 'codex37.js', 'codex38.js', 'data-regions.js', 'data-service-ref.js', 'codex39.js', 'data-cellar-compass.js', 'codex40.js', 'codex41.js', 'codex42.js', 'codex43.js', 'codex44.js', 'data-field-atlas.js', 'codex45.js', 'codex46.js', 'codex47.js', 'house-learning-flow.js', 'codex48.js', 'codex49.js', 'codex50.js', 'codex51.js', 'atlas-context.js', 'codex52.js', 'data-cms.js', 'data-grid.js', 'codex53.js', 'codex54.js', 'codex55.js', 'codex56.js', 'data-grapes-table.js', 'codex57.js', 'data-flagships.js', 'codex58.js', 'data-champagne.js', 'codex59.js', 'codex60.js', 'boot.js'];
+  const expected = ['codex28.js', 'codex29.js', 'codex30.js', 'data-atlas-v2.js', 'atlas-cache.js', 'codex31.js', 'codex32.js', 'data-teaching-images.js', 'teaching-cache.js', 'codex33.js', 'codex34.js', 'codex35.js', 'data-visual-studies.js', 'codex36.js', 'data-culinary-studies.js', 'codex37.js', 'codex38.js', 'data-regions.js', 'data-service-ref.js', 'codex39.js', 'data-cellar-compass.js', 'codex40.js', 'codex41.js', 'codex42.js', 'codex43.js', 'codex44.js', 'data-field-atlas.js', 'codex45.js', 'codex46.js', 'codex47.js', 'house-learning-flow.js', 'codex48.js', 'codex49.js', 'codex50.js', 'codex51.js', 'atlas-context.js', 'codex52.js', 'data-cms.js', 'data-grid.js', 'codex53.js', 'codex54.js', 'codex55.js', 'codex56.js', 'data-grapes-table.js', 'codex57.js', 'data-flagships.js', 'codex58.js', 'data-champagne.js', 'codex59.js', 'codex60.js', 'codex61.js', 'boot.js'];
   const at = scripts.indexOf('codex28.js');
   check('index.html preserves list layers, atlas data/cache/UI, then boot in exact order, and its stylesheet', at >= 0 &&
     JSON.stringify(scripts.slice(at, at + expected.length)) === JSON.stringify(expected) &&
@@ -1053,7 +1053,7 @@ async function main() {
   check('codex29.js names nobody', !/Lizzy/.test(src));
   const cache60 = Number((sw.match(/const CACHE = '(?:oot-)?codex-v(\d+)';/) || [])[1] || 0);
   check('sw.js is codex-v124 or later and lists ./js/codex60.js once, after ./js/codex59.js', cache60 >= 124 && sw.split("'./js/codex60.js'").length === 2 && sw.indexOf("'./js/codex60.js'") > sw.indexOf("'./js/codex59.js'"), 'codex-v' + cache60);
-  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') === scripts.indexOf('codex60.js') + 1);
+  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') > scripts.indexOf('codex60.js') && scripts.slice(scripts.indexOf('codex60.js') + 1, scripts.indexOf('boot.js')).every((f) => /^codex6\d\.js$/.test(f)));
   /* the chain rule: no list of the chain in any gate here goes from codex59.js to boot.js, or ends at codex59.js,
      without codex60.js between */
   const chainBad = [];
@@ -1188,9 +1188,9 @@ function mutations() {
     ['a word written outside V60_WORDS', C60, "'<p class=\"v60-pasttag\">' + v60Esc(v60W('pastCard')) + '</p>'", "'<p class=\"v60-pasttag\">No longer on the list, kept to be read.</p>'", 'every word codex60 shows is V60_WORDS'],
     ['a selector outside .wrap', C60, "    '.wrap .v60-whole{margin:14px 0 10px}',", "    '.v60-whole{margin:14px 0 10px}',", 'every selector of the v60-style element'],
     ['the tag left out of index.html', 'index.html', '<script src="js/codex60.js?v=1"></script>\n', '', 'index.html loads js/codex60.js once'],
-    ['the worker left at codex-v123', 'sw.js', "const CACHE = 'codex-v125';", "const CACHE = 'codex-v123';", 'sw.js is codex-v124 or later'],
+    ['the worker left at codex-v123', 'sw.js', "const CACHE = 'codex-v126';", "const CACHE = 'codex-v123';", 'sw.js is codex-v124 or later'],
     ['the worker not listing codex60.js', 'sw.js', "  './js/codex60.js',\n", '', 'sw.js is codex-v124 or later'],
-    ['a gate list going from codex59.js to boot.js', 'gates', "'codex59.js', 'codex60.js', 'boot.js'];", "'codex59.js', '" + "boot.js'];", 'the chain rule']
+    ['a gate list going from codex59.js to boot.js', 'gates', "'codex59.js', 'codex60.js', 'codex61.js', 'boot.js'];", "'codex59.js', '" + "boot.js'];", 'the chain rule']
   ];
   const repoRoot = path.join(JS, '..');
   let held = 0;

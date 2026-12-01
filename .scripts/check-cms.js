@@ -502,7 +502,7 @@ if (fs.existsSync(INDEX) && fs.existsSync(SW)) {
   const sources = [...fs.readFileSync(INDEX, 'utf8').matchAll(/<script\b[^>]*\bsrc=["'](js\/[^"']+)["'][^>]*>\s*<\/script>/g)].map((m) => m[1]);
   const scripts = sources.map((s) => s.slice(3).split(/[?#]/)[0]);
   const at = scripts.indexOf('codex52.js');
-  const tail = ['data-cms.js', 'data-grid.js', 'codex53.js', 'codex54.js', 'codex55.js', 'codex56.js', 'data-grapes-table.js', 'codex57.js', 'data-flagships.js', 'codex58.js', 'data-champagne.js', 'codex59.js', 'codex60.js', 'boot.js'];
+  const tail = ['data-cms.js', 'data-grid.js', 'codex53.js', 'codex54.js', 'codex55.js', 'codex56.js', 'data-grapes-table.js', 'codex57.js', 'data-flagships.js', 'codex58.js', 'data-champagne.js', 'codex59.js', 'codex60.js', 'codex61.js', 'boot.js'];
   check('index.html loads data-cms.js, data-grid.js and codex53.js straight after codex52.js, then codex54.js, codex55.js, codex56.js, data-grapes-table.js, codex57.js, data-flagships.js, codex58.js, data-champagne.js, codex59.js, codex60.js and boot.js, each once with ?v=', at >= 0 && JSON.stringify(scripts.slice(at + 1, at + 1 + tail.length)) === JSON.stringify(tail)
     && tail.slice(0, 3).every((f) => scripts.filter((s) => s === f).length === 1 && /^js\/[^?]+\?v=\d+$/.test(sources[scripts.indexOf(f)])), scripts.slice(Math.max(0, at - 1), at + 5).join(' '));
   const sw = fs.readFileSync(SW, 'utf8');

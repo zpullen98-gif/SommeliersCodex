@@ -466,7 +466,7 @@ async function main() {
   try {
     const i57 = FILES.indexOf('codex57.js');
     /* one layer on (codex59, the Champagne houses): its data and the layer stand between codex58.js and boot.js where the chain carries them */
-    const want = ['codex57.js', 'data-flagships.js', 'codex58.js'].concat(FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], ['boot.js']);
+    const want = ['codex57.js', 'data-flagships.js', 'codex58.js'].concat(FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], FILES.indexOf('codex61.js') >= 0 ? ['codex61.js'] : [], ['boot.js']);
     check('the chain index.html loads holds data-flagships.js then codex58.js straight after codex57.js, then ' + want.slice(3).join(', then '), i57 > 0 && JSON.stringify(FILES.slice(i57, i57 + want.length)) === JSON.stringify(want), FILES.slice(i57, i57 + want.length).join(' '));
     check('codex58 ran: V58_WORDS, v58W, the three views registered and owned by the Wine Atlas, its acts and its sections', D.G('typeof V58_WORDS === "object" && typeof v58W === "function" && ["flagships", "flaggroup", "flagship"].every(function (k) { return !!V58_VIEWS[k] && typeof V25_VIEWS[k] === "function" && V32_OWNER[k] === "worldmap"; }) && ["producer", "open", "wine", "cards", "quiz"].every(function (k) { return typeof V58_ACTS[k] === "function"; }) && !!V58_SECS.list && !!V58_SECS.study') === true);
     check('the style element is written by the layer, id v58-style', SRC.indexOf("css.id = 'v58-style'") > 0);
