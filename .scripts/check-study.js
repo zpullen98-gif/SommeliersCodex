@@ -273,7 +273,12 @@ async function main() {
   check('the house and the menus\' date in the sub line', study.indexOf('menus read ' + READ_ON(house.menusReadOn)) >= 0);
   check('the edit switch is a quiet text button', /class="v28-switch" data-v28="editall">Edit the list</.test(study));
   check('no allergen box, no tick, no checked attribute', !/checked|type="checkbox"/.test(study));
-  check('the Berres short line drops the name it repeats', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(BERRES) + '))') === 'Light, racy and off-dry, our glass for anything spicy.',
+  /* the pours edition of 1 December 2026 (WorldTable pours-dec1 74de8fe) opens the Berres on the guest's dish, so its
+     row keeps the line whole; the cut is held on the Chapel Down, whose line still opens on its own name */
+  const CHAPEL = wineId(/Chapel Down Ros/);
+  check('the Chapel Down short line drops the name it repeats', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + '))') === 'English sparkling ros\u00e9, dry and light, lovely with the Cheese Board.',
+    G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + '))'));
+  check('the Berres short line, opening on the guest\'s dish, is kept whole', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(BERRES) + '))') === house.wines.find((w) => w.id === BERRES).lines.value.s10,
     G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(BERRES) + '))'));
   /* the rule both ways on the house Champagne: a leading clause with a word its record does not hold
      ("Our house Champagne") is kept, proved on a copy carrying that opening so it does not ride on the
