@@ -129,7 +129,7 @@ function v62Mark(id, isNew) {
   if (isNew) L.fresh[k] = 1;
   v62Set(V62_LEDGER_KEY, L);
 }
-function v62NewLeft() { return Math.max(0, V62_NEW_A_DAY - Object.keys(v62Ledger().fresh).length); }
+function v62NewLeft() { return Math.max(0, V62_NEW_A_DAY-Object.keys(v62Ledger().fresh).length); }
 function v62QId(q) {
   if (!q) return '';
   if (typeof q.id === 'string' && q.id) return q.id;
@@ -191,7 +191,7 @@ if (typeof v32Grade === 'function') {
     } catch (e) { id = ''; }
     V62_SAVE.quiet++;
     var out;
-    try { out = _v62Grade.apply(this, arguments); } finally { V62_SAVE.quiet--; }
+    try { out = _v62Grade.apply(this, arguments); } finally { V62_SAVE.quiet -= 1; }
     try { if (id) v62Mark(id, fresh); } catch (e) { }
     return out;
   };
@@ -283,7 +283,7 @@ if (typeof v32DueToday === 'function') {
       var out = {};
       if (t && typeof t === 'object') Object.keys(t).forEach(function (k) { out[k] = t[k]; });
       out.houseIds = []; out.a = 0;
-      out.b = Math.min(s.bank, 30) + Math.min(s.bankNew, Math.max(0, 20 - s.bank));
+      out.b = Math.min(s.bank, 30) + Math.min(s.bankNew, Math.max(0, 20-s.bank));
       out.d = s.reviews; out.k = s.bankNew; out.total = s.reviews; out.v62 = s;
       return out;
     } catch (e) { return t; }
@@ -306,6 +306,19 @@ if (typeof v32DueLine === 'function') {
   };
 }
 
+/* Practise's Due today keeps its start while the level's round has new questions to deal and no review is due. */
+if (typeof v32FlashcardsHtml === 'function') {
+  var _v62FlashcardsHtml = v32FlashcardsHtml;
+  v32FlashcardsHtml = function () {
+    var html = _v62FlashcardsHtml.apply(this, arguments);
+    try {
+      if (typeof html !== 'string' || html.indexOf('id="v32-due-go"') >= 0 || !(v32DueToday().b > 0)) return html;
+      var go = '<button type="button" class="btn gold v32-go" data-v32="due" id="v32-due-go">' + v32W('startToday') + '</button>';
+      return html.replace(/(<section class="v32-due"[\s\S]*?)(<\/section>)/, function (m, a, b) { return a + go + b; });
+    } catch (e) { return html; }
+  };
+}
+
 /* The level's daily round: the reviews not met today, topped up with new
    questions within the day's allowance; nothing to deal says Done for today. */
 if (typeof startDaily === 'function') {
@@ -314,7 +327,7 @@ if (typeof startDaily === 'function') {
     var pool;
     try {
       pool = dueList();
-      var room = Math.min(Math.max(0, 20 - pool.length), v62NewLeft());
+      var room = Math.min(Math.max(0, 20-pool.length), v62NewLeft());
       if (room > 0) {
         var srs = (ST && ST.srs) || {};
         var unseen = QUESTIONS.filter(function (q) { return !srs[qKey(q)] && !v62Met(v62QId(q)); });
@@ -458,7 +471,7 @@ function v62Note() {
 }
 function v62OnScroll() {
   var now = Date.now();
-  if (now - V62_SCROLL.t < 400) return;
+  if (now-V62_SCROLL.t < 400) return;
   V62_SCROLL.t = now;
   try {
     var o = v62Get(V62_CONT_KEY);
@@ -540,7 +553,8 @@ function v62Resume() {
 /* =========== 4. speed =========== */
 
 /* A save inside an answer: the house's rows spliced in from their kept text. */
-var V62_HOLE = '"\u0001v62cellar\u0001"';
+var V62_TOKEN = 'v62:cellar:' + Math.random().toString(36).slice(2);
+var V62_HOLE = '"' + V62_TOKEN + '"';
 function v62FastJson() {
   if (!V62_SAVE.quiet || typeof ST === 'undefined' || !ST || !Array.isArray(ST.cellar)) return null;
   if (V62_SAVE.cellar !== ST.cellar || V62_SAVE.len !== ST.cellar.length || typeof V62_SAVE.json !== 'string') {
@@ -548,7 +562,7 @@ function v62FastJson() {
     V62_SAVE.cellar = ST.cellar; V62_SAVE.len = ST.cellar.length;
   }
   var o = {};
-  Object.keys(ST).forEach(function (k) { o[k] = k === 'cellar' ? '\u0001v62cellar\u0001' : ST[k]; });
+  Object.keys(ST).forEach(function (k) { o[k] = k === 'cellar' ? V62_TOKEN : ST[k]; });
   var s = JSON.stringify(o);
   var at = s.indexOf(V62_HOLE);
   return at < 0 ? null : s.slice(0, at) + V62_SAVE.json + s.slice(at + V62_HOLE.length);
@@ -572,7 +586,7 @@ if (typeof stSave === 'function') {
 }
 function v62Quiet(fn, self, args) {
   V62_SAVE.quiet++;
-  try { return fn.apply(self, args); } finally { V62_SAVE.quiet--; }
+  try { return fn.apply(self, args); } finally { V62_SAVE.quiet -= 1; }
 }
 if (typeof statRecord === 'function') {
   var _v62StatRecord = statRecord;
@@ -585,7 +599,7 @@ if (typeof statOverride === 'function') {
 
 /* The shipped pack: its edition stamp read from the text's head, never parsed when it is the one last applied. */
 var V62_PACK_KEY = 'oot-codex-pack-seen-v1';
-var V62_PACK = { skipped: 0, applied: 0 };
+var V62_PACK = { skipped: 0, applied: 0, why: '' };
 function v62PackStamp(text) {
   if (typeof text !== 'string' || !text) return null;
   var head = text.slice(0, 4000);
@@ -607,16 +621,17 @@ if (typeof v27AutoApply === 'function') {
       });
     };
     var seen = v62Get(V62_PACK_KEY);
-    if (!st || !seen || seen.stamp !== st.stamp || typeof v27Api !== 'function' || !v27Api()) return apply();
+    if (!st || !seen || seen.stamp !== st.stamp || typeof v27Api !== 'function' || !v27Api()) { V62_PACK.why = !st ? 'no stamp' : (!seen || seen.stamp !== st.stamp ? 'a new edition' : 'no engine'); return apply(); }
     var api = v27Api();
     var ready = (typeof api.ready === 'function' && typeof v27Write === 'function') ? v27Write(function () { return api.ready(); }) : Promise.resolve(null);
-    return Promise.resolve(ready).then(function () {
+    var synced = (typeof V27_LAST !== 'undefined' && V27_LAST && typeof V27_LAST.then === 'function') ? Promise.resolve(V27_LAST).catch(function () { return null; }) : null;
+    return Promise.all([ready, synced]).then(function () {
       var on = false;
       try { on = (typeof v27List === 'function') && v27List().some(function (h) { return h && h.id === st.id; }); } catch (e) { on = false; }
-      if (!on) return apply();
+      if (!on) { V62_PACK.why = 'not on the device'; return apply(); }
       V62_PACK.skipped++;
       return { action: 'current', id: st.id, skipped: true };
-    }, function () { return apply(); });
+    }, function () { V62_PACK.why = 'the engine not ready'; return apply(); });
   };
 }
 

@@ -68,6 +68,34 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## Today (codex62, 1 December 2026)
+
+The review's wave 1 (`Today is true`). `js/codex62.js`, loaded after codex61 and before boot (`?v=1`); the worker is
+`codex-v127`. It edits no earlier layer; every wrapper (23) is typeof guarded and outermost; every shown string is in
+`V62_WORDS`; its CSS is in `v62-style`. Its gate is `.scripts/check-codex62.js` (one check per rule, one mutation per
+check caught by name).
+
+- **The Today card** stands above the present Home: Before service first (the rehearsal's three doors: recall the
+  wine through the `list` deck, Say the pour, Guest at the table), then one line per source, each read from the due
+  function the source keeps and each a door to its own round: Our list (`v53HouseDue`), the level's questions
+  (`dueList`, the round `startDaily`), the Wine Atlas (`v56Due`), Grapes (`v57DueCards`), Producers (`v58DueCards`)
+  and the Champagne houses (`v59DueCards`). The house's lines are drawn only on a device that holds the house. This
+  follows the plan's default for the owner's question 5; the decision of 29 October ("Home keeps one plain row to
+  the house") is relaxed in what Home prints, not in the stores, and `check-house-only` still holds Home outside the
+  card.
+- **One due count.** A day's ledger, `oot-codex-today-v1` (the device's own date: `met`, every id answered or graded
+  today, and `fresh`, the new among them), keeps what was met. Every due function above leaves out what was met
+  today, so a miss (due today by codex3's rule) is not dealt again until tomorrow. `v32DueToday().total`, the pill,
+  is reviews alone across the five schedules (absent on a fresh device, never refilled by a round); new is a second
+  figure, ten a day across every source, less the new met today. "Done for today" when both are nought.
+- **Continue.** `oot-codex-continue-v1` keeps the last page (address, heading, scroll); Home offers it. Back, a word
+  of the bar or the browser's Back from a question round with answers given asks first (`v25Leave`); the round left
+  is kept in memory and Home offers to resume it.
+- **Speed.** A save made inside `statRecord`, `statOverride` or `v32Grade` splices in the kept text of `ST.cellar`
+  in place of serialising it; any other save drops the kept text. The shipped pack is not parsed again when its stamp
+  (`exportedAt`, length, house id, read from the text's head) equals `oot-codex-pack-seen-v1` and the house is on
+  the device.
+
 ## The past wine list (codex60, 28 November 2026)
 
 The owner asked, in these words: "I want to do a deep dive review of the Brennan's wine list and wine by the glass
