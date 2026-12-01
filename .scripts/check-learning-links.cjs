@@ -46,11 +46,13 @@ async function main() {
     check(level + ': real menu wines recover their Syrah and Grenache doors', () => {
       /* the Minuty's grapes were cleared on 15 October 2026 until the bottle is confirmed (WorldTable
          research/wine-label-review-2026-10-15.json): a wine whose record names no grape has no door to recover */
-      const targets = house.wines.filter((w) => w.list !== 'bottle' && /Vincent|Durban|Minuty|Banyuls/.test(w.name) && (w.grapes || []).length);
+      const targets = house.wines.filter((w) => w.list !== 'bottle' && /Vincent|Durban|Minuty|Banyuls/.test(w.name) && (w.grapes || []).some((g) => /Syrah|Grenache/.test(g)));
+      /* the Durban on the list since 29 November 2026 is the Muscat de Beaumes-de-Venise: a Muscat has no Syrah or Grenache door,
+         so the filter takes only the wines whose record names one of the two grapes, and each must reach that grape */
       assert.ok(targets.length >= 3);
       for (const wine of targets) {
         const rows = get('v28GrapeProfiles(v28Find(v28House().wines,' + JSON.stringify(wine.id) + ')).map(function(x){return {name:x.p.g,flash:x.flash}})');
-        assert.ok(rows.length, wine.name);
+        assert.ok(rows.some((x) => /^(Syrah|Grenache)/.test(x.name)), wine.name);
         if (level !== 'intro') assert.ok(rows.some((x) => x.flash), wine.name);
       }
     });
