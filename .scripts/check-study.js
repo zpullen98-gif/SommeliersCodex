@@ -274,10 +274,16 @@ async function main() {
   check('the edit switch is a quiet text button', /class="v28-switch" data-v28="editall">Edit the list</.test(study));
   check('no allergen box, no tick, no checked attribute', !/checked|type="checkbox"/.test(study));
   /* the pours edition of 1 December 2026 (WorldTable pours-dec1 74de8fe) opens the Berres on the guest's dish, so its
-     row keeps the line whole; the cut is held on the Chapel Down, whose line still opens on its own name */
+     row keeps the line whole; the fifth bottles edition of 5 December 2026 (WorldTable bottles-5 9d0c794) opens the
+     Chapel Down on the guest's dish too, so its row keeps the line whole, and the cut is held on a copy whose line
+     opens on its own name, so it does not ride on the edition's wording */
   const CHAPEL = wineId(/Chapel Down Ros/);
-  check('the Chapel Down short line drops the name it repeats', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + '))') === 'English sparkling ros\u00e9, dry and light, lovely with the Cheese Board.',
+  check('the Chapel Down short line, opening on the guest\'s dish, is kept whole', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + '))') === house.wines.find((w) => w.id === CHAPEL).lines.value.s10,
     G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + '))'));
+  check('a short line drops the name it repeats', G('(function () { var w = JSON.parse(JSON.stringify(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + ')));'
+    + ' w.lines.value.s10 = "The Chapel Down Ros\u00e9: English sparkling ros\u00e9, dry and light."; return v28ShortLine(w); })()') === 'English sparkling ros\u00e9, dry and light.',
+    G('(function () { var w = JSON.parse(JSON.stringify(v28Find(v28House().wines, ' + JSON.stringify(CHAPEL) + ')));'
+    + ' w.lines.value.s10 = "The Chapel Down Ros\u00e9: English sparkling ros\u00e9, dry and light."; return v28ShortLine(w); })()'));
   check('the Berres short line, opening on the guest\'s dish, is kept whole', G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(BERRES) + '))') === house.wines.find((w) => w.id === BERRES).lines.value.s10,
     G('v28ShortLine(v28Find(v28House().wines, ' + JSON.stringify(BERRES) + '))'));
   /* the rule both ways on the house Champagne: a leading clause with a word its record does not hold
