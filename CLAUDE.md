@@ -68,6 +68,41 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## True tonight, the rest; the backup; the Court's schedule (codex63, 6 December 2026)
+
+The review's waves 0 and 1, what codex61 and codex62 left. `js/codex63.js`, loaded after codex62 and before boot
+(`?v=1`); the worker is `codex-v128`. It edits no earlier layer; every wrapper is typeof guarded and outermost; every
+shown string is in `V63_WORDS`; its CSS is in `v63-style`. Its gate is `.scripts/check-codex63.js` (one check per
+rule, one mutation per check caught by name).
+
+- **True tonight.** The whole list has one name and one door (House reference's row is the same door), opens afresh,
+  and its parent is the Wine list; neither its door nor its search promises a grape. A served card's line that names
+  a dish off the menus is flagged, and Say the pour deals no such line. The bottle heads read "Champagne and sparkling
+  bottles" with "Beyond Champagne (n)", and "Other whites and rosé" (display only). "By the glass only on the list of
+  28 November". The Wine list's search: "A wine, a grape, a dish or a style". The CMS rows the guide gives to the
+  Introductory course read "From the Introductory course, still examined"; the guide's two misprints carry a note;
+  honours. The map quiz asks lesson towns, communes and towns, and a dot within 24 px of another (on the 342 px
+  figure) is asked by name. The course: the two theory subjects claim no place, each country comes before its first
+  region (153 steps, from France). The Court's rows on Grapes without spaced hyphens, "Medium plus". The five rooms
+  one chip row; no Back on a tab root; the empty Revisit panel hidden. Library results only while typing.
+- **Speed.** A memo for `v28CardOf`, `v40Rows`, `v28Rows` and two drill lines, keyed by the house's identity and
+  `lastWrite`, every `stSave` (`V63_GEN`), the own bottles and the level; a bounded `v28Fold` memo. The Library
+  search builds no wine row: one pointer row opens the Wine list with the search typed in.
+- **The chain.** `.scripts/lib/chain.cjs` reads the chain from index.html (`files`, `after`, `tail`); the gates that
+  held its tail as a literal name only their own head. A new layer touches index.html, sw.js and its own gate.
+- **The backup, version 5.** Its stats leave out ST.cellar's house rows; `slots` carry every study slot
+  (`V63_STORE.carried`), joined on import (`v63Join`, idempotent). `V63_STORE` names every key the Codex writes and
+  where it belongs; the gate holds the layers' declared keys and every key a walk writes to it.
+- **The Court's schedule.** `ST.xsrs` ('q:', 's:' and 'r:' keys) schedules the Court's questions, its service cards
+  and its row cards; Today's Certified line counts what is due and not met today; its door deals the due questions.
+  The CMS tab deals at Village, passed explicitly (`V51_KEYS`); its headline counts each question once; the Study
+  Plan's tasting line reads the Court's grid record. A change of level asks first where answers are held. A run
+  screen lights the tab that started it. `v63Route` registers a view without a render wrapper;
+  `.scripts/wrap-map.cjs` writes `docs/wrap-map.json`, which the gate holds current.
+- **Left:** the Atlas's one count helper; a chapter at another level opening read only; a step read at Sources or a
+  finished drill. Gates of other surfaces that moved: check-atlas-course (the course and the quiz), check-champagne
+  and check-flagships (codex63's wrappers peeled), check-atlas-context, check-cellar-compass-ui, check-study-rounds.
+
 ## Today (codex62, 1 December 2026)
 
 The review's wave 1 (`Today is true`). `js/codex62.js`, loaded after codex61 and before boot (`?v=1`); the worker is

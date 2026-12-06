@@ -418,12 +418,14 @@ if (H) {
   tryG('applyLevel("certified", true)');
 
   /* the drill's pool: the active level's mapped categories and the subject's CMS questions */
-  const poolProbs = [];
+  const poolProbs = [], wantCert = {};
   ['certified', 'intro'].forEach((lv) => {
     tryG('applyLevel(' + JSON.stringify(lv) + ', true)');
-    const bank = lv === 'intro' ? 'INTRO_QUESTIONS' : 'QUESTIONS';
+    /* since codex63 the CMS tab deals at Village, the level passed explicitly, whatever the device's level */
+    const bank = 'QUESTIONS';
     ids.forEach((id) => {
-      const want = J('(function () { var s = v53Subject(' + JSON.stringify(id) + '); var cats = ((s.map || {}).cats || {})[' + JSON.stringify(lv === 'intro' ? 'intro' : 'certified') + '] || []; return ' + bank + '.filter(function (q) { return cats.indexOf(q.cat) >= 0; }).length; })()');
+      /* Village's bank is QUESTIONS while the device stands at Village; the count read there holds at Régionale */
+      const want = lv === 'certified' ? (wantCert[id] = J('(function () { var s = v53Subject(' + JSON.stringify(id) + '); var cats = ((s.map || {}).cats || {}).certified || []; return ' + bank + '.filter(function (q) { return cats.indexOf(q.cat) >= 0; }).length; })()')) : wantCert[id];
       const cms = J('v53CmsQuestions(' + JSON.stringify(id) + ').length');
       const pool = J('v53Questions(' + JSON.stringify(id) + ').length');
       const alone = J('v53Questions(' + JSON.stringify(id) + ', "cms").length');
@@ -433,7 +435,7 @@ if (H) {
     });
   });
   tryG('applyLevel("certified", true)');
-  check('v53Questions(id) is the active level\'s mapped categories plus the subject\'s CMS questions at Village and at Régionale, and the CMS questions alone with scope cms, for every subject', poolProbs.length === 0, few(poolProbs, 4));
+  check('v53Questions(id) is Village\'s mapped categories (codex63: the level passed explicitly) plus the subject\'s CMS questions, at Village and at Régionale alike, and the CMS questions alone with scope cms, for every subject', poolProbs.length === 0, few(poolProbs, 4));
   check('a dealt CMS question is an e- copy carrying its section and, if short answer, an accept list; the data object is untouched', J('v53CmsAll().every(function (q) { return /^e-[a-z0-9]{8}$/.test(q.id) && typeof q.cat === "string" && q.cat && (!q.sa || Array.isArray(q.accept)); }) && v53Subjects().every(function (s) { return (s.questions || []).every(function (q) { return !q.cat; }); })') === true);
 
   /* readiness on seeded keys, both key forms */

@@ -126,7 +126,8 @@ async function routeFiles(context) {
     await back(page, 'region');
     await atlasRoot(page);
     await page.locator('#v56-mapquiz').click(); await view(page, 'v56mapquiz');
-    ok('the map quiz\'s chooser lists every field map (129) and belongs to Wine Atlas', await owner(page, 'worldmap') && await page.locator('#v56-quizpick [data-go="v56mapquiz"][data-arg]').count() === 129);
+    /* codex63: the quiz asks lesson towns, communes and towns only, so the chooser lists the maps that hold four of them */
+    ok('the map quiz\'s chooser lists every field map the quiz deals and belongs to Wine Atlas', await owner(page, 'worldmap') && await page.locator('#v56-quizpick [data-go="v56mapquiz"][data-arg]').count() === await page.evaluate(() => v56QMaps().length) && await page.evaluate(() => v56QMaps().length) > 60);
     await back(page, 'worldmap');
     ok('warm Back returns from the map quiz\'s chooser to the root', await page.evaluate(() => !S.wmap) && await page.locator('#v55-hub').count() === 1 && await owner(page, 'worldmap'));
     await page.locator('#v55-chip-techniques').click(); await view(page, 'techniques');

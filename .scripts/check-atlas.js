@@ -317,7 +317,9 @@ async function main() {
     ['every region\'s deck', 'S.view = "deck"; S._v32deck = "regions"', 'worldmap'],
     ['a region\'s cards in a run', 'S.view = "flash"; S._v32run = { v32: true, deckId: "region:burgundy" }', 'worldmap'],
     ['a region drill', 'S.view = "quiz"; S.section = v39W("drillSection"); S.pool = v39Questions(["burgundy"])', 'worldmap'],
-    ['a level drill', 'S.view = "quiz"; S.section = Object.keys(cats())[0]; S.pool = (LEVELS[activeLevel].bank || []).slice(0, 3)', 'more'],
+    /* codex63: a run with no tab of its own lights the tab it was started from, here More, then the Wine Atlas */
+    ['a level drill started from More', 'S.view = "more"; v25NavWord(); S.view = "quiz"; S.section = Object.keys(cats())[0]; S.pool = (LEVELS[activeLevel].bank || []).slice(0, 3)', 'more'],
+    ['a level drill started from the Wine Atlas', 'S.view = "worldmap"; v25NavWord(); S.view = "quiz"; S.section = Object.keys(cats())[0]; S.pool = (LEVELS[activeLevel].bank || []).slice(0, 3)', 'worldmap'],
     ['a CMS deck', 'S.view = "deck"; S._v32deck = "cms:" + v53Subjects()[0].id', 'cms'], ['a grape deck', 'S.view = "deck"; S._v32deck = "grapes"', 'grapes'],
     ['the house\'s list deck', 'S.view = "deck"; S._v32deck = "list"', 'brennans'], ['Brennan\'s', 'S.view = "brennans"', 'brennans'], ['CMS', 'S.view = "cms"', 'cms'], ['Grapes', 'S.view = "grapes"', 'grapes'], ['Home', 'S.view = "home"', 'home']
   ];

@@ -38,7 +38,8 @@
    9. The Court's rows on the Grapes pages are drawn without spaced
       hyphens, "Medium plus" for "Medium +", under a note that the grid's
       read is the examined one.
-   10. The Brennan's rooms are one chip row; no tab root carries Back; the
+   10. The Brennan's rooms are one chip row; none of them, the Brennan's
+      tab's roots, carries Back; the
       Revisit exact skills panel is hidden while it holds nothing.
    11. The Library shows search results only while a search is typed: a
       door to the Library opens it with the field empty.
@@ -226,8 +227,9 @@ function v63Untag(s) { return String(s).replace(/<[^>]*>/g, ' ').replace(/&amp;/
 /* Each paragraph and list line of a served card that names a past dish gains a plain flag. */
 function v63FlagCard(html, h) {
   if (typeof html !== 'string' || !h || !v63OffNames(h).length) return html;
-  return html.replace(/(<(p|li)\b[^>]*>)([\s\S]*?)(<\/\2>)/g, function (all, open, tag, body, close) {
-    if (/class="v63-off"/.test(body) || /<(p|li)\b/.test(body)) return all;
+  /* the innermost paragraphs and list lines: a body holding another opens none */
+  return html.replace(/(<(p|li)\b[^>]*>)((?:(?!<(?:p|li)\b)[\s\S])*?)(<\/\2>)/g, function (all, open, tag, body, close) {
+    if (/class="v63-off"/.test(body)) return all;
     var names = v63OffIn(v63Untag(body), h);
     if (!names.length) return all;
     return open + body + ' <span class="v63-off">' + v63Esc(v63W('offMenu', { names: names.join(', ') })) + '</span>' + close;
@@ -249,6 +251,8 @@ if (typeof v28CardHtml === 'function') {
 /* A line's text, read from the wine's own lines. */
 function v63LineText(w, len) {
   var lines = w && w.lines;
+  /* the engine keeps the lines as a mark: { value: { s10, s20, s45 }, by } */
+  if (lines && lines.value && typeof lines.value === 'object') lines = lines.value;
   if (!lines) return '';
   var v = lines[len];
   if (typeof v === 'string') return v;
@@ -317,7 +321,7 @@ function v63Sections(root) {
     for (var i = 0; i < rows.length; i++) { if (!v63IsChampagne(byId[rows[i].getAttribute('data-id')])) beyond.push(rows[i]); }
     if (beyond.length && beyond.length < rows.length) {
       var holder = beyond[0].parentNode;
-      var last = rows[rows.length - 1];
+      var last = rows[rows.length-1];
       var head = root.ownerDocument.createElement('h4');
       head.className = 'v63-beyond';
       head.textContent = v63W('beyond', { n: beyond.length });
@@ -341,7 +345,7 @@ function v63ShortDate(iso) {
   var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(v63Str(iso));
   if (!m) return '';
   var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  return String(Number(m[3])) + ' ' + months[Number(m[2]) - 1];
+  return String(Number(m[3])) + ' ' + months[Number(m[2])-1];
 }
 if (typeof v28W === 'function') {
   var _v63W28 = v28W;
@@ -431,7 +435,7 @@ if (typeof v56QPlaces === 'function') {
 function v63Crowded(p, all) {
   var w = (typeof V56_QBOX !== 'undefined' && V56_QBOX && V56_QBOX.w) ? V56_QBOX.w : 940;
   var units = V63_QNEAR_PX * w / V63_QFIG_PX;
-  return all.some(function (q) { return q.i !== p.i && Math.hypot(q.x - p.x, q.y - p.y) < units; });
+  return all.some(function (q) { return q.i !== p.i && Math.hypot(q.x-p.x, q.y-p.y) < units; });
 }
 if (typeof v56QNew === 'function') {
   var _v63QNew = v56QNew;
@@ -546,7 +550,8 @@ function v63Grapes(root) {
 /* =========== A10. the rooms as one chip row; no Back on a tab root; the empty panel =========== */
 
 var V63_ROOMS = { brennans: 'roomList', housestudies: 'roomStudies', houserehearsal: 'roomRehearsal', housereference: 'roomReference', champagne: 'roomChampagne' };
-var V63_TAB_ROOTS = ['brennans', 'housestudies', 'houserehearsal', 'housereference', 'champagne', 'cms', 'grapes', 'worldmap'];
+/* the Brennan's tab's five rooms: the chip row is their way between them, and the bar's word their way home */
+var V63_TAB_ROOTS = ['brennans', 'housestudies', 'houserehearsal', 'housereference', 'champagne'];
 function v63Rooms(root) {
   var nav = root.querySelector('nav.v48-nav');
   if (nav) {
@@ -621,7 +626,7 @@ function v63MemoKey() {
   var lv = (typeof activeLevel !== 'undefined') ? String(activeLevel) : '';
   /* the person's own bottles live in ST.cellar beside the house's rows, and a bottle may be added before a save */
   var c = (typeof ST !== 'undefined' && ST && Array.isArray(ST.cellar)) ? ST.cellar : null;
-  if (c) lv += '|' + c.length + ':' + (c.length ? String(c[c.length - 1] && c[c.length - 1].id) + ':' + String(c[c.length - 1] && c[c.length - 1].ts) : '') + ':' + (V63_MEMO.cref === c ? V63_MEMO.cn : (V63_MEMO.cref = c, V63_MEMO.cn = (V63_MEMO.cn || 0) + 1));
+  if (c) lv += '|' + c.length + ':' + (c.length ? String(c[c.length-1] && c[c.length-1].id) + ':' + String(c[c.length-1] && c[c.length-1].ts) : '') + ':' + (V63_MEMO.cref === c ? V63_MEMO.cn : (V63_MEMO.cref = c, V63_MEMO.cn = (V63_MEMO.cn || 0) + 1));
   return lw + '|' + V63_GEN + '|' + lv + '|' + (h ? (V63_MEMO.hid === h ? V63_MEMO.hn : (V63_MEMO.hid = h, V63_MEMO.hn = (V63_MEMO.hn || 0) + 1)) : 0);
 }
 function v63Memo() {
@@ -791,12 +796,15 @@ var V63_STORE = {
   device: {
     'oot-codex-pack-seen-v1': 'the pack last read',
     'oot-codex-continue-v1': 'the page to continue',
-    'oot-codex-imported-v1': 'the files merged here',
     'oot-study-meal-v1': 'the meal shown',
     'oot.service.v1': 'day and night service'
   },
   house: { 'oot-houses-v1': 'the restaurant\'s list, menus and notes' },
-  session: {}
+  session: {
+    'oot-nav-codex-v1': 'the tab\'s place in its history',
+    'oot-scroll-codex-v1': 'the tab\'s scroll on each page',
+    'oot-codex-v56-techfrom': 'the technique page\'s way back'
+  }
 };
 /* The slot names the layers declare, read from their own constants where they stand. */
 function v63SlotBases() {
@@ -934,7 +942,7 @@ function v63XStep(key, ok) {
   var isNew = !v63Own(ST.xsrs, key);
   var r = isNew ? { ef: 2.5, iv: 0, n: 0, due: v63Today() } : ST.xsrs[key];
   if (ok) { r.n = (Number(r.n) || 0) + 1; r.iv = r.n === 1 ? 1 : (r.n === 2 ? 3 : Math.round((Number(r.iv) || 1) * (Number(r.ef) || 2.5))); r.ef = Math.min(2.8, (Number(r.ef) || 2.5) + 0.05); }
-  else { r.n = 0; r.iv = 0; r.ef = Math.max(1.3, (Number(r.ef) || 2.5) - 0.2); }
+  else { r.n = 0; r.iv = 0; r.ef = Math.max(1.3, (Number(r.ef) || 2.5)-0.2); }
   r.due = v63Plus(r.iv);
   ST.xsrs[key] = r;
   try { if (typeof v62Mark === 'function') v62Mark(key, isNew); } catch (e) { }
@@ -1161,7 +1169,8 @@ if (typeof v25NavWord === 'function') {
   v25NavWord = function () {
     var w = _v63NavWord.apply(this, arguments);
     try {
-      if (typeof S !== 'undefined' && S && v63RunView(S.view)) return V63_TAB.from || w;
+      /* a run the layers give no tab of its own (More's, the generic owner) lights the tab it started from */
+      if (typeof S !== 'undefined' && S && v63RunView(S.view)) return (w === 'more' && V63_TAB.from) ? V63_TAB.from : w;
       V63_TAB.from = w;
     } catch (e) { }
     return w;
