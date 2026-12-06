@@ -82,8 +82,10 @@ function check(name, pass) { checks.push({ name, pass: !!pass }); assert.ok(pass
       return S._v32run.total === 37;
     }));
     check('daily and Compass keep their dedicated selection sizes', await page.evaluate(() => {
-      const daily = v32DeckDef('due').cards; v32StartRun('due', { cards: daily, keepOrder: true, push: false });
-      const okay = S._v32run.total === daily.length;
+      /* since codex62 the house's cards are counted in their own line, so the daily deck holds none on a fresh device
+         and an empty deck starts no run (codex63: the check assumed twenty) */
+      const daily = v32DeckDef('due').cards, held = S._v32run; v32StartRun('due', { cards: daily, keepOrder: true, push: false });
+      const okay = daily.length ? S._v32run.total === daily.length : S._v32run === held;
       const compass = v40DailyIds(); v32StartRun('cellar-compass', { push: false });
       return okay && S._v32run.total === compass.length && S._v32run.cards.map(c => c.id).join(',') === compass.join(',');
     }));
@@ -93,6 +95,9 @@ function check(name, pass) { checks.push({ name, pass: !!pass }); assert.ok(pass
       return S._v32run.cards.map(c => c.id).join(',') === cards.map(c => c.id).join(',');
     }));
     check('Study Plan replaces an unbounded coverage task with daily review', await page.evaluate(() => {
+      /* the rounds above graded new cards, and since codex62 the day's ten new span every source: the day's ledger is
+         turned over so the plan's round has its allowance (codex63: the check met an allowance already spent) */
+      try { localStorage.removeItem('oot-codex-today-v1'); V62_LEDGER = null; } catch (e) { }
       const plan = studyPlan(), action = plan.acts.find(item => item.t === 'Build your knowledge in small rounds');
       if (!action) return false;
       action.go();
