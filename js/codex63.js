@@ -52,9 +52,10 @@
       is saved (every grade and answer saves it), an own bottle is added or
       the level moves; v28Fold keeps a bounded memo. The Library opened at
       four times slower CPU fell from about 2.0 s to about 0.2 s once warm.
-   2. The Library's search builds no wine row: the restaurant's wines are
-      one pointer row, "On Brennan's list: n wines", that opens the Wine
-      list with the search typed in.
+   2. The Library's search builds no wine row. The decision of 29 October
+      keeps the house's wines out of the Library, and it stands; where a
+      layer below still lists them, they are one pointer row, "On Brennan's
+      list: n wines", that opens the Wine list with the search typed in.
 
    C. TODAY IS TRUE.
    1. The backup is version 5: its stats leave out the restaurant's rows
@@ -573,6 +574,8 @@ function v63Rooms(root) {
 }
 function v63NoBack(root, view) {
   if (V63_TAB_ROOTS.indexOf(view) < 0) return;
+  /* a room's root is its bare address: a page under it (a Champagne house) keeps its Back */
+  try { if (typeof location !== 'undefined' && location.hash && location.hash.replace(/\/$/, '') !== '#/v/' + view) return; } catch (e) { }
   var back = root.querySelector('#v32-back');
   if (!back) return;
   var box = back.parentNode && back.parentNode.className === 'v32back' ? back.parentNode : back;
@@ -745,6 +748,13 @@ if (typeof v44Results === 'function') {
     v40Rows = function () { return []; };
     try { groups = _v63Results44.apply(this, arguments); } finally { v40Rows = saved; }
     try {
+      /* the decision of 29 October keeps the house out of the Library: the pointer stands only where a layer below
+         still lists the house's wines in the search (read with one stand in row, so no row is built) */
+      var probe = [{ id: 'v63-probe', wine: {}, name: 'v63 probe', section: '', hay: ' ' + v44Fold(query).trim() + ' ' }];
+      var shows = false;
+      v40Rows = function () { return probe; };
+      try { shows = _v63Results44.apply(this, arguments).some(function (g) { return g && g.key === 'wines'; }); } finally { v40Rows = saved; }
+      if (!shows) return groups;
       var n = v63WineHits(query);
       V63_PTR.q = String(query || '');
       if (n > 0 && typeof v44Entry === 'function') {

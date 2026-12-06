@@ -296,11 +296,21 @@ async function run(over, onlyStatic, shots) {
     const leftover = await P.evaluate(() => ({ q: (document.querySelector('#cf-in') || {}).value, out: (document.querySelector('#cf-in-out') || {}).innerHTML || '' }));
     check('the Library shows results only while a search is typed: empty at first, and a door to it opens it afresh', empty === '' && leftover.q === '' && leftover.out === '', JSON.stringify({ empty: empty.slice(0, 80), leftover }));
     const built = await P.evaluate(() => { V63_GEN++; v63Memo(); const b0 = V63_MEMO.builds; v44Results('pinot noir'); return V63_MEMO.builds - b0; });
-    check('the Library search builds no wine row: one pointer row, On Brennan\'s list: n wines (' + lib.hits + ')', built === 0 && lib.rows === 1 && lib.text.indexOf('On Brennan\'s list: ' + lib.hits + ' wines') === 0, JSON.stringify({ built, lib }));
-    await P.fill('#cf-in', 'riesling'); await P.waitForTimeout(250);
-    await P.click('#v44-hit-wines-0'); await P.waitForTimeout(250);
-    const ptr = await P.evaluate(() => ({ view: S.view, q: (document.querySelector('#v28-q') || {}).value }));
-    check('the pointer opens the Wine list with the search typed in', ptr.view === 'brennans' && ptr.q === 'riesling', JSON.stringify(ptr));
+    /* the decision of 29 October keeps the house's wines out of the Library: the search shows none, and builds none */
+    check('the Library search builds no wine row, and keeps the house\'s wines out as decided on 29 October', built === 0 && lib.rows === 0, JSON.stringify({ built, lib }));
+    /* where a layer below still lists the house's wines, they are one pointer row: a layer that does is stood in here */
+    await P.evaluate(() => { window.__keep44 = _v63Results44; _v63Results44 = function () { var r = v40Rows(); return r.length ? [{ key: 'wines', title: 'Restaurant study wines', rows: r, limit: 6 }] : []; }; });
+    await P.fill('#cf-in', ''); await P.fill('#cf-in', 'riesling'); await P.waitForTimeout(250);
+    const lib2 = await P.evaluate(() => {
+      const g = document.querySelector('#v44-group-wines');
+      const sec = g ? g.closest('section') : null;
+      return { rows: sec ? sec.querySelectorAll('.v44-hit').length : 0, text: sec && sec.querySelector('.v44-hit') ? sec.querySelector('.v44-hit').textContent : '', hits: v63WineHits('riesling') };
+    });
+    let ptr = { view: '', q: '' };
+    if (lib2.rows) { await P.click('#v44-hit-wines-0'); await P.waitForTimeout(250); ptr = await P.evaluate(() => ({ view: S.view, q: (document.querySelector('#v28-q') || {}).value })); }
+    await P.evaluate(() => { _v63Results44 = window.__keep44; });
+    check('where a layer lists the house\'s wines, they are one pointer row, On Brennan\'s list: n wines (' + lib2.hits + '), opening the Wine list with the search typed in',
+      lib2.rows === 1 && lib2.text.indexOf('On Brennan\'s list: ' + lib2.hits + ' wines') === 0 && ptr.view === 'brennans' && ptr.q === 'riesling', JSON.stringify({ lib2, ptr }));
 
     /* ---------- B1. the memo ---------- */
     const memo = await P.evaluate(() => {
@@ -462,7 +472,8 @@ const MUTATIONS = [
   ['the empty panel drawn', L63, "      if (typeof html === 'string' && html.indexOf('<section class=\"v51-entry\">') === 0 && v63RevisitCount() === 0) {", "      if (false) {", 'the Revisit exact skills panel', false],
   ['results drawn with nothing typed', L63, "    if (String(folded).trim().length < 2) return '';", "    if (false) return '';", 'the Library shows results only while', false],
   ['the wine rows built for a search', L63, "    v40Rows = function () { return []; };\n", '', 'the Library search builds no wine row', false],
-  ['the pointer opening an empty list', L63, "        if (typeof v48ListState === 'function') { var held = v48ListState(); held.q = q; held.sec = ''; }", "", 'the pointer opens the Wine list', false],
+  ['the house\'s wines let into the Library', L63, "      if (!shows) return groups;\n", '', 'the Library search builds no wine row', false],
+  ['the pointer opening an empty list', L63, "        if (typeof v48ListState === 'function') { var held = v48ListState(); held.q = q; held.sec = ''; }", "", 'where a layer lists the house', false],
   ['a stale memo after a house write', L63, "  var lw = h ? String(h.lastWrite || '') + ':' + String(h.id || '') : 'none';", "  var lw = h ? String(h.id || '') : 'none';", 'the memo keeps a card until the house is written', false],
   ['a stale memo after a grade', L63, "    V63_GEN++;\n    return _v63StSave.apply(this, arguments);", "    return _v63StSave.apply(this, arguments);", 'the memo is read again after a grade', false],
   ['a slot left out of the export', L63, "      v63SlotBases().forEach(function (b) { var v = v63Read(b); if (v !== undefined) slots[b] = v; });", "      v63SlotBases().slice(1).forEach(function (b) { var v = v63Read(b); if (v !== undefined) slots[b] = v; });", 'the backup is version 5', false],

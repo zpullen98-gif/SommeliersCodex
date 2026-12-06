@@ -196,7 +196,8 @@ async function step(name, fn) {
         ['#/v/grapecompare', 'grapecompare', ['grapes', 'home']], ['#/v/grapepresent', 'grapepresent', ['grapes', 'home']]
       ].concat(await page.evaluate(() => typeof V59_WORDS !== 'undefined') ? [
         /* codex59: a house of the class sheet climbs to the root, the root to the Wine list, the Wine list to Home */
-        ['#/v/champagne/ayala', 'champagne', ['champagne', 'brennans', 'home']]
+        /* codex63: the Champagne houses' root is a room of the Brennan's tab and carries no Back, so the climb ends there */
+        ['#/v/champagne/ayala', 'champagne', ['champagne']]
       ] : []);
       for (const [hash, first, parents] of chains) {
         const cold = watch(await context.newPage());

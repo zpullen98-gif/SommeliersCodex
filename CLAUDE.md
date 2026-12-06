@@ -84,10 +84,11 @@ rule, one mutation per check caught by name).
   honours. The map quiz asks lesson towns, communes and towns, and a dot within 24 px of another (on the 342 px
   figure) is asked by name. The course: the two theory subjects claim no place, each country comes before its first
   region (153 steps, from France). The Court's rows on Grapes without spaced hyphens, "Medium plus". The five rooms
-  one chip row; no Back on a tab root; the empty Revisit panel hidden. Library results only while typing.
+  one chip row with no Back on a room's bare address; the empty Revisit panel hidden. Library results only while typing.
 - **Speed.** A memo for `v28CardOf`, `v40Rows`, `v28Rows` and two drill lines, keyed by the house's identity and
   `lastWrite`, every `stSave` (`V63_GEN`), the own bottles and the level; a bounded `v28Fold` memo. The Library
-  search builds no wine row: one pointer row opens the Wine list with the search typed in.
+  search builds no wine row; the decision of 29 October keeps the house's wines out of it, and where a layer below
+  still lists them they become one pointer row that opens the Wine list with the search typed in.
 - **The chain.** `.scripts/lib/chain.cjs` reads the chain from index.html (`files`, `after`, `tail`); the gates that
   held its tail as a literal name only their own head. A new layer touches index.html, sw.js and its own gate.
 - **The backup, version 5.** Its stats leave out ST.cellar's house rows; `slots` carry every study slot
