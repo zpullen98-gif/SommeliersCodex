@@ -54,6 +54,27 @@
       one pointer row, "On Brennan's list: n wines", that opens the Wine
       list with the search typed in.
 
+   C. TODAY IS TRUE.
+   1. The backup is version 5: its stats leave out the restaurant's rows
+      (ST.cellar's house rows, the bulk of the old file) and its slots carry
+      every study slot the Codex keeps (V63_STORE names every key it writes,
+      and where each belongs). A version 4 file still imports; a slot joins
+      what the device holds, so a repeat import changes nothing. The page
+      says what the file carries and what it leaves to the house's export.
+   2. The Court's questions, its service cards and its row cards are on a
+      schedule of their own, ST.xsrs, and Today gains a Certified line: due
+      today and not met today, never dealt twice in a day.
+   3. The CMS tab deals at Village, the level passed explicitly (a question
+      it deals is kept under the Village key whatever the device's level);
+      its headline counts each question once; the Study Plan's tasting line
+      reads the Court's grid record beside the tasting room's calls.
+   4. A change of level from Home, a chapter or a primer at another level
+      asks first, where the device holds answers.
+   5. A run screen lights the tab that started it.
+   6. A route registry, v63Route, where a later view registers instead of
+      wrapping render; .scripts/wrap-map.cjs writes docs/wrap-map.json, the
+      map of every wrapped function, and its --check is gated.
+
    House rules observed: a new layer, no edits to earlier files; top-level
    declarations are var and function only; no pictorial glyph and no mark
    at or above U+2190 in anything this file writes; no dash of any
@@ -84,7 +105,13 @@ var V63_WORDS = {
   roomChampagne: 'Champagne',
   onList: 'On Brennan\'s list: {n} wine{s}',
   onListLine: 'Open them in the Wine list, the search typed in',
-  onListGroup: 'Restaurant study wines'
+  onListGroup: 'Restaurant study wines',
+  carries: 'The file carries your answers and schedules, your notes and record, and every study slot of this Codex: the Wine Atlas, the regions, the Grapes, the producers, the Champagne houses, the Court\'s grid and schedule, and the day\'s ledger. It leaves out the restaurant\'s list and menus, which come with the house pack (House notes and vocabulary keeps an export of its own), and this device\'s own settings.',
+  court: 'Certified',
+  courtDue: '{n} due',
+  courtNone: 'Nothing due',
+  courtRound: 'CMS: due today',
+  askLevel: 'Change your level from {from} to {to}? Your answers stay with each level.'
 };
 
 function v63W(key, vars) {
@@ -736,6 +763,435 @@ if (typeof v44Open === 'function') {
   };
 }
 
+/* =========== C1. the backup, version 5 =========== */
+
+/* Every storage key the Codex writes, by its base name (a profile prefixes it
+   through OOT.profiles.key), and its part in the backup:
+   stats    the person's record, codexStats, carried as the file's stats less the house's rows
+   carried  a study slot, carried whole under slots and joined on import
+   device   this device's own (a cache stamp, a place to continue, a preference)
+   house    the restaurant's (the house engine's own store, carried by the house pack and the House notes export)
+   session  a tab's own sessionStorage, gone when the tab closes */
+var V63_STORE = {
+  stats: { codexStats: 'answers, schedules, notes, streaks and the record' },
+  carried: {
+    'oot-codex-grapecards-v1': 'the grape cards',
+    'oot-codex-regions-read-v1': 'the regions read',
+    'oot-codex-regioncards-v1': 'the region cards',
+    'oot-codex-servicecards-v1': 'the service cards',
+    'oot-codex-courtgrid-v1': 'the Court\'s grid',
+    'oot-codex-regionsrs-v1': 'the Wine Atlas course, maps and schedule',
+    'oot-codex-grapesrs-v1': 'the Grapes cards\' schedule',
+    'oot-codex-flagrs-v1': 'the producers\' schedule',
+    'oot-codex-champrs-v1': 'the Champagne houses\' schedule',
+    'oot-codex-today-v1': 'the day\'s ledger',
+    codexLevel: 'the level',
+    codexLevelChosen: 'the level chosen'
+  },
+  device: {
+    'oot-codex-pack-seen-v1': 'the pack last read',
+    'oot-codex-continue-v1': 'the page to continue',
+    'oot-codex-imported-v1': 'the files merged here',
+    'oot-study-meal-v1': 'the meal shown',
+    'oot.service.v1': 'day and night service'
+  },
+  house: { 'oot-houses-v1': 'the restaurant\'s list, menus and notes' },
+  session: {}
+};
+/* The slot names the layers declare, read from their own constants where they stand. */
+function v63SlotBases() {
+  var out = Object.keys(V63_STORE.carried);
+  var add = function (v) { if (typeof v === 'string' && v && out.indexOf(v) < 0) out.push(v); };
+  try { if (typeof V32_GRAPE_BASE !== 'undefined') add(V32_GRAPE_BASE); } catch (e) { }
+  try { if (typeof V39_READ_BASE !== 'undefined') add(V39_READ_BASE); } catch (e) { }
+  try { if (typeof V39_CARD_BASE !== 'undefined') add(V39_CARD_BASE); } catch (e) { }
+  try { if (typeof V39_SVC_BASE !== 'undefined') add(V39_SVC_BASE); } catch (e) { }
+  try { if (typeof V53_COURT_SLOT !== 'undefined') add(V53_COURT_SLOT); } catch (e) { }
+  try { if (typeof V56_SLOT !== 'undefined') add(V56_SLOT); } catch (e) { }
+  try { if (typeof V57_SLOT !== 'undefined') add(V57_SLOT); } catch (e) { }
+  try { if (typeof V58_SLOT !== 'undefined') add(V58_SLOT); } catch (e) { }
+  try { if (typeof V59_SLOT !== 'undefined') add(V59_SLOT); } catch (e) { }
+  try { if (typeof V62_LEDGER_KEY !== 'undefined') add(V62_LEDGER_KEY); } catch (e) { }
+  return out;
+}
+function v63Key(base) {
+  try { return (typeof OOT !== 'undefined' && OOT && OOT.profiles && typeof OOT.profiles.key === 'function') ? OOT.profiles.key(base) : base; } catch (e) { return base; }
+}
+function v63Read(base) {
+  try {
+    var raw = localStorage.getItem(v63Key(base));
+    if (raw == null) return undefined;
+    try { return JSON.parse(raw); } catch (e) { return raw; }
+  } catch (e) { return undefined; }
+}
+function v63Write(base, v) {
+  try { localStorage.setItem(v63Key(base), typeof v === 'string' ? v : JSON.stringify(v)); } catch (e) { }
+}
+/* A house row of ST.cellar: one the restaurant's list brought (it names its house). */
+function v63HouseRow(r) { return !!r && typeof r === 'object' && typeof r.house === 'string' && /^h-[a-z0-9]{8}$/.test(r.house); }
+if (typeof exportPayload === 'function') {
+  var _v63Export = exportPayload;
+  exportPayload = function () {
+    var raw = _v63Export.apply(this, arguments);
+    try {
+      var o = JSON.parse(raw);
+      if (!o || typeof o !== 'object' || !o.stats || typeof o.stats !== 'object') return raw;
+      var stats = {};
+      Object.keys(o.stats).forEach(function (k) { stats[k] = o.stats[k]; });
+      if (Array.isArray(stats.cellar)) stats.cellar = stats.cellar.filter(function (r) { return !v63HouseRow(r); });
+      var slots = {};
+      v63SlotBases().forEach(function (b) { var v = v63Read(b); if (v !== undefined) slots[b] = v; });
+      o.v = 5; o.stats = stats; o.slots = slots;
+      return JSON.stringify(o);
+    } catch (e) { return raw; }
+  };
+}
+var V63_DAY = /^\d{4}-\d{2}-\d{2}/;
+function v63IsObj(x) { return !!x && typeof x === 'object' && !Array.isArray(x); }
+/* The join of a slot's two values: what either knows, kept; a schedule's later due and a ledger's later day win;
+   a count the larger; a word the device's own. Idempotent: joining the same file again changes nothing. */
+function v63Join(a, b) {
+  if (a === undefined) return b;
+  if (b === undefined || b === null) return a;
+  if (typeof a === 'number' && typeof b === 'number') return Math.max(a, b);
+  if (typeof a === 'boolean' && typeof b === 'boolean') return a || b;
+  if (typeof a === 'string' && typeof b === 'string') return (V63_DAY.test(a) && V63_DAY.test(b)) ? (b > a ? b : a) : a;
+  if (Array.isArray(a) && Array.isArray(b)) {
+    var seen = {}, out = a.slice();
+    a.forEach(function (x) { seen[JSON.stringify(x)] = 1; });
+    b.forEach(function (x) { var k = JSON.stringify(x); if (!seen[k]) { seen[k] = 1; out.push(x); } });
+    return out;
+  }
+  if (v63IsObj(a) && v63IsObj(b)) {
+    if (typeof a.due === 'string' && typeof b.due === 'string') return b.due > a.due ? b : a;
+    if (typeof a.day === 'string' && typeof b.day === 'string' && a.day !== b.day) return b.day > a.day ? b : a;
+    var o = {};
+    Object.keys(a).forEach(function (k) { o[k] = a[k]; });
+    Object.keys(b).forEach(function (k) { o[k] = v63Own(a, k) ? v63Join(a[k], b[k]) : b[k]; });
+    return o;
+  }
+  return a;
+}
+if (typeof mergeStats === 'function') {
+  var _v63Merge = mergeStats;
+  mergeStats = function (inc) {
+    var err = _v63Merge.apply(this, arguments);
+    if (err && !(typeof v15AlreadyMerged === 'function' && v15AlreadyMerged(inc))) return err;
+    try {
+      if (inc && v63IsObj(inc.stats) && v63IsObj(inc.stats.xsrs)) {
+        ST.xsrs = v63Join(v63IsObj(ST.xsrs) ? ST.xsrs : {}, inc.stats.xsrs);
+        stSave();
+      }
+      if (inc && Number(inc.v) >= 5 && v63IsObj(inc.slots)) {
+        var bases = v63SlotBases();
+        Object.keys(inc.slots).forEach(function (b) {
+          if (bases.indexOf(b) < 0) return;
+          var cur = v63Read(b), next = v63Join(cur, inc.slots[b]);
+          if (JSON.stringify(next) !== JSON.stringify(cur)) v63Write(b, next);
+        });
+        if (typeof V62_LEDGER !== 'undefined') V62_LEDGER = null;
+      }
+    } catch (e) { }
+    return err;
+  };
+}
+/* The backup page says what the file carries, and what it leaves to the house's own export. */
+function v63SyncNote(root) {
+  if (root.querySelector('.v63-carries')) return;
+  var head = root.querySelector('.viewhead');
+  if (!head || !head.parentNode) return;
+  var p = root.ownerDocument.createElement('p');
+  p.className = 'fmtnote v63-carries';
+  p.textContent = v63W('carries');
+  head.parentNode.insertBefore(p, head.nextSibling);
+}
+
+/* =========== C2. the Court's schedule, ST.xsrs, and its line in Today =========== */
+
+/* { 'q:<question id>' | 's:<service card id>' | 'r:<row card id>': { ef, iv, n, due } } */
+if (typeof ST_DEFAULTS !== 'undefined' && ST_DEFAULTS && !v63Own(ST_DEFAULTS, 'xsrs')) ST_DEFAULTS.xsrs = {};
+try { if (typeof ST !== 'undefined' && ST && !v63IsObj(ST.xsrs)) ST.xsrs = {}; } catch (e) { }
+var V63_CQ = { src: null, by: {} };
+/* The Court's questions, by id: the 401 written to its rows. */
+function v63CourtQs() {
+  var c = (typeof v53Cms === 'function') ? v53Cms() : null;
+  if (V63_CQ.src === c && c) return V63_CQ.by;
+  var by = {};
+  try { (typeof v53CmsAll === 'function' ? v53CmsAll() : []).forEach(function (q) { if (q && typeof q.id === 'string' && !v63Own(by, q.id)) by[q.id] = q; }); } catch (e) { }
+  V63_CQ = { src: c, by: by };
+  return by;
+}
+function v63Today() { try { return (typeof v62Day === 'function') ? v62Day() : today(); } catch (e) { return ''; } }
+function v63Plus(days) {
+  var d = new Date();
+  d.setDate(d.getDate() + days);
+  var p = function (n) { return (n < 10 ? '0' : '') + n; };
+  return d.getFullYear() + '-' + p(d.getMonth() + 1) + '-' + p(d.getDate());
+}
+function v63XStep(key, ok) {
+  if (typeof ST === 'undefined' || !ST) return null;
+  if (!v63IsObj(ST.xsrs)) ST.xsrs = {};
+  var isNew = !v63Own(ST.xsrs, key);
+  var r = isNew ? { ef: 2.5, iv: 0, n: 0, due: v63Today() } : ST.xsrs[key];
+  if (ok) { r.n = (Number(r.n) || 0) + 1; r.iv = r.n === 1 ? 1 : (r.n === 2 ? 3 : Math.round((Number(r.iv) || 1) * (Number(r.ef) || 2.5))); r.ef = Math.min(2.8, (Number(r.ef) || 2.5) + 0.05); }
+  else { r.n = 0; r.iv = 0; r.ef = Math.max(1.3, (Number(r.ef) || 2.5) - 0.2); }
+  r.due = v63Plus(r.iv);
+  ST.xsrs[key] = r;
+  try { if (typeof v62Mark === 'function') v62Mark(key, isNew); } catch (e) { }
+  return r;
+}
+function v63XMet(key) { try { return typeof v62Met === 'function' && v62Met(key); } catch (e) { return false; } }
+/* What the Court's schedule holds due today, less what was met today. */
+function v63CourtDue() {
+  var o = (typeof ST !== 'undefined' && ST && v63IsObj(ST.xsrs)) ? ST.xsrs : {};
+  var t = v63Today(), out = [];
+  Object.keys(o).forEach(function (k) {
+    var r = o[k];
+    if (!r || typeof r.due !== 'string' || r.due > t || v63XMet(k)) return;
+    out.push(k);
+  });
+  return out;
+}
+if (typeof statRecord === 'function') {
+  var _v63StatRecord = statRecord;
+  statRecord = function (q, ok) {
+    var out = _v63StatRecord.apply(this, arguments);
+    try { if (q && typeof q.id === 'string' && v63Own(v63CourtQs(), q.id)) { v63XStep('q:' + q.id, !!ok); stSave(); } } catch (e) { }
+    return out;
+  };
+}
+if (typeof v39SvcMark === 'function') {
+  var _v63SvcMark = v39SvcMark;
+  v39SvcMark = function (id, got) {
+    var out = _v63SvcMark.apply(this, arguments);
+    try { if (typeof id === 'string' && id) { v63XStep('s:' + id, !!got); stSave(); } } catch (e) { }
+    return out;
+  };
+}
+if (typeof v39CardMark === 'function') {
+  var _v63CardMark = v39CardMark;
+  v39CardMark = function (id, got) {
+    var out = _v63CardMark.apply(this, arguments);
+    try { if (typeof id === 'string' && id.indexOf('cms:') === 0) { v63XStep('r:' + id, !!got); stSave(); } } catch (e) { }
+    return out;
+  };
+}
+/* The Certified round: the Court's questions due today, ten at most, none met today. */
+function v63StartCourtDue() {
+  var by = v63CourtQs();
+  var pool = v63CourtDue().filter(function (k) { return k.indexOf('q:') === 0 && v63Own(by, k.slice(2)); }).slice(0, 10).map(function (k) { return by[k.slice(2)]; });
+  if (!pool.length) { v32Go({ view: 'cms' }, 'push'); return true; }
+  if (typeof stopTimer === 'function') stopTimer();
+  S._fin = null; S._v25lt = null;
+  S.mode = 'drill';
+  S.section = v63W('courtRound');
+  S._v53drill = 'all';
+  S._again = function () { v63StartCourtDue(); };
+  S.pool = pool; S.idx = 0; S.correct = 0; S.results = [];
+  v63ExplicitKeys(pool);
+  if (typeof resetQ === 'function') resetQ();
+  S.view = 'quiz';
+  try { if (typeof V32 !== 'undefined' && V32) V32.pend = 'push'; } catch (e) { }
+  render();
+  return true;
+}
+if (typeof v62Sources === 'function') {
+  var _v63Sources = v62Sources;
+  v62Sources = function () {
+    var s = _v63Sources.apply(this, arguments);
+    try { var n = v63CourtDue().length; s.court = n; s.reviews += n; } catch (e) { }
+    return s;
+  };
+}
+if (typeof v62TodayHtml === 'function') {
+  var _v63TodayHtml = v62TodayHtml;
+  v62TodayHtml = function () {
+    var html = _v63TodayHtml.apply(this, arguments);
+    try {
+      var n = v63CourtDue().length;
+      var row = '<li><button class="v25row" type="button" data-v63="court" data-v63n="' + n + '"><span class="v25row-name">' + v63Esc(v63W('court'))
+        + '</span><span class="v25row-line">' + v63Esc(n ? v63W('courtDue', { n: n }) : v63W('courtNone')) + '</span></button></li>';
+      var at = html.indexOf('</ul>', html.indexOf('v62-lines'));
+      if (at > 0) html = html.slice(0, at) + row + html.slice(at);
+    } catch (e) { }
+    return html;
+  };
+}
+function v63Click(e) {
+  try {
+    var t = e && e.target;
+    var b = t && typeof t.closest === 'function' ? t.closest('[data-v63]') : null;
+    if (!b) return;
+    var act = b.getAttribute('data-v63');
+    if (act === 'court') { e.preventDefault(); v32Push(function () { v63StartCourtDue(); }); }
+  } catch (err) { }
+}
+try { if (typeof document !== 'undefined' && document && typeof document.addEventListener === 'function') document.addEventListener('click', v63Click); } catch (e) { }
+
+/* =========== C3. the CMS tab at Village, passed explicitly; distinct questions; the plan's tasting line =========== */
+
+var V63_CMS_LEVEL = 'certified';
+/* A question dealt from the CMS tab is kept under the Village key, whatever level the device stands at. */
+function v63ExplicitKeys(pool) {
+  try {
+    if (typeof V51_KEYS === 'undefined' || !V51_KEYS || typeof missKey !== 'function') return;
+    (pool || []).forEach(function (q) { if (q && typeof q === 'object' && !V51_KEYS.has(q)) V51_KEYS.set(q, (V63_CMS_LEVEL === 'certified' ? '' : V63_CMS_LEVEL + '|') + missKey(q)); });
+  } catch (e) { }
+}
+if (typeof v53Questions === 'function') {
+  var _v63Questions = v53Questions;
+  v53Questions = function (id, scope) {
+    if (scope === 'cms' || typeof v53LevelQuestions !== 'function' || typeof v53CmsQuestions !== 'function') return _v63Questions.apply(this, arguments);
+    return v53LevelQuestions(id, V63_CMS_LEVEL).concat(v53CmsQuestions(id));
+  };
+}
+if (typeof v53StartDrill === 'function') {
+  var _v63StartDrill = v53StartDrill;
+  v53StartDrill = function () {
+    var out = _v63StartDrill.apply(this, arguments);
+    try { if (out && S && S.view === 'quiz') v63ExplicitKeys(S.pool); } catch (e) { }
+    return out;
+  };
+}
+if (typeof v53SubjectLine === 'function') {
+  var _v63SubjectLine = v53SubjectLine;
+  v53SubjectLine = function () {
+    var line = _v63SubjectLine.apply(this, arguments);
+    try {
+      var cur = (typeof v53Lv === 'function') ? v53Lv().name : '';
+      var to = (typeof v53cLvName === 'function') ? v53cLvName(V63_CMS_LEVEL) : 'Village';
+      if (cur && cur !== to) line = String(line).split(' at ' + cur + ' ').join(' at ' + to + ' ');
+    } catch (e) { }
+    return line;
+  };
+}
+/* The headline: each question once, however many subjects it serves. */
+function v63ReadyDistinct() {
+  var seen = {}, met = 0, total = 0;
+  var add = function (k, got) { if (v63Own(seen, k)) return; seen[k] = 1; total++; if (got) met++; };
+  (typeof v53SubjectList === 'function' ? v53SubjectList() : []).forEach(function (s) {
+    [['intro', 'intro|'], ['certified', '']].forEach(function (p) {
+      v53LevelQuestions(s.id, p[0]).forEach(function (q) { var k = p[1] + v53cKey(q); add(k, v53Got(k)); });
+    });
+    v53CmsRaw(s).forEach(function (q) { add('cms|' + q.id, v53KeyForms(q.id).some(v53Got)); });
+  });
+  return { met: met, total: total };
+}
+if (typeof v53AllReady === 'function') {
+  var _v63AllReady = v53AllReady;
+  v53AllReady = function () {
+    try { return v63ReadyDistinct(); } catch (e) { return _v63AllReady.apply(this, arguments); }
+  };
+}
+/* The tasting line of the Study Plan reads the Court's grid record beside the calls the tasting room keeps. */
+function v63GridCalls() {
+  var n = 0, c = 0;
+  try {
+    var o = (typeof v53CourtGridRec === 'function') ? v53CourtGridRec() : {};
+    Object.keys(o).forEach(function (k) { var r = o[k]; if (r && typeof r === 'object') { n += Number(r.n) || 0; c += Number(r.c) || 0; } });
+  } catch (e) { }
+  return { n: n, c: c };
+}
+if (typeof tastingReadiness === 'function') {
+  var _v63Tasting = tastingReadiness;
+  tastingReadiness = function (lvl) {
+    var base = _v63Tasting.apply(this, arguments);
+    try {
+      var g = v63GridCalls();
+      if (!g.n) return base;
+      var t = (typeof ST !== 'undefined' && ST && ST.tast) ? ST.tast : { n: 0, c: 0 };
+      var n = (Number(t.n) || 0) + g.n, c = (Number(t.c) || 0) + g.c;
+      var need = base && base.need ? base.need : 60;
+      var acc = Math.round(100 * c / n);
+      if (n < 10) return { state: 'thin', calls: n, acc: acc, need: need, grid: g.n };
+      return { state: acc >= need ? 'ok' : 'below', calls: n, acc: acc, need: need, grid: g.n };
+    } catch (e) { return base; }
+  };
+}
+
+/* =========== C4. a change of level asks first =========== */
+
+/* Asked only where the device holds answers: on a fresh device a level costs nothing to change. */
+function v63AskLevel(lv) {
+  try {
+    if (typeof activeLevel === 'undefined' || !lv || lv === activeLevel) return true;
+    if (!(typeof ST !== 'undefined' && ST && ST.q && Object.keys(ST.q).length)) return true;
+    if (typeof window === 'undefined' || !window || typeof window.confirm !== 'function') return true;
+    var name = (typeof v53cLvName === 'function') ? v53cLvName(lv) : lv;
+    var from = (typeof v53cLvName === 'function') ? v53cLvName(activeLevel) : activeLevel;
+    return !!window.confirm(v63W('askLevel', { to: name, from: from }));
+  } catch (e) { return true; }
+}
+if (typeof v25ChooseLevel === 'function') {
+  var _v63Choose = v25ChooseLevel;
+  v25ChooseLevel = function (lv) {
+    if (!v63AskLevel(lv)) return;
+    return _v63Choose.apply(this, arguments);
+  };
+}
+if (typeof v32Act === 'function') {
+  var _v63Act = v32Act;
+  v32Act = function (act, node) {
+    try {
+      if ((act === 'chapterat' || act === 'chaptersat' || act === 'lvgo' || act === 'scope-pick') && node && typeof node.getAttribute === 'function') {
+        var lv = node.getAttribute('data-lv');
+        if (lv && !v63AskLevel(lv)) return;
+      }
+    } catch (e) { }
+    return _v63Act.apply(this, arguments);
+  };
+}
+if (typeof v44Open === 'function') {
+  var _v63Open44b = v44Open;
+  v44Open = function (node) {
+    try {
+      var kind = node && node.getAttribute('data-v44-kind'), extra = node && node.getAttribute('data-v44-extra');
+      if (kind === 'primer' && extra && !v63AskLevel(extra)) return;
+    } catch (e) { }
+    return _v63Open44b.apply(this, arguments);
+  };
+}
+
+/* =========== C5. a run screen lights the tab that started it =========== */
+
+var V63_TAB = { from: '' };
+function v63RunView(v) { return (typeof V32_RUN !== 'undefined' && V32_RUN && !!V32_RUN[v]) || v === 'griddrill'; }
+if (typeof v25NavWord === 'function') {
+  var _v63NavWord = v25NavWord;
+  v25NavWord = function () {
+    var w = _v63NavWord.apply(this, arguments);
+    try {
+      if (typeof S !== 'undefined' && S && v63RunView(S.view)) return V63_TAB.from || w;
+      V63_TAB.from = w;
+    } catch (e) { }
+    return w;
+  };
+}
+
+/* =========== C6. the route registry =========== */
+
+/* A later view registers here, { draw, parent, tab, name }, and is drawn by this layer's one render, so no later
+   layer need wrap render again. draw returns the view's element (or an HTML string). */
+var V63_ROUTES = {};
+function v63Route(view, spec) {
+  if (!view || !spec || typeof spec.draw !== 'function') return false;
+  V63_ROUTES[view] = spec;
+  try { if (typeof V32_PARENT !== 'undefined' && V32_PARENT && spec.parent) V32_PARENT[view] = spec.parent; } catch (e) { }
+  try { if (typeof V32_OWNER !== 'undefined' && V32_OWNER && spec.tab) V32_OWNER[view] = spec.tab; } catch (e) { }
+  try {
+    if (typeof V25_VIEWS !== 'undefined' && V25_VIEWS) {
+      V25_VIEWS[view] = function (arg) {
+        var out = spec.draw(arg);
+        if (typeof out !== 'string') return out;
+        var box = document.createElement('div');
+        box.innerHTML = out;
+        return box;
+      };
+    }
+  } catch (e) { }
+  return true;
+}
+
 /* =========== after every draw =========== */
 
 function v63AfterDraw() {
@@ -751,6 +1207,7 @@ function v63AfterDraw() {
   if (view === 'cmssubject' || view === 'cms') v63CmsRows(root);
   if (/^(cms|cmssubject|cmsgrid|grape|griddrill)$/.test(view)) v63Misprints(root);
   if (view === 'grape' || view === 'grapes') v63Grapes(root);
+  if (view === 'sync') v63SyncNote(root);
   v63Wording(root);
 }
 if (typeof render === 'function') {
