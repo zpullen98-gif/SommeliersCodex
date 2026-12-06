@@ -335,7 +335,7 @@ async function main() {
   /* one layer on (codex57, the Grapes tab at the table): its data and the layer stand between codex56.js and boot.js where the chain carries them */
   /* and two layers on (codex58, the producers and their flagships): its data and the layer straight after codex57.js;
      three on (codex59, the Champagne houses): its data and the layer straight after codex58.js */
-  const after56 = (FILES.indexOf('codex57.js') >= 0 ? ['data-grapes-table.js', 'codex57.js'] : []).concat(FILES.indexOf('codex58.js') >= 0 ? ['data-flagships.js', 'codex58.js'] : [], FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], FILES.indexOf('codex61.js') >= 0 ? ['codex61.js'] : [], FILES.indexOf('codex62.js') >= 0 ? ['codex62.js'] : [], ['boot.js']);
+  const after56 = (FILES.indexOf('codex57.js') >= 0 ? ['data-grapes-table.js', 'codex57.js'] : []).concat(FILES.indexOf('codex58.js') >= 0 ? ['data-flagships.js', 'codex58.js'] : [], FILES.indexOf('codex59.js') >= 0 ? ['data-champagne.js', 'codex59.js'] : [], FILES.slice(FILES.indexOf('codex59.js') + 1, FILES.indexOf('boot.js') + 1));
   check('the chain index.html loads holds codex56.js straight after codex55.js, then ' + after56.join(', then '), FILES.indexOf('codex56.js') === FILES.indexOf('codex55.js') + 1 && JSON.stringify(FILES.slice(FILES.indexOf('codex56.js') + 1, FILES.indexOf('codex56.js') + 1 + after56.length)) === JSON.stringify(after56), FILES.slice(-6).join(' '));
   check('codex56 ran: V56_WORDS, v56W, the course, the schedule, the views and the drills are defined',
     A.G('typeof V56_WORDS === "object" && typeof v56W === "function" && typeof v56Course === "function" && typeof v56Step === "function" && typeof v56Due === "function" && typeof V56_VIEWS === "object" && typeof v56QuizView === "function" && typeof v56DistrictCards === "function" && typeof v56CmpHtml === "function"'));
@@ -351,22 +351,37 @@ async function main() {
   /* the Court's order, computed here from data-cms.js alone */
   const want = [], wantSubject = {};
   const has = (k) => want.indexOf(k) >= 0;
+  /* since codex63: the two theory subjects (Viticulture, Vinification) claim no place, and a country comes before its first
+     region, carrying that region's subject; a country claimed only by the rest of the atlas is brought forward the same way */
+  const THEORY = ['viticulture', 'vinification'];
+  const raw = [], rawSubject = {};
+  const rawHas = (k) => raw.indexOf(k) >= 0;
   CMS_DATA.subjects.forEach((s) => {
+    if (THEORY.indexOf(s.id) >= 0) return;
     const map = s.map || {};
-    (map.regions || []).forEach((r) => { if (regionSlugs.indexOf(r) >= 0 && !has('region:' + r)) { want.push('region:' + r); wantSubject['region:' + r] = s.id; } });
-    (map.countries || []).forEach((c) => { if (countryKeys.indexOf(c) >= 0 && !has('country:' + c)) { want.push('country:' + c); wantSubject['country:' + c] = s.id; } });
+    (map.regions || []).forEach((r) => { if (regionSlugs.indexOf(r) >= 0 && !rawHas('region:' + r)) { raw.push('region:' + r); rawSubject['region:' + r] = s.id; } });
+    (map.countries || []).forEach((c) => { if (countryKeys.indexOf(c) >= 0 && !rawHas('country:' + c)) { raw.push('country:' + c); rawSubject['country:' + c] = s.id; } });
+  });
+  const countryOf = A.J('(function () { var o = {}; v56Countries().forEach(function (row) { if (row.sheet) v39SheetRegions(row.sheet).forEach(function (a) { if (!o.hasOwnProperty(a.slug)) o[a.slug] = row.key; }); }); return o; })()');
+  raw.forEach((k) => {
+    if (has(k)) return;
+    const [kind, key] = k.split(':');
+    if (kind === 'region' && countryOf[key] && countryKeys.indexOf(countryOf[key]) >= 0 && !has('country:' + countryOf[key])) { want.push('country:' + countryOf[key]); wantSubject['country:' + countryOf[key]] = rawSubject[k]; }
+    want.push(k); wantSubject[k] = rawSubject[k];
   });
   const courtN = want.length;
   const subjOf = A.J('v56Course().map(function (x) { return x.subject; })');
-  check('the course opens on the Court\'s order: the ' + CMS_DATA.subjects.length + ' subjects in order, each map\'s regions then its countries, each once (' + courtN + ' steps)',
+  check('the course opens on the Court\'s order: the ' + (CMS_DATA.subjects.length - THEORY.length) + ' subjects that name a place, in order, each country before its first region, each once (' + courtN + ' steps)',
     courtN > 100 && JSON.stringify(course.slice(0, courtN)) === JSON.stringify(want) && want.every((k, i) => subjOf[i] === wantSubject[k]), JSON.stringify({ got: course.slice(0, 8), want: want.slice(0, 8) }));
-  check('it begins with Viticulture\'s map: Champagne, Burgundy, Bordeaux', course.slice(0, 3).join(' ') === 'region:champagne region:burgundy region:bordeaux', course.slice(0, 3).join(' '));
+  check('it begins with France: Bordeaux, the country first: France, Bordeaux, then Burgundy\'s subject', course.slice(0, 3).join(' ') === 'country:france region:bordeaux region:burgundy', course.slice(0, 3).join(' '));
+  const FIRST = A.J('v56Course()[0]');
   const all = regionSlugs.map((s) => 'region:' + s).concat(countryKeys.map((k) => 'country:' + k));
   check('then the rest of the atlas, in the order of the maps: every region (' + regionSlugs.length + ') and every country (' + countryKeys.length + ') once, ' + course.length + ' steps', course.length === all.length && all.every((k) => course.indexOf(k) >= 0) && new Set(course).size === course.length && subjOf.slice(courtN).every((s) => s === ''), JSON.stringify(all.filter((k) => course.indexOf(k) < 0)));
-  const near = A.J('(function () { var o = {}; ["rioja", "piedmont", "champagne"].forEach(function (s) { o[s] = v56Near("region", s); }); return o; })()');
+  const near = A.J('(function () { var o = {}; ["rioja", "piedmont", "champagne"].forEach(function (s) { o[s] = v56Near("region", s); }); o.first = v56Near("country", "france"); return o; })()');
+  const iR = course.indexOf('region:rioja');
   const lastOf = course[course.length - 1].split(':');
-  check('Previous and Next cross the sheets: Rioja (Spain) steps on to Piedmont (Italy), Piedmont back to Rioja; Champagne has no Previous, the last step no Next',
-    near.rioja.next && near.rioja.next.key === 'piedmont' && near.piedmont.prev.key === 'rioja' && !near.champagne.prev && !A.J('v56Near(' + JSON.stringify(lastOf[0]) + ', ' + JSON.stringify(lastOf[1]) + ').next'), JSON.stringify(near.rioja));
+  check('Previous and Next follow the course: Rioja\'s are the steps either side of it; the first step, France, has no Previous, the last step no Next',
+    near.rioja.next && near.rioja.next.kind + ':' + near.rioja.next.key === course[iR + 1] && near.rioja.prev.kind + ':' + near.rioja.prev.key === course[iR - 1] && !near.first.prev && !A.J('v56Near(' + JSON.stringify(lastOf[0]) + ', ' + JSON.stringify(lastOf[1]) + ').next'), JSON.stringify(near.rioja));
   await A.load(['spain']);
   const art = A.page('S.view = "region"; S._v39region = "rioja"; v39RegionView();');
   drawn.push(['rioja', art]);
@@ -382,10 +397,11 @@ async function main() {
   const fr = A.page('S.view = "country"; S._v39country = "france"; v39CountryView();');
   drawn.push(['france', fr]);
   const frNear = A.J('v56Near("country", "france")');
-  check('the country page carries the course\'s Previous and Next (France: ' + (frNear.prev && frNear.prev.name) + ', ' + (frNear.next && frNear.next.name) + ')', fr.indexOf('id="v56-act-next"') > 0 && fr.indexOf('data-key="' + frNear.next.key + '"') > 0 && fr.indexOf('id="v56-act-prev"') > 0, fr.slice(-500));
+  check('the country page carries the course\'s Previous and Next (France: ' + (frNear.prev && frNear.prev.name) + ', ' + (frNear.next && frNear.next.name) + ')', fr.indexOf('id="v56-act-next"') > 0 && fr.indexOf('data-key="' + frNear.next.key + '"') > 0 && (frNear.prev ? fr.indexOf('id="v56-act-prev"') > 0 : true), fr.slice(-500));
   check('a country page drawn whole is a step read, kept in the layer\'s slot', A.J('v56Rec().r.france') === 1 && A.G('v56IsRead({ kind: "country", key: "france" })'));
   const prog = A.J('v56Progress()');
-  check('the progress reads the course: ' + prog.read + ' of ' + prog.n + ' read (Rioja, Piedmont and France, each drawn whole), the first unread Champagne', prog.read === 3 && prog.n === course.length && prog.next && prog.next.key === 'champagne' && prog.at === 0, JSON.stringify(prog));
+  const unread0 = course.findIndex((k) => ['region:rioja', 'region:piedmont', 'country:france'].indexOf(k) < 0);
+  check('the progress reads the course: ' + prog.read + ' of ' + prog.n + ' read (Rioja, Piedmont and France, each drawn whole), the first unread ' + course[unread0], prog.read === 3 && prog.n === course.length && prog.next && prog.next.kind + ':' + prog.next.key === course[unread0] && prog.at === unread0, JSON.stringify(prog));
 
   /* ================================================================ */
   section('3. region study scheduled');
@@ -442,15 +458,15 @@ async function main() {
   await tick(200);
   check('a visit fetches no reading (' + C.fetched.length + ' files read)', C.fetched.length === 0 && C.G('v55Regions().every(function (a) { return !v39RecReady(a); })'), C.fetched.join(' '));
   const at0 = (h, x) => h.indexOf(x);
-  check('Start here for a new learner: "Begin with Champagne", the course\'s ' + course.length + ' steps, and the whole course one door away',
-    /<h2 class="v32-h2" id="v56-start-h" tabindex="-1">Start here<\/h2>/.test(hub0) && hub0.indexOf('The course follows the Court’s subjects in their order: ' + course.length + ' steps, from Champagne to ') > 0
-    && hub0.indexOf('data-v56="course" data-kind="region" data-key="champagne" id="v56-continue">Begin with Champagne</button>') > 0 && hub0.indexOf('data-go="v56course" id="v56-path"') > 0, hub0.slice(at0(hub0, 'v56-start'), at0(hub0, 'v56-start') + 500));
+  check('Start here for a new learner: "Begin with ' + FIRST.name + '", the course\'s ' + course.length + ' steps, and the whole course one door away',
+    /<h2 class="v32-h2" id="v56-start-h" tabindex="-1">Start here<\/h2>/.test(hub0) && hub0.indexOf('The course follows the Court’s subjects in their order: ' + course.length + ' steps, from ' + FIRST.name + ' to ') > 0
+    && hub0.indexOf('data-v56="course" data-kind="' + FIRST.kind + '" data-key="' + FIRST.key + '" id="v56-continue">Begin with ' + FIRST.name + '</button>') > 0 && hub0.indexOf('data-go="v56course" id="v56-path"') > 0, hub0.slice(at0(hub0, 'v56-start'), at0(hub0, 'v56-start') + 500));
   const doorsS = hub0.slice(at0(hub0, 'v56-studydoors'), hub0.indexOf('</section>', at0(hub0, 'v56-studydoors')));
   const doorNames = attr(doorsS, /<span class="v25row-name">([^<]*)<\/span>/g);
   /* one layer on (codex58): Producers and flagships joins them, last, where the chain carries codex58 and its data holds a record */
   const studyNames = ['Today’s region cards', 'Drill a country', 'Map quiz', 'District cards', 'Compare two regions'].concat(C.G('typeof v58Roster === "function" && v58Roster().length > 0') ? ['Producers and flagships'] : []);
   check('the study doors: ' + doorNames.join(', '), JSON.stringify(doorNames) === JSON.stringify(studyNames)
-    && /data-v56="today" id="v56-today">[\s\S]*?Nothing due today\. New cards from Champagne\./.test(doorsS) && ['v56drill', 'v56mapquiz', 'v56districts', 'v56compare'].every((g) => doorsS.indexOf('data-go="' + g + '"') > 0), doorsS.slice(0, 600));
+    && /data-v56="today" id="v56-today">[\s\S]*?Nothing due today\. New cards from /.test(doorsS) && ['v56drill', 'v56mapquiz', 'v56districts', 'v56compare'].every((g) => doorsS.indexOf('data-go="' + g + '"') > 0), doorsS.slice(0, 600));
   const orderKeys = C.J('v55CountryOrder().map(function (r) { return r.key; })');
   const cSec = hub0.slice(at0(hub0, 'v56-countryrows'), hub0.indexOf('</section>', at0(hub0, 'v56-countryrows')));
   const cRows = attr(cSec, /data-v39="country" data-key="([^"]*)" id="v56-c-/g);
@@ -482,7 +498,8 @@ async function main() {
   A.G('S.view = "worldmap"; S.wmap = null;');
   const hubA = A.page('worldMapView();');
   drawn.push(['the root, a learner on her way', hubA]);
-  check('Continue on a device with three steps read: step 1 of ' + course.length + ', Champagne, the first unread', /id="v56-start-h" tabindex="-1">Continue<\/h2>/.test(hubA) && hubA.indexOf('Step 1 of ' + course.length + ' in the Court’s order. 3 of ' + course.length + ' read so far.') > 0 && hubA.indexOf('id="v56-continue">Continue with Champagne</button>') > 0, hubA.slice(at0(hubA, 'v56-start'), at0(hubA, 'v56-start') + 400));
+  const unreadName = A.J('v56Course()[' + unread0 + '].name');
+  check('Continue on a device with three steps read: step ' + (unread0 + 1) + ' of ' + course.length + ', ' + unreadName + ', the first unread', /id="v56-start-h" tabindex="-1">Continue<\/h2>/.test(hubA) && hubA.indexOf('Step ' + (unread0 + 1) + ' of ' + course.length + ' in the Court’s order. 3 of ' + course.length + ' read so far.') > 0 && hubA.indexOf('id="v56-continue">Continue with ' + unreadName + '</button>') > 0, hubA.slice(at0(hubA, 'v56-start'), at0(hubA, 'v56-start') + 400));
   const hubB = B.page('S.view = "worldmap"; S.wmap = null; worldMapView();');
   drawn.push(['the root, cards due', hubB]);
   check('the due count on the root with seeded grades: 3 cards and 2 questions due, the questions their own door', /data-v56="today" id="v56-today"><span class="v25row-name">Today’s region cards<\/span><span class="v25row-line">3 cards and 2 questions due<\/span>/.test(hubB) && hubB.indexOf('data-v56="duedrill" id="v56-duedrill"') > 0);
@@ -490,15 +507,15 @@ async function main() {
   Dn.G('v39Regions().forEach(function (a) { v39MarkRead(a.slug); }); Object.keys(v39Countries()).forEach(function (k) { if (v39Country(k)) v56MarkCountry(k); });');
   const hubD = Dn.page('S.view = "worldmap"; S.wmap = null; worldMapView();');
   drawn.push(['the root, the course read', hubD]);
-  check('every step read: The course is read, all ' + course.length + ' steps, and Read Champagne again', /id="v56-start-h" tabindex="-1">The course is read<\/h2>/.test(hubD) && hubD.indexOf('All ' + course.length + ' steps are read.') > 0 && hubD.indexOf('id="v56-continue">Read Champagne again</button>') > 0, hubD.slice(at0(hubD, 'v56-start'), at0(hubD, 'v56-start') + 400));
+  check('every step read: The course is read, all ' + course.length + ' steps, and Read ' + FIRST.name + ' again', /id="v56-start-h" tabindex="-1">The course is read<\/h2>/.test(hubD) && hubD.indexOf('All ' + course.length + ' steps are read.') > 0 && hubD.indexOf('id="v56-continue">Read ' + FIRST.name + ' again</button>') > 0, hubD.slice(at0(hubD, 'v56-start'), at0(hubD, 'v56-start') + 400));
   const cp = A.page('v56Go("v56course", "");');
   drawn.push(['the whole course', cp]);
   const cpRows = attr(cp, /data-v56="course" data-kind="[a-z]+" data-key="([^"]*)"/g);
   const cpGroups = attr(cp, /<h3 class="secgroup v32-gh" id="v56-cg-\d+">([^<]*)<\/h3>/g);
   const subjectsInCourse = [...new Set(subjOf.filter(Boolean))].map((id) => CMS_DATA.subjects.filter((s) => s.id === id)[0].name);
   check('the whole course: ' + cpRows.length + ' steps in order, under the ' + subjectsInCourse.length + ' subjects that name a step, then The rest of the atlas',
-    JSON.stringify(cpRows) === JSON.stringify(course.map((k) => k.split(':')[1])) && JSON.stringify(cpGroups) === JSON.stringify(subjectsInCourse.concat(course.length > courtN ? ['The rest of the atlas'] : [])) && cpGroups[0] === 'Grape Growing: Viticulture'
-    && cp.indexOf('Step 1, to read') > 0 && cp.indexOf('Step ' + (A.G('v56At("region", "rioja")') + 1) + ', read') > 0 && cp.indexOf('Step ' + (A.G('v56At("country", "france")') + 1) + ', the country, read') > 0, JSON.stringify(cpGroups.slice(0, 4)));
+    JSON.stringify(cpRows) === JSON.stringify(course.map((k) => k.split(':')[1])) && JSON.stringify(cpGroups) === JSON.stringify(subjectsInCourse.concat(course.length > courtN ? ['The rest of the atlas'] : [])) && cpGroups[0] === 'France: Bordeaux'
+    && cp.indexOf('Step 1, the country, read') > 0 && cp.indexOf('Step ' + (A.G('v56At("region", "rioja")') + 1) + ', read') > 0 && cp.indexOf('Step ' + (A.G('v56At("country", "france")') + 1) + ', the country, read') > 0, JSON.stringify({ got: cpGroups, want: subjectsInCourse }).slice(0, 900));
   check('its address #/v/v56course, lit Wine Atlas, named The course, its cold parent the root', A.G('location.hash') === '#/v/v56course' && A.G('v25NavWord()') === 'worldmap' && A.G('v25MainName()') === 'The course' && A.G('JSON.stringify(v32ParentRoute())') === JSON.stringify({ view: 'worldmap', arg: '' }));
 
   /* ================================================================ */
@@ -559,9 +576,14 @@ async function main() {
 
   /* ================================================================ */
   section('6. new drills from the data');
-  const Q0 = A.J('(function () { V25_GO.v56mapquiz("burgundy"); return { view: S.view, hash: location.hash, n: V56_Q.items.length, modes: V56_Q.items.map(function (x) { return x.mode; }), lit: v25NavWord(), parent: v32ParentRoute(), name: v25MainName() }; })()');
-  check('the map quiz has an address (#/v/v56mapquiz/burgundy), lights Wine Atlas, climbs to Burgundy\'s page: 8 questions, find and name in turn',
-    Q0.view === 'v56mapquiz' && Q0.hash === '#/v/v56mapquiz/burgundy' && Q0.n === 8 && Q0.modes.join(',') === 'find,name,find,name,find,name,find,name' && Q0.lit === 'worldmap' && JSON.stringify(Q0.parent) === JSON.stringify({ view: 'region', arg: 'burgundy' }) && Q0.name === 'Burgundy: map quiz', JSON.stringify(Q0));
+  const Q0 = A.J('(function () { V25_GO.v56mapquiz("burgundy"); var m = v45Map("burgundy"), all = v56QPlaces(m); return { view: S.view, hash: location.hash, n: V56_Q.items.length, places: all.length, modes: V56_Q.items.map(function (x) { return x.mode; }), crowd: V56_Q.items.map(function (x) { return v63Crowded(x.p, all); }), kinds: all.map(function (p) { return m.places[p.i].kind; }), lit: v25NavWord(), parent: v32ParentRoute(), name: v25MainName() }; })()');
+  /* since codex63: the quiz asks lesson towns, communes and towns only, and a place whose dot sits within 24 px of another's
+     (on the figure at 390 px) is asked by name; the rest find and name in turn */
+  const NQ = Q0.n;
+  check('the map quiz has an address (#/v/v56mapquiz/burgundy), lights Wine Atlas, climbs to Burgundy\'s page: ' + NQ + ' questions of its ' + Q0.places + ' lesson places, a crowded dot asked by name',
+    Q0.view === 'v56mapquiz' && Q0.hash === '#/v/v56mapquiz/burgundy' && NQ === Math.min(8, Q0.places) && Q0.kinds.every((k) => ['lesson town', 'commune', 'town'].indexOf(k) >= 0) && Q0.modes.every((m, i) => (i % 2 && m === 'name') || (!(i % 2) && (Q0.crowd[i] ? m === 'name' : m === 'find'))) && Q0.lit === 'worldmap' && JSON.stringify(Q0.parent) === JSON.stringify({ view: 'region', arg: 'burgundy' }) && Q0.name === 'Burgundy: map quiz', JSON.stringify(Q0));
+  /* the mechanics below are read on a round dealt find and name in turn, whatever the crowding */
+  A.G('(function () { var all = v56QPlaces(v45Map("burgundy")); V56_Q.items.forEach(function (it, k) { it.mode = k % 2 ? "name" : "find"; if (it.mode === "name" && !it.opts) it.opts = v56Shuffle([it.p].concat(v56Shuffle(all.filter(function (q) { return q.i !== it.p.i; })).slice(0, 3))); }); })()');
   const qhtml = A.page('render();');
   drawn.push(['the map quiz', qhtml]);
   const q1 = A.J('(function () { var it = V56_Q.items[0]; return { name: it.p.name, i: it.p.i, n: it.p.n, x: it.p.x, y: it.p.y }; })()');
@@ -588,12 +610,12 @@ async function main() {
   const end = A.J('(function () { V56_ACTS.qnext({ getAttribute: function () { return null; } }); while (!V56_Q.done) { var it = V56_Q.items[V56_Q.i]; V56_ACTS.qpick({ getAttribute: function (k) { return k === "data-i" ? String(it.p.i) : null; } }); V56_ACTS.qnext({ getAttribute: function () { return null; } }); } return { right: V56_Q.right, rec: v56Rec().m.burgundy }; })()');
   const done = A.page('render();');
   drawn.push(['the map quiz, the round', done]);
-  check('the round ends at ' + end.right + ' of 8, kept for the chooser, with Another round, Another map and Read Burgundy', end.right === 7 && end.rec.l === 7 && end.rec.t === 8 && end.rec.n === 1 && done.indexOf('7 of 8 right') > 0 && done.indexOf('data-v56="qagain"') > 0 && done.indexOf('data-go="v56mapquiz" data-arg=""') > 0 && done.indexOf('data-v39="region" data-slug="burgundy"') > 0, JSON.stringify(end));
+  check('the round ends at ' + end.right + ' of ' + NQ + ', kept for the chooser, with Another round, Another map and Read Burgundy', end.right === NQ - 1 && end.rec.l === NQ - 1 && end.rec.t === NQ && end.rec.n === 1 && done.indexOf((NQ - 1) + ' of ' + NQ + ' right') > 0 && done.indexOf('data-v56="qagain"') > 0 && done.indexOf('data-go="v56mapquiz" data-arg=""') > 0 && done.indexOf('data-v39="region" data-slug="burgundy"') > 0, JSON.stringify(end));
   const qp = A.page('v56Go("v56mapquiz", "");');
   drawn.push(['the map quiz chooser', qp]);
   const bn = A.G('v56QPlaces(v45Map("burgundy")).length');
   const quizMaps = A.G('v56QMaps().length');
-  check('the chooser: every field map the quiz deals (' + (qp.match(/data-go="v56mapquiz" data-arg="[a-z0-9-]+"/g) || []).length + ' of ' + A.G('v45Maps().length') + '), by country, Burgundy\'s last round shown', (qp.match(/data-go="v56mapquiz" data-arg="[a-z0-9-]+"/g) || []).length === quizMaps && quizMaps > 100 && qp.indexOf(bn + ' places · last round 7 of 8') > 0, qp.slice(0, 400));
+  check('the chooser: every field map the quiz deals (' + (qp.match(/data-go="v56mapquiz" data-arg="[a-z0-9-]+"/g) || []).length + ' of ' + A.G('v45Maps().length') + '), by country, Burgundy\'s last round shown', (qp.match(/data-go="v56mapquiz" data-arg="[a-z0-9-]+"/g) || []).length === quizMaps && quizMaps > 60 && qp.indexOf(bn + ' places · last round ' + (NQ - 1) + ' of ' + NQ) > 0, qp.slice(0, 400));
   /* every map the quiz deals: each place's point the artwork's dot, inside the crop that hides the key */
   const QP = A.J('v56QMaps().map(function (m) { return { id: m.id, file: m.file, title: m.title, places: v56QPlaces(m).map(function (p) { return [p.i, p.n, p.x, p.y, p.name]; }) }; })');
   const pinBad = [], cropBad = [];
@@ -607,7 +629,7 @@ async function main() {
     });
     if (m.places.some((p) => fold(p[4]) === fold(m.title))) pinBad.push(m.id + ': its own title asked');
   });
-  check('on every map the quiz deals (' + QP.length + ', ' + pins + ' places), each place\'s point is the dot its artwork draws and its number the key\'s', pinBad.length === 0 && pins > 1000, pinBad.slice(0, 5).join(' | '));
+  check('on every map the quiz deals (' + QP.length + ', ' + pins + ' places), each place\'s point is the dot its artwork draws and its number the key\'s', pinBad.length === 0 && pins > 400, pinBad.slice(0, 5).join(' | '));
   check('and every one stands inside the crop that leaves the key out (130 to 1070 across, 270 to 920 down)', cropBad.length === 0, cropBad.slice(0, 6).join(' | '));
   /* district cards */
   const dk = A.J('(function () { var d = v32DeckDef("districts:burgundy"); return { name: d.name, n: d.cards.length, first: d.cards[0], kind: d.kind }; })()');
