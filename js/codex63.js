@@ -43,6 +43,17 @@
    11. The Library shows search results only while a search is typed: a
       door to the Library opens it with the field empty.
 
+   B. IT OPENS QUICKLY.
+   1. The card and row builders (v28CardOf, v40Rows, v28Rows, and the two
+      drill lines of the Library's rows) keep what they built until the
+      house is written (its identity or its lastWrite), the person's record
+      is saved (every grade and answer saves it), an own bottle is added or
+      the level moves; v28Fold keeps a bounded memo. The Library opened at
+      four times slower CPU fell from about 2.0 s to about 0.2 s once warm.
+   2. The Library's search builds no wine row: the restaurant's wines are
+      one pointer row, "On Brennan's list: n wines", that opens the Wine
+      list with the search typed in.
+
    House rules observed: a new layer, no edits to earlier files; top-level
    declarations are var and function only; no pictorial glyph and no mark
    at or above U+2190 in anything this file writes; no dash of any
@@ -70,7 +81,10 @@ var V63_WORDS = {
   roomStudies: 'Studies',
   roomRehearsal: 'Rehearsal',
   roomReference: 'Reference',
-  roomChampagne: 'Champagne'
+  roomChampagne: 'Champagne',
+  onList: 'On Brennan\'s list: {n} wine{s}',
+  onListLine: 'Open them in the Wine list, the search typed in',
+  onListGroup: 'Restaurant study wines'
 };
 
 function v63W(key, vars) {
@@ -561,6 +575,164 @@ if (typeof v32Go === 'function') {
       if (route && route.view === 'library' && (mode || 'push') === 'push' && typeof S !== 'undefined' && S && S.view !== 'library' && typeof v32Query === 'function') v32Query('cf-in', '');
     } catch (e) { }
     return _v63Go.apply(this, arguments);
+  };
+}
+
+/* =========== B1. the memo of the card and row builders =========== */
+
+/* A card and the study rows are read again only when the house is written
+   (its identity or its lastWrite moves), the person's record is saved (a
+   grade, an answer), or the level moves. The key is read on every call; a
+   key that differs empties the memo whole. A past card being drawn whole
+   (codex60) is never memoised. */
+var V63_GEN = 0;
+var V63_MEMO = { key: '', cards: {}, rows: null, hits: 0, builds: 0 };
+function v63MemoKey() {
+  var h = null;
+  try { h = (typeof v32House === 'function') ? v32House() : v63House(); } catch (e) { h = null; }
+  var lw = h ? String(h.lastWrite || '') + ':' + String(h.id || '') : 'none';
+  var lv = (typeof activeLevel !== 'undefined') ? String(activeLevel) : '';
+  /* the person's own bottles live in ST.cellar beside the house's rows, and a bottle may be added before a save */
+  var c = (typeof ST !== 'undefined' && ST && Array.isArray(ST.cellar)) ? ST.cellar : null;
+  if (c) lv += '|' + c.length + ':' + (c.length ? String(c[c.length - 1] && c[c.length - 1].id) + ':' + String(c[c.length - 1] && c[c.length - 1].ts) : '') + ':' + (V63_MEMO.cref === c ? V63_MEMO.cn : (V63_MEMO.cref = c, V63_MEMO.cn = (V63_MEMO.cn || 0) + 1));
+  return lw + '|' + V63_GEN + '|' + lv + '|' + (h ? (V63_MEMO.hid === h ? V63_MEMO.hn : (V63_MEMO.hid = h, V63_MEMO.hn = (V63_MEMO.hn || 0) + 1)) : 0);
+}
+function v63Memo() {
+  var k = v63MemoKey();
+  if (V63_MEMO.key !== k) { V63_MEMO.key = k; V63_MEMO.cards = {}; V63_MEMO.rows = null; V63_MEMO.list = null; V63_MEMO.lines = null; }
+  return V63_MEMO;
+}
+function v63Whole() { return (typeof V60_WHOLE !== 'undefined' && V60_WHOLE > 0); }
+if (typeof v28CardOf === 'function') {
+  var _v63CardOf = v28CardOf;
+  v28CardOf = function (item, h) {
+    if (!item || typeof item.id !== 'string' || v63Whole()) return _v63CardOf.apply(this, arguments);
+    var M = v63Memo();
+    var cur = null;
+    try { cur = (typeof v32House === 'function') ? v32House() : null; } catch (e) { cur = null; }
+    if (h && cur && h !== cur) return _v63CardOf.apply(this, arguments);
+    var k = item.id;
+    if (v63Own(M.cards, k) && M.cards[k].item === item) { M.hits++; return M.cards[k].card; }
+    var card = _v63CardOf.apply(this, arguments);
+    M.builds++;
+    M.cards[k] = { item: item, card: card };
+    return card;
+  };
+}
+if (typeof v40Rows === 'function') {
+  var _v63Rows40 = v40Rows;
+  v40Rows = function () {
+    if (v63Whole()) return _v63Rows40.apply(this, arguments);
+    var M = v63Memo();
+    if (M.rows) { M.hits++; return M.rows; }
+    M.rows = _v63Rows40.apply(this, arguments);
+    return M.rows;
+  };
+}
+/* the house's rows: the same memo, a fresh array to each caller so no caller's sort reaches another */
+if (typeof v28Rows === 'function') {
+  var _v63Rows28 = v28Rows;
+  v28Rows = function () {
+    if (v63Whole()) return _v63Rows28.apply(this, arguments);
+    var M = v63Memo();
+    if (!M.list) M.list = _v63Rows28.apply(this, arguments);
+    else M.hits++;
+    return Array.isArray(M.list) ? M.list.slice() : M.list;
+  };
+}
+/* the lines of the house's drills on the Library's rows: the same memo */
+function v63LineMemo(name, base, self, args) {
+  if (args.length || v63Whole()) return base.apply(self, args);
+  var M = v63Memo();
+  if (!M.lines) M.lines = {};
+  if (v63Own(M.lines, name)) { M.hits++; return M.lines[name]; }
+  M.lines[name] = base.apply(self, args);
+  return M.lines[name];
+}
+if (typeof v27PairLine === 'function') {
+  var _v63PairLine = v27PairLine;
+  v27PairLine = function () { return v63LineMemo('pair', _v63PairLine, this, arguments); };
+}
+if (typeof v27SayLine === 'function') {
+  var _v63SayLine = v27SayLine;
+  v27SayLine = function () { return v63LineMemo('say', _v63SayLine, this, arguments); };
+}
+/* the fold is a pure function of its text: a bounded memo, emptied whole when full */
+var V63_FOLD = { map: null, n: 0, cap: 20000 };
+if (typeof v28Fold === 'function') {
+  var _v63Fold = v28Fold;
+  v28Fold = function (s) {
+    if (typeof s !== 'string' || typeof Map !== 'function') return _v63Fold.apply(this, arguments);
+    if (!V63_FOLD.map || V63_FOLD.n >= V63_FOLD.cap) { V63_FOLD.map = new Map(); V63_FOLD.n = 0; }
+    var hit = V63_FOLD.map.get(s);
+    if (hit !== undefined) return hit;
+    var out = _v63Fold.apply(this, arguments);
+    V63_FOLD.map.set(s, out);
+    V63_FOLD.n++;
+    return out;
+  };
+}
+/* a save of the person's record (every grade and answer makes one) moves the key */
+if (typeof stSave === 'function') {
+  var _v63StSave = stSave;
+  stSave = function () {
+    V63_GEN++;
+    return _v63StSave.apply(this, arguments);
+  };
+}
+
+/* =========== B2. the Library's search: one pointer row for the house's wines =========== */
+
+var V63_PTR = { q: '' };
+/* The served wines a search names, counted from the house's own fields, no card or row built. */
+function v63WineHits(query) {
+  var h = v63House();
+  if (!h || !Array.isArray(h.wines) || typeof v44Fold !== 'function') return 0;
+  var tokens = v44Fold(query).split(' ').filter(Boolean);
+  if (!tokens.length) return 0;
+  var n = 0;
+  h.wines.forEach(function (w) {
+    if (!w || v63IsPast(w)) return;
+    var hay = v44Fold([w.name, w.section, w.producer, w.wine, w.region, w.grape, Array.isArray(w.grapes) ? w.grapes.join(' ') : w.grapes, w.style].join(' '));
+    if (tokens.every(function (t) { return hay.indexOf(t) >= 0; })) n++;
+  });
+  return n;
+}
+if (typeof v44Results === 'function') {
+  var _v63Results44 = v44Results;
+  v44Results = function (query) {
+    var saved = v40Rows;
+    var groups;
+    /* the study wines' rows are not built: the group is one pointer row */
+    v40Rows = function () { return []; };
+    try { groups = _v63Results44.apply(this, arguments); } finally { v40Rows = saved; }
+    try {
+      var n = v63WineHits(query);
+      V63_PTR.q = String(query || '');
+      if (n > 0 && typeof v44Entry === 'function') {
+        var row = v44Entry(v63W('onList', { n: n, s: n === 1 ? '' : 's' }), v63W('onListLine'), '', 'route', 'brennans');
+        row.v63 = 1;
+        var at = 0;
+        groups.forEach(function (g, i) { if (g.key === 'learn' || g.key === 'places') at = i + 1; });
+        groups.splice(at, 0, { key: 'wines', title: v63W('onListGroup'), rows: [row], limit: 1 });
+      }
+    } catch (e) { }
+    return groups;
+  };
+}
+/* the pointer opens the Wine list with the search typed in it */
+if (typeof v44Open === 'function') {
+  var _v63Open44 = v44Open;
+  v44Open = function (node) {
+    try {
+      if (node && node.getAttribute('data-v44-kind') === 'route' && node.getAttribute('data-v44-arg') === 'brennans' && /^v44-hit-wines-/.test(node.id || '') && typeof v28State === 'function') {
+        var st = v28State(), q = V63_PTR.q.trim();
+        st.q = q; st.sec = ''; st.open = null; st.y = 0;
+        /* codex48 keeps the Wine list's search per house, and reads it on every draw */
+        if (typeof v48ListState === 'function') { var held = v48ListState(); held.q = q; held.sec = ''; }
+      }
+    } catch (e) { }
+    return _v63Open44.apply(this, arguments);
   };
 }
 

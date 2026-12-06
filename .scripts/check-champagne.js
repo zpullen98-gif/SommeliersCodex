@@ -342,7 +342,7 @@ async function main() {
   section('1. the load');
   try {
     const i58 = FILES.indexOf('codex58.js');
-    const want = ['codex58.js', 'data-champagne.js', 'codex59.js'].concat(FILES.indexOf('codex60.js') >= 0 ? ['codex60.js'] : [], FILES.indexOf('codex61.js') >= 0 ? ['codex61.js'] : [], FILES.indexOf('codex62.js') >= 0 ? ['codex62.js'] : [], ['boot.js']);
+    const want = ['codex58.js', 'data-champagne.js', 'codex59.js'].concat(FILES.slice(FILES.indexOf('codex59.js') + 1, FILES.indexOf('boot.js') + 1));
     check('the chain index.html loads holds data-champagne.js then codex59.js straight after codex58.js, then boot.js', i58 > 0 && JSON.stringify(FILES.slice(i58, i58 + want.length)) === JSON.stringify(want), FILES.slice(i58, i58 + want.length).join(' '));
     check('codex59 ran: V59_WORDS, v59W, its three views registered, owned by the house tab, parented and drawn, its acts', D.G('typeof V59_WORDS === "object" && typeof v59W === "function" && ["champagne", "champdrill", "champpresent"].every(function (k) { return !!V59_VIEWS[k] && typeof V25_VIEWS[k] === "function" && V32_OWNER[k] === "brennans" && V25_HUB[k] === "brennans" && V41_REDRAW[k] === 1; }) && V32_PARENT.champagne === "brennans" && V32_PARENT.champdrill === "champagne" && V32_PARENT.champpresent === "champagne" && ["producer", "wine", "cards", "quiz", "findclear", "dway", "dpick", "dnext", "dagain", "reveal", "mark", "pnext"].every(function (k) { return typeof V59_ACTS[k] === "function"; })') === true);
     check('the style element is written by the layer, id v59-style', SRC.indexOf("css.id = 'v59-style'") > 0);
@@ -782,7 +782,11 @@ async function main() {
     const above62 = {};
     const c62 = path.join(JS, 'codex62.js');
     if (FILES.indexOf('codex62.js') >= 0 && fs.existsSync(c62)) fs.readFileSync(c62, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v62\w+) = (\w+);$/.exec(l); if (m && !above62[m[2]]) above62[m[2]] = m[1]; });
-    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
+    /* codex63 wraps above codex62 in turn: its wrapper is peeled first (codex63, 6 December 2026) */
+    const above63 = {};
+    const c63 = path.join(JS, 'codex63.js');
+    if (FILES.indexOf('codex63.js') >= 0 && fs.existsSync(c63)) fs.readFileSync(c63, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v63\w+) = (\w+);$/.exec(l); if (m && !above63[m[2]]) above63[m[2]] = m[1]; });
+    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; var A63 = ' + JSON.stringify(above63) + '; if (typeof f === "function" && A63[p[0]] && String(f).indexOf("_v63") >= 0) f = this[A63[p[0]]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
     check('codex59.js edits no earlier layer: every wrapper (' + wrappers.length + ') is typeof guarded, the guard on the line above it, and the outermost of its function on the chain', wrappers.length >= 18 && unguarded.length === 0 && outer.length === 0, unguarded.concat(outer).join(' | '));
     const cssAt = SRC.indexOf('css.textContent = ['), cssEnd = SRC.indexOf("].join('\\n')", cssAt);
     const rules = [...SRC.slice(cssAt, cssEnd).matchAll(/^\s*'((?:[^'\\]|\\.)*)',?$/gm)].map((m) => m[1]);
