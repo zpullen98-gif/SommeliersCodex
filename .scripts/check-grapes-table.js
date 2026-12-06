@@ -104,7 +104,7 @@ const GATES = path.resolve(process.env.GRAPES_TABLE_GATES || __dirname);
    layer too */
 const BASE = process.env.GRAPES_BASE || '';
 /* the base leaves out data-grapes-table.js, codex57.js and every layer index.html loads after them, read from the chain (codex63) */
-const BASE_SKIP = (function () { try { const all = CH.chainFiles(JS); const i = all.indexOf('data-grapes-table.js'), b = all.indexOf('boot.js'); return i >= 0 && b > i ? all.slice(i, b) : ['data-grapes-table.js', 'codex57.js']; } catch (e) { return ['data-grapes-table.js', 'codex57.js']; } })();
+const BASE_SKIP = (function () { try { const all = CH.chainFiles(JS); const i = all.indexOf('data-grapes-table.js'), b = all.indexOf('boot.js'); return i >= 0 && b > i ? all.slice(i, b) : []; } catch (e) { return []; } })();
 const BASE_LATER = BASE_SKIP.indexOf('codex58.js') >= 0;
 const BASE_NAME = process.env.GRAPES_BASE_DIR ? 'the base at ' + process.env.GRAPES_BASE_DIR : (BASE ? 'the base ' + BASE : 'the base (this chain without codex57' + (BASE_SKIP.length > 2 ? ' and the ' + BASE_SKIP.filter((f) => /^codex\d+\.js$/.test(f)).length + ' layers from it on' : '') + ')');
 const PLAN = S.loadPlan();

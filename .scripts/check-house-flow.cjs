@@ -73,7 +73,8 @@ const words = ['Wine list', 'Wine studies', 'Service rehearsal', 'House referenc
       stSave(); render();
     });
     const before = await marks(page);
-    check('four named sections replace the scattered jump row', await page.locator('[data-v48-route]').evaluateAll((nodes, words) => nodes.slice(0,4).map(node => node.textContent.trim()).every((word,index) => word === words[index]), words) && await page.locator('.v41-jumps').count() === 0);
+    /* codex63: the rooms are one chip row under short words; each keeps its full name as its accessible name */
+    check('four named sections replace the scattered jump row', await page.locator('[data-v48-route]').evaluateAll((nodes, words) => nodes.slice(0,4).map(node => (node.getAttribute('aria-label') || node.textContent).trim()).every((word,index) => word === words[index]), words) && await page.locator('.v41-jumps').count() === 0);
     check('five compact wine groups start closed', await page.locator('details.v48-wine-group').count() === 5 && await page.locator('details.v48-wine-group[open]').count() === 0);
     check('all wine rows are retained once in their established order', await page.locator('.v28-row').evaluateAll((nodes, ids) => nodes.length === ids.length && nodes.map(n => n.dataset.id).join('|') === ids.join('|'), original.ids));
     check('list has one labelled section selector and visible result count', await page.locator('#v48-section').count() === 1 && await page.locator('#v48-count').isVisible() && /287/.test(await page.locator('#v48-count').textContent()) && await page.locator('.v28-chips').count() === 0);
@@ -213,12 +214,14 @@ const words = ['Wine list', 'Wine studies', 'Service rehearsal', 'House referenc
       const cold = await context.newPage(); cold.on('pageerror', e => errors.push(e.message));
       await boot(cold, '#/v/' + view);
       check('direct address opens ' + view, await cold.evaluate(view => S.view === view, view));
-      await back(cold, view === 'brennans' ? 'home' : 'brennans');
-      check('cold Back from ' + view + ' reaches its structural parent', true);
+      /* codex63: the five rooms are the Brennan's tab's roots and carry no Back; the chip row and the bar's word move
+         between them, and the parent a gesture back would take is still the structural one */
+      const coldParent = await cold.evaluate(() => ({ back: document.querySelectorAll('#v32-back').length, parent: v32ParentRoute().view }));
+      check('cold ' + view + ' carries no Back, and its structural parent is ' + (view === 'brennans' ? 'home' : 'brennans'), coldParent.back === 0 && coldParent.parent === (view === 'brennans' ? 'home' : 'brennans'));
       await cold.close();
     }
     const nestedRoutes = [
-      ['houseproducers','housereference'], ['housevideos','housestudies'], ['fulllist','housereference'], ['cellarcompass','level']
+      ['houseproducers','housereference'], ['housevideos','housestudies'], ['fulllist','brennans'], ['cellarcompass','level']
     ];
     for (const [view, parent] of nestedRoutes) {
       const cold = await context.newPage(); cold.on('pageerror', e => errors.push(e.message));

@@ -20,9 +20,10 @@
       Wine list. Its door and its search no longer promise a grape.
    2. A line of a served card that names a dish the menus no longer carry
       is flagged plainly, and Say the pour deals no such line.
-   3. The bottle sections read "Champagne and sparkling bottles", the wines
-      beyond Champagne after a head "Beyond Champagne (n)", and "Other whites
-      and rosé". Display only: no section is renamed in the house.
+   3. The bottle sections read "Champagne and sparkling bottles", with a
+      line "Beyond Champagne (n)" under the head and the mark on each such
+      row, and "Other whites and rosé". Display only: no section is renamed
+      in the house, and no row moves.
    4. A wine poured only by the glass reads "By the glass only on the list
       of 28 November" (the list's own date) where it said the bottle list
       was on the restaurant's own page.
@@ -91,6 +92,7 @@ var V63_WORDS = {
   offMenu: 'Names a dish no longer on the menus: {names}.',
   champHead: 'Champagne and sparkling bottles',
   beyond: 'Beyond Champagne ({n})',
+  beyondTag: 'Beyond Champagne',
   otherWhites: 'Other whites and rosé',
   glassOnly: 'By the glass only on the list of {date}',
   glassOnlyPlain: 'By the glass only on the list',
@@ -320,17 +322,21 @@ function v63Sections(root) {
     var beyond = [];
     for (var i = 0; i < rows.length; i++) { if (!v63IsChampagne(byId[rows[i].getAttribute('data-id')])) beyond.push(rows[i]); }
     if (beyond.length && beyond.length < rows.length) {
-      var holder = beyond[0].parentNode;
-      var last = rows[rows.length-1];
-      var head = root.ownerDocument.createElement('h4');
+      /* the rows keep the list's own order (by price, the sparkling wines among the Champagnes): a line under the
+         head names the wines beyond Champagne, and each of their rows carries the mark */
+      var head = root.ownerDocument.createElement('p');
       head.className = 'v63-beyond';
       head.textContent = v63W('beyond', { n: beyond.length });
-      /* the Champagne rows stay as they stand; the others follow the head, in their order */
-      if (last.parentNode === holder) {
-        holder.insertBefore(head, last.nextSibling);
-        var at = head;
-        beyond.forEach(function (r) { if (r.parentNode === holder) { holder.insertBefore(r, at.nextSibling); at = r; } });
-      }
+      var sum = det.querySelector('summary');
+      if (sum && sum.parentNode === det) det.insertBefore(head, sum.nextSibling);
+      beyond.forEach(function (r) {
+        var nm = r.querySelector('.v28-name');
+        if (!nm || nm.querySelector('.v63-beyondtag')) return;
+        var t = root.ownerDocument.createElement('span');
+        t.className = 'v28-tag v63-beyondtag';
+        t.textContent = v63W('beyondTag');
+        nm.insertBefore(t, nm.firstChild);
+      });
     }
   }
   var other = v63Leaf(root, 'summary', 'Other whites');
@@ -1240,8 +1246,8 @@ if (typeof render === 'function') {
     '.wrap .v63-beyond{margin:12px 0 6px;font-size:.95em}',
     '.wrap .v63-printed{display:block;margin-top:4px;font-size:.85em;color:var(--parch2);font-style:italic}',
     '.wrap .v63-gridnote{margin:8px 0;color:var(--parch2);font-style:italic}',
-    '.wrap nav.v48-nav.v63-chips{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;grid-template-columns:none}',
-    '.wrap nav.v48-nav.v63-chips .v48-nav-button{flex:0 0 auto;width:auto;min-height:44px;padding:4px 7px;font-size:.78rem;white-space:nowrap}'
+    '.wrap nav.v48-nav.v63-chips{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;grid-template-columns:none;max-width:100%;min-width:0}',
+    '.wrap nav.v48-nav.v63-chips .v48-nav-button{flex:0 0 auto;width:auto;min-width:44px;min-height:44px;padding:4px 7px;font-size:.78rem;white-space:nowrap}'
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
 })();

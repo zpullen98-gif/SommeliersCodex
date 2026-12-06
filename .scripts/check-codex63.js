@@ -183,11 +183,15 @@ async function run(over, onlyStatic, shots) {
       const b = document.querySelector('#view .v63-beyond');
       const det = b ? b.closest('details') : null;
       const rows = det ? [...det.querySelectorAll('.v28-row[data-id]')] : [];
-      const after = rows.filter((r) => b.compareDocumentPosition(r) & 4).length;
-      return { champ: sums.some((s) => s.indexOf('Champagne and sparkling bottles') === 0), other: sums.some((s) => s.indexOf('Other whites and rosé') === 0), old: sums.some((s) => /^Champagne bottles\d|^Other whites\d/.test(s)), beyond: b ? b.textContent : '', after, ph: (document.querySelector('#v28-q') || {}).placeholder };
+      const H = v28House(); const byId = {}; H.wines.forEach((w) => { byId[w.id] = w; });
+      /* the wines beyond Champagne: their region names no Champagne, read here from the house's own fields */
+      const isCh = (w) => !!w && /\bchampagne\b/i.test(String(w.region || '')) && !/cr[eé]mant|franciacorta|cava|trento|prosecco/i.test(String(w.region || '') + ' ' + String(w.name || ''));
+      const after = rows.filter((r) => !isCh(byId[r.getAttribute('data-id')])).length;
+      const tagged = rows.filter((r) => r.querySelector('.v63-beyondtag')).length;
+      return { champ: sums.some((s) => s.indexOf('Champagne and sparkling bottles') === 0), other: sums.some((s) => s.indexOf('Other whites and rosé') === 0), old: sums.some((s) => /^Champagne bottles\d|^Other whites\d/.test(s)), beyond: b ? b.textContent : '', after, tagged, ph: (document.querySelector('#v28-q') || {}).placeholder };
     });
-    check('the bottle heads read Champagne and sparkling bottles, Beyond Champagne (n) over the n wines after it, and Other whites and rosé',
-      heads.champ && heads.other && !heads.old && heads.beyond === 'Beyond Champagne (' + heads.after + ')' && heads.after > 0, JSON.stringify(heads));
+    check('the bottle heads read Champagne and sparkling bottles, Beyond Champagne (n) for the n wines marked so, and Other whites and rosé',
+      heads.champ && heads.other && !heads.old && heads.beyond === 'Beyond Champagne (' + heads.after + ')' && heads.after > 0 && heads.tagged === heads.after, JSON.stringify(heads));
     const wholeLine = await P.evaluate(() => [v60W('wholeLine'), v29W('findLabel'), v29W('fullListMine')].join(' | '));
     check('the Wine list\'s search reads A wine, a grape, a dish or a style, and no placeholder promises a facet the list lacks (the whole list holds no grape)',
       heads.ph === 'A wine, a grape, a dish or a style' && !/grape/i.test(wholeLine), JSON.stringify({ ph: heads.ph, wholeLine }));
