@@ -1,0 +1,609 @@
+/* ================== CODEX LXIII: TRUE TONIGHT, THE REST ==================
+
+   The review of November 2026 left rows of its first two waves that codex61
+   and codex62 did not take: names that disagree, heads that hide what a
+   section holds, wording the Court's own guide does not bear, a quiz that
+   asks for dots no finger can tell apart, a Library that builds every card
+   to open, a backup that leaves most of the study behind. Loaded after
+   codex62.js and before boot.js. It edits no earlier layer and no data
+   file; every wrapper is typeof guarded and outermost, and the layer
+   declares with var and function only. Every string it shows lives in
+   V63_WORDS (read by v63W); its CSS lives in its own v63-style element,
+   every selector under .wrap, every colour one of the house's own tokens.
+
+   WHAT THIS LAYER DOES, and the rule each part keeps:
+
+   A. IT SAYS ONLY TRUE THINGS.
+   1. The whole list has one name, "The whole list", on its door, its own
+      head and the House reference row, which becomes the same door. A door
+      opens it afresh (no leftover search or chip), and its parent is the
+      Wine list. Its door and its search no longer promise a grape.
+   2. A line of a served card that names a dish the menus no longer carry
+      is flagged plainly, and Say the pour deals no such line.
+   3. The bottle sections read "Champagne and sparkling bottles", the wines
+      beyond Champagne after a head "Beyond Champagne (n)", and "Other whites
+      and rosé". Display only: no section is renamed in the house.
+   4. A wine poured only by the glass reads "By the glass only on the list
+      of 28 November" (the list's own date) where it said the bottle list
+      was on the restaurant's own page.
+   5. The Wine list's search reads "A wine, a grape, a dish or a style".
+   6. The CMS rows the guide gives to the Introductory course alone read
+      "From the Introductory course, still examined" in the Certified
+      column; the guide's two misprints carry a note; "timed as the Court
+      times it" is gone; the Hall's honours are spelt the British way.
+   7. The map quiz asks only lesson towns, communes and towns, and a place
+      whose dot sits within 24 px of another's is asked by name.
+   8. The course follows the Court's order: the two theory subjects claim
+      no region, and each country comes before its first region.
+   9. The Court's rows on the Grapes pages are drawn without spaced
+      hyphens, "Medium plus" for "Medium +", under a note that the grid's
+      read is the examined one.
+   10. The Brennan's rooms are one chip row; no tab root carries Back; the
+      Revisit exact skills panel is hidden while it holds nothing.
+   11. The Library shows search results only while a search is typed: a
+      door to the Library opens it with the field empty.
+
+   House rules observed: a new layer, no edits to earlier files; top-level
+   declarations are var and function only; no pictorial glyph and no mark
+   at or above U+2190 in anything this file writes; no dash of any
+   spelling; British spelling; nobody named. */
+
+/* =========== the words =========== */
+
+var V63_WORDS = {
+  whole: 'The whole list',
+  wholeLine: 'Every bottle the list prints, searchable by name, producer, region or bin.',
+  wholeMine: 'every bottle on the house\'s list, searchable by name, producer, region or bin',
+  findLabel: 'Search by name, producer, region or bin',
+  offMenu: 'Names a dish no longer on the menus: {names}.',
+  champHead: 'Champagne and sparkling bottles',
+  beyond: 'Beyond Champagne ({n})',
+  otherWhites: 'Other whites and rosé',
+  glassOnly: 'By the glass only on the list of {date}',
+  glassOnlyPlain: 'By the glass only on the list',
+  findWine: 'A wine, a grape, a dish or a style',
+  introStill: 'From the Introductory course, still examined',
+  asPrinted: 'As printed in the guide.',
+  asPrintedProfit: 'As printed in the guide; gross profit is the list price less the bottle cost.',
+  gridNote: 'The structure reads below are the Court\'s grid, the read the examination marks.',
+  roomList: 'List',
+  roomStudies: 'Studies',
+  roomRehearsal: 'Rehearsal',
+  roomReference: 'Reference',
+  roomChampagne: 'Champagne'
+};
+
+function v63W(key, vars) {
+  var s = V63_WORDS[key] || '';
+  if (vars) Object.keys(vars).forEach(function (k) { s = s.split('{' + k + '}').join(String(vars[k])); });
+  return s;
+}
+function v63Esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+function v63Str(s) { return typeof s === 'string' ? s.trim() : ''; }
+function v63Own(o, k) { return !!o && Object.prototype.hasOwnProperty.call(o, k); }
+function v63House() { try { return (typeof v28House === 'function') ? v28House() : null; } catch (e) { return null; } }
+function v63IsPast(item) { try { return (typeof v60IsPast === 'function') ? v60IsPast(item) : false; } catch (e) { return false; } }
+function v63Plain(s) { return String(s == null ? '' : s).toLowerCase().replace(/[‘’]/g, '\'').replace(/\s+/g, ' '); }
+function v63Doc() { return (typeof document !== 'undefined' && document && typeof document.getElementById === 'function') ? document : null; }
+
+/* =========== A1. the whole list: one name, one door, a fresh open, its parent =========== */
+
+if (typeof v29W === 'function') {
+  var _v63W29 = v29W;
+  v29W = function (key) {
+    if (key === 'fullList') return v63W('whole');
+    if (key === 'fullListMine') return v63W('wholeMine');
+    if (key === 'findLabel') return v63W('findLabel');
+    return _v63W29.apply(this, arguments);
+  };
+}
+if (typeof v60W === 'function') {
+  var _v63W60 = v60W;
+  v60W = function (key) {
+    if (key === 'wholeLine') return v63W('wholeLine');
+    return _v63W60.apply(this, arguments);
+  };
+}
+if (typeof v32W === 'function') {
+  var _v63W32 = v32W;
+  v32W = function (key) {
+    if (key === 'fullWine') return v63W('whole');
+    return _v63W32.apply(this, arguments);
+  };
+}
+/* A door opens the list afresh: no search, chip or open row is left from before. */
+function v63FreshList() {
+  try {
+    if (typeof v29State !== 'function') return;
+    var st = v29State();
+    st.q = ''; st.sec = ''; st.band = ''; st.size = ''; st.open = null; st.y = 0;
+    if (typeof V29_PAGE !== 'undefined') st.shown = V29_PAGE;
+  } catch (e) { }
+}
+if (typeof v29Open === 'function') {
+  var _v63Open29 = v29Open;
+  v29Open = function () {
+    v63FreshList();
+    return _v63Open29.apply(this, arguments);
+  };
+}
+/* The whole list's parent is the Wine list, whichever door opened it. */
+if (typeof v32ParentRoute === 'function') {
+  var _v63Parent = v32ParentRoute;
+  v32ParentRoute = function () {
+    try { if (typeof S !== 'undefined' && S && S.view === 'fulllist') return { view: 'brennans' }; } catch (e) { }
+    return _v63Parent.apply(this, arguments);
+  };
+}
+/* House reference's row is the same door, with the same name and line. */
+function v63WholeRow(root) {
+  var b = root.querySelector('[data-v32="fullwine"]');
+  if (!b) return;
+  var name = b.querySelector('.v25row-name'), line = b.querySelector('.v25row-line');
+  var label = v63W('whole');
+  try { if (typeof v60WholeLabel === 'function') label = v60WholeLabel(); } catch (e) { }
+  if (name) name.textContent = label; else b.textContent = label;
+  if (line) line.textContent = v63W('wholeLine');
+}
+
+/* =========== A2. a line naming a dish off the menu =========== */
+
+var V63_OFF = { h: null, names: [] };
+/* The past dishes' names that no served dish's name holds, folded plain. */
+function v63OffNames(h) {
+  if (!h || !Array.isArray(h.dishes)) return [];
+  if (V63_OFF.h === h) return V63_OFF.names;
+  var live = [], past = [];
+  h.dishes.forEach(function (d) {
+    if (!d || !v63Str(d.name)) return;
+    (v63IsPast(d) ? past : live).push(v63Plain(v63Str(d.name)));
+  });
+  var names = [];
+  past.forEach(function (n) {
+    if (n.length < 4 || names.indexOf(n) >= 0) return;
+    if (live.some(function (l) { return l.indexOf(n) >= 0; })) return;
+    names.push(n);
+  });
+  V63_OFF = { h: h, names: names };
+  return names;
+}
+/* The past dishes a text names, in their printed names. */
+function v63OffIn(text, h) {
+  var t = v63Plain(text);
+  if (!t) return [];
+  var out = [];
+  v63OffNames(h).forEach(function (n) { if (t.indexOf(n) >= 0) out.push(n); });
+  if (!out.length) return out;
+  var printed = [];
+  (h.dishes || []).forEach(function (d) {
+    var p = d && v63Plain(v63Str(d.name));
+    if (p && out.indexOf(p) >= 0 && printed.indexOf(d.name) < 0 && v63IsPast(d)) printed.push(d.name);
+  });
+  return printed.length ? printed : out;
+}
+function v63Untag(s) { return String(s).replace(/<[^>]*>/g, ' ').replace(/&amp;/g, '&').replace(/&#39;|&rsquo;/g, '\'').replace(/&quot;/g, '"'); }
+/* Each paragraph and list line of a served card that names a past dish gains a plain flag. */
+function v63FlagCard(html, h) {
+  if (typeof html !== 'string' || !h || !v63OffNames(h).length) return html;
+  return html.replace(/(<(p|li)\b[^>]*>)([\s\S]*?)(<\/\2>)/g, function (all, open, tag, body, close) {
+    if (/class="v63-off"/.test(body) || /<(p|li)\b/.test(body)) return all;
+    var names = v63OffIn(v63Untag(body), h);
+    if (!names.length) return all;
+    return open + body + ' <span class="v63-off">' + v63Esc(v63W('offMenu', { names: names.join(', ') })) + '</span>' + close;
+  });
+}
+if (typeof v28CardHtml === 'function') {
+  var _v63CardHtml = v28CardHtml;
+  v28CardHtml = function (id) {
+    var html = _v63CardHtml.apply(this, arguments);
+    try {
+      var h = v63House();
+      var item = null;
+      (h && Array.isArray(h.wines) ? h.wines : []).some(function (w) { if (w && w.id === id) { item = w; return true; } return false; });
+      if (item && !v63IsPast(item)) html = v63FlagCard(html, h);
+    } catch (e) { }
+    return html;
+  };
+}
+/* A line's text, read from the wine's own lines. */
+function v63LineText(w, len) {
+  var lines = w && w.lines;
+  if (!lines) return '';
+  var v = lines[len];
+  if (typeof v === 'string') return v;
+  if (v && typeof v === 'object') return v63Str(v.text || v.say || v.line || '');
+  return '';
+}
+/* Say the pour deals no line that names a dish off the menu. */
+function v63SayFilter(items) {
+  if (!Array.isArray(items) || !items.length) return items;
+  var h = null;
+  try { h = (typeof v27Current === 'function') ? v27Current() : v63House(); } catch (e) { h = null; }
+  if (!h || !v63OffNames(h).length) return items;
+  var byId = {};
+  (h.wines || []).forEach(function (w) { if (w && w.id) byId[w.id] = w; });
+  var out = [];
+  items.forEach(function (it) {
+    if (!it || !Array.isArray(it.lengths)) { out.push(it); return; }
+    var w = byId[it.id];
+    if (!w) { out.push(it); return; }
+    var keep = it.lengths.filter(function (len) { return !v63OffIn(v63LineText(w, len), h).length; });
+    if (!keep.length) return;
+    if (keep.length === it.lengths.length) { out.push(it); return; }
+    var copy = {};
+    Object.keys(it).forEach(function (k) { copy[k] = it[k]; });
+    copy.lengths = keep;
+    out.push(copy);
+  });
+  return out;
+}
+if (typeof v27SayItems === 'function') {
+  var _v63SayItems = v27SayItems;
+  v27SayItems = function () {
+    var items = _v63SayItems.apply(this, arguments);
+    try { return v63SayFilter(items); } catch (e) { return items; }
+  };
+}
+
+/* =========== A3 and A5. the bottle section heads; the Wine list's search =========== */
+
+function v63Leaf(root, sel, text) {
+  var hit = null;
+  var all = root.querySelectorAll(sel);
+  for (var i = 0; i < all.length && !hit; i++) {
+    var kids = all[i].querySelectorAll('*');
+    for (var j = 0; j < kids.length; j++) { if (kids[j].children.length === 0 && kids[j].textContent.trim() === text) { hit = kids[j]; break; } }
+    if (!hit && all[i].children.length === 0 && all[i].textContent.trim() === text) hit = all[i];
+  }
+  return hit;
+}
+function v63IsChampagne(w) {
+  if (!w) return false;
+  var t = v63Plain([w.region, w.name, w.wine].join(' '));
+  return /\bchampagne\b/.test(t) && !/\bcr[eé]mant\b|\bfranciacorta\b|\bcava\b|\btrento\b|\bprosecco\b/.test(t);
+}
+function v63Sections(root) {
+  var h = v63House();
+  var byId = {};
+  (h && Array.isArray(h.wines) ? h.wines : []).forEach(function (w) { if (w && w.id) byId[w.id] = w; });
+  var champ = v63Leaf(root, 'summary', 'Champagne bottles');
+  if (champ && !champ.getAttribute('data-v63')) {
+    champ.textContent = v63W('champHead');
+    champ.setAttribute('data-v63', '1');
+    var det = champ.closest('details');
+    var rows = det ? det.querySelectorAll('.v28-row[data-id]') : [];
+    var beyond = [];
+    for (var i = 0; i < rows.length; i++) { if (!v63IsChampagne(byId[rows[i].getAttribute('data-id')])) beyond.push(rows[i]); }
+    if (beyond.length && beyond.length < rows.length) {
+      var holder = beyond[0].parentNode;
+      var last = rows[rows.length - 1];
+      var head = root.ownerDocument.createElement('h4');
+      head.className = 'v63-beyond';
+      head.textContent = v63W('beyond', { n: beyond.length });
+      /* the Champagne rows stay as they stand; the others follow the head, in their order */
+      if (last.parentNode === holder) {
+        holder.insertBefore(head, last.nextSibling);
+        var at = head;
+        beyond.forEach(function (r) { if (r.parentNode === holder) { holder.insertBefore(r, at.nextSibling); at = r; } });
+      }
+    }
+  }
+  var other = v63Leaf(root, 'summary', 'Other whites');
+  if (other) other.textContent = v63W('otherWhites');
+  var q = root.querySelector('#v28-q');
+  if (q) { q.placeholder = v63W('findWine'); if (!q.getAttribute('aria-label')) q.setAttribute('aria-label', v63W('findWine')); }
+}
+
+/* =========== A4. a wine by the glass only =========== */
+
+function v63ShortDate(iso) {
+  var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(v63Str(iso));
+  if (!m) return '';
+  var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  return String(Number(m[3])) + ' ' + months[Number(m[2]) - 1];
+}
+if (typeof v28W === 'function') {
+  var _v63W28 = v28W;
+  v28W = function (key) {
+    if (key === 'bottleNone') {
+      var d = '';
+      try { d = (typeof v61ListDate === 'function') ? v63ShortDate(v61ListDate(v63House())) : ''; } catch (e) { d = ''; }
+      return d ? v63W('glassOnly', { date: d }) : v63W('glassOnlyPlain');
+    }
+    return _v63W28.apply(this, arguments);
+  };
+}
+
+/* =========== A6. the CMS wording =========== */
+
+function v63CmsRows(root) {
+  var rows = root.querySelectorAll('table.v53-rows tr');
+  for (var i = 0; i < rows.length; i++) {
+    var intro = rows[i].querySelector('td[data-col="Introductory"]'), cert = rows[i].querySelector('td[data-col="Certified"]');
+    if (!intro || !cert) continue;
+    var introBlank = !!intro.querySelector('.v53-blank') && intro.textContent.trim() === intro.querySelector('.v53-blank').textContent.trim();
+    var blank = cert.querySelector('.v53-blank');
+    if (!introBlank && blank && cert.textContent.trim() === blank.textContent.trim() && blank.textContent.trim() === 'not essential at this level') {
+      blank.textContent = v63W('introStill');
+      blank.classList.add('v63-still');
+    }
+  }
+}
+/* The guide's two misprints carry a note on the smallest element that holds them. */
+var V63_MISPRINTS = [[/Gross Profit\s*=\s*Bottle Cost\s*-\s*List Price/, 'asPrintedProfit'], [/\bAparagus\b/, 'asPrinted']];
+function v63Misprints(root) {
+  V63_MISPRINTS.forEach(function (mp) {
+    var all = root.querySelectorAll('td, li, dt, dd, span, p, label');
+    for (var j = 0; j < all.length; j++) {
+      var c = all[j];
+      if (!mp[0].test(c.textContent) || c.querySelector('.v63-printed') || c.classList.contains('v63-printed')) continue;
+      var inner = false, kids = c.children;
+      for (var k = 0; k < kids.length; k++) { if (mp[0].test(kids[k].textContent)) { inner = true; break; } }
+      if (inner) continue;
+      var s = c.ownerDocument.createElement('span');
+      s.className = 'v63-printed';
+      s.textContent = v63W(mp[1]);
+      c.appendChild(s);
+    }
+  });
+}
+/* Text nodes under root, each passed through fn. */
+function v63Texts(root, fn) {
+  var doc = root.ownerDocument;
+  if (!doc || typeof doc.createTreeWalker !== 'function') return;
+  var walk = doc.createTreeWalker(root, 4, null);
+  var n, list = [];
+  while ((n = walk.nextNode())) list.push(n);
+  list.forEach(function (t) {
+    var p = t.parentNode;
+    if (p && /^(SCRIPT|STYLE|TEXTAREA)$/.test(p.nodeName)) return;
+    var out = fn(t.nodeValue, p);
+    if (typeof out === 'string' && out !== t.nodeValue) t.nodeValue = out;
+  });
+}
+function v63Wording(root) {
+  v63Texts(root, function (s) {
+    var t = s;
+    if (t.indexOf(', timed as the Court times it') >= 0) t = t.split(', timed as the Court times it').join('');
+    if (/\bhonors\b/.test(t)) t = t.replace(/\bhonors\b/g, 'honours');
+    return t;
+  });
+}
+
+/* =========== A7. the map quiz: lesson towns, communes and towns, by name where crowded =========== */
+
+var V63_QKINDS = ['lesson town', 'commune', 'town'];
+var V63_QNEAR_PX = 24;
+/* the quiz figure's width at 390 px, the narrowest screen the house serves */
+var V63_QFIG_PX = 342;
+if (typeof v56QPlaces === 'function') {
+  var _v63QPlaces = v56QPlaces;
+  v56QPlaces = function (m) {
+    var out = _v63QPlaces.apply(this, arguments);
+    try {
+      var places = (m && Array.isArray(m.places)) ? m.places : [];
+      return out.filter(function (p) { var src = places[p.i]; return !!src && V63_QKINDS.indexOf(v63Str(src.kind)) >= 0; });
+    } catch (e) { return out; }
+  };
+}
+/* Two dots closer than 24 px on the figure. */
+function v63Crowded(p, all) {
+  var w = (typeof V56_QBOX !== 'undefined' && V56_QBOX && V56_QBOX.w) ? V56_QBOX.w : 940;
+  var units = V63_QNEAR_PX * w / V63_QFIG_PX;
+  return all.some(function (q) { return q.i !== p.i && Math.hypot(q.x - p.x, q.y - p.y) < units; });
+}
+if (typeof v56QNew === 'function') {
+  var _v63QNew = v56QNew;
+  v56QNew = function (id) {
+    var out = _v63QNew.apply(this, arguments);
+    try {
+      var Q = V56_Q;
+      var m = (typeof v56FieldMap === 'function') ? v56FieldMap(id) : null;
+      var all = m ? v56QPlaces(m) : [];
+      (Q && Array.isArray(Q.items) ? Q.items : []).forEach(function (it) {
+        if (!it || it.mode !== 'find' || !v63Crowded(it.p, all)) return;
+        var others = v56Shuffle(all.filter(function (q) { return q.i !== it.p.i && v56Fold(q.name) !== v56Fold(it.p.name); })).slice(0, 3);
+        it.mode = 'name';
+        it.opts = v56Shuffle([it.p].concat(others));
+        it.v63 = 'crowded';
+      });
+    } catch (e) { }
+    return out;
+  };
+}
+
+/* =========== A8. the course in the Court's order =========== */
+
+/* The two subjects of the guide that teach theory, not a place. */
+var V63_THEORY = ['viticulture', 'vinification'];
+var V63_COURSE = { src: null, list: null };
+function v63CourseOrder() {
+  var list = [], at = {};
+  var add = function (kind, key, subject) {
+    var k = v63Str(key);
+    if (!k) return;
+    var id = kind + ':' + k;
+    if (v63Own(at, id)) return;
+    var rec = kind === 'region' ? v39Find(k) : v39Country(k);
+    if (!rec) return;
+    at[id] = list.length;
+    list.push({ kind: kind, key: k, name: v63Str(rec.name) || k, subject: subject || '' });
+  };
+  var regions = (typeof v39Regions === 'function') ? v39Regions() : [];
+  v56Subjects().forEach(function (s) {
+    if (!s || V63_THEORY.indexOf(v63Str(s.id)) >= 0) return;
+    var map = s.map && typeof s.map === 'object' ? s.map : {};
+    v56List(map.regions).forEach(function (k) { add('region', k, v63Str(s.id)); });
+    v56List(map.countries).forEach(function (k) { add('country', k, v63Str(s.id)); });
+  });
+  var countryOf = {};
+  v56Countries().forEach(function (row) {
+    if (row.sheet && typeof v39SheetRegions === 'function') v39SheetRegions(row.sheet).forEach(function (a) { add('region', a.slug, ''); if (!v63Own(countryOf, a.slug)) countryOf[a.slug] = row.key; });
+    add('country', row.key, '');
+  });
+  regions.forEach(function (a) { add('region', a.slug, ''); });
+  /* each country before its first region; a country met first stays where it is */
+  var out = [], placed = {};
+  var byId = {};
+  list.forEach(function (it) { byId[it.kind + ':' + it.key] = it; });
+  list.forEach(function (it) {
+    var id = it.kind + ':' + it.key;
+    if (placed[id]) return;
+    if (it.kind === 'region' && v63Own(countryOf, it.key)) {
+      var cid = 'country:' + countryOf[it.key];
+      if (byId[cid] && !placed[cid]) {
+        var c = byId[cid];
+        /* the country keeps the subject of the region that brought it forward, so the course's heads stay in order */
+        out.push({ kind: c.kind, key: c.key, name: c.name, subject: it.subject || c.subject });
+        placed[cid] = true;
+      }
+    }
+    out.push(it);
+    placed[id] = true;
+  });
+  return out;
+}
+if (typeof v56Course === 'function') {
+  var _v63Course = v56Course;
+  v56Course = function () {
+    var base = _v63Course.apply(this, arguments);
+    try {
+      if (typeof V56_COURSE === 'undefined' || !V56_COURSE || !Array.isArray(base) || !base.length) return base;
+      if (V63_COURSE.src === base && V56_COURSE.list === V63_COURSE.list) return V63_COURSE.list;
+      var list = v63CourseOrder();
+      if (list.length !== base.length) return base;
+      var at = {};
+      list.forEach(function (it, i) { at[it.kind + ':' + it.key] = i; });
+      V56_COURSE.list = list; V56_COURSE.at = at;
+      V63_COURSE = { src: list, list: list };
+      return list;
+    } catch (e) { return base; }
+  };
+}
+
+/* =========== A9. the Court's rows on the Grapes pages =========== */
+
+function v63GrapeText(s) {
+  var t = s;
+  t = t.replace(/\bTrentino\s+-\s+Alto Adige\b/g, 'Trentino-Alto Adige');
+  t = t.replace(/\s+-\s+/g, ', ');
+  t = t.replace(/\b(Medium|Med)\s*\+(?=\s|$|[,.;)])/g, 'Medium plus').replace(/\b(Medium|Med)\s+-(?=\s|$|[,.;)])/g, 'Medium minus');
+  return t;
+}
+function v63Grapes(root) {
+  v63Texts(root, function (s) { return (/\s-\s|Medium\s*\+|Medium\s+-(\s|$)/.test(s)) ? v63GrapeText(s) : s; });
+  var reads = root.querySelector('.v53-reads');
+  if (reads && !root.querySelector('.v63-gridnote')) {
+    var box = reads.parentNode;
+    var note = root.ownerDocument.createElement('p');
+    note.className = 'v63-gridnote';
+    note.textContent = v63W('gridNote');
+    if (box && box.parentNode) box.parentNode.insertBefore(note, box);
+  }
+}
+
+/* =========== A10. the rooms as one chip row; no Back on a tab root; the empty panel =========== */
+
+var V63_ROOMS = { brennans: 'roomList', housestudies: 'roomStudies', houserehearsal: 'roomRehearsal', housereference: 'roomReference', champagne: 'roomChampagne' };
+var V63_TAB_ROOTS = ['brennans', 'housestudies', 'houserehearsal', 'housereference', 'champagne', 'cms', 'grapes', 'worldmap'];
+function v63Rooms(root) {
+  var nav = root.querySelector('nav.v48-nav');
+  if (nav) {
+    nav.classList.add('v63-chips');
+    var b = nav.querySelectorAll('[data-v48-route]');
+    for (var i = 0; i < b.length; i++) {
+      var key = V63_ROOMS[b[i].getAttribute('data-v48-route')];
+      if (!key) continue;
+      if (!b[i].getAttribute('aria-label')) b[i].setAttribute('aria-label', b[i].textContent.trim());
+      b[i].textContent = v63W(key);
+    }
+  }
+}
+function v63NoBack(root, view) {
+  if (V63_TAB_ROOTS.indexOf(view) < 0) return;
+  var back = root.querySelector('#v32-back');
+  if (!back) return;
+  var box = back.parentNode && back.parentNode.className === 'v32back' ? back.parentNode : back;
+  if (box.parentNode) box.parentNode.removeChild(box);
+}
+function v63RevisitCount() {
+  try { return (typeof v51Entries === 'function') ? v51Entries().length : 1; } catch (e) { return 1; }
+}
+if (typeof v48RehearsalHtml === 'function') {
+  var _v63Rehearsal = v48RehearsalHtml;
+  v48RehearsalHtml = function () {
+    var html = _v63Rehearsal.apply(this, arguments);
+    try {
+      if (typeof html === 'string' && html.indexOf('<section class="v51-entry">') === 0 && v63RevisitCount() === 0) {
+        var end = html.indexOf('</section>');
+        if (end > 0) html = html.slice(end + '</section>'.length);
+      }
+    } catch (e) { }
+    return html;
+  };
+}
+
+/* =========== A11. the Library: results only while a search is typed =========== */
+
+if (typeof v32SearchResults === 'function') {
+  var _v63SearchResults = v32SearchResults;
+  v32SearchResults = function (query) {
+    var folded = '';
+    try { folded = (typeof v44Fold === 'function') ? v44Fold(query) : String(query || '').trim(); } catch (e) { folded = ''; }
+    if (String(folded).trim().length < 2) return '';
+    return _v63SearchResults.apply(this, arguments);
+  };
+}
+if (typeof v32Go === 'function') {
+  var _v63Go = v32Go;
+  v32Go = function (route, mode) {
+    try {
+      if (route && route.view === 'library' && (mode || 'push') === 'push' && typeof S !== 'undefined' && S && S.view !== 'library' && typeof v32Query === 'function') v32Query('cf-in', '');
+    } catch (e) { }
+    return _v63Go.apply(this, arguments);
+  };
+}
+
+/* =========== after every draw =========== */
+
+function v63AfterDraw() {
+  var doc = v63Doc();
+  if (!doc || typeof S === 'undefined' || !S) return;
+  var root = doc.getElementById('app');
+  if (!root) return;
+  var view = S.view;
+  v63NoBack(root, view);
+  if (V63_ROOMS[view] || root.querySelector('nav.v48-nav')) v63Rooms(root);
+  if (view === 'brennans') v63Sections(root);
+  if (view === 'housereference') v63WholeRow(root);
+  if (view === 'cmssubject' || view === 'cms') v63CmsRows(root);
+  if (/^(cms|cmssubject|cmsgrid|grape|griddrill)$/.test(view)) v63Misprints(root);
+  if (view === 'grape' || view === 'grapes') v63Grapes(root);
+  v63Wording(root);
+}
+if (typeof render === 'function') {
+  var _v63Render = render;
+  render = function () {
+    var out = _v63Render.apply(this, arguments);
+    try { v63AfterDraw(); } catch (e) { }
+    return out;
+  };
+}
+
+/* =========== the style =========== */
+
+(function () {
+  if (typeof document === 'undefined' || !document || typeof document.createElement !== 'function') return;
+  if (typeof document.getElementById === 'function') { var had = document.getElementById('v63-style'); if (had && had.id === 'v63-style') return; }
+  var css = document.createElement('style');
+  css.id = 'v63-style';
+  css.textContent = [
+    '.wrap .v63-off{display:block;margin-top:4px;font-size:.85em;color:var(--parch2);font-style:italic}',
+    '.wrap .v63-beyond{margin:12px 0 6px;font-size:.95em}',
+    '.wrap .v63-printed{display:block;margin-top:4px;font-size:.85em;color:var(--parch2);font-style:italic}',
+    '.wrap .v63-gridnote{margin:8px 0;color:var(--parch2);font-style:italic}',
+    '.wrap nav.v48-nav.v63-chips{display:flex;flex-wrap:nowrap;gap:4px;overflow-x:auto;grid-template-columns:none}',
+    '.wrap nav.v48-nav.v63-chips .v48-nav-button{flex:0 0 auto;width:auto;min-height:44px;padding:4px 7px;font-size:.78rem;white-space:nowrap}'
+  ].join('\n');
+  try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
+})();
