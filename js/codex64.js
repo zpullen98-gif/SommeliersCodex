@@ -95,6 +95,7 @@ var V64_WORDS = {
   dishesSub: 'The served dishes with a pairing, by meal and course',
   dishesLede: 'Each dish opens on its glass and its bottles, in the ladder\'s order.',
   dishesCount: '{n} served dishes with a pairing',
+  noHouse: 'The house collection is not loaded. Its dishes and their pairings will appear when it is available.',
   tastings: 'The tastings, course by course',
   workshopsHead: 'Workshops on these dishes',
   studiesDoor: 'Wine studies',
@@ -132,6 +133,7 @@ var V64_WORDS = {
   more: 'Show 100 more',
   jumpList: 'The list\'s own heads in {sec}',
   everyPart: 'Every part ({n})',
+  jumpFold: 'The list\'s own heads in {sec} ({n})',
   cardsOn: '{n} cards, {m} on the list',
   cardsOnSec: '{sec}: {n} cards, {m} on the list',
   oneCardOn: '{sec}: one card, {m} on the list',
@@ -589,9 +591,13 @@ function v64DishRow(h, d) {
 }
 function v64RootHtml() {
   var h = v64House();
-  var html = '<div class="v25page v64-page v64-dishes">' + v64Head(v64W('dishesHead'), v64W('dishesSub')) + v64Nav();
+  var tab = v64W('dishesHead');
+  try { if (typeof v41TabWord === 'function') tab = v64Str(v41TabWord()) || tab; } catch (e) { }
+  var html = '<div class="v25page v32-root v48-flow v64-page v64-dishes">' + v64Head(tab, v64W('dishesHead')) + v64Nav();
   var dishes = h ? v64PairedDishes(h) : [];
-  html += '<p class="v48-intro">' + v64Esc(v64W('dishesLede')) + ' ' + v64Esc(v64W('dishesCount', { n: dishes.length })) + '</p>';
+  html += '<p class="v48-lead">' + v64Esc(v64W('dishesSub')) + '</p>';
+  if (!h) html += '<p class="v48-note">' + v64W('noHouse') + '</p>';
+  else html += '<p class="v48-intro">' + v64Esc(v64W('dishesLede')) + ' ' + v64Esc(v64W('dishesCount', { n: dishes.length })) + '</p>';
   v64Meals(h).forEach(function (meal) {
     var inMeal = dishes.filter(function (d) { return Array.isArray(d.meals) && d.meals.indexOf(meal) >= 0; });
     if (!inMeal.length) return;
@@ -767,8 +773,8 @@ if (typeof v48ListState === 'function') {
     return held;
   };
 }
-function v64ChipsHtml(group, items, on, label) {
-  return '<div class="v28-chips v64-wrap" role="group" aria-label="' + v64Esc(label) + '">' + items.map(function (x) {
+function v64ChipsHtml(group, items, on, label, cls) {
+  return '<div class="' + (cls || 'v28-chips') + ' v64-wrap" role="group" aria-label="' + v64Esc(label) + '">' + items.map(function (x) {
     return '<button type="button" class="v28-chip" data-v64="' + group + '" data-v="' + v64Esc(x[0]) + '" aria-pressed="' + (String(on || '') === String(x[0]) ? 'true' : 'false') + '">' + v64Esc(x[1]) + '</button>';
   }).join('') + '</div>';
 }
@@ -780,8 +786,8 @@ function v64Brennans(root) {
   var st = v28State();
   var box = document.createElement('div');
   box.className = 'v64-listtools';
-  box.innerHTML = v64ChipsHtml('wceil', v64CeilItems(), st.v64ceil ? String(st.v64ceil) : '', v64W('ceilLabel'))
-    + v64ChipsHtml('wsort', v64SortItems(), st.v64sort || '', v64W('sortLabel'));
+  box.innerHTML = v64ChipsHtml('wceil', v64CeilItems(), st.v64ceil ? String(st.v64ceil) : '', v64W('ceilLabel'), 'v64-chips')
+    + v64ChipsHtml('wsort', v64SortItems(), st.v64sort || '', v64W('sortLabel'), 'v64-chips');
   bar.appendChild(box);
 }
 
@@ -856,10 +862,11 @@ function v64SecLineHtml(st) {
     var subs = [], count = {};
     rows.forEach(function (r) { var s = v64SubOf(r); if (!s) return; if (!count[s]) { count[s] = 0; subs.push(s); } count[s]++; });
     if (subs.length > 1) {
-      html += '<div class="v28-chips v64-wrap v64-jumplist" role="group" aria-label="' + v64Esc(v64W('jumpList', { sec: title })) + '" id="v64-jumplist">'
+      html += '<details class="v64-jumpfold"' + (st.v64sub ? ' open' : '') + '><summary>' + v64Esc(v64W('jumpFold', { sec: title, n: subs.length })) + '</summary>'
+        + '<div class="v28-chips v64-wrap v64-jumplist" role="group" aria-label="' + v64Esc(v64W('jumpList', { sec: title })) + '" id="v64-jumplist">'
         + '<button type="button" class="v28-chip" data-v64="sub" data-v="" aria-pressed="' + (!st.v64sub ? 'true' : 'false') + '">' + v64Esc(v64W('everyPart', { n: big(m) })) + '</button>'
         + subs.map(function (s) { return '<button type="button" class="v28-chip" data-v64="sub" data-v="' + v64Esc(s) + '" aria-pressed="' + (st.v64sub === s ? 'true' : 'false') + '">' + v64Esc(v29PlaceTitle(s) + ' ' + count[s]) + '</button>'; }).join('')
-        + '</div>';
+        + '</div></details>';
     }
   }
   return html;
@@ -1182,7 +1189,9 @@ if (typeof render === 'function') {
     '.wrap .v64-courses li{padding:4px 0}',
     '.wrap .v64-menupair{border-left:2px solid var(--line);padding-left:10px;margin:8px 0}',
     '.wrap .v64-note{font-style:italic;color:var(--parch2)}',
-    '.wrap .v64-listtools{margin-top:8px}'
+    '.wrap .v64-listtools{margin-top:8px}',
+    '.wrap .v64-chips{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}',
+    '.wrap details.v64-jumpfold > summary{cursor:pointer;min-height:44px;display:flex;align-items:center;color:var(--gold-soft)}'
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
 })();
