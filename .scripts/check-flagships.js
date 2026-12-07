@@ -144,9 +144,10 @@ const WHOLE = {
    line in that commit and reports it. The publisher of each batch adds its line when the batch ships: batch A's is of
    the data and the keys its integrator froze and published on 15 November 2026, batch B's of the data and the keys
    its integrator froze on 21 November 2026 for its publish, batch C's of the data and the keys its integrator froze
-   on 21 November 2026 for its publish. */
+   on 21 November 2026 for its publish. Wave one's line moved on 7 December 2026 (codex0c, row 2): the Muga label
+   fl-wklvi5iv teaches Rioja's first DO as the dispute with Jerez it is. */
 const PUBLISHED = {
-  one: { records: '38f1d333523e4262b1a24a73d11f0e460e26e88d978631cef2b37bb996d93ac8', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
+  one: { records: 'fe66f3e0f9b906b026b165a235920dd2a83afd2d80edb4ef037e9aa2a9f40666', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
   A: { records: '9e892010e413a68abd4e33c3a2f9364d88ce479d5b494f9748b17de2aca19ee7', keys: '89174abdd5e6ec11fb017acbea50fd8af60eb8eb32c1da514091d37fb7b7bff6' },
   B: { records: 'e638106f4b3b6266531ae27863ae0a79b6853449d7d01926de9c95c5e0693770', keys: 'c1438c1e3f2d88af99e4b16038884bc63d347b5733c38cb49d7670b4b190458d' },
   C: { records: 'b613b509a4be3e85146b96673a21bb5b59fd8bf699e348d1b88ae14d1bd26e4a', keys: '4cb88684f7dcd5135f5a1474f22929e32aee1f1c84e9bbd411ed4c02ae4eeee3' }
