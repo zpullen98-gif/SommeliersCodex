@@ -270,7 +270,7 @@ function v64Meals(h) {
 function v64CourseOrder(a, b) {
   var ia = V64_COURSES.indexOf(a), ib = V64_COURSES.indexOf(b);
   if (ia < 0) ia = 99; if (ib < 0) ib = 99;
-  return ia - ib || (a < b ? -1 : a > b ? 1 : 0);
+  return ia-ib || (a < b ? -1 : a > b ? 1 : 0);
 }
 
 /* The Cellar Compass workshops on a dish, by the dish's name. */
@@ -329,11 +329,12 @@ function v64LoadList() {
   return Promise.resolve(false);
 }
 function v64SameName(a, b) { return v64Fold(a) === v64Fold(b); }
-/* The whole list's rows of the same wine as a row: the same producer and the same name, every vintage and size. */
+/* The whole list's rows of the same wine as a row: the same producer, the same name and the same place (the list
+   names a Burgundy by its producer and files the vineyard as the place), every vintage and size. */
 function v64SameRows(r) {
   var L = v64List();
   if (!L || !r) return [];
-  return L.rows.filter(function (x) { return x !== r && x.pk === r.pk && v64SameName(x.name, r.name); });
+  return L.rows.filter(function (x) { return x !== r && x.pk === r.pk && x.place === r.place && v64SameName(x.name, r.name); });
 }
 /* The rows of a card on the whole list: the rows the list ties to the card, with every row of the same wine. */
 function v64CardRows(id) {
@@ -362,12 +363,12 @@ function v64Age(w) {
   var y = /^(1[89]|20)\d{2}$/.test(v64Str(w && w.vintage)) ? Number(w.vintage) : 0;
   if (!y) return '';
   var now = new Date().getFullYear();
-  var n = now - y;
+  var n = now-y;
   if (n < 0) return '';
   if (n === 0) return v64W('newYear', { y: y });
   return n === 1 ? v64W('oneYear', { y: y }) : v64W('years', { y: y, n: n });
 }
-function v64FtoC(f) { return Math.round((f - 32) * 5 / 9); }
+function v64FtoC(f) { return Math.round((f-32) * 5 / 9); }
 /* The pour in both scales: the serving temperature the pack prints, read in Celsius beside it, and a pour in ounces
    read in millilitres. */
 function v64PourBits(w) {
@@ -400,10 +401,10 @@ function v64Neighbours(h, w) {
   var p = v64Price(w);
   if (!p) return { down: null, up: null };
   var same = v64Wines(h).filter(function (x) { return x.section === w.section && v64Price(x) > 0; });
-  same.sort(function (a, b) { return v64Price(a) - v64Price(b) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0); });
+  same.sort(function (a, b) { return v64Price(a)-v64Price(b) || (a.name < b.name ? -1 : a.name > b.name ? 1 : 0); });
   var i = same.indexOf(w);
   if (i < 0) return { down: null, up: null };
-  return { down: i > 0 ? same[i - 1] : null, up: i < same.length - 1 ? same[i + 1] : null };
+  return { down: i > 0 ? same[i-1] : null, up: i < same.length-1 ? same[i + 1] : null };
 }
 function v64TierWord(t) { return t === 'first' ? v64W('first') : t === 'second' ? v64W('second') : v64W(V64_TIER_WORD[t] || 'tierValue'); }
 function v64DoorBtn(attrs, label, cls) { return '<button type="button" class="' + (cls || 'v64-door') + '" ' + attrs + '>' + v64Esc(label) + '</button>'; }
@@ -725,7 +726,7 @@ if (typeof v28RowsHtml === 'function') {
     var html = _v64RowsHtml.apply(this, arguments);
     try {
       if (typeof S === 'undefined' || !S || S.view !== 'brennans' || typeof html !== 'string') return html;
-      if (st && st.v64ceil) html = html.replace(/<details class="v48-wine-group"([^>]*?)(?: open)?>/g, '<details class="v48-wine-group"$1 open>');
+      if (st && st.v64ceil) html = html.replace(/<details class="(v48-wine-group|v48-wine-section)"([^>]*?)(?: open)?>/g, '<details class="$1"$2 open>');
       if (st && v64Str(st.q)) html = v64LadderHtml(st.q) + html;
     } catch (e) { }
     return html;
@@ -750,7 +751,7 @@ if (typeof v28Shown === 'function') {
         rows.sort(function (a, b) {
           var pa = priceOf(a), pb = priceOf(b);
           if (!pa && pb) return 1; if (pa && !pb) return -1;
-          return (st.v64sort === 'down' ? pb - pa : pa - pb) || at[a.id] - at[b.id];
+          return (st.v64sort === 'down' ? pb-pa : pa-pb) || at[a.id]-at[b.id];
         });
       }
     } catch (e) { }
@@ -811,7 +812,7 @@ if (typeof v29Filtered === 'function') {
       if (st.v64sub) rows = rows.filter(function (r) { return r.place === st.v64sub; });
       if (st.v64sort) {
         var at = new Map(); rows.forEach(function (r, i) { at.set(r, i); });
-        rows = rows.slice().sort(function (a, b) { return (st.v64sort === 'down' ? price(b) - price(a) : price(a) - price(b)) || at.get(a) - at.get(b); });
+        rows = rows.slice().sort(function (a, b) { return (st.v64sort === 'down' ? price(b)-price(a) : price(a)-price(b)) || at.get(a)-at.get(b); });
       }
     } catch (e) { }
     return rows;
