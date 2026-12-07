@@ -702,6 +702,14 @@ v64View('housedish', {
     V48_ROOMS.splice(1, 0, ['housedishes', v64W('dishesTab')]);
   } catch (e) { }
 })();
+/* Wine studies, its chip now Dishes', lights Dishes in the rooms' row: its door stands at the foot of that room. */
+if (typeof v48NavHtml === 'function') {
+  var _v64NavHtml = v48NavHtml;
+  v48NavHtml = function (active) {
+    try { if (active === 'housestudies' && !V48_ROOMS.some(function (r) { return r && r[0] === 'housestudies'; })) active = 'housedishes'; } catch (e) { }
+    return _v64NavHtml.call(this, active);
+  };
+}
 (function () {
   try { if (typeof V63_TAB_ROOTS !== 'undefined' && Array.isArray(V63_TAB_ROOTS) && V63_TAB_ROOTS.indexOf('housedishes') < 0) V63_TAB_ROOTS.push('housedishes'); } catch (e) { }
 })();

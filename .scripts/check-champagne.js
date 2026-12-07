@@ -540,8 +540,10 @@ async function main() {
       const nav = at >= 0 ? h.slice(at, h.indexOf('</nav>', at)) : '';
       const routes = attrs(nav, /data-v48-route="([^"]+)"/g);
       const cur = attrs(nav, /data-v48-route="([^"]+)" aria-current="page"/g);
-      const want = k === 'house' || k === 'drill' || k === 'present' ? 'champagne' : k;
-      if (JSON.stringify(routes) !== JSON.stringify(['brennans', 'housestudies', 'houserehearsal', 'housereference', 'champagne']) || JSON.stringify(cur) !== JSON.stringify([want])) navBad.push(k + ': ' + routes.join(',') + ' current ' + cur.join(','));
+      /* codex64: Dishes takes the chip of Wine studies, and Wine studies, whose door stands at the foot of the Dishes room, lights Dishes */
+      const DISHES = FILES.indexOf('codex64.js') >= 0;
+      const want = k === 'house' || k === 'drill' || k === 'present' ? 'champagne' : (DISHES && k === 'housestudies' ? 'housedishes' : k);
+      if (JSON.stringify(routes) !== JSON.stringify(['brennans', DISHES ? 'housedishes' : 'housestudies', 'houserehearsal', 'housereference', 'champagne']) || JSON.stringify(cur) !== JSON.stringify([want])) navBad.push(k + ': ' + routes.join(',') + ' current ' + cur.join(','));
     });
     check('every room\'s row draws five buttons in order, the Champagne houses button last, the current room marked (the Wine list, the three hubs, the root, a house, the drill and Present it)', navBad.length === 0, few(navBad, 4));
     const tap = D.J('(function () { var node = { getAttribute: function (k) { return k === "data-v48-route" ? "champagne" : null; } }; v32Go({ view: "champagne", arg: "" }, "push"); var onRoot = v59NavTap(node); v32Go({ view: "champagne", arg: ' + JSON.stringify((REC[0] || {}).key || '') + ' }, "push"); var n = history.length; var onHouse = v59NavTap(node); var a = { onRoot: onRoot, onHouse: onHouse, view: S.view, arg: v32Arg("champagne"), pushed: history.length - n }; v32Back(); a.back = v32Arg("champagne"); return a; })()');
@@ -786,7 +788,11 @@ async function main() {
     const above63 = {};
     const c63 = path.join(JS, 'codex63.js');
     if (FILES.indexOf('codex63.js') >= 0 && fs.existsSync(c63)) fs.readFileSync(c63, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v63\w+) = (\w+);$/.exec(l); if (m && !above63[m[2]]) above63[m[2]] = m[1]; });
-    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; var A63 = ' + JSON.stringify(above63) + '; if (typeof f === "function" && A63[p[0]] && String(f).indexOf("_v63") >= 0) f = this[A63[p[0]]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
+    /* codex64 wraps v32Arg, v32Apply and v32ParentRoute above codex63 in turn: its wrapper is peeled first (codex64, 7 December 2026) */
+    const above64 = {};
+    const c64 = path.join(JS, 'codex64.js');
+    if (FILES.indexOf('codex64.js') >= 0 && fs.existsSync(c64)) fs.readFileSync(c64, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v64\w+) = (\w+);$/.exec(l); if (m && !above64[m[2]]) above64[m[2]] = m[1]; });
+    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; var A64 = ' + JSON.stringify(above64) + '; if (typeof f === "function" && A64[p[0]] && String(f).indexOf("_v64") >= 0) f = this[A64[p[0]]]; var A63 = ' + JSON.stringify(above63) + '; if (typeof f === "function" && A63[p[0]] && String(f).indexOf("_v63") >= 0) f = this[A63[p[0]]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
     check('codex59.js edits no earlier layer: every wrapper (' + wrappers.length + ') is typeof guarded, the guard on the line above it, and the outermost of its function on the chain', wrappers.length >= 18 && unguarded.length === 0 && outer.length === 0, unguarded.concat(outer).join(' | '));
     const cssAt = SRC.indexOf('css.textContent = ['), cssEnd = SRC.indexOf("].join('\\n')", cssAt);
     const rules = [...SRC.slice(cssAt, cssEnd).matchAll(/^\s*'((?:[^'\\]|\\.)*)',?$/gm)].map((m) => m[1]);

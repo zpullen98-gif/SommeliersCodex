@@ -179,7 +179,8 @@ async function step(name, fn) {
       await page.locator('[data-v32="drilllist"]').first().click(); await view(page, 'quiz');
       check('a house drill lights the house', await lit(page) === 'brennans', await lit(page));
       await go('#/v/brennans');
-      await page.locator('details.v48-wine-group > summary').first().click();
+      /* codex64: By the glass stands open, so the first group is opened only when it is shut */
+      if (!(await page.locator('details.v48-wine-group').first().evaluate((d) => d.open))) await page.locator('details.v48-wine-group > summary').first().click();
       await page.locator('details.v48-wine-group .v28-row').first().click();
       await page.waitForFunction(() => S.view === 'cellar' && v28State().open);
       check('a wine\'s card lights the house', await lit(page) === 'brennans', await lit(page));
