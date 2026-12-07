@@ -50,7 +50,7 @@ traps:[
 
 {cat:"Champagne",
 lead:"Numbers and history in equal measure. Master examiners ask for press fractions in litres and then for the year of the riots.",
-exam:"Press fractions, ageing minimums, dosage bands, the seven grapes, the 1911 riots and 1927 delimitation, prestige cuvées and single-vineyard bottlings.",
+exam:"Press fractions, ageing minimums, dosage bands, the eight principal grapes (Chardonnay rosé added in July 2025), the 1911 riots and 1927 delimitation, prestige cuvées and single-vineyard bottlings.",
 facts:[
 ["The press","4,000 kg marc gives 2,050 L cuvée + 500 L taille; rebêche to distillation. Coquard basket press."],
 ["Single vineyards","Clos des Goisses (Philipponnat, 1935), Clos du Mesnil and Clos d'Ambonnay (Krug), Salon's Le Mesnil sourcing."],
@@ -59,7 +59,7 @@ facts:[
 traps:[
 "Quoting NV ageing as 12 months total rather than 15 (12 on lees).",
 "Treating RM as a quality guarantee.",
-"Forgetting the four rare grapes when asked to name all seven."]},
+"Forgetting the five rare grapes when asked to name all eight: Chardonnay rosé joined the seven traditional grapes in July 2025."]},
 
 {cat:"Loire",
 lead:"The Loire's breadth is the test. An examiner will walk you downstream and expect grape, style and sweetness at every stop.",

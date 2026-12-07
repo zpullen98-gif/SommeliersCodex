@@ -44,12 +44,12 @@ traps:[
 
 {cat:"Champagne",
 lead:"Advanced Champagne means numbers: press fractions in litres, ageing minimums in months, dosage in grams. Then the human layer (the 1911 riots, the échelle's death, the grower revolution) because the examiners want the region explained, not recited.",
-exam:"Press fractions (2,050 cuvée / 500 taille per 4,000 kg), ageing minimums, dosage bands, the seven grapes, subregion-to-grape mapping, RM/NM/CM codes, prestige cuvées by house.",
+exam:"Press fractions (2,050 cuvée / 500 taille per 4,000 kg), ageing minimums, dosage bands, the eight principal grapes (Chardonnay rosé added in July 2025), subregion-to-grape mapping, RM/NM/CM codes, prestige cuvées by house.",
 facts:[
 ["The press","4,000 kg marc yields 2,050 L cuvée + 500 L taille; the rebêche beyond goes to distillation. Coquard basket presses keep skins off juice."],
 ["Ageing","NV: 15 months total, 12 on lees. Vintage: 36 months. Houses routinely exceed both by years."],
 ["Dosage","Brut Nature 0 to 3 (nothing added), Extra Brut 0 to 6, Brut <12, Extra Dry 12 to 17, Sec 17 to 32, Demi-Sec 32 to 50, Doux 50+."],
-["Seven grapes","Chardonnay, Pinot Noir, Meunier, plus Arbane, Petit Meslier, Pinot Blanc, Pinot Gris (Fromenteau)."],
+["Eight principal grapes","Chardonnay, Pinot Noir, Meunier, plus Arbane, Petit Meslier, Pinot Blanc, Pinot Gris (Fromenteau) and, since July 2025, Chardonnay rosé. The seven traditional grapes lack the last."],
 ["Label codes","NM (house), RM (grower), CM (co-op), RC, SR, ND, MA. Grower status describes sourcing, not quality."],
 ["History that gets asked","1911 riots in the Marne and the Aube over fraud and who belonged in the zone; 1927 law fixed the zone; the échelle des crus pricing died c. 1990, leaving grand/premier cru as prestige labels only."]],
 traps:[
