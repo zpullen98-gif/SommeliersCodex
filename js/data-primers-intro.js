@@ -16,11 +16,11 @@ var INTRO_PRIMERS = [
 <p>Nearly all wine of consequence comes from one species, <em>Vitis vinifera</em>, and most of it stands on roots borrowed from American species. The root louse phylloxera, a tiny relative of the aphid, feeds on vinifera roots and American vines tolerate it, so grafting is the settled answer and a vineyard is two plants joined at the ground. Deep sand defeats the louse, and it never reached some regions, so Chile, South Australia and parts of Washington and Argentina are still own-rooted.</p>
 
 <h4>The vine's year</h4>
-<p>${INTRO_CHIP('budbreak')}${INTRO_CHIP('flowering')}${INTRO_CHIP('fruit set')}${INTRO_CHIP('veraison')}${INTRO_CHIP('harvest')}</p>
+<p>${INTRO_CHIP('budbreak')}${INTRO_CHIP('flowering')}${INTRO_CHIP('fruit set')}${INTRO_CHIP('véraison')}${INTRO_CHIP('harvest')}</p>
 <p>Fruit set decides how many berries the vine carries, so a cold wet flowering costs volume no later sunshine gives back. Veraison is the turn from growing to ripening: berries soften and colour, sugar climbs, acidity falls. Picking is a judgement about where those lines have reached. Weather can settle it sooner: frost after budbreak kills the shoots carrying the crop, hail strips a slope in minutes, and rain before harvest swells berries and lets rot into damp bunches.</p>
 
 <h4>Climate, in three kinds</h4>
-<p>Most vineyards lie roughly 30 to 50 degrees from the equator, where a season runs warm enough to ripen fruit and cool enough to leave it fresh. Climate is the pattern a place repeats; weather is what one year actually delivers. A continental climate, far from the sea, swings from hot summers to hard winters and risks frost at both ends of a short season, as in Burgundy or the Mosel. A maritime climate lies beside an ocean that evens out the seasons but keeps the rain coming, as in Bordeaux. A Mediterranean climate gives long, dry, warm summers and mild winters, as in the southern Rhone. Whatever the type, cold nights slow the berry's respiration of malic acid, so a wide gap between day and night, the diurnal range, keeps wine fresh, and hot regions prize altitude.</p>
+<p>Most vineyards lie roughly 30 to 50 degrees from the equator, where a season runs warm enough to ripen fruit and cool enough to leave it fresh. Climate is the pattern a place repeats; weather is what one year actually delivers. A continental climate, far from the sea, swings from hot summers to hard winters and risks frost at both ends of a short season, as in Burgundy or the Mosel. A maritime climate lies beside an ocean that evens out the seasons but keeps the rain coming, as in Bordeaux. A Mediterranean climate gives long, dry, warm summers and mild winters, as in the southern Rhône. Whatever the type, cold nights slow the berry's respiration of malic acid, so a wide gap between day and night, the diurnal range, keeps wine fresh, and hot regions prize altitude.</p>
 
 <h4>Site, and what a grower does with it</h4>
 <p>Inside that band, detail does the work. A slope angled at the sun takes light nearer head-on and warms faster. Poor, free-draining ground keeps a vine hungry and its berries small; rich wet soil buys leafy shoots and dilute fruit. The French fold soil, slope, aspect and local climate into a single word, terroir.</p>
@@ -30,7 +30,7 @@ var INTRO_PRIMERS = [
 <p>One reaction sits under all of it: yeast consume grape sugar and give back alcohol and carbon dioxide. Every other decision is about what the juice touches, and when.</p>
 
 <h4>Red, white and pink</h4>
-<p>Pulp is nearly colourless in almost every variety, so colour comes only from the skins, tannin from skins, the harsher seeds and any stems left in. White grapes are pressed first and the juice ferments alone, kept cool because warmth drives aromas off. Red grapes ferment with their skins, warmer, and pressing comes afterwards. Carbon dioxide floats those skins into a cap, worked by punching down or pumping over ${INTRO_CHIP('pigeage')}${INTRO_CHIP('remontage')} so extraction continues and the cap never dries. Pink wine, rose, sits between: a few hours of skin contact, or juice bled off a red vat early, the saignee. Champagne may also blend a little red wine into white, a route European rules all but close to still rose.</p>
+<p>Pulp is nearly colourless in almost every variety, so colour comes only from the skins, tannin from skins, the harsher seeds and any stems left in. White grapes are pressed first and the juice ferments alone, kept cool because warmth drives aromas off. Red grapes ferment with their skins, warmer, and pressing comes afterwards. Carbon dioxide floats those skins into a cap, worked by punching down or pumping over ${INTRO_CHIP('pigeage')}${INTRO_CHIP('remontage')} so extraction continues and the cap never dries. Pink wine, rose, sits between: a few hours of skin contact, or juice bled off a red vat early, the saignée. Champagne may also blend a little red wine into white, a route European rules all but close to still rose.</p>
 
 <h4>After the sugar has gone</h4>
 <p>Malolactic conversion is bacterial, not yeast work, turning sharp malic acid into softer lactic and often leaving a buttery note. Routine for reds, a stylistic choice for whites. Wine left on its spent yeast, sur lie, or stirred through it, batonnage, gains weight and a savoury, bready character. Oak supplies flavour and a slow trickle of air: a small new barrel marks a wine heavily, a large old cask hardly at all, because what counts is the ratio of wood to wine and the number of fills.</p>
@@ -52,34 +52,34 @@ in the cellar every year.</p>
 <p>The Garonne and the Dordogne meet north of the city to form the Gironde, and
 the region divides along that water. Left Bank soils are deep gravel that drains
 fast and stores the day's heat, which is what lets late-ripening Cabernet
-Sauvignon finish this far north; the Medoc communes run northward from Margaux
-through Saint-Julien and Pauillac to Saint-Estephe. South of the city the gravel
+Sauvignon finish this far north; the Médoc communes run northward from Margaux
+through Saint-Julien and Pauillac to Saint-Estèphe. South of the city the gravel
 carries on into Graves, the district named after it, whose northern end has been
-the separate appellation of Pessac-Leognan since 1987. The Right Bank is cooler
-clay and limestone, so earlier Merlot leads at Saint-Emilion and Pomerol, with
-Cabernet Franc beside it. Petit Verdot, Malbec and, rarely, Carmenere complete
+the separate appellation of Pessac-Léognan since 1987. The Right Bank is cooler
+clay and limestone, so earlier Merlot leads at Saint-Émilion and Pomerol, with
+Cabernet Franc beside it. Petit Verdot, Malbec and, rarely, Carménère complete
 the six traditional red grapes. Whites pair Sauvignon Blanc, for aroma and
-acidity, with Semillon for weight, sometimes with a little Muscadelle: dry in
-Entre-Deux-Mers and Pessac-Leognan, sweet in Sauternes and Barsac, where mist
-off the cold Ciron brings the noble rot that shrivels Semillon on the vine.</p>
+acidity, with Sémillon for weight, sometimes with a little Muscadelle: dry in
+Entre-Deux-Mers and Pessac-Léognan, sweet in Sauternes and Barsac, where mist
+off the cold Ciron brings the noble rot that shrivels Sémillon on the vine.</p>
 
 <h4>Rank and trade</h4>
 <p>The 1855 classification ranked Left Bank estates on the prices they had long
 fetched: five tiers of red that have scarcely moved since, and a separate
 ranking of Sauternes in two tiers of classified growth under Yquem alone. Its
 First Growths are Lafite Rothschild, Latour, Margaux, Mouton Rothschild and
-Haut-Brion. Haut-Brion is the one red from outside the Medoc, in Graves, and
+Haut-Brion. Haut-Brion is the one red from outside the Médoc, in Graves, and
 Mouton's promotion in 1973 is the only change ever made at the top.
-Saint-Emilion by contrast rewrites its list every decade or so, and Pomerol has
+Saint-Émilion by contrast rewrites its list every decade or so, and Pomerol has
 never had one at all.</p>
 <p>Other words on a label carry their own weight:
-${INTRO_CHIP('Cru Bourgeois')}${INTRO_CHIP('Grand Cru Classe')}${INTRO_CHIP('Bordeaux Superieur')}
-Cru Bourgeois ranks Medoc estates left out of 1855, in three tiers since 2020,
-reviewed every five years. On a Saint-Emilion label, Grand Cru Classe names a
-classified estate, while Saint-Emilion Grand Cru alone is an appellation with
-stricter rules than plain Saint-Emilion and no classification behind it.
-Bordeaux Superieur is the same ground as Bordeaux, held to lower yields and
-riper fruit, not a better address. Most estates sell through negociant merchants
+${INTRO_CHIP('Cru Bourgeois')}${INTRO_CHIP('Grand Cru Classe')}${INTRO_CHIP('Bordeaux Supérieur')}
+Cru Bourgeois ranks Médoc estates left out of 1855, in three tiers since 2020,
+reviewed every five years. On a Saint-Émilion label, Grand Cru Classe names a
+classified estate, while Saint-Émilion Grand Cru alone is an appellation with
+stricter rules than plain Saint-Émilion and no classification behind it.
+Bordeaux Supérieur is the same ground as Bordeaux, held to lower yields and
+riper fruit, not a better address. Most estates sell through négociant merchants
 rather than to the drinker, and the sought-after wines are offered as futures,
 en primeur, while still in barrel.</p>
  `},
@@ -89,34 +89,34 @@ from one particular piece of ground? Pinot Noir for red and Chardonnay for white
 are held constant, and the vineyard is the variable. The climate is continental
 and unforgiving, with cold winters, spring frost, hail and the threat of rain at
 harvest, so one year differs sharply from the next. The core of the region is a
-narrow limestone escarpment facing broadly east, the Cote d'Or, and the best
+narrow limestone escarpment facing broadly east, the Côte d'Or, and the best
 sites sit mid-slope: above the frost that pools on the flat, below the crown of
 the hill where the topsoil has washed away.</p>
 
 <h4>Four tiers of land</h4>
 <p>The hierarchy ranks ground, not estates:
 ${INTRO_CHIP('Regional')}${INTRO_CHIP('Village')}${INTRO_CHIP('Premier Cru')}${INTRO_CHIP('Grand Cru')}
-On the Cote d'Or a Grand Cru such as Chambertin or Montrachet stands under its
+On the Côte d'Or a Grand Cru such as Chambertin or Montrachet stands under its
 vineyard name alone; a Premier Cru names the village first and the vineyard
 after. Many villages long ago joined their own name to that of their most famous
 vineyard, so Gevrey-Chambertin on a label is a village wine and Chambertin the
 Grand Cru, which is worth a second look on any list. Grand Cru is a sliver of
 the whole and regional Bourgogne most of it. Inheritance law split holdings among heirs for
 generations, so one celebrated vineyard may carry dozens of owners, which is why
-the grower matters as much as the address. The Cote de Nuits to the north is
-almost entirely red; the Cote de Beaune makes the great whites around Meursault
+the grower matters as much as the address. The Côte de Nuits to the north is
+almost entirely red; the Côte de Beaune makes the great whites around Meursault
 and the two Montrachet villages, plus the hill of Corton.</p>
 
-<p>Chablis lies well north of the Cote d'Or, growing Chardonnay on cold,
+<p>Chablis lies well north of the Côte d'Or, growing Chardonnay on cold,
 frost-prone Kimmeridgian limestone, and is defined by acidity and reticence with
 oak; its Grand Cru is a single appellation carrying seven named climats rather
 than seven names of its own. Running south come the Cote Chalonnaise and then
-the Maconnais, a broad source of approachable Chardonnay with Pouilly-Fuisse at
-its head; since the 2020 vintage Pouilly-Fuisse has named Premiers Crus, the
-first in the Maconnais. Keep it apart from the Loire's Pouilly-Fume, which is
+the Mâconnais, a broad source of approachable Chardonnay with Pouilly-Fuissé at
+its head; since the 2020 vintage Pouilly-Fuissé has named Premiers Crus, the
+first in the Mâconnais. Keep it apart from the Loire's Pouilly-Fumé, which is
 Sauvignon Blanc. Beaujolais at the far end sits on granite rather than
 limestone, and its Gamay, often fermented in whole bunches, tastes unrelated to
-anything above it. Ten crus, Morgon, Fleurie and Moulin-a-Vent among them, stand
+anything above it. Ten crus, Morgon, Fleurie and Moulin-à-Vent among them, stand
 at the top and lead with the village name; Beaujolais Nouveau, at the other end,
 is released on the third Thursday of November, weeks after the picking.</p>
  `},
@@ -126,33 +126,33 @@ the river does. At the Atlantic mouth the climate is maritime and mild; four
 hundred kilometres inland at Sancerre it is continental, with hard winters and a
 real frost risk each spring. The rock changes with it. West of Saumur lies the
 old hard ground of the Massif Armoricain, schist and granite; east of it begins
-the soft limestone of the Paris Basin, the tuffeau that built the chateaux and
+the soft limestone of the Paris Basin, the tuffeau that built the châteaux and
 now holds the cellars.</p>
 
 <h4>Mouth to source</h4>
 <p>Around Nantes, Melon de Bourgogne makes Muscadet: dry, low in alcohol and
 often bottled straight off its fine lees, which leaves a faint prickle and a
 yeasty texture and earns the term sur lie. Anjou and Saumur are Chenin Blanc
-country, austere and bone dry on the dark schist of Savennieres, sweet on the
+country, austere and bone dry on the dark schist of Savennières, sweet on the
 Layon slopes where autumn mist brings noble rot, and sparkling in the quarried
 tuffeau. Cabernet Franc is the red grape from here through Touraine, leafy and
 raspberry-scented on light tannin, at Saumur-Champigny, Chinon and Bourgueil.
 Vouvray and Montlouis take Chenin across the full range from dry to sweet to
 sparkling, the grower choosing once the autumn has shown its hand. Upstream in
 the Centre, Sauvignon Blanc on chalky marl, stony limestone and flint gives
-Pouilly-Fume, which is white and nothing else, and Sancerre, which adds Pinot
-Noir for red and rose. Pouilly-Fume is not Pouilly-Fuisse, the Chardonnay of
+Pouilly-Fumé, which is white and nothing else, and Sancerre, which adds Pinot
+Noir for red and rose. Pouilly-Fumé is not Pouilly-Fuissé, the Chardonnay of
 southern Burgundy: one shared word, two grapes, two regions.</p>
 
 <p>Chenin's acidity is what makes that range possible, and it is why the sweet
 wines of ${INTRO_CHIP('Coteaux du Layon')}${INTRO_CHIP('Quarts de Chaume')}${INTRO_CHIP('Bonnezeaux')}
 taste fresh rather than cloying after decades. Two more names fill a wine list:
-Anjou sells a great deal of off-dry pink as Rose d'Anjou and Cabernet d'Anjou,
-and Cremant de Loire, fermented a second time in its bottle, comes from Anjou,
+Anjou sells a great deal of off-dry pink as Rosé d'Anjou and Cabernet d'Anjou,
+and Crémant de Loire, fermented a second time in its bottle, comes from Anjou,
 Saumur and Touraine.</p>
  `},
  {g:"France", id:"rhone", t:"Rhône Valley", body:`
-<p>The Rhone is two wine regions sharing one river. Between Valence and
+<p>The Rhône is two wine regions sharing one river. Between Valence and
 Montelimar the vines nearly stop for some fifty kilometres, and on either side
 of that gap the climate, the soil, the training and the blend all differ.</p>
 
@@ -161,28 +161,28 @@ of that gap the climate, the soil, the training and the blend all differ.</p>
 give noticeably different wine. The slopes are steep enough that terraces need
 dry stone walls and each vine may be tied to its own wooden stake. Soils are
 thin and granitic. The only black grape is Syrah, peppery and firm, at
-Cote-Rotie above Ampuis, on the granite hill of Hermitage behind Tain, and at
+Côte-Rôtie above Ampuis, on the granite hill of Hermitage behind Tain, and at
 Crozes-Hermitage, Saint-Joseph and Cornas. White vines were long interplanted
 among the black and picked with them, so most of these appellations still allow
 a little white in the red, provided it goes into the vat and ferments there
-rather than being blended in later: twenty per cent Viognier at Cote-Rotie,
+rather than being blended in later: twenty per cent Viognier at Côte-Rôtie,
 fifteen per cent Marsanne or Roussanne at Hermitage and at
 Crozes-Hermitage, ten per cent at Saint-Joseph. Few growers approach the ceiling, and Cornas
 permits none at all. White wine itself is Viognier at Condrieu and at
-Chateau-Grillet, a single-estate appellation enclosed by it, and Marsanne with
+Château-Grillet, a single-estate appellation enclosed by it, and Marsanne with
 Roussanne elsewhere.</p>
 
 <h4>The Mediterranean south</h4>
 <p>South of the gap the valley opens out, the climate turns Mediterranean and
 the mistral funnels down it, cold and dry, keeping the canopy dry and fungal
 disease in check. Heat suits bush-trained Grenache, joined by Syrah for colour
-and pepper and Mourvedre for tannin and savour, the trio New World labels
-shorten to GSM. Blends grow long: Chateauneuf-du-Pape, named for the summer
+and pepper and Mourvèdre for tannin and savour, the trio New World labels
+shorten to GSM. Blends grow long: Châteauneuf-du-Pape, named for the summer
 castle of the fourteenth-century popes at Avignon, permits thirteen named
 varieties, and part of its ground is covered in galets, rounded stones that
 hold the day's heat into the night. Rules its growers drew up for themselves in
 the 1920s became a model for France's national appellation law.
-Labels climb a ladder from Cotes du Rhone to Villages, then Villages with a
+Labels climb a ladder from Côtes du Rhône to Villages, then Villages with a
 named commune, then the crus, which drop the regional name entirely:
 ${INTRO_CHIP('Gigondas')}${INTRO_CHIP('Vacqueyras')}${INTRO_CHIP('Tavel')}${INTRO_CHIP('Lirac')}${INTRO_CHIP('Rasteau')}
 Tavel makes rose and nothing else, while Rasteau and Beaumes-de-Venise also
@@ -194,15 +194,15 @@ forty-nine degrees. Fruit picked there is high in acid and low in sugar, which
 makes a thin, sharp still wine and an ideal base for a sparkling one. Beneath
 the best slopes lies deep chalk, which banks winter rain, drains a wet summer
 and throws light back into the canopy; galleries quarried out of it under Reims
-and Epernay hold bottles at a steady ten degrees. Since any one harvest this far
+and Épernay hold bottles at a steady ten degrees. Since any one harvest this far
 north can disappoint, the traditional unit of quality is the blend rather than
 the vineyard, assembled across villages, grapes and years, which is why most
 bottles carry no vintage.</p>
 
 <h4>Grapes and districts</h4>
-<p>Chardonnay dominates the Cote des Blancs and brings acidity and long life;
-Pinot Noir rules the Montagne de Reims and the Cote des Bar and brings body;
-Meunier fills the frost-prone Vallee de la Marne, budding late and ripening
+<p>Chardonnay dominates the Côte des Blancs and brings acidity and long life;
+Pinot Noir rules the Montagne de Reims and the Côte des Bar and brings body;
+Meunier fills the frost-prone Vallée de la Marne, budding late and ripening
 early. Blanc de Blancs means white grapes only, Blanc de Noirs black grapes
 only. Cru rank here attaches to an entire village rather than to a parcel, and
 seventeen villages hold Grand Cru. A rose is usually made by blending a little
@@ -240,7 +240,7 @@ region changed hands between France and Germany four times between 1871 and
 <p>Almost alone in France, Alsace puts the variety on the front of the bottle,
 which by law is the slender flute, and a wine sold as a variety must be that
 variety entire. Riesling is fermented
-dry, taut and citrus-driven; Gewurztraminer is deep gold, low in acid and heady
+dry, taut and citrus-driven; Gewürztraminer is deep gold, low in acid and heady
 with lychee and rose; Pinot Gris is broad and smoky; Muscat smells of fresh
 grapes and still finishes dry. Those four are the noble varieties and normally
 the only ones allowed at Grand Cru level. Sylvaner, Pinot Blanc and Auxerrois
@@ -252,7 +252,7 @@ to the noble four:
 ${INTRO_CHIP('Vendanges Tardives')}${INTRO_CHIP('Selection de Grains Nobles')}
 Elsewhere the level of sweetness is house style rather than law, though since
 the 2021 vintage every other still white must declare it on the label, as sec,
-demi-sec, moelleux or doux or on a printed scale. Cremant d'Alsace is
+demi-sec, moelleux or doux or on a printed scale. Crémant d'Alsace is
 the bottle-fermented sparkling wine, and Edelzwicker and Gentil are the
 blends.</p>
  `},
@@ -442,9 +442,9 @@ and damp also settles how the wines taste: high in acid, saline, made for
 shellfish rather than for a cellar.</p>
 
 <h4>Where the wines come from</h4>
-<p>${INTRO_CHIP('Rias Baixas')}${INTRO_CHIP('Ribeiro')}${INTRO_CHIP('Ribeira Sacra')}${INTRO_CHIP('Valdeorras')}${INTRO_CHIP('Monterrei')}</p>
-<p><b>Rias Baixas</b> takes its name from the drowned coastal inlets it sits on,
-and a bottle labelled Rias Baixas Albarino must be that grape alone.
+<p>${INTRO_CHIP('Rías Baixas')}${INTRO_CHIP('Ribeiro')}${INTRO_CHIP('Ribeira Sacra')}${INTRO_CHIP('Valdeorras')}${INTRO_CHIP('Monterrei')}</p>
+<p><b>Rías Baixas</b> takes its name from the drowned coastal inlets it sits on,
+and a bottle labelled Rías Baixas Albariño must be that grape alone.
 Val do Salnes, around Cambados, lies closest to the water and is the coolest and
 most bracing of its subzones; O Rosal sits at the mouth of the Mino and Condado
 do Tea well upstream of it, warmth building with every kilometre from the sea.
@@ -456,10 +456,10 @@ blended around Treixadura, and <b>Monterrei</b>, against the Portuguese border,
 is the most continental of the five.</p>
 
 <h4>Grapes</h4>
-<p><b>Albarino</b> copes with the damp because its berries are small and its
+<p><b>Albariño</b> copes with the damp because its berries are small and its
 skins tough; the same vine is <em>Alvarinho</em> across the Portuguese border.
 <b>Godello</b>, almost lost by the 1970s and now the badge of Valdeorras, is
-broader and stonier, and repays lees ageing and a little wood. <b>Mencia</b> is
+broader and stonier, and repays lees ageing and a little wood. <b>Mencía</b> is
 the red worth knowing, fragrant and lightly built on slate.</p>
  `},
  {g:"Spain", id:"rioja", t:"La Rioja", body:`
@@ -529,15 +529,15 @@ purpose in contact with air, in sun-warmed glass demijohns and then in wood.
 <h4>West of the pattern</h4>
 <p>In the province of Leon, <b>Bierzo</b> sits in a sheltered basin between the
 Galician mountains and the plateau, taking Atlantic rain with continental heat.
-Old ungrafted Mencia on steep slate gives fragrant, lighter reds there. The
+Old ungrafted Mencía on steep slate gives fragrant, lighter reds there. The
 Duero itself carries on west and becomes Portugal's Douro at the border.</p>
  `},
  {g:"Spain", id:"catalonia", t:"Catalonia", body:`
 <h4>Sea level to eight hundred metres</h4>
 <p>Catalonia is the Mediterranean northeast, and it names its vines in its own
-language: Tempranillo is Ull de Llebre, Carinena is Samso. The ground climbs
+language: Tempranillo is Ull de Llebre, Cariñena is Samso. The ground climbs
 from the shore to eight hundred metres within a short drive, and that spread
-of altitude does most of the work. <b>Penedes</b> divides into a coastal, a
+of altitude does most of the work. <b>Penedès</b> divides into a coastal, a
 central and a high zone, so a single estate can ripen Xarel-lo low down and
 still hold acidity in Parellada above it. ${INTRO_CHIP('Emporda')}${INTRO_CHIP('Conca de Barbera')}${INTRO_CHIP('Costers del Segre')}${INTRO_CHIP('Terra Alta')}</p>
 
@@ -546,7 +546,7 @@ still hold acidity in Parellada above it. ${INTRO_CHIP('Emporda')}${INTRO_CHIP('
 slate called <em>llicorella</em>, named after the ruined Carthusian priory of
 Scala Dei. Roots chase water down through the broken rock, yields are tiny, and
 the wines come out dense, stony and high in alcohol. Old bush Garnacha and
-Carinena were already standing on those terraces and carried the revival of the
+Cariñena were already standing on those terraces and carried the revival of the
 1980s; Cabernet Sauvignon and Syrah came with the newcomers. Priorat and Rioja
 are the only two regions at Spain's top appellation tier, written here in
 Catalan as DOQ. <b>Montsant</b> curves around Priorat and shares much of its
@@ -555,7 +555,7 @@ climate and its grapes.</p>
 <h4>Cava</h4>
 <p>Cava was drawn around a method and a register of approved parcels rather
 than one boundary, which is why authorised plots also lie in Rioja, Navarra,
-Aragon and Extremadura, even though most of the wine is still Penedes. Josep
+Aragon and Extremadura, even though most of the wine is still Penedès. Josep
 Raventos of Codorniu bottled the first in 1872 after a visit to Champagne,
 using local grapes: Macabeo for fruit, Xarel-lo for body, Parellada for acidity
 off cooler high sites. The trade sold it as champana until European law
@@ -569,14 +569,14 @@ Calificado, the single-site tier.</p>
 so the first thing to fix is the gradient of the weather. The Minho in the
 north-west takes the ocean full in the face and is drenched; the
 southern plains bake through a rainless summer. Coastal ranges do the
-rest. The Marao stands between the sea and the Douro, and the
+rest. The Marão stands between the sea and the Douro, and the
 Caramulo and the Serra da Estrela ring the Dao, so a maritime climate becomes
 hot, dry and continental within a few dozen kilometres.</p>
 
 <h4>The regions</h4>
 <p>Vinho Verde means young wine rather than green wine: light, sharp, often
 spritzy, and at its most serious as Alvarinho in the rain-shadowed
-pocket of Moncao e Melgaco. The Douro is schist, a rock that splits into
+pocket of Monção e Melgaço. The Douro is schist, a rock that splits into
 near-vertical plates so roots follow the fissures down to water the surface
 lost months ago, which is what keeps those terraces alive. Its demarcation,
 begun in 1756 to protect Port, makes it one of the oldest regulated wine
@@ -592,7 +592,7 @@ estufagem.</p>
 
 <h4>Grapes and the label</h4>
 <p>Touriga Nacional brings perfume and structure, Touriga Franca softness, Baga
-acid and tannin, Castelao the sandy south, and Arinto the acidity that survives
+acid and tannin, Castelão the sandy south, and Arinto the acidity that survives
 heat. Learn the renaming: Tempranillo is Tinta Roriz upriver, Aragonez
 in the Alentejo. ${INTRO_CHIP('DOC')}${INTRO_CHIP('Vinho Regional')}${INTRO_CHIP('Reserva')}${INTRO_CHIP('Garrafeira')}
 The first two are origin, tight then wide. Reserva is not a time word: it wants
@@ -615,30 +615,30 @@ storing the afternoon and giving it back after dark.</p>
 low in alcohol and balancing sugar against ferocious acid. West of Wiesbaden
 the Rhine runs east to west for thirty kilometres, so that whole north bank
 looks south across the water, which is most of what the Rheingau is; Hochheim
-sits apart on the Main, and Assmannshausen grows Spatburgunder where the river
+sits apart on the Main, and Assmannshausen grows Spätburgunder where the river
 turns north into its gorge. The Nahe cuts through broken geology and sits
 between the two in
 style. Rheinhessen is the largest and rebuilt itself on dry single-site
 Riesling; the Pfalz shelters behind the Haardt hills and is warm and dry enough
 for figs. Baden is the warmest and belongs to the Pinot family, the little Ahr
-to Spatburgunder on slate, and Franken to dry Silvaner on shell limestone at
+to Spätburgunder on slate, and Franken to dry Silvaner on shell limestone at
 Wurzburg, red sandstone west and gypsum marl east, bottled in the squat, round
 Bocksbeutel.</p>
 
 <h4>Grapes and labels</h4>
 <p>Riesling ripens late, keeps its acid and reports its vineyard faithfully.
-Spatburgunder is Pinot Noir, Grauburgunder Pinot Gris, Weissburgunder Pinot
-Blanc, and Muller-Thurgau, a crossing planted for volume, gives soft everyday
-wine. The law stacks four tiers: Deutscher Wein, Landwein, Qualitatswein from a
-named region, and Pradikatswein, whose must may not be sweetened before
-fermentation. The trap for a guest is that a Pradikat records the sugar in the
-grapes at harvest, not in the glass, so a Spatlese can be bone dry:
-${INTRO_CHIP('Kabinett')}${INTRO_CHIP('Spatlese')}${INTRO_CHIP('Auslese')}${INTRO_CHIP('Beerenauslese')}${INTRO_CHIP('Eiswein')}${INTRO_CHIP('Trockenbeerenauslese')}
+Spätburgunder is Pinot Noir, Grauburgunder Pinot Gris, Weissburgunder Pinot
+Blanc, and Müller-Thurgau, a crossing planted for volume, gives soft everyday
+wine. The law stacks four tiers: Deutscher Wein, Landwein, Qualitätswein from a
+named region, and Prädikatswein, whose must may not be sweetened before
+fermentation. The trap for a guest is that a Prädikat records the sugar in the
+grapes at harvest, not in the glass, so a Spätlese can be bone dry:
+${INTRO_CHIP('Kabinett')}${INTRO_CHIP('Spätlese')}${INTRO_CHIP('Auslese')}${INTRO_CHIP('Beerenauslese')}${INTRO_CHIP('Eiswein')}${INTRO_CHIP('Trockenbeerenauslese')}
 is a ladder of must weight, with Eiswein set apart because its grapes are picked
 frozen on the vine. Sweetness is read from trocken, halbtrocken or the
 unofficial feinherb instead. Many leading estates also belong to the VDP, a
 private association that ranks its members' vineyards, and its dry wine from a
-top site, a Grosse Lage, is a Grosses Gewachs.</p>
+top site, a Grosse Lage, is a Grosses Gewächs.</p>
  `},
  {g:"Iberia & Central Europe", id:"austria", t:"Austria", body:`
 <p>Austrian wine lives on the country's eastern side, where the Alps run
@@ -652,11 +652,11 @@ the deep windblown loess beside it holds water and gives something broad and
 generous off the same grape.</p>
 
 <h4>Where the wine comes from</h4>
-<p>Niederosterreich carries most of it: the terraced Wachau, with Kremstal and
+<p>Niederösterreich carries most of it: the terraced Wachau, with Kremstal and
 Kamptal close by to the east, the loess of the Wagram, the vast Weinviertel,
 and Carnuntum east of Vienna. Burgenland runs south along the Hungarian border
 and is red-wine country: Zweigelt on the sandy flats by the Neusiedler See,
-Blaufrankisch on the clay and schist further south. The lake, nowhere deeper
+Blaufränkisch on the clay and schist further south. The lake, nowhere deeper
 than about two metres, adds the autumn mist that brings noble rot in nearly
 every vintage, and Rust on its western shore keeps its historic sweet
 Ausbruch. Styria in the far south-east works steep hills for Sauvignon Blanc,
@@ -665,9 +665,9 @@ commercial vineyard inside the city, interplanted and co-fermented as Wiener
 Gemischter Satz.</p>
 
 <h4>Grapes and the words on the bottle</h4>
-<p>Gruner Veltliner takes about a third of the vineyard and smells of white
+<p>Grüner Veltliner takes about a third of the vineyard and smells of white
 pepper and green lentil; Riesling here is dry and fuller than in
-Germany. Blaufrankisch, Lemberger in Germany and Kekfrankos in Hungary,
+Germany. Blaufränkisch, Lemberger in Germany and Kekfrankos in Hungary,
 is the serious red, and Zweigelt, its offspring with Sankt Laurent, the
 everyday one. Austria's exacting modern wine law dates from 1985, when a few merchants
 were caught sweetening wine with diethylene glycol; exports collapsed, and the
@@ -697,11 +697,11 @@ supplies the acidity that lets a wine carry enormous sugar without cloying, and
 is made dry as well; Harslevelu adds perfume and body. The vocabulary follows
 the picking:
 ${INTRO_CHIP('aszu')}${INTRO_CHIP('puttonyos')}${INTRO_CHIP('eszencia')}${INTRO_CHIP('szamorodni')}
-Aszu berries are the shrivelled ones taken off individually and worked into a
+Aszú berries are the shrivelled ones taken off individually and worked into a
 paste, a puttony was the hod they were measured in, eszencia is the syrup that
 weeps out under their own weight, and szamorodni is what happens when whole
 bunches go in unsorted, so the year decides the sweetness. The count of hods
-once served as the sweetness scale; since 2013 an Aszu must carry at least 120
+once served as the sweetness scale; since 2013 an Aszú must carry at least 120
 grams of sugar per litre, the old five-puttonyos mark, and printing the number
 is optional. The cellars are tunnels cut into soft volcanic tuff.</p>
 
@@ -760,7 +760,7 @@ Bordeaux-style blend with no grape at 75 per cent can be sold as Meritage, a
 trademarked term, while Reserve carries no legal meaning at all. History gives
 the exam two dates. Prohibition closed most wineries from 1920 to 1933, and at a
 blind tasting in Paris in 1976 two Napa wines of the 1973 vintage, Stag's Leap
-Wine Cellars Cabernet and Chateau Montelena Chardonnay, finished ahead of the
+Wine Cellars Cabernet and Château Montelena Chardonnay, finished ahead of the
 French bottles they were set against.</p>
  `},
  {g:"North America", id:"calcentral", t:"California: Central Coast", body:`
@@ -786,7 +786,7 @@ dependable that growers lay the vineyard out around it; the Santa Lucia Highland
 occupy terraces above the valley floor and are a leading source of Pinot Noir.
 Paso Robles, inland in San Luis Obispo County, is hot by day and cools sharply
 after dark, and that swing holds acidity in place while sugar builds. It made
-its name with Zinfandel and Rhone varieties, and it grows a great deal of
+its name with Zinfandel and Rhône varieties, and it grows a great deal of
 Cabernet Sauvignon besides. Beyond the coastal hills the Central Valley is
 flat, warm and wholly dependent on irrigation, and it supplies most of the
 country's everyday wine. Lodi, at the northern end of its San Joaquin half,
@@ -951,19 +951,19 @@ mountains, the fruit came from.</p>
 <p>${INTRO_CHIP('Costa')}${INTRO_CHIP('Entre Cordilleras')}${INTRO_CHIP('Andes')}</p>
 
 <h4>The valleys</h4>
-<p>The Central Valley runs Maipo, Rapel, Curico and Maule from north to south,
+<p>The Central Valley runs Maipo, Rapel, Curicó and Maule from north to south,
 with Rapel covering Cachapoal and Colchagua. Cabernet Sauvignon on the Andean
 gravels of Alto Maipo is the country's benchmark red; warm clay at Peumo in
-Cachapoal buys Carmenere the long season it needs. Near the coast, Casablanca,
+Cachapoal buys Carménère the long season it needs. Near the coast, Casablanca,
 San Antonio and its Leyda sub-valley, all inside the Aconcagua region, were
-planted for the cold sea air. Limari in the far north pairs near-desert sun with
+planted for the cold sea air. Limarí in the far north pairs near-desert sun with
 morning fog, and Elqui beside it climbs high towards the Andes. Below Maule the
 Southern Regions turn cooler and wetter, and Bio-Bio and Malleco grow
 Chardonnay, Pinot Noir and Riesling.</p>
 
 <h4>Grapes</h4>
 <p>Cabernet Sauvignon overtook Pais, the Mission grape of Mexico and California,
-as export markets grew. Carmenere was sold as Merlot until 1994, and picked at
+as export markets grew. Carménère was sold as Merlot until 1994, and picked at
 the same moment as Merlot it still tastes green, because it ripens weeks later.
 Cool coastal Syrah and Sauvignon Blanc are the modern signature. The oldest vines
 are dry-farmed Pais and Cinsault in Itata, with old dryland Carignan in Maule.
@@ -992,14 +992,14 @@ Uco Valley of Tupungato, Tunuyan and San Carlos climbs higher onto stony fans,
 with rare calcareous ground at Gualtallary. San Juan, next door to the north, is
 hotter and lower, ranks second by volume and is known for Syrah. Far north in
 Salta, the Calchaqui Valleys around Cafayate work above seventeen hundred metres
-and give Torrontes its reputation. Patagonia is the opposite case: Rio Negro and
+and give Torrontés its reputation. Patagonia is the opposite case: Rio Negro and
 Neuquen are cool, low and constantly windy.</p>
 
 <h4>Grapes</h4>
 <p>Malbec came from France in 1853 and became a distinct plant here, with
 smaller berries in tighter bunches than the Cahors original, which is why the
 Argentine version is darker and plusher. Bonarda, the second most planted red
-after Malbec, is Savoie's Douce Noire. Torrontes is a natural cross of Criolla
+after Malbec, is Savoie's Douce Noire. Torrontés is a natural cross of Criolla
 Chica with Muscat of Alexandria: hugely perfumed, reliably dry, often faintly
 bitter. Phylloxera is present, but sand and flood irrigation blunt it, so most
 vines are ungrafted.</p>
@@ -1051,7 +1051,7 @@ is capped at six hectares of one variety; Boberg names fortified wine alone.</p>
 
 <h4>Districts and grapes</h4>
 <p>Stellenbosch leads for Cabernet and its blends, Paarl runs warmer further
-inland, and the Swartland dry-farms old bush-vine Chenin Blanc with Rhone reds.
+inland, and the Swartland dry-farms old bush-vine Chenin Blanc with Rhône reds.
 Cool sites come from the sea or from height instead: Constantia, Durbanville,
 Walker Bay and Elim near the water, Elgin high on its plateau above the sea.
 Beyond the mountains the Breede River Valley irrigates from its river; Robertson,
@@ -1129,7 +1129,7 @@ under the Label Integrity Program.</p>
 <p>Shiraz is the most planted variety and it reads the site plainly: broad,
 sweet and chocolatey on the warm Barossa floor, medium-bodied and earthy in the
 humid Hunter, peppery in the cool Grampians. In the Barossa and McLaren Vale it
-often joins old-vine Grenache and Mourvedre, and blending it with Cabernet is a
+often joins old-vine Grenache and Mourvèdre, and blending it with Cabernet is a
 long Australian habit. Riesling is dry and lime-driven in the higher air of Eden
 Valley and Clare, whose makers moved to screwcap together with the 2000 vintage,
 a lead most Australian wine has since followed. Cabernet is at its most
@@ -1137,7 +1137,7 @@ structured on Coonawarra's thin terra rossa over limestone, where a long slow
 season ripens tannin without losing acid, and Margaret River, on the far
 south-western coast, makes Cabernet blends and Chardonnay of real polish. The
 Yarra Valley, the Adelaide Hills and Tasmania give cool-climate Chardonnay and
-Pinot Noir, Tasmania much of the finest sparkling base. Hunter Semillon is picked
+Pinot Noir, Tasmania much of the finest sparkling base. Hunter Sémillon is picked
 early, sees no oak and grows toasty in bottle, and Rutherglen fortifies raisined
 Muscat.</p>
  `},
@@ -1162,12 +1162,12 @@ sparing the labour of riddling awkward formats. The ancestral method adds
 nothing, letting the first fermentation finish in glass, cloudy and lightly
 fizzy. Gas pumped into a still wine froths hard and dies inside a minute.</p>
 <h4>Around the world</h4>
-<p>${INTRO_CHIP('Cremant')}${INTRO_CHIP('Cava')}${INTRO_CHIP('Franciacorta')}${INTRO_CHIP('Winzersekt')}${INTRO_CHIP('Cap Classique')}</p>
-<p>All five promise a bottle fermentation. On a French label Cremant means the
+<p>${INTRO_CHIP('Crémant')}${INTRO_CHIP('Cava')}${INTRO_CHIP('Franciacorta')}${INTRO_CHIP('Winzersekt')}${INTRO_CHIP('Cap Classique')}</p>
+<p>All five promise a bottle fermentation. On a French label Crémant means the
 Champagne method outside Champagne, though it holds no monopoly: Blanquette de
 Limoux and the mousseux of Vouvray, Montlouis and Saumur are made the same way.
 Cava is defined by method rather than by a single place, reaching across several
-Spanish regions though Penedes supplies most; it spends at least nine months on
+Spanish regions though Penedès supplies most; it spends at least nine months on
 its lees and rests on Macabeo, Xarel-lo and Parellada. Lombardy's Franciacorta
 works Chardonnay and Pinot Noir, with eighteen months on the lees at the least
 for a wine without a vintage, though Saten is white grapes only, bottled at
@@ -1188,9 +1188,9 @@ it, freeze it, or dry it. Whichever is chosen, acidity is the counterweight,
 because sugar with nothing to cut it turns cloying within half a glass. That is
 why the great sweet whites lean on grapes that hold their acid: Riesling, Chenin
 Blanc, Furmint, and in Sauternes the Sauvignon Blanc that lifts a base of
-Semillon. Many everyday off-dry wines take a humbler road than either route:
+Sémillon. Many everyday off-dry wines take a humbler road than either route:
 sterile unfermented juice blended back in after fermentation, which German
-cellars call Sussreserve.</p>
+cellars call Süssreserve.</p>
 <p>Noble rot is <em>Botrytis cinerea</em> perforating the skin so water escapes
 and everything dissolved in it stays behind in a smaller berry. The fungus needs
 damp mornings and dry, breezy afternoons; if the wet never lifts it becomes grey
@@ -1199,7 +1199,7 @@ its own. Sauternes exists because the cold Ciron chills the warmer Garonne and
 lays mist over the vineyards through autumn nights and mornings, and pickers
 walk the same rows several times, since rot arrives berry by berry. Barsac,
 inside the appellation, may sell under its own name or as Sauternes, and the
-1855 classification set Chateau d'Yquem alone above the First Growths. Tokaji
+1855 classification set Château d'Yquem alone above the First Growths. Tokaji
 collects shrivelled aszu berries by hand where the Bodrog meets the Tisza.
 Germany and Austria rank ripeness by must weight instead, read in degrees
 Oechsle and KMW, putting Beerenauslese, Eiswein and Trockenbeerenauslese at the
@@ -1211,7 +1211,7 @@ Ausbruch, made at Trockenbeerenauslese weight.</p>
 ice and only syrup runs off. Nothing has grown on those grapes, so the wine
 tastes of pure fruit and searing acid rather than honey. Drying does the same
 arithmetic more patiently: in the open sun where the weeks after harvest are
-reliably dry, as Andalusia dries Pedro Ximenez, and on straw, reed mats or
+reliably dry, as Andalusia dries Pedro Ximénez, and on straw, reed mats or
 indoor racks where they are not, as for the vin de paille of the Jura. Fruit can
 also simply shrivel on the vine in a dry autumn, which the French call
 passerillage and which gave Constantia its celebrated Muscat. Italy calls drying
@@ -1226,7 +1226,7 @@ addition decides the style. Spirit poured into a fermenting vat kills the yeast
 and strands the sugar it had not yet reached, which is how Port and the
 French vins doux naturels are sweet on grape sugar alone, never an addition.
 Spirit added once a wine has fermented right out leaves it dry, the classic
-order for dry Sherry, with a Cream sweetened afterwards. Pedro Ximenez and
+order for dry Sherry, with a Cream sweetened afterwards. Pedro Ximénez and
 Moscatel are the exceptions, sun-dried until the must carries more sugar than
 yeast can finish, then muted early. Spirit added to juice that never ferments
 gives a vin de liqueur.</p>
@@ -1248,7 +1248,7 @@ cent, so Fino and Manzanilla are kept just under that line and grow a veil
 across the part-filled butt that shields them from air and holds them pale and
 saline. Most reach it with a little spirit, though rules revised in 2021 let a
 wine that gets to fifteen per cent unaided skip the fortification. Manzanilla is
-that flor wine matured in Sanlucar de Barrameda, where damp sea air keeps the
+that flor wine matured in Sanlúcar de Barrameda, where damp sea air keeps the
 veil thick. Oloroso goes to seventeen or above, well clear of the flor's limit, so it
 ages in contact with oxygen and darkens; Amontillado has lived both ways. Almost all of
 it passes through a solera, each drawing replaced from younger casks; the rare
@@ -1260,7 +1260,7 @@ makes most of the island's wine at every level.</p>
 <p>${INTRO_CHIP('Marsala')}${INTRO_CHIP('Beaumes-de-Venise')}${INTRO_CHIP('Banyuls')}${INTRO_CHIP('Rutherglen Muscat')}</p>
 <p>Marsala is Sicily's, made from dry to sweet and labelled by colour as oro,
 ambra or rubino. Muscat de Beaumes-de-Venise is a white vin doux naturel from
-the southern Rhone, Banyuls a red one built on Grenache beside the Spanish
+the southern Rhône, Banyuls a red one built on Grenache beside the Spanish
 border, and Rutherglen Muscat is Victoria's, raisined fruit aged for years in
 old casks.</p>
  `},
@@ -1286,7 +1286,7 @@ esters and finishes in days; a cold one works slowly and then rests for weeks
 near freezing, which is lagering, leaving a clean beer where malt and hops speak
 plainly. Cold fermentation gave Bohemia, Germany and Austria their classics, and
 colour is not body: schwarzbier is jet black and light.</p>
-<p>${INTRO_CHIP('Pilsner')}${INTRO_CHIP('Helles')}${INTRO_CHIP('Vienna')}${INTRO_CHIP('Marzen')}${INTRO_CHIP('Bock')}${INTRO_CHIP('Schwarzbier')}</p>
+<p>${INTRO_CHIP('Pilsner')}${INTRO_CHIP('Helles')}${INTRO_CHIP('Vienna')}${INTRO_CHIP('Märzen')}${INTRO_CHIP('Bock')}${INTRO_CHIP('Schwarzbier')}</p>
 <p>Warm fermentation carries the rest: pale ale, and the IPA whose heavy hopping
 is traditionally explained by the long voyage to India; porter and stout, defined
 by roast rather than strength; Bavarian wheat beer, whose banana and clove come
