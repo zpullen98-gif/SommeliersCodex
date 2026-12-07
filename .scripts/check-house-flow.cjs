@@ -11,8 +11,10 @@ const base = (process.env.CODEX_URL || 'http://codex.test/codex/').replace(/\/?$
 const mime = { '.html':'text/html', '.js':'text/javascript', '.css':'text/css', '.json':'application/json', '.webmanifest':'application/manifest+json', '.svg':'image/svg+xml', '.webp':'image/webp', '.png':'image/png', '.woff2':'font/woff2' };
 const checks = [], errors = [];
 function check(name, pass) { checks.push({ name, pass: !!pass }); assert.ok(pass, name); console.log('PASS ' + name); }
-const views = ['brennans', 'housestudies', 'houserehearsal', 'housereference'];
-const words = ['Wine list', 'Wine studies', 'Service rehearsal', 'House reference'];
+/* codex64: Dishes takes the chip of Wine studies, whose door stands at the foot of the Dishes room; Wine studies is
+   walked below from that door, every check of it kept */
+const views = ['brennans', 'housedishes', 'houserehearsal', 'housereference'];
+const words = ['Wine list', 'Dishes', 'Service rehearsal', 'House reference'];
 
 (async () => {
   const browser = await chromium.launch({ headless: true });
@@ -40,6 +42,11 @@ const words = ['Wine list', 'Wine studies', 'Service rehearsal', 'House referenc
       await page.locator('nav[data-v48-nav],.v48-nav').first().waitFor();
     }
     async function mainView(page, view) {
+      /* codex64: Wine studies is reached from the Dishes room's foot, its chip now Dishes' */
+      if (view === 'housestudies' && !(await page.locator('[data-v48-route="housestudies"]').count())) {
+        await page.locator('.v48-nav [data-v48-route="housedishes"]').first().click();
+        await page.waitForFunction(() => S.view === 'housedishes');
+      }
       await page.locator('[data-v48-route="' + view + '"]').first().click();
       await page.waitForFunction(view => S.view === view, view);
     }
@@ -75,13 +82,14 @@ const words = ['Wine list', 'Wine studies', 'Service rehearsal', 'House referenc
     const before = await marks(page);
     /* codex63: the rooms are one chip row under short words; each keeps its full name as its accessible name */
     check('four named sections replace the scattered jump row', await page.locator('[data-v48-route]').evaluateAll((nodes, words) => nodes.slice(0,4).map(node => (node.getAttribute('aria-label') || node.textContent).trim()).every((word,index) => word === words[index]), words) && await page.locator('.v41-jumps').count() === 0);
-    check('five compact wine groups start closed', await page.locator('details.v48-wine-group').count() === 5 && await page.locator('details.v48-wine-group[open]').count() === 0);
+    /* codex64: By the glass stands open, so a glass line is one tap from the list; the other four start closed */
+    check('five compact wine groups, By the glass open and the other four closed', await page.locator('details.v48-wine-group').count() === 5 && await page.locator('details.v48-wine-group[open]').count() === 1 && await page.locator('details.v48-wine-group[data-v48-kind="glass"][open]').count() === 1);
     check('all wine rows are retained once in their established order', await page.locator('.v28-row').evaluateAll((nodes, ids) => nodes.length === ids.length && nodes.map(n => n.dataset.id).join('|') === ids.join('|'), original.ids));
     check('list has one labelled section selector and visible result count', await page.locator('#v48-section').count() === 1 && await page.locator('#v48-count').isVisible() && /287/.test(await page.locator('#v48-count').textContent()) && await page.locator('.v28-chips').count() === 0);
     check('the list no longer appends the Compass, producer, video and editor sections', await page.locator('#v41-compass-h,#v41-producers-h,#v41-videos-h,#v41-house-h').count() === 0);
 
     // A real user opens a folder and a wine, then returns to the same button.
-    await page.locator('details.v48-wine-group[data-v48-kind="glass"] > summary').click();
+    if (!(await page.locator('details.v48-wine-group[data-v48-kind="glass"][open]').count())) await page.locator('details.v48-wine-group[data-v48-kind="glass"] > summary').click();
     const first = page.locator('details.v48-wine-group[data-v48-kind="glass"] .v28-row').first();
     const firstId = await first.getAttribute('data-id');
     await first.evaluate(node => node.scrollIntoView({ block:'center' }));
