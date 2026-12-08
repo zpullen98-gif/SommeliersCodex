@@ -179,7 +179,7 @@ function v65Plus(days) {
 var V65_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 function v65Day(s) {
   var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(String(s || ''));
-  return m ? Number(m[3]) + ' ' + V65_MONTHS[Number(m[2]) - 1] + ' ' + m[1] : '';
+  return m ? Number(m[3]) + ' ' + V65_MONTHS[Number(m[2])-1] + ' ' + m[1] : '';
 }
 function v65Save() { try { if (typeof stSave === 'function') stSave(); } catch (e) { } }
 function v65Store(k) {
@@ -224,11 +224,11 @@ function v65Seed() {
   var o = v65Store('hsrs'), live = v65LiveIds(), rec = v65Records();
   var fresh = Object.keys(rec).filter(function (id) { return live[id] && !v65Own(o, id); });
   if (!fresh.length) return 0;
-  fresh.sort(function (a, b) { return rec[a].s - rec[b].s || (a < b ? -1 : a > b ? 1 : 0); });
+  fresh.sort(function (a, b) { return rec[a].s-rec[b].s || (a < b ? -1 : a > b ? 1 : 0); });
   var t = v65Today();
   fresh.forEach(function (id, i) {
     var off = Math.floor(i * V65_SPREAD / fresh.length);
-    o[id] = { r: Math.min(V65_RUNGS.length - 1, rec[id].s), due: v65Plus(off), day: t, seed: 1 };
+    o[id] = { r: Math.min(V65_RUNGS.length-1, rec[id].s), due: v65Plus(off), day: t, seed: 1 };
   });
   v65Save();
   return fresh.length;
@@ -236,26 +236,27 @@ function v65Seed() {
 function v65Step(id, ok) {
   if (typeof ST === 'undefined' || !ST || !id) return null;
   var o = v65Store('hsrs');
-  var r = v65IsObj(o[id]) ? o[id] : { r: -1 };
+  var r = v65IsObj(o[id]) ? o[id] : { r: 0 };
   var rung = Number(r.r);
-  if (!(rung >= -1)) rung = -1;
-  rung = ok ? Math.min(V65_RUNGS.length - 1, rung + 1) : 0;
+  if (!(rung >= 0)) rung = 0;
+  rung = ok ? Math.min(V65_RUNGS.length-1, rung + 1) : 0;
   o[id] = { r: rung, due: v65Plus(ok ? V65_RUNGS[rung] : 1), day: v65Today() };
   return o[id];
 }
+/* The seed runs before a record is written, so the record steps its wine once, from where it stood. */
 function v65Record(key, ok) {
   var id = v65WineOfKey(key);
   if (!id || !v65LiveIds()[id]) return;
-  v65Seed();
   v65Step(id, !!ok);
   v65Save();
 }
 if (typeof v27RecordHouse === 'function') {
   var _v65RecordHouse = v27RecordHouse;
   v27RecordHouse = function (id, cat, name, ok) {
+    try { v65Seed(); } catch (e) { }
     V65_IN++;
     var out;
-    try { out = _v65RecordHouse.apply(this, arguments); } finally { V65_IN--; }
+    try { out = _v65RecordHouse.apply(this, arguments); } finally { V65_IN -= 1; }
     try { if (out) v65Record(out, ok); } catch (e) { }
     return out;
   };
@@ -263,6 +264,7 @@ if (typeof v27RecordHouse === 'function') {
 if (typeof statRecord === 'function') {
   var _v65StatRecord = statRecord;
   statRecord = function (q, ok) {
+    try { if (!V65_IN && q && typeof q.id === 'string' && q.id.indexOf('h-') === 0) v65Seed(); } catch (e) { }
     var out = _v65StatRecord.apply(this, arguments);
     try { if (!V65_IN && q && typeof q.id === 'string' && q.id.indexOf('h-') === 0) v65Record(q.id, ok); } catch (e) { }
     return out;
@@ -280,7 +282,7 @@ function v65Due() {
   v65Seed();
   var o = v65Store('hsrs'), live = v65LiveIds(), t = v65Today();
   return Object.keys(o).filter(function (id) { return live[id] && v65IsObj(o[id]) && String(o[id].due || '') <= t; })
-    .sort(function (a, b) { return String(o[a].due) < String(o[b].due) ? -1 : String(o[a].due) > String(o[b].due) ? 1 : (Number(o[a].r) - Number(o[b].r)) || (a < b ? -1 : 1); });
+    .sort(function (a, b) { return String(o[a].due) < String(o[b].due) ? -1 : String(o[a].due) > String(o[b].due) ? 1 : (Number(o[a].r)-Number(o[b].r)) || (a < b ? -1 : 1); });
 }
 function v65New() {
   var o = v65Store('hsrs'), rec = v65Records();
@@ -354,7 +356,7 @@ function v65Pours(h, meal) {
   var day = function (id) { return v65IsObj(o[id]) ? String(o[id].due || '') : ''; };
   var seed = v65Today();
   var mix = function (id) { var n = 0, s = id + seed; for (var i = 0; i < s.length; i++) n = (n * 31 + s.charCodeAt(i)) % 9973; return n; };
-  ids.sort(function (a, b) { return rank(a) - rank(b) || (day(a) < day(b) ? -1 : day(a) > day(b) ? 1 : 0) || mix(a) - mix(b); });
+  ids.sort(function (a, b) { return rank(a)-rank(b) || (day(a) < day(b) ? -1 : day(a) > day(b) ? 1 : 0) || mix(a)-mix(b); });
   return ids.slice(0, 5);
 }
 /* The checks: open lineup questions that touch the meal, his own call first, then the wine director's; twelve at most. */
@@ -898,7 +900,7 @@ function v65Tick() {
   var doc = v65Doc(), out = doc ? doc.getElementById('v65-left') : null;
   if (V65_CLOCK.left <= 0) { if (V65_CLOCK.t) clearInterval(V65_CLOCK.t); V65_CLOCK.t = null; if (out) out.textContent = v65W('clockDone'); return; }
   if (out) out.textContent = v65W('clockLeft', { n: V65_CLOCK.left });
-  V65_CLOCK.left--;
+  V65_CLOCK.left -= 1;
 }
 function v65Click(ev) {
   var node = ev && ev.target && ev.target.closest ? ev.target.closest('[data-v65]') : null;
