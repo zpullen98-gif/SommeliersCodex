@@ -275,7 +275,9 @@ async function run(over, parts, shots) {
       const wsBad = room.ws.filter((x) => { const [name] = x.split('|'); return !PAIRED.some((d) => d.name === name); });
       check('the Cellar Compass workshops stand on their served dishes (' + room.ws.length + ')', room.ws.length >= 4 && wsBad.length === 0 && !room.ws.some((x) => /Steak Tartare/.test(x)), ok(room.ws));
       const openNames = OPEN.map((id) => HOUSE.dishes.find((d) => d.id === id).name);
-      check('the open points name every dish whose printed pair the pack\'s pairing does not name (' + openNames.join(', ') + ')', openNames.length >= 2 && openNames.every((n) => room.open.indexOf(n) >= 0) && openNames.indexOf('The Snickers') >= 0 && openNames.indexOf('Lemon Tart') >= 0, room.open);
+      /* The pours edition (8 December) follows the owner's ruling: the dessert menu's printed pair is the first pick, so
+         no served dessert is an open point and the room draws no open section; a pack that differs again names each. */
+      check('the open points name every dish whose printed pair the pack\'s pairing does not name (' + (openNames.join(', ') || 'none, so no open section') + ')', (openNames.length ? openNames.every((n) => room.open.indexOf(n) >= 0) : room.open === '') && openNames.indexOf('The Snickers') < 0 && openNames.indexOf('Lemon Tart') < 0, room.open);
       /* a dish, two taps from the Wine list */
       await P.click('.v64-dishrow[data-v48-arg="d-8oncjhit"]'); await P.waitForTimeout(300);
       await shot(P, 'dish', true);
@@ -288,7 +290,7 @@ async function run(over, parts, shots) {
       check('a dish\'s screen: the glass, then the bottles in the ladder\'s order (value, sweet spot, splurge, half), as the pack pairs them', dish.view === 'housedish' && dish.arg === 'd-8oncjhit' && dish.glass[0] === kv(sn, 'pairing').wineId
         && JSON.stringify(dish.ladder) === JSON.stringify(lad.filter((x) => TIERS.indexOf(x.split(':')[0]) >= 0)) && dish.parent === '{"view":"housedishes"}', ok(dish));
       const mp = menuPair(sn);
-      check('where the dessert menu prints another pair, both stand, labelled: the pack\'s pairing and what the menu prints, word for word', dish.labels.indexOf('The pack\'s pairing') >= 0 && dish.menu.indexOf('The dessert menu prints') === 0 && dish.menu.indexOf(mp.text) > 0 && dish.glass.indexOf(mp.id) > 0, ok(dish));
+      check('where the dessert menu prints another pair, both stand; where the pack follows it, as the Snickers does now, the printed pair stands once, labelled First pick', mp && mp.id && mp.id === kv(sn, 'pairing').wineId && dish.glass[0] === mp.id && dish.labels[0] === 'First pick' && dish.labels.indexOf('The pack\'s pairing') < 0 && dish.menu === '', ok(dish));
       /* Find a wine reads the pairing ids */
       await go(P, '#/v/brennans');
       await P.fill('#v28-q', 'snickers'); await P.waitForTimeout(300);
@@ -413,9 +415,9 @@ const MUTATIONS = [
   ['a dish listed under one meal only', L, "    var inMeal = dishes.filter(function (d) { return Array.isArray(d.meals) && d.meals.indexOf(meal) >= 0; });", "    var inMeal = dishes.filter(function (d) { return Array.isArray(d.meals) && d.meals[0] === meal; });", 'the room lists every served paired dish', ['dishes']],
   ['a course left out of a tasting', L, "      (Array.isArray(t.courses) ? t.courses : []).forEach(function (c) {\n        var dishes", "      (Array.isArray(t.courses) ? t.courses : []).slice(1).forEach(function (c) {\n        var dishes", 'the tastings course by course', ['dishes']],
   ['a workshop on a dish off the menus', L, "  dishes.forEach(function (d) { v64Workshops(d).forEach(function (w) { ws.push({ d: d, w: w }); }); });", "  dishes.forEach(function (d) { v64Workshops(d).forEach(function (w) { ws.push({ d: d, w: w }); }); });\n  try { ws.push({ d: { name: 'Steak Tartare with Rye' }, w: v40Workshops()[0] }); } catch (e) { }", 'the Cellar Compass workshops', ['dishes']],
-  ['an open point left out', L, "function v64OpenPoints(h) { return v64PairedDishes(h).filter(function (d) { return v64PairDiffers(h, d); }); }", "function v64OpenPoints(h) { return v64PairedDishes(h).filter(function (d) { return v64PairDiffers(h, d) && d.name !== 'Lemon Tart'; }); }", 'the open points name every dish', ['dishes']],
+  ['an open point drawn where the pack follows the menu', L, "function v64OpenPoints(h) { return v64PairedDishes(h).filter(function (d) { return v64PairDiffers(h, d); }); }", "function v64OpenPoints(h) { return v64PairedDishes(h); }", 'the open points name every dish', ['dishes']],
   ['the ladder out of order', L, "var V64_TIERS = ['value', 'classic', 'splurge', 'half'];", "var V64_TIERS = ['half', 'value', 'classic', 'splurge'];", 'a dish\'s screen: the glass, then the bottles', ['dishes']],
-  ['the menu\'s pair hidden', L, "  if (mp && v64PairDiffers(h, d)) {", "  if (false) {", 'where the dessert menu prints another pair', ['dishes']],
+  ['the menu\'s pair drawn twice where the pack follows it', L, "  if (mp && v64PairDiffers(h, d)) {", "  if (mp) {", 'where the dessert menu prints another pair', ['dishes']],
   ['Find a wine blind to the pairing', L, "      if (st && v64Str(st.q)) html = v64LadderHtml(st.q) + html;", "", 'a typed dish on the Wine list', ['dishes']],
   ['a price the list does not print', L, "  var n = Number(m[1].replace(/,/g, ''));", "  var n = Math.round(Number(m[1].replace(/,/g, '')) / 10) * 10;", 'a price the list prints', ['list']],
   ['the Wine list left unsorted', L, "          return (st.v64sort === 'down' ? pb-pa : pa-pb) || at[a.id]-at[b.id];", "          return at[a.id]-at[b.id];", 'the Wine list sorts by the parsed price', ['list']],
