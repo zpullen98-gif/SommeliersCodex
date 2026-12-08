@@ -189,6 +189,7 @@ function v65Store(k) {
 }
 (function () {
   try { if (typeof ST_DEFAULTS !== 'undefined' && ST_DEFAULTS) ['hsrs', 'hmarks', 'hnote'].forEach(function (k) { if (!v65Own(ST_DEFAULTS, k)) ST_DEFAULTS[k] = {}; }); } catch (e) { }
+  try { if (typeof ST !== 'undefined' && ST) ['hsrs', 'hmarks', 'hnote'].forEach(function (k) { if (!v65IsObj(ST[k])) ST[k] = {}; }); } catch (e) { }
 })();
 
 /* =========== 1. the house schedule =========== */

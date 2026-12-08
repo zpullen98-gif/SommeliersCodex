@@ -73,7 +73,7 @@ async function run(over, parts) {
       return { context, page };
     }
     let base = '';
-    const plus = (n) => { const m = /^(\d+)-(\d+)-(\d+)$/.exec(base); const d = new Date(Date.UTC(+m[1], +m[2] - 1, +m[3] + n)); return d.toISOString().slice(0, 10); };
+    const plus = (n) => { const m = /^(\d+)-(\d+)-(\d+)$/.exec(base); const d = new Date(Date.UTC(+m[1], +m[2]-1, +m[3] + n)); return d.toISOString().slice(0, 10); };
     const ok = (o) => JSON.stringify(o).slice(0, 400);
 
     if (want('seed')) {
@@ -84,12 +84,12 @@ async function run(over, parts) {
       const days = Object.keys(by).sort();
       const cap = Math.ceil(SEEDED.length / 14);
       const allIn = SEEDED.every((x) => got.hsrs[x.id]);
-      const span = days.length && days[0] === plus(0) && days[days.length - 1] <= plus(13);
+      const span = days.length && days[0] === plus(0) && days[days.length-1] <= plus(13);
       check('a seeded device: every wine with records is scheduled, its backlog spread over a fortnight (' + SEEDED.length + ' wines, at most ' + cap + ' a day, today to the thirteenth day)',
         got.n > 0 && allIn && span && Math.max(...Object.values(by)) <= cap && days.length === 14, ok({ n: got.n, days: by }));
       const rungs = SEEDED.every((x) => got.hsrs[x.id] && got.hsrs[x.id].r === Math.min(3, x.s));
-      const order = SEEDED.slice().sort((a, b) => a.s - b.s || (a.id < b.id ? -1 : 1));
-      const weakFirst = order.every((x, i) => i === 0 || got.hsrs[x.id].due >= got.hsrs[order[i - 1].id].due);
+      const order = SEEDED.slice().sort((a, b) => a.s-b.s || (a.id < b.id ? -1 : 1));
+      const weakFirst = order.every((x, i) => i === 0 || got.hsrs[x.id].due >= got.hsrs[order[i-1].id].due);
       check('the seed reads the streak: the rung is the longest streak, at most the fourth, and the weakest are due first', rungs && weakFirst, ok(SEEDED.slice(0, 6).map((x) => [x.s, got.hsrs[x.id]])));
       const pastIn = PAST.filter((w) => got.hsrs[w.id] || got.due.indexOf(w.id) >= 0).map((w) => w.id);
       const run = await A.page.evaluate(() => { v65StartCards(); const r = S._v32run; return r ? r.cards.map((c) => c.id || (c.c && c.c.id) || '') : []; });
@@ -159,7 +159,7 @@ const MUTATIONS = [
   let failed = 0;
   shipped.forEach((r) => { console.log((r.pass ? '  ok    ' : '  FAIL  ') + r.name + (r.pass ? '' : '  :: ' + r.detail)); if (!r.pass) failed++; });
   console.log('');
-  console.log('--- the mutations (house schedule) ---');
+  console.log('the mutations (house schedule)');
   let caught = 0;
   const names = new Set(shipped.map((r) => r.name)), covered = new Set();
   for (const [what, rel, from, to, name, parts] of MUTATIONS) {
