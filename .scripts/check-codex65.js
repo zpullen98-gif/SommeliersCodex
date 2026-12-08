@@ -26,7 +26,7 @@ const { chromium } = loadPlaywright();
 const WRAPMAP = require(path.join(__dirname, 'wrap-map.cjs'));
 const mime = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.json': 'application/json', '.webmanifest': 'application/manifest+json', '.svg': 'image/svg+xml', '.webp': 'image/webp', '.png': 'image/png', '.woff2': 'font/woff2' };
 
-/* ---------- the pack, read here ---------- */
+/* the pack, read here */
 const HOUSE = JSON.parse(fs.readFileSync(path.join(shared, 'packs', 'brennans-new-orleans.v1.oothouse.json'), 'utf8')).house;
 const past = (x) => /^\s*Past /.test((x && x.section) || '');
 const kv = (x, k) => (x && x[k] && typeof x[k] === 'object' && x[k].by === 'person') ? x[k].value : null;
@@ -78,7 +78,7 @@ function voiceProblems(s) {
   if (s.indexOf(String.fromCharCode(0x2014)) >= 0) out.push('a long dash');
   if (s.indexOf(String.fromCharCode(0x2013)) >= 0) out.push('an en dash');
   if (/\x20-{1,2}\x20/.test(s)) out.push('a spaced hyphen');
-  if (/[^-]--[^-\w(]/.test(s.replace(/var\(--[\w-]+\)/g, ''))) out.push('a double hyphen');
+  if (/[^-]-{2}[^-\w(]/.test(s.replace(/var\(-{2}[\w-]+\)/g, ''))) out.push('a double hyphen');
   for (const ch of s) { const c = ch.codePointAt(0); if (c >= 0x2190) { out.push('a mark at or above U+2190'); break; } }
   return out;
 }
