@@ -434,7 +434,7 @@ const MUTATIONS = [
   ['sweet before still', L, "  ['still', 'sparkling', 'sweet'].forEach(function (k) {", "  ['sweet', 'sparkling', 'still'].forEach(function (k) {", 'On our list in order', ['grape']],
   ['All n showing eight', L, "    Array.prototype.forEach.call(doc.querySelectorAll('#v64-order .v64-more'), function (li) { li.hidden = false; });", "", 'All n shows every row', ['grape']],
   ['the tag left out of index.html', 'index.html', '<script src="js/codex64.js?v=1"></script>\n', '', 'index.html loads js/codex64.js once', ['static']],
-  ['the worker left at codex-v129', 'sw.js', "const CACHE = 'codex-v130';", "const CACHE = 'codex-v129';", 'sw.js is codex-v130 or later', ['static']],
+  ['the worker left at codex-v129', 'sw.js', "const CACHE = 'codex-v131';", "const CACHE = 'codex-v129';", 'sw.js is codex-v130 or later', ['static']],
   ['a dash in the words', L, "  sayIt: 'Say it',", "  sayIt: 'Say it " + String.fromCharCode(0x2014) + " aloud',", 'codex64.js: no dash of any spelling', ['static']],
   ['a let in the layer', L, "var V64_ARGS = {};", "let V64_ARGS = {};", 'codex64.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v29BarHtml === 'function') {\n  var _v64BarHtml", "if (true) {\n  var _v64BarHtml", 'codex64.js edits no earlier layer', ['static']],

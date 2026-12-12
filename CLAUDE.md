@@ -68,6 +68,37 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## Before service, aloud (codex65, 8 December 2026)
+
+The review's wave 3. `js/codex65.js`, loaded after codex64 and before boot (`?v=1`); the worker is `codex-v131`. It
+edits no earlier layer; every wrapper is typeof guarded and outermost; every shown string is in `V65_WORDS`; its CSS
+is in `v65-style`. Its gates are `.scripts/check-codex65.js` and `.scripts/check-house-schedule.js` (one check per
+rule, one mutation per check caught by name).
+
+- **The house schedule, `ST.hsrs`** (in codexStats, carried by the backup and joined on import with `v63Join`): one
+  entry a wine of the present list, `{ r, due, day }`, four rungs due after 1, 3, 7 and 14 days. Written by a wrapper
+  on `v27RecordHouse` (and on `statRecord` for a house question the quiz engine records itself): a pass climbs a rung,
+  a miss is the first rung, due tomorrow. A wine with records and no entry is seeded once from its longest streak,
+  the backlog spread over fourteen days, the weakest first. A past wine is never dealt; a wine with no record reads
+  "New on the list". `ST.hmarks` keeps the practice marks (quick marks, the ladder's and the list's), `ST.hnote` his
+  dated notes on lineup checks. House practice never counts toward the Court's readiness.
+- **Before service** stands on Rehearse in place of the daily doors and inside Home's Today card (codex62's three
+  doors kept): the meal he sets (`oot-study-meal-v1`), at most twelve open lineup checks touching the meal (his own
+  call first, then the wine director's) with his dated note, five pours aloud from the meal's pours only (its glasses,
+  its served dishes' first pick and second choice, its tasting's pours), one dish, one guest, Carry into service.
+- **Rehearse** shows nine doors: Our wine cards (the three daily decks in one row, dealt from the schedule), Quiz our
+  wine list, Say the pour, Our list by heart, Guest at the table, Pair the menu (Wine, Without alcohol, Both: ten a
+  round, the why open), the focused fold (which now holds the cellar selection, the wine cards, the producers' and
+  components' decks) and Rehearse service and tasting, then Browse the wine list.
+- **Say the pour**: scopes counted from the pack (By the glass, On the tastings, Tonight's ladder, a section, Not yet
+  said, Needs practice), a countdown at the length, a quick mode (Said it, Needs practice) kept as practice, never a
+  pass. **Our list by heart**: the ladder as a second mode (each served dish with four live bottles, four guest asks),
+  the list's calls worded as a guest asks, marks kept. **Quiz our wine list** deals its own questions (`h-<wine>-grape`,
+  `-place`, `-level`, `-neighbour`, `-ask`) in place of the filing ones. **Guest at the table**: chips Wine, Food, Bar.
+- **Pins moved**: check-house-only (the house's due is Our wine cards, `data-v65="cards"`) and check-house-flow (the
+  rehearsal's order is Before service then the nine doors; the cellar selection and wine cards are opened from the
+  focused fold).
+
 ## True tonight, the rest; the backup; the Court's schedule (codex63, 6 December 2026)
 
 The review's waves 0 and 1, what codex61 and codex62 left. `js/codex63.js`, loaded after codex62 and before boot
