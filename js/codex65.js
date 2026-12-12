@@ -219,10 +219,10 @@ function v65Records() {
   });
   return out;
 }
-/* The seed: every live wine with records and no entry, the weakest first, spread over a fortnight. */
-function v65Seed() {
-  if (typeof ST === 'undefined' || !ST) return 0;
-  var o = v65Store('hsrs'), live = v65LiveIds(), rec = v65Records();
+/* The seed: every live wine with records and no entry, the weakest first, spread over a fortnight. A screen reads
+   the seed through v65Plan and writes nothing; only a record, or a mark he gives, keeps it in ST.hsrs. */
+function v65SeedInto(o) {
+  var live = v65LiveIds(), rec = v65Records();
   var fresh = Object.keys(rec).filter(function (id) { return live[id] && !v65Own(o, id); });
   if (!fresh.length) return 0;
   fresh.sort(function (a, b) { return rec[a].s-rec[b].s || (a < b ? -1 : a > b ? 1 : 0); });
@@ -231,8 +231,19 @@ function v65Seed() {
     var off = Math.floor(i * V65_SPREAD / fresh.length);
     o[id] = { r: Math.min(V65_RUNGS.length-1, rec[id].s), due: v65Plus(off), day: t, seed: 1 };
   });
-  v65Save();
   return fresh.length;
+}
+function v65Seed() {
+  if (typeof ST === 'undefined' || !ST) return 0;
+  var n = v65SeedInto(v65Store('hsrs'));
+  if (n) v65Save();
+  return n;
+}
+function v65Plan() {
+  var src = (typeof ST !== 'undefined' && ST && v65IsObj(ST.hsrs)) ? ST.hsrs : {}, o = {};
+  Object.keys(src).forEach(function (k) { o[k] = src[k]; });
+  v65SeedInto(o);
+  return o;
 }
 function v65Step(id, ok) {
   if (typeof ST === 'undefined' || !ST || !id) return null;
@@ -272,16 +283,15 @@ if (typeof statRecord === 'function') {
   };
 }
 /* The day's state of a wine: due, new on the list, or due later. */
-function v65State(id) {
-  var o = (typeof ST !== 'undefined' && ST && v65IsObj(ST.hsrs)) ? ST.hsrs : {};
+function v65State(id, plan) {
+  var o = plan || ((typeof ST !== 'undefined' && ST && v65IsObj(ST.hsrs)) ? ST.hsrs : {});
   var r = o[id];
   if (!v65IsObj(r)) return v65Records()[id] ? { kind: 'due', due: v65Today() } : { kind: 'new' };
   return String(r.due || '') <= v65Today() ? { kind: 'due', due: r.due } : { kind: 'later', due: r.due };
 }
 /* The wines due today, of the present list only, the earliest and the lowest rung first. */
 function v65Due() {
-  v65Seed();
-  var o = v65Store('hsrs'), live = v65LiveIds(), t = v65Today();
+  var o = v65Plan(), live = v65LiveIds(), t = v65Today();
   return Object.keys(o).filter(function (id) { return live[id] && v65IsObj(o[id]) && String(o[id].due || '') <= t; })
     .sort(function (a, b) { return String(o[a].due) < String(o[b].due) ? -1 : String(o[a].due) > String(o[b].due) ? 1 : (Number(o[a].r)-Number(o[b].r)) || (a < b ? -1 : 1); });
 }
@@ -351,9 +361,8 @@ function v65MealPours(h, meal) {
 function v65Pours(h, meal) {
   var pours = v65MealPours(h, meal);
   var ids = v65Object(pours);
-  var o = v65Store('hsrs');
-  v65Seed();
-  var rank = function (id) { var s = v65State(id); return s.kind === 'due' ? 0 : s.kind === 'new' ? 1 : 2; };
+  var o = v65Plan();
+  var rank = function (id) { var s = v65State(id, o); return s.kind === 'due' ? 0 : s.kind === 'new' ? 1 : 2; };
   var day = function (id) { return v65IsObj(o[id]) ? String(o[id].due || '') : ''; };
   var seed = v65Today();
   var mix = function (id) { var n = 0, s = id + seed; for (var i = 0; i < s.length; i++) n = (n * 31 + s.charCodeAt(i)) % 9973; return n; };

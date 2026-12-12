@@ -257,13 +257,15 @@ async function step(name, fn) {
       const reh = await body();
       /* codex54: the house due is folded into one row, Wine cards to revisit (so no list-weak deck), and Recite
          your cellar and Quiz your cellar show only when the person holds bottles of her own (this profile holds none) */
-      const want = ['data-v53="housedue"', 'data-deck="producers"', 'data-deck="components"', 'data-deck="cellar-compass"', 'data-deck="list"', 'data-v32="drilllist"', 'data-go="housesay"', 'data-go="houserecite"', 'data-go="houseguest"', 'data-go="housepair"', 'data-deck="bottles"', 'data-deck="menu-words"'];
+      /* codex65: Before service replaces the daily doors, and the three daily decks are one row, Our wine cards
+         (data-v65="cards"), dealt from the house schedule; the cellar selection and the wine cards stay in the focused fold */
+      const want = ['data-v65="cards"', 'data-deck="producers"', 'data-deck="components"', 'data-deck="cellar-compass"', 'data-deck="list"', 'data-v32="drilllist"', 'data-go="housesay"', 'data-go="houserecite"', 'data-go="houseguest"', 'data-go="housepair"', 'data-deck="bottles"', 'data-deck="menu-words"'];
       const gone = ['data-deck="list-weak"', 'data-go="cellarrecite"', 'data-go="cellardrill"', 'data-go="flight"'];
       check('Service rehearsal holds the house\'s due, the producers\' and components\' decks, the cellar selection, the wine cards, the drills and the rehearsals, and no data-v32="due"; no second revisit deck, no Blind flight and no cellar rows without bottles of her own', want.every(w => reh.indexOf(w) >= 0) && reh.indexOf('data-v32="due"') < 0 && gone.every(w => reh.indexOf(w) < 0), want.filter(w => reh.indexOf(w) < 0).concat(gone.filter(w => reh.indexOf(w) >= 0)).join(', '));
-      const hd = await page.evaluate(() => { const b = document.querySelector('#v53-housedue'); const r = b ? b.getBoundingClientRect() : null; return { h: r ? Math.round(r.height) : 0, name: (document.querySelector('#v53-housedue .v25row-name') || {}).textContent || '', line: (document.querySelector('#v53-housedue .v25row-line') || {}).textContent || '' }; });
-      check('the house\'s due is the row Wine cards to revisit, it names the weak wine and its button is at least 44 px tall', hd.h >= 44 && hd.name === 'Wine cards to revisit' && /1 wine from our list to look at again/.test(hd.line), JSON.stringify(hd));
+      const hd = await page.evaluate(() => { const b = document.querySelector('#v65-doors [data-v65="cards"]'); const r = b ? b.getBoundingClientRect() : null; return { h: r ? Math.round(r.height) : 0, name: (b && b.querySelector('.v25row-name') || {}).textContent || '', line: (b && b.querySelector('.v25row-line') || {}).textContent || '' }; });
+      check('the house\'s due is the row Our wine cards, it counts the weak wine due today and its button is at least 44 px tall', hd.h >= 44 && hd.name === 'Our wine cards' && /^1 due today, /.test(hd.line), JSON.stringify(hd));
       await shot('houserehearsal');
-      await page.locator('#v53-housedue').click();
+      await page.locator('#v65-doors [data-v65="cards"]').click();
       await page.waitForFunction(() => S.view === 'deck' || S.view === 'housedeck' || S.view === 'flash');
       check('the house\'s due deals the weak wine under the house\'s word', await lit(page) === 'brennans', await lit(page));
       await go('#/v/housestudies');

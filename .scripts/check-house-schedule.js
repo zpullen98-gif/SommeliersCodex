@@ -79,7 +79,7 @@ async function run(over, parts) {
     if (want('seed')) {
       const A = await device({ q: seedQ(), days: {} });
       base = await A.page.evaluate(() => v65Today());
-      const got = await A.page.evaluate(() => { const n = Object.keys(ST.q).length; v32Go(v32Parse('#/v/houserehearsal'), 'push'); return { n, hsrs: JSON.parse(JSON.stringify(ST.hsrs || {})), due: v65Due() }; });
+      const got = await A.page.evaluate(() => { const n = Object.keys(ST.q).length; v32Go(v32Parse('#/v/houserehearsal'), 'push'); return { n, kept: Object.keys(ST.hsrs || {}).length, hsrs: JSON.parse(JSON.stringify(v65Plan())), due: v65Due() }; });
       const by = {}; Object.keys(got.hsrs).forEach((id) => { by[got.hsrs[id].due] = (by[got.hsrs[id].due] || 0) + 1; });
       const days = Object.keys(by).sort();
       const cap = Math.ceil(SEEDED.length / 14);
@@ -87,6 +87,7 @@ async function run(over, parts) {
       const span = days.length && days[0] === plus(0) && days[days.length-1] <= plus(13);
       check('a seeded device: every wine with records is scheduled, its backlog spread over a fortnight (' + SEEDED.length + ' wines, at most ' + cap + ' a day, today to the thirteenth day)',
         got.n > 0 && allIn && span && Math.max(...Object.values(by)) <= cap && days.length === 14, ok({ n: got.n, days: by }));
+      check('a screen reads the seed and writes nothing: Rehearse and the due list leave ST.hsrs as it stood', got.kept === 0, ok({ kept: got.kept }));
       const rungs = SEEDED.every((x) => got.hsrs[x.id] && got.hsrs[x.id].r === Math.min(3, x.s));
       const order = SEEDED.slice().sort((a, b) => a.s-b.s || (a.id < b.id ? -1 : 1));
       const weakFirst = order.every((x, i) => i === 0 || got.hsrs[x.id].due >= got.hsrs[order[i-1].id].due);
@@ -145,6 +146,7 @@ async function run(over, parts) {
 const MUTATIONS = [
   ['a backlog on one day', L, "    var off = Math.floor(i * V65_SPREAD / fresh.length);", "    var off = 0;", 'a seeded device', ['seed']],
   ['the seed blind to the streak', L, "    o[id] = { r: Math.min(V65_RUNGS.length-1, rec[id].s), due: v65Plus(off), day: t, seed: 1 };", "    o[id] = { r: 0, due: v65Plus(off), day: t, seed: 1 };", 'the seed reads the streak', ['seed']],
+  ['a screen writing the seed', L, "  v65SeedInto(o);\n  return o;\n}", "  v65Seed();\n  v65SeedInto(o);\n  return o;\n}", 'a screen reads the seed and writes nothing', ['seed']],
   ['a past wine dealt', L, "function v65LiveIds() { var o = {}; v65Wines(v65House()).forEach(function (w) { o[w.id] = 1; }); return o; }", "function v65LiveIds() { var o = {}; (v65House().wines || []).forEach(function (w) { o[w.id] = 1; }); return o; }", 'a past wine is never dealt', ['seed']],
   ['a new wine called due', L, "  if (!v65IsObj(r)) return v65Records()[id] ? { kind: 'due', due: v65Today() } : { kind: 'new' };", "  if (!v65IsObj(r)) return { kind: 'due', due: v65Today() };", 'a wine with no record is New on the list', ['step']],
   ['a rung skipped', L, "  rung = ok ? Math.min(V65_RUNGS.length-1, rung + 1) : 0;", "  rung = ok ? Math.min(V65_RUNGS.length-1, rung + 2) : 0;", 'four rungs', ['step']],

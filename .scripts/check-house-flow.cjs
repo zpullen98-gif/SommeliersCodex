@@ -166,7 +166,10 @@ const words = ['Wine list', 'Dishes', 'Service rehearsal', 'House reference'];
     check('Back keeps Watch the technique expanded and its opener focused', await page.locator('[data-v48-keep="videos"][open]').count() === 1 && await page.evaluate(id => document.activeElement.id === id, videoOpener));
 
     await mainView(page, 'houserehearsal');
-    check('service rehearsal presents recall, description and guest guidance in order', await page.locator('.v48-steps h3').allTextContents().then(text => text.join('|') === 'Recall the wine|Describe the pour|Guide the guest'));
+    /* codex65: Before service replaces the daily doors and the three steps are one row of nine doors; the cellar
+       selection and the wine cards are reached from the focused fold, opened first */
+    check('service rehearsal presents Before service, then recall, description and guest guidance in order', await page.locator('#v65-before').count() === 1 && await page.locator('#v65-doors > li .v25row-name').allTextContents().then(text => text.slice(0, 6).join('|') === 'Our wine cards|Quiz our wine list|Say the pour|Our list by heart|Guest at the table|Pair the menu'));
+    if (!await page.locator('[data-v48-keep="focused-rounds"][open]').count()) await page.locator('#v48-summary-focused-rounds').click();
     for (const id of ['cellar-compass','list']) {
       const selector = '[data-deck="' + id + '"]', opener = await page.locator(selector).first().getAttribute('id');
       await page.locator(selector).first().click(); await page.waitForFunction(() => S.view === 'deck');
@@ -182,7 +185,7 @@ const words = ['Wine list', 'Dishes', 'Service rehearsal', 'House reference'];
       if (!await page.evaluate(id => document.activeElement.id === id, opener)) console.error('Rehearsal focus:', key, opener, await page.evaluate(() => ({ actual:document.activeElement.id, text:document.activeElement.textContent.slice(0,120), remembered:V32.focusFor[location.href], hash:location.hash })));
       check(key + ' returns to its own activity button', await page.evaluate(id => document.activeElement.id === id, opener));
     }
-    await page.locator('#v48-summary-focused-rounds').click();
+    if (!await page.locator('[data-v48-keep="focused-rounds"][open]').count()) await page.locator('#v48-summary-focused-rounds').click();
     const focused = await page.locator('[data-v48-keep="focused-rounds"] [data-deck]').evaluateAll(nodes => nodes.map(node => node.dataset.deck));
     check('focused rounds retain every existing menu and floor section deck', await page.evaluate(ids => v32Sections().every(sec => ids.includes('list:' + v32Slug(sec.section))) && v32FloorSections().every(sec => ids.includes('bottles:' + v32Slug(sec.section))) && ids.includes('menu-words') && ids.includes('bottles'), focused));
     const focusDeck = focused.find(id => id.startsWith('bottles:'));
