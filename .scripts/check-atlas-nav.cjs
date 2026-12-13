@@ -138,9 +138,11 @@ async function routeFiles(context) {
 
     /* the Library is More's */
     await page.locator('#nav-more').click(); await view(page, 'more');
-    ok('More opens with The Library: Practise, The question bank and The reading rooms, More lit', await owner(page, 'more')
-      && await page.locator('.v55-libgroup [data-go="v55lib"]').evaluateAll(nodes => nodes.map(n => n.querySelector('.v25row-name').textContent).join('|') === 'Practise|The question bank|The reading rooms'));
-    await page.locator('#v55-lib-bank').click(); await view(page, 'library');
+    /* codex66: one name per view, so each row is named as the page it opens names itself */
+    const libNames = await page.evaluate(() => 'Practise|The ' + (typeof v53cLvName === 'function' ? v53cLvName(activeLevel) : LEVELS[activeLevel].name) + ' question bank|Library');
+    ok('More opens with Practise and the Library: Practise, The question bank of his level and Library, More lit', await owner(page, 'more')
+      && await page.locator('.v55-libgroup [data-go="v55lib"]').evaluateAll((nodes, want) => nodes.map(n => n.querySelector('.v25row-name').textContent).join('|') === want, libNames));
+    await page.locator('#v55-lib-reading').click(); await view(page, 'library');
     ok('a Library row opens the Library (#/library), More lit, with no atlas section', await owner(page, 'more') && await page.evaluate(() => /^#\/library/.test(location.hash)) && await page.locator('.v53-atlas, [data-to="v53-atlas-h"]').count() === 0);
     await back(page, 'more');
     ok('Back from the Library returns to More', await owner(page, 'more'));

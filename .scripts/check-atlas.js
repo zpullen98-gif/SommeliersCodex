@@ -346,14 +346,16 @@ async function main() {
   drawn.push(['More', more]);
   const firstGroup = /<\/h2><\/div>(<section[^>]*>[\s\S]*?<\/section>)/.exec(more);
   const fg = firstGroup ? firstGroup[1] : '';
-  check('More\'s first group is The Library', /class="v32-group v55-libgroup"/.test(fg) && /<h3[^>]*>The Library<\/h3>/.test(fg), fg.slice(0, 200));
+  /* codex66: one name per view; the group is Practise and the Library, each row named as the page it opens names itself */
+  check('More\'s first group is Practise and the Library', /class="v32-group v55-libgroup"/.test(fg) && /<h3[^>]*>Practise and the Library<\/h3>/.test(fg), fg.slice(0, 200));
   const libRows = attr(fg, /data-go="v55lib" data-arg="([^"]*)"/g);
   const libNames = attr(fg, /<span class="v25row-name">([^<]*)<\/span>/g);
-  check('its rows: Practise, The question bank, The reading rooms, to their sections in order', JSON.stringify(libRows) === JSON.stringify(['v53-practise-h', 'v53-bank-h', 'v53-reading-h']) && JSON.stringify(libNames) === JSON.stringify(['Practise', 'The question bank', 'The reading rooms']), libRows.join(' ') + ' | ' + libNames.join(' '));
+  const bankName = A.G('"The " + (typeof v53cLvName === "function" ? v53cLvName(activeLevel) : LEVELS[activeLevel].name) + " question bank"');
+  check('its rows: Practise, The question bank of his level, Library, in order', JSON.stringify(libRows) === JSON.stringify(['v53-practise-h', 'v53-bank-h', 'v53-reading-h']) && JSON.stringify(libNames) === JSON.stringify(['Practise', bankName, 'Library']), libRows.join(' ') + ' | ' + libNames.join(' '));
   check('More\'s own groups follow it (the record, the backup, the Maître d\')', more.indexOf('v55-libgroup') < more.indexOf('v32-more-rec') && more.indexOf('v32-more-rec') > 0, more.slice(0, 300));
-  const opened = A.G('(function () { v32Go({ view: "more" }, "push"); var n = history.length; v25Go("v55lib", "v53-bank-h"); return JSON.stringify({ view: S.view, hash: location.hash, n: history.length - n, parent: v32ParentRoute() }); })()');
+  const opened = A.G('(function () { v32Go({ view: "more" }, "push"); var n = history.length; v25Go("v55lib", "v53-reading-h"); return JSON.stringify({ view: S.view, hash: location.hash, n: history.length - n, parent: v32ParentRoute() }); })()');
   const O = JSON.parse(opened);
-  check('a row opens the Library (#/library), one entry pushed, its cold parent More', O.view === 'library' && /^#\/library/.test(O.hash) && O.n === 1 && O.parent.view === 'more', opened);
+  check('the Library row opens the Library (#/library), one entry pushed, its cold parent More', O.view === 'library' && /^#\/library/.test(O.hash) && O.n === 1 && O.parent.view === 'more', opened);
 
   /* ================================================================ */
   section('5. the Library without the atlas');
