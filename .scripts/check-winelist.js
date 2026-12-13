@@ -1053,7 +1053,7 @@ async function main() {
   check('codex29.js names nobody', !/Lizzy/.test(src));
   const cache60 = Number((sw.match(/const CACHE = '(?:oot-)?codex-v(\d+)';/) || [])[1] || 0);
   check('sw.js is codex-v124 or later and lists ./js/codex60.js once, after ./js/codex59.js', cache60 >= 124 && sw.split("'./js/codex60.js'").length === 2 && sw.indexOf("'./js/codex60.js'") > sw.indexOf("'./js/codex59.js'"), 'codex-v' + cache60);
-  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') > scripts.indexOf('codex60.js') && scripts.slice(scripts.indexOf('codex60.js') + 1, scripts.indexOf('boot.js')).every((f) => /^codex6\d\.js$/.test(f)));
+  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') > scripts.indexOf('codex60.js') && scripts.slice(scripts.indexOf('codex60.js') + 1, scripts.indexOf('boot.js')).every((f) => /^(codex6\d|data-[a-z-]+)\.js$/.test(f)));
   /* the chain rule: no list of the chain in any gate here goes from codex59.js to boot.js, or ends at codex59.js,
      without codex60.js between */
   const chainBad = [];
@@ -1188,7 +1188,7 @@ function mutations() {
     ['a word written outside V60_WORDS', C60, "'<p class=\"v60-pasttag\">' + v60Esc(v60W('pastCard')) + '</p>'", "'<p class=\"v60-pasttag\">No longer on the list, kept to be read.</p>'", 'every word codex60 shows is V60_WORDS'],
     ['a selector outside .wrap', C60, "    '.wrap .v60-whole{margin:14px 0 10px}',", "    '.v60-whole{margin:14px 0 10px}',", 'every selector of the v60-style element'],
     ['the tag left out of index.html', 'index.html', '<script src="js/codex60.js?v=1"></script>\n', '', 'index.html loads js/codex60.js once'],
-    ['the worker left at codex-v123', 'sw.js', "const CACHE = 'codex-v131';", "const CACHE = 'codex-v123';", 'sw.js is codex-v124 or later'],
+    ['the worker left at codex-v123', 'sw.js', "const CACHE = 'codex-v132';", "const CACHE = 'codex-v123';", 'sw.js is codex-v124 or later'],
     ['the worker not listing codex60.js', 'sw.js', "  './js/codex60.js',\n", '', 'sw.js is codex-v124 or later'],
     ['a gate list going from codex59.js to boot.js', 'gates', "const tail = require(path.join(__dirname, 'lib', 'chain.cjs')).after(JS, [", "const tail = ['codex59.js', '" + "boot.js'] || require(path.join(__dirname, 'lib', 'chain.cjs')).after(JS, [", 'the chain rule']
   ];

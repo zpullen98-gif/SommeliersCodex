@@ -23,7 +23,7 @@
       the Library, Quizzes and the bank draw no house deck, no house door, no wine or house question id and never
       "our list" or "My restaurant"; ten quick deals carry no house question, two from the regions and eight from
       the level's bank; Due today is the level's alone and deals no house question; the Library's search for
-      Minuty, Brennan and Champagne finds no house wine, no record of the person's own and no Compass row
+      Minuty, Brennan and Champagne finds no house wine outside Find's own two groups (codex66), no record of the person's own and no Compass row
    5. every piece taken off is found in its room: the house's due (one row, Wine cards to revisit, as codex54 folds
       it), the producers' and the components' decks, the cellar selection, the wine cards, the drills and the
       rehearsals in Service rehearsal, with no second revisit deck, no Blind flight and no cellar rows for a person
@@ -244,8 +244,11 @@ async function step(name, fn) {
         await page.fill('#cf-in', q);
         await page.waitForTimeout(450);
         const found = await page.evaluate(() => (document.getElementById('cf-in-out') || document.getElementById('cf-out') || { innerHTML: '' }).innerHTML);
-        const probs = sweepProblems(found, false).concat(/v44-group-(wines|own)|cellarcompass/.test(found) ? ['a wines, own or Compass group'] : []);
-        check('the Library\'s search for ' + q + ' finds no house wine, no record of the person\'s own and no Compass row' + (q === 'Champagne' ? ', and finds the Codex\'s own' : ''), probs.length === 0 && (q !== 'Champagne' || found.replace(/<[^>]+>/g, '').length > 40), probs.join('; '));
+        /* codex66 moves this pin: Find is one index with two doors, so the Library draws the house's facts and the
+           list's sections in Find's own two groups (v66house, v66list); outside them the old rule holds whole */
+        const rest = found.replace(/<section class="v44-result-group" aria-labelledby="v44-group-v66(house|list)">[\s\S]*?<\/section>/g, '');
+        const probs = sweepProblems(rest, false).concat(/v44-group-(wines|own)|cellarcompass/.test(found) ? ['a wines, own or Compass group'] : []);
+        check('the Library\'s search for ' + q + ' finds no house wine outside Find\'s own two groups, no record of the person\'s own and no Compass row' + (q === 'Champagne' ? ', and finds the Codex\'s own' : ''), probs.length === 0 && (q !== 'Champagne' || rest.replace(/<[^>]+>/g, '').length > 40), probs.join('; '));
       }
       const help = await page.evaluate(() => (document.getElementById('cf-in-help') || { textContent: '' }).textContent);
       check('the search help names no restaurant', help.length > 0 && help.indexOf('restaurant') < 0, help);
