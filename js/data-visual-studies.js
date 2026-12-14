@@ -377,6 +377,14 @@ var CODEX_VISUAL_STUDIES = {
     "w-5622vopw": [
       "service-bottle-check"
     ],
+    "w-xwm6zzia": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
+    "w-z09feiw2": [
+      "service-bottle-check",
+      "service-sparkling-control"
+    ],
     "w-mgnwvxmr": [
       "service-bottle-check"
     ],
