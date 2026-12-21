@@ -68,6 +68,40 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## One grape page (codex68, 21 December 2026)
+
+The review's wave 4, its third row. `js/codex68.js`, loaded after codex67 and before boot (`?v=1`); the worker is
+`codex-v134`. It edits no earlier layer and no data body; its one wrapper (`render`) is typeof guarded and outermost;
+every shown string is in `V68_WORDS`; its CSS is in `v68-style`. It works on the drawn page after each render, as
+codex63 and codex64 do, so `v53GrapeHtml` and `v53GrapesRootHtml` (and every gate that reads them) are unchanged. Its
+gate is `.scripts/check-codex68.js` (nineteen checks, one mutation per check caught by name; `CODEX_SHOTS` for the walk).
+
+- **One structure card** (`#v68-structure`), ahead of At the table: two labelled lines, The grape (the table's
+  `glass.structure`) and The Court's grid, as examined (each read of `v53ReadsOf`, its rows said as words, "Medium plus"
+  and never "Medium +"; a grape off the Court's list says so). A door, Present it in ten seconds. codex53's Colour and
+  structure section is folded shut.
+- **One region section** (`#v68-regions`, Where it grows): every region and country the join names for the grape,
+  under its country (the four US sheets as United States), the countries in order, a country's own page first as All
+  of it, each place once. The old section's Region articles and Countries lists are hidden; its prose stays.
+- **At our tables** (`#v68-tables`), straight after codex64's By the glass tonight and On our list: every served dish
+  whose pairing ladder (`v64Ladder`) names one of the grape's wines on the present list, a door each with the wine and
+  its rung. A past dish never (`v60IsPast`); Agnolotti del Plin, Lamb Shank en Croûte, Cherries Jubilee and The Snickers
+  are served and drawn.
+- **Five sticky chips** (`#v68-chips`): Structure, At the table, On our list, At our tables, Regions, standing under
+  codex32's sticky Back. A chip is drawn only when its section is drawn and holds more than its heading. codex53's row
+  of thirteen chips is hidden.
+- **Present it at ten seconds**: on `#/v/grapepresent/<slug>` the ask is the ten second line, with codex65's clock
+  (`V65_CLOCK`, `v65Tick`) started at `V68_SECS` (ten); revealed, the ten second line leads and the forty five second
+  line and the sale fold under Longer.
+- **The Grapes root**: a find box (`#v68-q`; accents optional, words read at their start, `v66Tokens`' short forms, the
+  name, the Court's name and the table's aliases); a hit opens the grape and never changes the level. One Grape cards
+  door (`#v68-cards`) folds every deck (the cards at the table, the grape cards, white, red, every grape), moved under it,
+  never taken off; the list of 75 stays below.
+- **Cold**: a grape page drawn before the house arrives marks `V61_BOOT.drew.grape`, so codex61's wake draws it again
+  with its house sections (codex64's and this layer's), which a cold load used to lose.
+- **No address minted**: `#/v/grape/<slug>`, `#/v/grapes` and `#/v/grapepresent/<slug>` keep theirs.
+- **Pins moved**: check-codex61 to 67 and check-winelist (their worker mutations start from `codex-v134`).
+
 ## One producer (codex67, 21 December 2026)
 
 The review's wave 4, its second row. `js/codex67.js`, loaded after codex66 and before boot (`?v=1`), with its data file
