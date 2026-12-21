@@ -173,6 +173,7 @@ async function run(over, parts, shots) {
       await go(P, '#/v/grape/sangiovese');
       await P.evaluate(() => document.getElementById('v68-present').click()); await P.waitForTimeout(300);
       const v = await P.evaluate(() => ({ view: S.view, arg: v32Arg('grapepresent') }));
+      const card0 = await P.evaluate(() => (document.querySelector('.v57-pcard') || {}).innerText || '');
       await P.evaluate(() => document.getElementById('v68-clockgo').click());
       const start = await P.evaluate(() => (document.getElementById('v65-left') || {}).textContent || '');
       await shot(P, 'present-clock');
@@ -181,8 +182,10 @@ async function run(over, parts, shots) {
       await P.evaluate(() => document.getElementById('v57-reveal').click()); await P.waitForTimeout(300);
       const shown = await P.evaluate(() => ({ ten: ((document.querySelector('#v68-ten .v68-ten') || {}).textContent || ''), want: v57T('sangiovese').lines.s10, fold: !!document.querySelector('details.v68-longer:not([open]) section.v57-ptable'), mark: !!document.getElementById('v57-mark-yes') }));
       await shot(P, 'present-shown');
+      const card1 = await P.evaluate(() => (document.querySelector('.v57-pcard') || {}).innerText || '');
+      const noLong = card0.length > 0 && !/forty.five/i.test(card0) && !/forty.five/i.test(card1);
       check('Present it at ten seconds: the grape page\'s door, a countdown from ten, the ten second line shown and the longer lines folded',
-        v.view === 'grapepresent' && v.arg === 'sangiovese' && start === '10 seconds' && later === '9 seconds' && shown.ten === shown.want && shown.fold && shown.mark, ok({ v, start, later, shown }));
+        v.view === 'grapepresent' && v.arg === 'sangiovese' && start === '10 seconds' && later === '9 seconds' && shown.ten === shown.want && shown.fold && shown.mark && noLong, ok({ v, start, later, shown, noLong }));
       await A.context.close();
     }
 
@@ -250,6 +253,7 @@ const MUTATIONS = [
   ['a chip to no section', L, "  var chips = V68_CHIPS.filter(function (c) { return v68Filled(doc, c[0]); });", "  var chips = V68_CHIPS.slice();", 'five sticky chips', ['page']],
   ['the chips behind Back', L, "    if (top > 0) nav.style.top = top + 'px';", "    void top;", 'the chips stay in sight', ['page']],
   ['the countdown not ten', L, "var V68_SECS = 10;", "var V68_SECS = 20;", 'Present it at ten seconds', ['present']],
+  ['the forty five second ask left showing', L, "  if (ask) ask.hidden = true;\n", '', 'Present it at ten seconds', ['present']],
   ['accents required by the find box', L, "  return ' ' + v68Fold(names.join(' ')) + ' ';", "  return ' ' + names.join(' ').toLowerCase().replace(/[^a-z0-9\\u00c0-\\u024f]+/g, ' ') + ' ';", 'the root\'s find box', ['root']],
   ['the cards door not drawn', L, "  v68After(find, door);", "  void door;", 'one Grape cards door', ['root']],
   ['a level changed by the find box', L, "    if (slug && typeof v32Go === 'function') v32Go({ view: 'grape', arg: slug }, 'push');", "    if (typeof applyLevel === 'function') applyLevel(activeLevel === 'master' ? 'intro' : 'master', true);\n    if (slug && typeof v32Go === 'function') v32Go({ view: 'grape', arg: slug }, 'push');", 'a hit never changes the level', ['root']],

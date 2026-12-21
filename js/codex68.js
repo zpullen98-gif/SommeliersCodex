@@ -315,6 +315,7 @@ function v68Present(root) {
   var ten = t && t.lines ? v68Str(t.lines.s10) : '';
   if (!ten) return;
   var ask = page.querySelector('.v57-pcard .v57-pask');
+  if (ask) ask.hidden = true;
   if (ask && !page.querySelector('#v68-clock')) {
     v68After(ask, v68Node(doc, '<div class="v65-clock v68-clock" id="v68-clock"><p class="v68-tenask">' + v68Esc(v68W('tenAsk')) + '</p><button type="button" class="btn small ghost" data-v68="clock" id="v68-clockgo">' + v68Esc(v68W('clock')) + '</button> <span id="v65-left" aria-live="polite"></span></div>'));
   }
