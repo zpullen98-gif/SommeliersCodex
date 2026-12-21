@@ -160,7 +160,7 @@ function v68Regions(slug) {
     else by[gname].places.push({ arg: 'country:' + t, name: v68W('allOf', { name: v68Str(c.name) || t }), c: 0 });
   });
   return Object.keys(by).sort(function (x, y) { return x.localeCompare(y); }).map(function (k) {
-    by[k].places.sort(function (x, y) { return (x.c - y.c) || x.name.localeCompare(y.name); });
+    by[k].places.sort(function (x, y) { return (x.c-y.c) || x.name.localeCompare(y.name); });
     return by[k];
   });
 }
