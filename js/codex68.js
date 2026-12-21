@@ -272,7 +272,14 @@ function v68GrapePage(root, slug) {
   var steps = page.querySelector('nav.v53-steps');
   if (steps) steps.hidden = true;
   var chips = v68ChipsHtml(doc);
-  if (chips) v68After(head, v68Node(doc, chips));
+  if (chips) {
+    var nav = v68Node(doc, chips);
+    v68After(head, nav);
+    /* the chips stand under codex32's sticky Back, never behind it */
+    var back = root.querySelector('.v32back');
+    var top = back ? Math.round(back.getBoundingClientRect().height) : 0;
+    if (top > 0) nav.style.top = top + 'px';
+  }
 }
 
 /* =========== 5. present it at ten seconds =========== */
@@ -460,7 +467,7 @@ function v68Input(ev) {
   css.textContent = [
     '.wrap .v68-chips{position:sticky;top:0;z-index:6;background:var(--bg);margin:0 0 8px;padding:6px 0;display:flex;flex-wrap:nowrap;overflow-x:auto;gap:6px}',
     '.wrap .v68-chips .v28-chip{flex:0 0 auto;min-height:44px;white-space:nowrap}',
-    '.wrap #v68-structure,.wrap #v57-table-h,.wrap #v64-grape,.wrap #v68-tables,.wrap #v68-regions{scroll-margin-top:64px}',
+    '.wrap #v68-structure,.wrap #v57-table-h,.wrap #v64-grape,.wrap #v68-tables,.wrap #v68-regions{scroll-margin-top:124px}',
     '.wrap .v68-structure{margin:8px 0 12px}',
     '.wrap .v68-two{margin:4px 0 8px}',
     '.wrap .v68-two dt{font-weight:600;color:var(--gold-soft);margin-top:8px}',

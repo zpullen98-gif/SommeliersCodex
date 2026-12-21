@@ -12,7 +12,7 @@
    The rules: the layer wired after codex67, the worker moved; the voice and the chain's
    rules; one structure card with two labelled lines, "Medium plus" and never "Medium +";
    one region section by country, each region once; At our tables, served dishes only; five
-   sticky chips, none to an empty section; Present it at ten seconds; the root's find box
+   sticky chips, none to an empty section, in sight under Back; Present it at ten seconds; the root's find box
    (accents optional, word starts, the level never changed, "sangiovese" in one tap) and its
    one Grape cards door; a grape page drawn cold keeping its house sections. */
 'use strict';
@@ -163,6 +163,8 @@ async function run(over, parts, shots) {
       await go(P, '#/v/grape/chardonnay');
       await P.evaluate(() => document.querySelector('#v68-chips [data-to="v68-regions"]').click()); await P.waitForTimeout(250);
       await shot(P, 'chardonnay-regions');
+      const landed = await P.evaluate(() => { const b = document.querySelector('.v32back').getBoundingClientRect(), c = document.getElementById('v68-chips').getBoundingClientRect(), t = document.getElementById('v68-regions').getBoundingClientRect(); return { back: Math.round(b.bottom), chips: [Math.round(c.top), Math.round(c.bottom)], target: Math.round(t.top) }; });
+      check('the chips stay in sight: a jump lands its section under the sticky chips, the chips under Back', landed.chips[0] >= landed.back-1 && landed.target >= landed.chips[1]-1 && landed.target < 400, ok(landed));
       await A.context.close();
     }
 
@@ -246,6 +248,7 @@ const MUTATIONS = [
   ['a region drawn twice', L, "    if (a) by[gname].places.push({ arg: 'region:' + t, name: v68Str(a.name) || t, c: 1 });", "    if (a) { by[gname].places.push({ arg: 'region:' + t, name: v68Str(a.name) || t, c: 1 }); by[gname].places.push({ arg: 'region:' + t, name: v68Str(a.name) || t, c: 1 }); }", 'the regions', ['page']],
   ['a past dish under At our tables', L, "  (Array.isArray(h.dishes) ? h.dishes : []).filter(v68Served).forEach(", "  (Array.isArray(h.dishes) ? h.dishes : []).forEach(", 'At our tables', ['page']],
   ['a chip to no section', L, "  var chips = V68_CHIPS.filter(function (c) { return v68Filled(doc, c[0]); });", "  var chips = V68_CHIPS.slice();", 'five sticky chips', ['page']],
+  ['the chips behind Back', L, "    if (top > 0) nav.style.top = top + 'px';", "    void top;", 'the chips stay in sight', ['page']],
   ['the countdown not ten', L, "var V68_SECS = 10;", "var V68_SECS = 20;", 'Present it at ten seconds', ['present']],
   ['accents required by the find box', L, "  return ' ' + v68Fold(names.join(' ')) + ' ';", "  return ' ' + names.join(' ').toLowerCase().replace(/[^a-z0-9\\u00c0-\\u024f]+/g, ' ') + ' ';", 'the root\'s find box', ['root']],
   ['the cards door not drawn', L, "  v68After(find, door);", "  void door;", 'one Grape cards door', ['root']],
