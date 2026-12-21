@@ -160,7 +160,7 @@ function v67LongDate(iso) {
   var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || ''));
   if (!m) return String(iso || '');
   var months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-  return Number(m[3]) + ' ' + months[Number(m[2]) - 1] + ' ' + m[1];
+  return Number(m[3]) + ' ' + months[Number(m[2])-1] + ' ' + m[1];
 }
 /* the lines of a key, one a page, the page shown left out (here: { src, id }) */
 function v67Lines(key, here) {

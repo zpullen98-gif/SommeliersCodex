@@ -55,6 +55,7 @@ const ALIASES = [
   ['Domaine Maurice Charleux', 'Domaine Maurice Charleux et Fils'],
   ['Domaine Trapet', 'Domaine Trapet Père et Fils'],
   ['Duckhorn', 'Duckhorn Vineyards'],
+  ['F.E. Trimbach', 'Trimbach'],
   ['Gaia', 'Gaia Wines'],
   ['Grgich Hills', 'Grgich Hills Estate'],
   ['Hanzell', 'Hanzell Vineyards'],
@@ -64,6 +65,7 @@ const ALIASES = [
   ['López de Heredia', 'R. López de Heredia Viña Tondonia'],
   ['Peter Michael', 'Peter Michael Winery'],
   ['Remelluri', 'La Granja Nuestra Señora de Remelluri'],
+  ['Mirabelle (Schramsberg)', 'Schramsberg Vineyards'],
   ['Royal Tokaji', 'The Royal Tokaji Wine Company'],
   ['Schramsberg', 'Schramsberg Vineyards'],
   ['Silver Oak', 'Silver Oak Cellars'],
@@ -123,8 +125,13 @@ function build() {
     const mine = (c.itemIds || []).map((id) => wines[id]).filter(Boolean);
     if (!mine.length) return;
     const who = String(p.who).trim();
-    const names = [who, short(who)].concat(mine.map((w) => w.producer), mine.map((w) => short(w.producer)));
-    add('house', c.id, short(who), names, { texts: [p.where].concat(mine.map((w) => w.region)), type: String(p.type || ''), served: mine.some((w) => !isPast(w)) });
+    /* codex38 links the producer to its library page by every name it reads (the who, then its wines' producers);
+       the join reads the wines' producer as a name of its own only when its wines print one producer, so a house
+       whose wines carry two houses (Piper-Heidsieck's Rare) never draws the second in */
+    const read = [who, short(who)].concat(mine.map((w) => w.producer), mine.map((w) => short(w.producer)));
+    const one = new Set(mine.map((w) => bare(w.producer))).size === 1;
+    const names = [who, short(who)].concat(one ? mine.map((w) => w.producer) : []);
+    add('house', c.id, short(who), names, { read, texts: [p.where].concat(mine.map((w) => w.region)), type: String(p.type || ''), served: mine.some((w) => !isPast(w)) });
   });
   Object.values(wines).forEach((w) => { if (String(w.producer || '').trim()) add('wine', w.id, w.producer, [w.producer, short(w.producer)], { texts: [w.region], past: isPast(w) }); });
   const groupOf = {};
@@ -146,6 +153,16 @@ function build() {
   const join = (a, b) => { a = find(a); b = find(b); if (a !== b) up[Math.max(a, b)] = Math.min(a, b); };
   const at = new Map(items.map((it, i) => [it, i]));
   const libIx = (id) => (libById[id] ? at.get(libById[id]) : -1);
+  /* codex38's link of a house producer to its library page: whole names first, then a bare name one page holds */
+  const libWhole = new Map(), libBare1 = new Map();
+  items.forEach((it) => { if (it.src !== 'lib') return; it.names.forEach((n) => { if (!libWhole.has(whole(n))) libWhole.set(whole(n), it); const b = bare(n); libBare1.set(b, libBare1.has(b) && libBare1.get(b) !== it ? null : it); }); const s = short(it.name); if (s !== it.name) { const b = bare(s); libBare1.set(b, libBare1.has(b) && libBare1.get(b) !== it ? null : it); } });
+  items.forEach((it) => {
+    if (it.src !== 'house') return;
+    let hit = null;
+    it.read.some((n) => { hit = libWhole.get(whole(n)) || null; return !!hit; });
+    if (!hit) it.read.some((n) => { hit = libBare1.get(bare(n)) || null; return !!hit; });
+    if (hit) it.pid = hit.id;
+  });
   items.forEach((it, i) => { if (it.pid && libIx(it.pid) >= 0) join(i, libIx(it.pid)); });
   /* names: whole first, then bare; a bare name two library pages share answers neither (codex38's rule) */
   const byWhole = new Map(), byBare = new Map(), libBare = new Map();
