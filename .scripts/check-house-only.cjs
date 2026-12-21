@@ -245,8 +245,10 @@ async function step(name, fn) {
         await page.waitForTimeout(450);
         const found = await page.evaluate(() => (document.getElementById('cf-in-out') || document.getElementById('cf-out') || { innerHTML: '' }).innerHTML);
         /* codex66 moves this pin: Find is one index with two doors, so the Library draws the house's facts and the
-           list's sections in Find's own two groups (v66house, v66list); outside them the old rule holds whole */
-        const rest = found.replace(/<section class="v44-result-group" aria-labelledby="v44-group-v66(house|list)">[\s\S]*?<\/section>/g, '');
+           list's sections in Find's own two groups (v66house, v66list); outside them the old rule holds whole.
+           codex67 moves it once more: Find's Producers group (v67prod) names producers, a producer on our list said so,
+           and holds no wine; it stands beside Find's two groups */
+        const rest = found.replace(/<section class="v44-result-group" aria-labelledby="v44-group-v6(?:6house|6list|7prod)">[\s\S]*?<\/section>/g, '');
         const probs = sweepProblems(rest, false).concat(/v44-group-(wines|own)|cellarcompass/.test(found) ? ['a wines, own or Compass group'] : []);
         check('the Library\'s search for ' + q + ' finds no house wine outside Find\'s own two groups, no record of the person\'s own and no Compass row' + (q === 'Champagne' ? ', and finds the Codex\'s own' : ''), probs.length === 0 && (q !== 'Champagne' || rest.replace(/<[^>]+>/g, '').length > 40), probs.join('; '));
       }
