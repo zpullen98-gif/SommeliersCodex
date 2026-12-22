@@ -68,6 +68,45 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## One region page (codex69, 22 December 2026)
+
+The review's wave 4, its fourth row. `js/codex69.js`, loaded after codex68 and before boot (`?v=1`); the worker is
+`codex-v135`. It edits no earlier layer and no data body; its one wrapper (`render`) is typeof guarded and outermost;
+every shown string is in `V69_WORDS`; its CSS is in `v69-style`. It works on the drawn page after each render, as
+codex68 does, so codex39's, codex55's and codex56's region HTML (and every gate that reads it) is unchanged. Its gate is
+`.scripts/check-codex69.js` (twenty one checks, one mutation per check caught by name; `CODEX_SHOTS` for the walk).
+
+- **The chapter at the reader's level** (`#v69-chapter`): the four levels' chapters for the region, read from the
+  Court subject's own chapter map (`v54SubjectFor`, `map.chapters`), the reader's level first and open, the others
+  folded, drawn in place: the level never changes.
+- **The Court's names beside the level names**: Introductory (Régionale), Certified (Village), Advanced (Premier Cru),
+  Master (Grand Cru) on the chapters, the Court's columns, the head's Asked from, the districts' depth words and the
+  places key (text nodes of those four only; a Burgundy ladder's own Régionale is never touched).
+- **The Court's rows** (`#v69-court`): the subject's rows in one card, folded, each cell said as words (Medium plus, no
+  spaced or leading hyphen); a blank Certified cell beside a filled Introductory one reads "From the Introductory course,
+  still examined".
+- **Producers once** (`#v69-producers`): the reading's producers, the flagships of the region's groups and the producers
+  of its wines on our list, each once by its `CODEX_JOIN` key; a source the join leaves alone stands alone, and a name
+  the reading prints with no id joins a row only where a source prints that name whole, never an `AMBIGUOUS` word
+  (Domaine des Comtes Lafon and Les Héritiers du Comte Lafon stand apart). codex58's Five producers folds under it.
+- **"n on our list" and On our list by district** (`#v69-list`): the present list's wines alone (`v60IsPast` never),
+  grouped by the first part of the wine's region (Across the region when it names the region itself), each a door to
+  its card; codex39's own On our list section and its chip are hidden.
+- **Read all** (`#v69-all`): one button that opens every fold of the page (and codex56's Show all districts), and folds
+  them again.
+- **The offline boxes to More**: codex31's and codex45's storage boxes are hidden on every Atlas screen and drawn in More
+  under Offline (`#v69-offline`), wired by their own layers.
+- **Chips** (`#v69-chips`): one Study button (the region's drill, else its flashcards), Read all, and a chip for each
+  filled section, wrapping at 390 px so none is off screen, sticky under codex32's Back; a jump lands under them.
+  codex56's study row and codex55's Flashcards and drill fold under More ways to study.
+- **The Atlas root**: the Countries list is the one country list, each row with "n on our list"; the study decks, the
+  seventeen sheets and Every region fold under one door, which a root chip or a search opens.
+- **No address minted**: `#/v/region/<slug>`, `#/v/worldmap` and the rest keep theirs.
+- **Pins moved**: check-codex61 to 68 and check-winelist (their worker mutations start from `codex-v135`);
+  check-atlas-nav (the root's sheets, region rows, country doors and map quiz door are opened through the one door,
+  from the keyboard for the region row; a region's Flash and Drill through More ways to study; the region page's offline
+  copy is held hidden there).
+
 ## One grape page (codex68, 21 December 2026)
 
 The review's wave 4, its third row. `js/codex68.js`, loaded after codex67 and before boot (`?v=1`); the worker is

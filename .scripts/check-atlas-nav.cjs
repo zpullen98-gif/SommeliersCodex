@@ -67,6 +67,7 @@ async function routeFiles(context) {
     async function owner(target, word) {
       return target.locator('nav.v32nav [aria-current="page"]').evaluateAll((nodes, word) => nodes.length === 1 && nodes[0].getAttribute('data-nav') === word, word);
     }
+    async function unfold(target) { await target.evaluate(() => ['v69-rootmore', 'v69-studymore'].forEach((id) => { const d = document.getElementById(id); if (d) d.open = true; })); }
     async function back(target, expected) { await target.locator('#v32-back').click(); await view(target, expected); }
     async function regionalReady(target, slug) {
       await target.waitForFunction(slug => S.view === 'region' && S._v39region === slug && v39RecReady(v39Find(slug)) && !document.querySelector('#v39-wait'), slug);
@@ -97,6 +98,8 @@ async function routeFiles(context) {
     const rootDepth = await page.evaluate(() => ({ depth: V32.d, length: history.length }));
     await page.locator('#nav-worldmap').click();
     ok('tapping the lit Wine Atlas word on its root does not add a history entry', await page.evaluate(before => S.view === 'worldmap' && !S.wmap && V32.d === before.depth && history.length === before.length, rootDepth));
+    /* codex69: the sheets, every region and the study decks fold under one door on the root, a region's study row under More ways to study */
+    await unfold(page);
     await page.locator('#v55-sheet-france').click();
     await page.waitForFunction(() => S.view === 'worldmap' && S.wmap === 'france');
     ok('a sheet door opens codex31\'s country sheet, Wine Atlas lit', await owner(page, 'worldmap') && await page.locator('.v31-sheet').count() >= 1);
@@ -107,13 +110,14 @@ async function routeFiles(context) {
     ok('warm Back restores the country sheet after rerooting', await owner(page, 'worldmap'));
     await back(page, 'worldmap');
     await page.waitForFunction(() => !S.wmap && document.querySelector('#v55-hub'));
+    await unfold(page);
     await page.locator('#v55-c-france').click(); await view(page, 'country');
     ok('the root\'s country door opens the country reading, Wine Atlas lit', await owner(page, 'worldmap') && await page.evaluate(() => S._v39country === 'france'));
     await page.locator('.v39-country [data-v39="region"][data-slug="champagne"]').click(); await regionalReady(page, 'champagne');
     ok('country readings lead to the complete regional lesson, its map inline, Wine Atlas lit', await owner(page, 'worldmap') && await page.locator('.v39-article .v39-sections details').count() >= 3 && await page.locator('.v39-article .v39-sources a').count() >= 1
       && await page.locator('.v55-map .v45-figure').count() === 1 && await page.locator('.v55-districts').count() === 1);
     /* codex56: the field map screen is this page now; the map's own field notes and its offline copy stand where its door stood */
-    ok('the regional lesson carries the field map\'s own notes and its offline copy, with no door to the folded field map screen', await owner(page, 'worldmap') && await page.locator('[data-v45="map"][data-v45-arg="champagne"]').count() === 0
+    ok('the regional lesson carries the field map\'s own notes, its offline copy hidden there (codex69 draws it in More), with no door to the folded field map screen', await page.locator('.v55-map .v45-storage:visible, .v55-map p.v45-small:visible').count() === 0 && await owner(page, 'worldmap') && await page.locator('[data-v45="map"][data-v45-arg="champagne"]').count() === 0
       && await page.locator('.v55-map details.v56-fieldnotes .v45-studies').count() === 1 && await page.locator('.v55-map details.v56-fieldnotes').evaluate(node => node.textContent.length > 1000)
       && (await page.locator('.v55-map [data-v45="keep"][data-v45-arg="champagne"]').count() === 1 || await page.locator('.v55-map').evaluate(node => node.textContent.indexOf('Optional map downloads are unavailable in this browser.') >= 0)));
     const fieldDepth = await page.evaluate(() => V32.d);
@@ -121,10 +125,12 @@ async function routeFiles(context) {
     ok('codex45\'s door to the field map opens the regional reading itself, Wine Atlas lit', await owner(page, 'worldmap') && await page.evaluate(() => location.hash === '#/v/region/champagne'));
     await back(page, 'region');
     ok('warm Back returns to the regional reading it was opened from', await page.evaluate(depth => S._v39region === 'champagne' && V32.d === depth, fieldDepth) && await owner(page, 'worldmap'));
+    await unfold(page);
     await page.locator('#v56-s-flash').click(); await page.waitForFunction(() => S._v32run && S._v32run.deckId === 'region:champagne');
     ok('the study row\'s Flash deals the existing regional cards, Wine Atlas lit', await owner(page, 'worldmap'));
     await back(page, 'region');
     await atlasRoot(page);
+    await unfold(page);
     await page.locator('#v56-mapquiz').click(); await view(page, 'v56mapquiz');
     /* codex63: the quiz asks lesson towns, communes and towns only, so the chooser lists the maps that hold four of them */
     ok('the map quiz\'s chooser lists every field map the quiz deals and belongs to Wine Atlas', await owner(page, 'worldmap') && await page.locator('#v56-quizpick [data-go="v56mapquiz"][data-arg]').count() === await page.evaluate(() => v56QMaps().length) && await page.evaluate(() => v56QMaps().length) > 60);
@@ -177,6 +183,7 @@ async function routeFiles(context) {
     }
 
     await boot(page, '#/v/fieldmap/champagne'); await regionalReady(page, 'champagne');
+    await unfold(page);
     await page.locator('#v56-s-drill').click(); await view(page, 'quiz');
     ok('regional questions still open a real quiz, Wine Atlas lit', await owner(page, 'worldmap') && await page.evaluate(() => S.pool.length > 0 && S.mode === 'drill'));
     // An injected hook isolates the existing optional guard contract, without
@@ -240,6 +247,8 @@ async function routeFiles(context) {
     await page.locator('#nav-more').focus(); await page.keyboard.press('Enter'); await view(page, 'more');
     await page.locator('#nav-worldmap').focus(); await page.keyboard.press('Enter'); await view(page, 'worldmap');
     await page.waitForFunction(() => !S.wmap && document.querySelector('#v55-hub'));
+    /* codex69: the region rows fold under the root's one door, opened from the keyboard first */
+    if (await page.locator('#v69-rootmore-door').count()) { await page.locator('#v69-rootmore-door').focus(); await page.keyboard.press('Enter'); }
     await page.locator('#v55-r-champagne').focus(); await page.keyboard.press('Enter');
     await regionalReady(page, 'champagne');
     ok('the More and Wine Atlas words and a region row on the root remain keyboard operable', await owner(page, 'worldmap'));
