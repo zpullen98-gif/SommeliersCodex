@@ -263,27 +263,36 @@ async function run(over, parts, shots) {
     }
 
     /* every region page of the atlas, drawn in turn */
+    /* the pairs the second recheck found printed twice, each [region, one name, the other] as the page draws them */
+    const PAIRS = [['paarl', 'Perdeberg', 'Perdeberg Wines'], ['robertson', 'Rietvallei', 'Rietvallei Wine Estate'], ['puglia', 'Taurino', 'Cosimo Taurino'],
+      ['liguria-valle-d-aosta', 'Lunae', 'Lunae Bosoni'], ['penedes', 'Torres', 'Familia Torres'], ['ribeiro-ribeira-sacra', 'Algueira', 'Adega Algueira'],
+      ['tejo', 'Casal Branco', 'Quinta do Casal Branco'], ['pfalz', 'Bassermann-Jordan', 'Geheimer Rat Dr. von Bassermann-Jordan'], ['yarra-valley', 'Domaine Chandon', 'Chandon Australia'],
+      ['villany', 'Malatinszky', 'Malatinszky Kúria'], ['goumenissa', 'Boutari', 'Boutari Goumenissa Winery'], ['nemea', 'Papaioannou', 'Ktima Papaioannou'],
+      ['samos', 'Union of Winemaking Cooperatives of Samos (Samos Wines)', 'Union of Winemaking Cooperatives of Samos']];
     if (want('every')) {
       const A = await device(); const P = A.page;
       const slugs = await P.evaluate(() => v39Regions().map((a) => a.slug));
-      const twice = [], dashes = [];
+      const twice = [], dashes = [], both = [];
       let pages = 0, rows = 0, courts = 0;
       for (const slug of slugs) {
         await P.evaluate((s) => v32Go(v32Parse('#/v/region/' + s), 'push'), slug);
         await P.waitForFunction((s) => !!document.getElementById('v69-chips') && v32Arg('region') === s, slug, { timeout: 20000 });
-        const seen = await P.evaluate(() => {
+        const seen = await P.evaluate((PAIRS) => {
           const fold = (n) => n.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim().replace(/^((domaine|bodegas|weingut)\s+)+/, '').replace(/(\s+(& winery|winery|estate|vineyards?))+$/, '');
           const names = [...document.querySelectorAll('#view #v69-producers [data-v69key] .v25row-name')].map((n) => n.textContent);
           const folded = names.map(fold);
           const court = [...document.querySelectorAll('#view #v69-court dt, #view #v69-court dd, #view #v69-court li')];
           const leaf = court.filter((n) => !n.querySelector('ul')).map((n) => n.textContent);
-          return { n: names.length, twice: names.filter((x, i) => folded.indexOf(folded[i]) !== i || folded.lastIndexOf(folded[i]) !== i), court: leaf.length, dash: leaf.filter((t) => /[\p{L}\p{N}_)"]-\s/u.test(t)) };
-        });
+          const two = PAIRS.filter((pr) => pr[0] === v32Arg('region') && names.includes(pr[1]) && names.includes(pr[2])).map((pr) => pr[1] + ' / ' + pr[2]);
+          return { two, n: names.length, twice: names.filter((x, i) => folded.indexOf(folded[i]) !== i || folded.lastIndexOf(folded[i]) !== i), court: leaf.length, dash: leaf.filter((t) => /[\p{L}\p{N}_)"]-\s/u.test(t)) };
+        }, PAIRS);
         pages++; rows += seen.n; courts += seen.court;
         if (seen.twice.length) twice.push({ slug, names: seen.twice });
+        if (seen.two.length) both.push({ slug, names: seen.two });
         if (seen.dash.length) dashes.push({ slug, text: seen.dash[0].slice(0, 90) });
       }
       check('no producer twice: over every region page no two producer rows share a folded name', pages > 100 && rows > 500 && twice.length === 0, ok({ pages, rows, twice }));
+      check('one producer printed two ways is one row: the thirteen hand checked pairs never both drawn', pages > 100 && both.length === 0, ok({ both }));
       check('no half spaced hyphen: over every region page the Court\'s rows hold no hyphen with a space after it', pages > 100 && courts > 500 && dashes.length === 0, ok({ pages, courts, n: dashes.length, dashes: dashes.slice(0, 5) }));
       await A.context.close();
     }
@@ -367,7 +376,8 @@ const MUTATIONS = [
   ['a producer drawn twice', L, "    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); return; }", "    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); }", 'producers once', ['page']],
   ['an ambiguous name joined', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (name) return String(name).toLowerCase().split(' ').pop();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'an ambiguous name never joined', ['page']],
   ['a flagship drawn beside its library record', L, "    if (!key && x.src === 'lib' && v69Own(flagKeys, x.id)) key = flagKeys[x.id];\n", "", 'no producer twice', ['every']],
-  ['a name with no id drawn beside its keyed row', L, "return v69FoldName(n) === want;", "return n === x.name;", 'no producer twice', ['every']],
+  ['the hand checked pairs left out', L, "  penedes: [['Torres', 'Familia Torres']],\n", '', 'one producer printed two ways is one row', ['every']],
+  ['a name with no id drawn beside its keyed row', L, "return canon(n) === want;", "return n === x.name;", 'no producer twice', ['every']],
   ['the Lafons joined by a name', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (/Lafon/.test(name)) return 'comtes-lafon';\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'the Lafons apart', ['page']],
   ['the Fichets joined by a name', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (/Fichet/.test(name)) return 'fichet';\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'the Fichets apart', ['page']],
   ['a half spaced hyphen left in the rows', L, "  t = t.replace(/([^\\s\\-])-\\s+(?=\\p{Ll})/gu, '$1, ').replace(/([^\\s\\-])-\\s+(?=\\p{Lu})/gu, '$1-');\n", "", 'no half spaced hyphen', ['every']],

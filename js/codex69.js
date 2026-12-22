@@ -297,11 +297,33 @@ function v69FlagKeys(sources) {
   });
   return out;
 }
+/* one producer printed two ways on one region page, the two names hand checked; each pair scoped to its own page */
+var V69_SAME = {
+  paarl: [['Perdeberg', 'Perdeberg Wines']],
+  robertson: [['Rietvallei', 'Rietvallei Wine Estate']],
+  puglia: [['Taurino', 'Cosimo Taurino']],
+  'liguria-valle-d-aosta': [['Lunae', 'Lunae Bosoni']],
+  penedes: [['Torres', 'Familia Torres']],
+  'ribeiro-ribeira-sacra': [['Algueira', 'Adega Algueira']],
+  tejo: [['Casal Branco', 'Quinta do Casal Branco']],
+  pfalz: [['Bassermann-Jordan', 'Geheimer Rat Dr. von Bassermann-Jordan']],
+  'yarra-valley': [['Domaine Chandon', 'Chandon Australia']],
+  villany: [['Malatinszky', 'Malatinszky Kúria']],
+  goumenissa: [['Boutari', 'Boutari Goumenissa Winery']],
+  nemea: [['Papaioannou', 'Ktima Papaioannou']],
+  samos: [['Union of Winemaking Cooperatives of Samos (Samos Wines)', 'Union of Winemaking Cooperatives of Samos']]
+};
+function v69Canon(slug) {
+  var map = {};
+  v69List(V69_SAME[slug]).forEach(function (pr) { var to = v69FoldName(pr[1]); map[v69FoldName(pr[0])] = to; map[to] = to; });
+  return function (n) { var f = v69FoldName(n); return v69Own(map, f) ? map[f] : f; };
+}
 function v69Producers(a) {
   var seen = {}, out = [], loose = [];
   var J = v69J(), amb = {};
   v69List(J && J.ambiguous).forEach(function (w) { amb[v69FoldName(w)] = 1; });
   var sources = v69Sources(a), flagKeys = v69FlagKeys(sources);
+  var canon = v69Canon(v69Str(a.slug));
   sources.forEach(function (x) {
     if (x.src === 'name') { loose.push(x); return; }
     var key = v69Join(x.src, x.id, x.name);
@@ -315,8 +337,8 @@ function v69Producers(a) {
   });
   /* a name the reading prints with no id: the same row only where one row alone answers to it folded, an ambiguous word never */
   loose.forEach(function (x) {
-    var want = v69FoldName(x.name);
-    var hits = v69Own(amb, want) ? [] : out.filter(function (r) { return [r.name].concat(r.names).some(function (n) { return v69FoldName(n) === want; }); });
+    var want = canon(x.name);
+    var hits = v69Own(amb, v69FoldName(x.name)) ? [] : out.filter(function (r) { return [r.name].concat(r.names).some(function (n) { return canon(n) === want; }); });
     if (hits.length === 1) { hits[0].ids.push('name:' + x.name); return; }
     var at = 'n:' + x.name;
     if (v69Own(seen, at)) return;
