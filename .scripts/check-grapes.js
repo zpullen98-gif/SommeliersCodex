@@ -272,11 +272,16 @@ if (slugs.length) {
   tryG('(function () { var g = S._v53grid; var a = v53GridPerfect(v53GlassRead(g), g.colour, g.grape); delete a.sellMark; Object.keys(a).forEach(function (k) { g.answers[k] = a[k]; }); })()');
   const slug = tryG('S._v53grid.grape');
   const statsBefore = H.store.codexStats || '';
+  const stBefore = J('JSON.stringify(ST)') || '';
   const marked = tryG('v53GrapeAct("gmark", ' + fake({}) + ')') === true && tryG('v53GrapeAct("gself", ' + fake({ 'data-ok': '1' }) + ')') === true;
   check('Mark the sheet and the self mark of the sale make the sheet right on every line', marked && J('S._v53grid.marked.right === S._v53grid.marked.total') === true, lastErr());
   const rec = J('v53CourtGridRec()[' + JSON.stringify(slug) + ']');
   check('the glass is kept per device in oot-codex-courtgrid-v1: one glass, named right, every line once', !!rec && rec.n === 1 && rec.c === 1 && 'oot-codex-courtgrid-v1' in H.store && Object.keys(rec.lines || {}).length === J('S._v53grid.marked.total'), JSON.stringify(rec));
-  check('the record never enters codexStats', (H.store.codexStats || '') === statsBefore && !String(H.store.codexStats || '').includes('courtgrid'));
+  /* codex70: a blind glass adds one row to the sitting's record, ST.sit.glasses (whether it was named and whether the
+     whole list was offered), so the Tasting bar travels with the backup; the grid record itself, its lines, never */
+  const noSit = (t) => { try { const o = JSON.parse(t || '{}'); delete o.sit; return JSON.stringify(o); } catch (e) { return t; } };
+  const sitRows = (() => { try { return (JSON.parse(H.store.codexStats || '{}').sit || {}).glasses || []; } catch (e) { return null; } })();
+  check('the record never enters codexStats: codex70\'s one sitting row for the glass alone', (H.store.codexStats === statsBefore || noSit(H.store.codexStats || '') === noSit(stBefore)) && !String(H.store.codexStats || '').includes('courtgrid') && !String(H.store.codexStats || '').includes('"lines"') && Array.isArray(sitRows) && sitRows.every((g) => Object.keys(g).sort().join() === 'all,colour,d,ok'), JSON.stringify(sitRows));
   tryG('S._v53gridGrape = ""; S._v53grid = null; S.view = "home";');
 } else check('the grid drill has a read to pour', false, 'GRID_READS is empty');
 

@@ -1053,7 +1053,7 @@ async function main() {
   check('codex29.js names nobody', !/Lizzy/.test(src));
   const cache60 = Number((sw.match(/const CACHE = '(?:oot-)?codex-v(\d+)';/) || [])[1] || 0);
   check('sw.js is codex-v124 or later and lists ./js/codex60.js once, after ./js/codex59.js', cache60 >= 124 && sw.split("'./js/codex60.js'").length === 2 && sw.indexOf("'./js/codex60.js'") > sw.indexOf("'./js/codex59.js'"), 'codex-v' + cache60);
-  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') > scripts.indexOf('codex60.js') && scripts.slice(scripts.indexOf('codex60.js') + 1, scripts.indexOf('boot.js')).every((f) => /^(codex6\d|data-[a-z-]+)\.js$/.test(f)));
+  check('index.html loads js/codex60.js once with ?v=, after codex59.js and before boot.js', index.split('js/codex60.js?v=').length === 2 && scripts.indexOf('codex60.js') === scripts.indexOf('codex59.js') + 1 && scripts.indexOf('boot.js') > scripts.indexOf('codex60.js') && scripts.slice(scripts.indexOf('codex60.js') + 1, scripts.indexOf('boot.js')).every((f) => /^(codex[6-9]\d|data-[a-z-]+)\.js$/.test(f)));
   /* the chain rule: no list of the chain in any gate here goes from codex59.js to boot.js, or ends at codex59.js,
      without codex60.js between */
   const chainBad = [];
