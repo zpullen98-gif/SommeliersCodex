@@ -16,7 +16,9 @@
    On our list by district, the present list alone; Read all; the offline boxes off the
    Atlas and in More; chips to filled sections alone, every chip on screen at 390 px under
    Back; the Atlas root naming each country once; "learn Burgundy" as one page with one
-   Study button; a region page drawn cold keeping its list. */
+   Study button; a region page drawn cold keeping its list; over every region page, no
+   producer twice by folded name and no dash left in the Court's rows; More's offline
+   box naming no control the app does not have. */
 'use strict';
 const fs = require('node:fs'), path = require('node:path');
 const root = path.resolve(process.argv[2] || path.join(__dirname, '..'));
@@ -80,11 +82,11 @@ async function run(over, parts, shots) {
   const browser = await chromium.launch({ headless: true });
   const errors = [];
   try {
-    async function device(hash) {
+    async function device(hash, origin) {
       const context = await browser.newContext({ serviceWorkers: 'block', viewport: { width: 390, height: 844 }, timezoneId: 'America/New_York' });
       await context.route('**/*', async (route) => {
         const url = new URL(route.request().url());
-        if (url.origin !== 'http://codex.test') return route.fulfill({ status: 404, body: '' });
+        if (url.origin !== (origin || 'http://codex.test')) return route.fulfill({ status: 404, body: '' });
         const isShared = url.pathname.startsWith('/shared/'), dir = isShared ? shared : root, prefix = isShared ? '/shared/' : '/codex/';
         if (!url.pathname.startsWith(prefix)) return route.fulfill({ status: 404, body: '' });
         const rel = decodeURIComponent(url.pathname.slice(prefix.length)) || 'index.html';
@@ -99,7 +101,7 @@ async function run(over, parts, shots) {
       });
       const page = await context.newPage();
       page.on('pageerror', (e) => errors.push(e.message));
-      await page.goto('http://codex.test/codex/?nosw' + (hash || '#/'));
+      await page.goto((origin || 'http://codex.test') + '/codex/?nosw' + (hash || '#/'));
       await page.waitForFunction(() => typeof V32 !== 'undefined' && V32.booted && typeof v32HasHouse === 'function' && v32HasHouse(), null, { timeout: 60000 });
       await page.evaluate(() => Promise.resolve(typeof V27_BOOT_PACK !== 'undefined' ? V27_BOOT_PACK : null).then(() => 1, () => 1));
       await page.waitForTimeout(250);
@@ -159,25 +161,33 @@ async function run(over, parts, shots) {
           const a = v39Find(s), J = CODEX_JOIN;
           const key = (src, id) => { const v = (J[src] || {})[id]; return v == null ? '' : (Array.isArray(v) ? String(v[0]) : String(v)); };
           const src = [], loose = [];
+          const fold = (n) => n.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim().replace(/^((domaine|bodegas|weingut)\s+)+/, '').replace(/(\s+(& winery|winery|estate|vineyards?))+$/, '');
           (a.producers || []).forEach((p) => { if (p.id) src.push(['lib', p.id, p.name]); else loose.push(p.name); });
           v58GroupsOf(s).forEach((g) => g.ids.forEach((id) => src.push(['flag', id, FLAGSHIPS[id].producer])));
           v60Whole(() => v39OnList(s)).filter((w) => !v60IsPast(w)).forEach((w) => src.push(['wine', w.id, w.producer || w.name]));
-          const at = (x) => { const k = key(x[0], x[1]); return k ? 'k:' + k : 's:' + x[0] + ':' + x[1]; };
+          const flagged = {};
+          src.forEach((x) => { if (x[0] === 'flag' && key(x[0], x[1]) && FLAGSHIPS[x[1]].producerId) flagged[FLAGSHIPS[x[1]].producerId] = key(x[0], x[1]); });
+          const keyOf = (s0, id) => key(s0, id) || (s0 === 'lib' && flagged[id]) || '';
+          const at = (x) => { const k = keyOf(x[0], x[1]); return k ? 'k:' + k : 's:' + x[0] + ':' + x[1]; };
           const named = {};
-          src.forEach((x) => { named[x[2]] = at(x); const k = key(x[0], x[1]); const row = k && J.keys.find((r) => r[0] === k); if (row) named[row[1]] = at(x); });
-          const want = [...new Set(src.map(at).concat(loose.map((n) => (J.ambiguous.indexOf(n) < 0 && named[n]) || 'n:' + n)))].sort();
+          const name = (n, to) => { (named[fold(n)] = named[fold(n)] || new Set()).add(to); };
+          src.forEach((x) => { name(x[2], at(x)); const k = keyOf(x[0], x[1]); const row = k && J.keys.find((r) => r[0] === k); if (row) name(row[1], at(x)); });
+          const amb = J.ambiguous.map(fold);
+          const want = [...new Set(src.map(at).concat(loose.map((n) => (amb.indexOf(fold(n)) < 0 && named[fold(n)] && named[fold(n)].size === 1) ? [...named[fold(n)]][0] : 'n:' + n)))].sort();
           const rows = [...document.querySelectorAll('#view #v69-producers [data-v69key]')];
           const got = rows.map((b) => b.getAttribute('data-v69key'));
-          const mixed = rows.filter((b) => { const at = b.getAttribute('data-v69key'); return b.getAttribute('data-v69ids').split('|').some((x) => { if (x.indexOf('name:') === 0) return false; const i = x.indexOf(':'); const k = key(x.slice(0, i), x.slice(i + 1)); return (k ? 'k:' + k : 's:' + x) !== at; }); }).map((b) => b.textContent);
+          const mixed = rows.filter((b) => { const at = b.getAttribute('data-v69key'); return b.getAttribute('data-v69ids').split('|').some((x) => { if (x.indexOf('name:') === 0) return false; const i = x.indexOf(':'); const k = keyOf(x.slice(0, i), x.slice(i + 1)); return (k ? 'k:' + k : 's:' + x) !== at; }); }).map((b) => b.textContent);
           const fiveIn = !document.querySelector('#view section.v58-five') || !!document.querySelector('#v69-producers details#v69-five section.v58-five');
           return { s, n: rows.length, unique: new Set(got).size, same: want.join() === got.slice().sort().join(), mixed: mixed.slice(0, 3), fiveIn,
-            lafon: ['k:comtes-lafon', 'k:les-heritiers-du-comte-lafon', 'k:jean-philippe-fichet'].filter((k) => got.indexOf(k) >= 0).length };
+            apart: [['Domaine des Comtes Lafon', 'Les H\u00e9ritiers du Comte Lafon'], ['Domaine Fichet', 'Jean-Philippe Fichet']].map((pair) => { const hit = pair.map((n) => rows.findIndex((b) => b.querySelector('.v25row-name').textContent === n)); return hit[0] >= 0 && hit[1] >= 0 && hit[0] !== hit[1]; }) };
         }, slug));
       }
       check('producers once: every producer the page names (the reading\'s, the flagships\', the list\'s), each once by its join key, Five producers folded under them',
         prods.every((p) => p.unique === p.n && p.same && p.fiveIn) && prods[0].n > 20, ok(prods));
-      check('an ambiguous name never joined: every row holds one join key, and on Burgundy Domaine des Comtes Lafon, Les H\u00e9ritiers du Comte Lafon and Jean-Philippe Fichet stand apart',
-        prods.every((p) => p.mixed.length === 0) && prods[0].lafon === 3, ok(prods.map((p) => ({ s: p.s, mixed: p.mixed, lafon: p.lafon }))));
+      check('an ambiguous name never joined: every producer row holds one join key',
+        prods.every((p) => p.mixed.length === 0), ok(prods.map((p) => ({ s: p.s, mixed: p.mixed }))));
+      check('the Lafons apart: on Burgundy Domaine des Comtes Lafon and Les H\u00e9ritiers du Comte Lafon are two rows', prods[0].apart[0], ok(prods[0]));
+      check('the Fichets apart: on Burgundy Domaine Fichet and Jean-Philippe Fichet are two rows', prods[0].apart[1], ok(prods[0]));
       /* on our list, by district */
       const lists = [];
       for (const slug of WALK) {
@@ -252,6 +262,42 @@ async function run(over, parts, shots) {
       await A.context.close();
     }
 
+    /* every region page of the atlas, drawn in turn */
+    if (want('every')) {
+      const A = await device(); const P = A.page;
+      const slugs = await P.evaluate(() => v39Regions().map((a) => a.slug));
+      const twice = [], dashes = [];
+      let pages = 0, rows = 0, courts = 0;
+      for (const slug of slugs) {
+        await P.evaluate((s) => v32Go(v32Parse('#/v/region/' + s), 'push'), slug);
+        await P.waitForFunction((s) => !!document.getElementById('v69-chips') && v32Arg('region') === s, slug, { timeout: 20000 });
+        const seen = await P.evaluate(() => {
+          const fold = (n) => n.normalize('NFD').replace(/\p{M}/gu, '').toLowerCase().trim().replace(/^((domaine|bodegas|weingut)\s+)+/, '').replace(/(\s+(& winery|winery|estate|vineyards?))+$/, '');
+          const names = [...document.querySelectorAll('#view #v69-producers [data-v69key] .v25row-name')].map((n) => n.textContent);
+          const folded = names.map(fold);
+          const court = [...document.querySelectorAll('#view #v69-court dt, #view #v69-court dd, #view #v69-court li')];
+          const leaf = court.filter((n) => !n.querySelector('ul')).map((n) => n.textContent);
+          return { n: names.length, twice: names.filter((x, i) => folded.indexOf(folded[i]) !== i || folded.lastIndexOf(folded[i]) !== i), court: leaf.length, dash: leaf.filter((t) => /[\p{L}\p{N}_)"]-\s/u.test(t)) };
+        });
+        pages++; rows += seen.n; courts += seen.court;
+        if (seen.twice.length) twice.push({ slug, names: seen.twice });
+        if (seen.dash.length) dashes.push({ slug, text: seen.dash[0].slice(0, 90) });
+      }
+      check('no producer twice: over every region page no two producer rows share a folded name', pages > 100 && rows > 500 && twice.length === 0, ok({ pages, rows, twice }));
+      check('no half spaced hyphen: over every region page the Court\'s rows hold no hyphen with a space after it', pages > 100 && courts > 500 && dashes.length === 0, ok({ pages, courts, n: dashes.length, dashes: dashes.slice(0, 5) }));
+      await A.context.close();
+    }
+
+    /* More's offline box on a secure origin, where codex45 draws its Keep buttons */
+    if (want('offline')) {
+      const A = await device('#/', 'https://codex.test'); const P = A.page;
+      await go(P, '#/more');
+      const box = await P.evaluate(() => { const sec = document.getElementById('v69-offline'); return { keep: !!(sec && sec.querySelector('.v45-storage button')), said: sec ? sec.innerText : '' }; });
+      check('More, Offline: the maps box names no separate control in The regions, and still says it saves the artwork only',
+        box.keep && !/separate control|The regions/i.test(box.said) && /saves the artwork only\. External sources still need a connection/.test(box.said), ok(box));
+      await A.context.close();
+    }
+
     if (want('root')) {
       const A = await device(); const P = A.page;
       const off = [];
@@ -320,6 +366,12 @@ const MUTATIONS = [
   ['the Court\'s rows drawn raw', L, "  var items = t.split(/;\\s*/).map(v69Clean).filter(Boolean);", "  var items = t.split(/;\\s*/).filter(Boolean);", 'the Court\'s rows', ['page']],
   ['a producer drawn twice', L, "    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); return; }", "    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); }", 'producers once', ['page']],
   ['an ambiguous name joined', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (name) return String(name).toLowerCase().split(' ').pop();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'an ambiguous name never joined', ['page']],
+  ['a flagship drawn beside its library record', L, "    if (!key && x.src === 'lib' && v69Own(flagKeys, x.id)) key = flagKeys[x.id];\n", "", 'no producer twice', ['every']],
+  ['a name with no id drawn beside its keyed row', L, "return v69FoldName(n) === want;", "return n === x.name;", 'no producer twice', ['every']],
+  ['the Lafons joined by a name', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (/Lafon/.test(name)) return 'comtes-lafon';\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'the Lafons apart', ['page']],
+  ['the Fichets joined by a name', L, "  var J = v69J();\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", "  var J = v69J();\n  if (/Fichet/.test(name)) return 'fichet';\n  if (!J || !J[src] || !v69Own(J[src], id)) return '';", 'the Fichets apart', ['page']],
+  ['a half spaced hyphen left in the rows', L, "  t = t.replace(/([^\\s\\-])-\\s+(?=\\p{Ll})/gu, '$1, ').replace(/([^\\s\\-])-\\s+(?=\\p{Lu})/gu, '$1-');\n", "", 'no half spaced hyphen', ['every']],
+  ['the separate control still named in More', L, "    p.hidden = true;\n    v69After(p,", "    v69After(p,", 'More, Offline', ['offline']],
   ['a past wine counted in "n on our list"', L, "  return v69List(all).filter(v69Present);", "  return v69List(all);", '"n on our list" and On our list by district', ['page']],
   ['Read all opening nothing', L, "  Array.prototype.forEach.call(page.querySelectorAll('details'), function (d) { d.open = !!open; });", "  void page;", 'Read all', ['page']],
   ['a chip to no section', L, "  var chips = V69_CHIPS.filter(function (c) { return v69Filled(doc, c[0]); });", "  var chips = V69_CHIPS.slice();", 'chips: each lands', ['page']],

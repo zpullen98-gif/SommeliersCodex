@@ -22,14 +22,20 @@
       (Premier Cru), Master (Grand Cru), on the card, in the head's
       "Asked from" and in the districts' depth words.
    2. THE COURT'S ROWS (#v69-court): the subject's rows in one card,
-      folded, drawn as words ("Medium plus", no spaced hyphen); a blank
+      folded, drawn as words ("Medium plus", no spaced hyphen, and a
+      hyphen with a space after it alone said as a comma before a small
+      letter and closed up before a capital); a blank
       Certified cell beside a filled Introductory one says it is still
       examined.
    3. PRODUCERS ONCE (#v69-producers): every producer the page names (the
       reading's producers, the flagships of its groups, the producers of
       its wines on our list), each once, joined by id through
-      js/data-join.js, never by a name; a source the join leaves alone (an
-      ambiguous name) stands alone. codex58's Five producers folds under it.
+      js/data-join.js (a library record the join leaves alone taking the
+      key of the flagship that carries its producerId). Only a name printed
+      with no id is matched by its words, folded (v69FoldName), within the
+      page's rows, on a single match and never on an ambiguous word; a
+      source the join leaves alone stands alone. codex58's Five producers
+      folds under it.
    4. ON OUR LIST BY DISTRICT (#v69-list) and "n on our list" in the head:
       the present list's wines alone, never a past one, grouped by the
       district or village their region names, each a door to its card.
@@ -37,7 +43,8 @@
    5. READ ALL: one button that opens every folded part of the page, and
       folds them again.
    6. THE OFFLINE BOXES TO MORE: hidden on every Atlas screen, drawn in
-      More under Offline, wired by their own layers.
+      More under Offline, wired by their own layers; codex45's line that
+      names a control no screen has is hidden and said again without it.
    7. CHIPS AS CODEX68'S (#v69-chips): one chip a filled section, under
       the sticky Back, wrapping at 390 px so no chip is off screen, with
       one Study button; codex56's study row and codex55's study doors fold
@@ -89,7 +96,8 @@ var V69_WORDS = {
   cProducers: 'Producers',
   rootMore: 'The maps, every region and the study decks',
   rootMoreLine: 'The seventeen sheets, every region by country, and the decks: today\'s cards, a country\'s drill, the map quiz, district cards and compare',
-  offlineH: 'Offline'
+  offlineH: 'Offline',
+  offlineArt: 'This saves the artwork only. External sources still need a connection.'
 };
 function v69W(key, vars) {
   var s = Object.prototype.hasOwnProperty.call(V69_WORDS, key) ? V69_WORDS[key] : key;
@@ -195,12 +203,14 @@ function v69CourtNames(page) {
 
 /* =========== 2. the Court's rows =========== */
 
-/* a row said as words: "Medium +" is Medium plus, a spaced hyphen a comma, a list's hyphen off */
+/* a row said as words: "Medium +" is Medium plus, a spaced hyphen a comma, a list's hyphen off;
+   a hyphen with a space after it alone is a comma before a small letter, closed up before a capital */
 function v69Clean(s) {
   var t = String(s == null ? '' : s);
   t = t.replace(/\b(Medium|Med)\s*\+(?=\s|$|[,.;)])/g, 'Medium plus').replace(/\b(Medium|Med)\s*-(?=\s|$|[,.;)])/g, 'Medium minus');
   t = t.replace(/\s*-{2,}>\s*/g, ' to ').replace(/\s+\+\s+/g, ' and ');
   t = t.replace(/^\s*[-\u2013\u2014]\s+/, '').replace(/\s+[-\u2013\u2014]\s+/g, ', ');
+  t = t.replace(/([^\s\-])-\s+(?=\p{Ll})/gu, '$1, ').replace(/([^\s\-])-\s+(?=\p{Lu})/gu, '$1-');
   return t.trim();
 }
 function v69Cell(text) {
@@ -270,13 +280,32 @@ function v69Sources(a) {
   v69Wines(a.slug).forEach(function (w) { out.push({ src: 'wine', id: w.id, name: v69Str(w.producer) || v69Str(w.name) }); });
   return out;
 }
+/* a producer's name folded, for a name printed with no id: accents off, the house word at either end off */
+function v69FoldName(name) {
+  var t = v69Str(name).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ');
+  var was;
+  do { was = t; t = t.replace(/^(domaine|bodegas|weingut) /, '').replace(/ (& winery|winery|estate|vineyards?)$/, ''); } while (t !== was);
+  return t;
+}
+/* a library producer's id to the join key of the flagship that carries it, the page's flagships alone */
+function v69FlagKeys(sources) {
+  var out = {};
+  sources.forEach(function (x) {
+    if (x.src !== 'flag') return;
+    var key = v69Join(x.src, x.id, x.name), pid = v69Str(FLAGSHIPS[x.id].producerId);
+    if (key && pid) out[pid] = key;
+  });
+  return out;
+}
 function v69Producers(a) {
   var seen = {}, out = [], loose = [];
   var J = v69J(), amb = {};
-  v69List(J && J.ambiguous).forEach(function (w) { amb[String(w)] = 1; });
-  v69Sources(a).forEach(function (x) {
+  v69List(J && J.ambiguous).forEach(function (w) { amb[v69FoldName(w)] = 1; });
+  var sources = v69Sources(a), flagKeys = v69FlagKeys(sources);
+  sources.forEach(function (x) {
     if (x.src === 'name') { loose.push(x); return; }
     var key = v69Join(x.src, x.id, x.name);
+    if (!key && x.src === 'lib' && v69Own(flagKeys, x.id)) key = flagKeys[x.id];
     var at = key ? 'k:' + key : 's:' + x.src + ':' + x.id;
     if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); return; }
     var row = key ? v69KeyRow(key) : null;
@@ -284,11 +313,11 @@ function v69Producers(a) {
     seen[at] = rec;
     out.push(rec);
   });
-  /* a name the reading prints with no id: the same row only where a source of it prints that name whole, an ambiguous word never */
+  /* a name the reading prints with no id: the same row only where one row alone answers to it folded, an ambiguous word never */
   loose.forEach(function (x) {
-    var hit = null;
-    if (!v69Own(amb, x.name)) out.some(function (r) { if (r.name === x.name || r.names.indexOf(x.name) >= 0) { hit = r; return true; } return false; });
-    if (hit) { hit.ids.push('name:' + x.name); return; }
+    var want = v69FoldName(x.name);
+    var hits = v69Own(amb, want) ? [] : out.filter(function (r) { return [r.name].concat(r.names).some(function (n) { return v69FoldName(n) === want; }); });
+    if (hits.length === 1) { hits[0].ids.push('name:' + x.name); return; }
     var at = 'n:' + x.name;
     if (v69Own(seen, at)) return;
     seen[at] = { key: '', at: at, src: 'name', id: '', name: x.name, on: false, ids: ['name:' + x.name], names: [x.name] };
@@ -475,6 +504,12 @@ function v69MoreOffline(root) {
   var bak = page.querySelector('#v32-more-bak');
   var after = bak && bak.parentNode && bak.parentNode.tagName === 'SECTION' ? bak.parentNode : null;
   if (after) v69After(after, sec); else page.appendChild(sec);
+  /* codex45's line names a control The regions does not have: hidden, and said again without it */
+  Array.prototype.forEach.call(sec.querySelectorAll('.v45-storage p.v45-small'), function (p) {
+    if (!/separate control/.test(String(p.textContent || ''))) return;
+    p.hidden = true;
+    v69After(p, v69Node(doc, '<p class="v45-small v69-offart">' + v69Esc(v69W('offlineArt')) + '</p>'));
+  });
   try { if (typeof v31WireStorage === 'function') v31WireStorage(sec); } catch (e) { }
   try { if (typeof v31RefreshStorage === 'function') v31RefreshStorage(); } catch (e) { }
   try { if (typeof v45CheckStorage === 'function') v45CheckStorage(); } catch (e) { }
