@@ -67,7 +67,8 @@
  *      bare Village keys, intro| Régionale keys and the CMS keys in both
  *      forms, never a miss or a wrong form; an e- answer is kept in ST.q,
  *      never scheduled, never level progress, never an orphan, and found by
- *      the ledger; the deck cms:{id} is one card per Certified cell; the
+ *      the ledger; the deck cms:{id} is one card per Certified cell (codex70's
+ *      Introductory rows and split halves beside them); the
  *      drill deals its pool and lights CMS; v53GridGrade marks a perfect
  *      sheet right on every line, the grape named, and a blank one wrong on
  *      every line, for every grid read
@@ -474,10 +475,12 @@ if (H) {
   /* the deck of the Court's rows */
   const deckProbs = [];
   ids.forEach((id, i) => {
-    const d = J('(function () { var d = v32DeckDef("cms:' + id + '"); return { n: d.cards.length, kind: d.kind, faces: d.cards.every(function (c) { return c.front && c.back && /^cms:[a-z0-9-]+\\/\\d+$/.test(c.id); }) }; })()');
+    /* codex70: the Introductory rows (/i{row}) and the second half of a split cell ({id}d) join the deck; every
+       Certified cell keeps one card under its place, and only those cards carry a bare place */
+    const d = J('(function () { var d = v32DeckDef("cms:' + id + '"); return { n: d.cards.filter(function (c) { return /^cms:[a-z0-9-]+\\/\\d+$/.test(c.id); }).length, kind: d.kind, faces: d.cards.every(function (c) { return c.front && c.back && /^cms:[a-z0-9-]+\\/i?\\d+d?$/.test(c.id); }) }; })()');
     if (!d || d.n !== certCells[i] || (d.n && (d.kind !== 'region' || !d.faces))) deckProbs.push(id + ': ' + JSON.stringify(d) + ', ' + certCells[i] + ' Certified cells');
   });
-  check('every subject\'s deck cms:{id} is one card per Certified cell, kind region, its ids the row\'s place', deckProbs.length === 0, few(deckProbs, 4));
+  check('every subject\'s deck cms:{id} is one card per Certified cell under the row\'s place, kind region, with codex70\'s Introductory and split cards beside them', deckProbs.length === 0, few(deckProbs, 4));
   check('an unknown subject\'s deck is empty and the other decks pass through', J('v32DeckDef("cms:no-such-subject").cards.length === 0 && v32DeckDef("grapes").cards.length > 0') === true);
 
   /* the drill */
