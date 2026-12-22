@@ -165,6 +165,27 @@ async function run(over, parts, shots) {
       const deck = await P.evaluate(() => { const d = v32DeckDef('cms:burgundy'); const y = CODEX_SYLLABUS.subjects.find((s) => s.id === 'burgundy'); return { n: d.cards.length, want: y.cards.length, i3: d.cards.filter((c) => c.id === 'cms:burgundy/i3' || c.id === 'cms:burgundy/i3d').map((c) => c.label), ids: d.cards.every((c, i) => c.id === y.cards[i][0]) }; });
       check('the subject\'s deck holds the syllabus file\'s cards, an Introductory row labelled with the course',
         deck.n === deck.want && deck.n === 22 && deck.ids && deck.i3.length === 2 && deck.i3.every((l) => /Introductory course/.test(l)), ok(deck));
+      /* the chapter and the producers through Study, at stored level intro: the level held, nothing ticked unseen */
+      await go(P, '#/v/cmssubject/burgundy');
+      const note = await P.evaluate(() => {
+        const vis = (n) => n.checkVisibility ? n.checkVisibility() : n.getClientRects().length > 0;
+        const more = document.querySelector('#view #v70-more');
+        if (more) { more.open = true; more.querySelectorAll('details').forEach((x) => { x.open = true; }); more.querySelectorAll('[hidden]').forEach((x) => { if (!x.matches('p')) x.hidden = false; }); }
+        const ps = more ? [...more.querySelectorAll('p')].filter(vis).map((x) => x.textContent) : [];
+        return { stale: ps.filter((t) => /Certified cells|R\u00e9gionale/.test(t)), line: ps.some((t) => /Introductory rows/.test(t)) };
+      });
+      check('More ways to study says only what is true: codex53\'s Certified cells note and its level line hidden, one true line drawn',
+        note.stale.length === 0 && note.line, ok(note));
+      await go(P, '#/v/cmssubject/burgundy');
+      const chap = await P.evaluate(() => {
+        v70Study('burgundy', 'producers');
+        const prod = !!v70Sit().read.producers.burgundy;
+        v70Study('burgundy', 'chapter');
+        return { lv: activeLevel, stored: localStorage.getItem('codexLevel'), prod };
+      });
+      await P.waitForTimeout(250);
+      check('Study on the chapter and the producers at stored level intro: the level never moved, the producers not ticked unopened',
+        chap.lv === 'intro' && chap.stored === 'intro' && !chap.prod, ok(chap));
       await A.context.close();
 
       /* the ticks, on a seeded device */
@@ -225,6 +246,9 @@ const MUTATIONS = [
   ['the stored level moved', L, "  if (!pool.length) { if (typeof toast === 'function') toast(v70W('noThread')); return false; }", "  if (!pool.length) { if (typeof toast === 'function') toast(v70W('noThread')); return false; }\n  if (typeof applyLevel === 'function') applyLevel('certified', true);", 'Study deals the first part not done', ['page']],
   ['the deck left as codex53 drew it', L, "    if (!d || !v70List(d.cards).length) return _v70RowCards.apply(this, arguments);", "    return _v70RowCards.apply(this, arguments);", 'the subject\'s deck holds the syllabus file\'s cards', ['page']],
   ['Beyond the guide counted with the threads', L, "filter(function (t) { return !t.apart; }), apart =", "filter(function (t) { return true; }), apart =", 'the threads on CMS', ['page']],
+  ['the chapter opened at another level', L, "if (lv && btns[i].getAttribute('data-lv') === lv) return btns[i];", "if (/the Village chapter/.test(btns[i].textContent)) return btns[i];", 'Study on the chapter and the producers', ['page']],
+  ['the producers ticked by Study', L, "  if (part === 'producers') {\n    var fold", "  if (part === 'producers') {\n    v70MarkRead('producers', sid);\n    var fold", 'Study on the chapter and the producers', ['page']],
+  ['codex53\'s drill note left showing', L, "    Array.prototype.forEach.call(drill.querySelectorAll('p'), function (x) { x.hidden = true; x.style.display = 'none'; });\n", '', 'More ways to study says only what is true', ['page']],
   ['a tick not read from the records', L, "done: !!sit.read.chapter[sid] });", "done: false });", 'the ticks read the records', ['page']],
   ['Home without its line', L, "  if (view === 'home') { try { v70Home(root); } catch (e) { } }", "", 'Home\'s line opens CMS', ['cold']],
   ['a page error', L, "function v70Click(ev) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v70Click(ev) {", 'no page error on the walk', ['cold']]

@@ -92,6 +92,7 @@ var V70_WORDS = {
   study: 'Study',
   studyAgain: 'Study again',
   moreStudy: 'More ways to study',
+  drillLine: 'The drill deals this subject’s Village questions and the Court’s. The cards hold the Court’s cells and the Introductory rows.',
   introLabel: '{name}, the Introductory course',
   noThread: 'No questions are in that thread on this device.'
 };
@@ -404,14 +405,23 @@ function v70SubjectPage(root, sid) {
   var more = v70Frag('<details class="v70-more" id="v70-more"><summary>' + v70Esc(v70W('moreStudy')) + '</summary><div class="v70-morebody"></div></details>');
   var body = more.querySelector('.v70-morebody');
   var drill = page.querySelector('#v53-sec-drill');
-  if (drill) body.appendChild(drill);
+  if (drill) {
+    /* codex53's lines no longer hold true of the deck or the drill's level: hidden, one true line drawn */
+    Array.prototype.forEach.call(drill.querySelectorAll('p'), function (x) { x.hidden = true; x.style.display = 'none'; });
+    var ul = drill.querySelector('.v53-doors');
+    var line = v70Frag('<p class="v32-line v70-drillline">' + v70Esc(v70W('drillLine')) + '</p>');
+    if (ul && ul.parentNode) ul.parentNode.insertBefore(line, ul); else drill.appendChild(line);
+    body.appendChild(drill);
+  }
   var act = page.querySelector('#v53-act-drill');
   if (act) { var row = v70Frag('<div class="v28-btnrow"></div>'); row.appendChild(act); body.appendChild(row); }
   if (body.childNodes.length) step.parentNode.insertBefore(more, step.nextSibling);
 }
+/* only a chapter at the stored level opens from Study, so the level never moves */
 function v70Chapter(page) {
-  var btns = page ? page.querySelectorAll('#v53-sec-codex button') : [];
-  for (var i = 0; i < btns.length; i++) if (/the Village chapter/.test(btns[i].textContent)) return btns[i];
+  var btns = page ? page.querySelectorAll('#v53-sec-codex button[data-lv]') : [];
+  var lv = (typeof activeLevel === 'string') ? activeLevel : '';
+  for (var i = 0; i < btns.length; i++) if (lv && btns[i].getAttribute('data-lv') === lv) return btns[i];
   return null;
 }
 function v70Study(sid, part) {
@@ -419,7 +429,13 @@ function v70Study(sid, part) {
   if (!d) return false;
   var page = doc ? doc.querySelector('.v53-subject') : null;
   if (part === 'cards') { if (typeof v32StartRun === 'function') return v32StartRun('cms:' + sid, { push: true }); return false; }
-  if (part === 'chapter') { v70MarkRead('chapter', sid); var b = v70Chapter(page); if (b) { b.click(); return true; } return false; }
+  if (part === 'chapter') {
+    var b = v70Chapter(page);
+    if (b) { v70MarkRead('chapter', sid); b.click(); return true; }
+    var after = null, seen = false;
+    v70Parts(sid).some(function (p) { if (p.key === 'chapter') { seen = true; return false; } if (seen && !p.done) { after = p.key; return true; } return false; });
+    return v70Study(sid, after || 'village');
+  }
   if (part === 'regions') {
     var rr = v70RegionsRead(), to = null;
     v70List(d.regions).some(function (r) { if (!rr[r]) { to = r; return true; } return false; });
@@ -427,8 +443,6 @@ function v70Study(sid, part) {
     return false;
   }
   if (part === 'producers') {
-    v70MarkRead('producers', sid);
-    if (typeof render === 'function') render();
     var fold = doc ? doc.querySelector('#v70-step .v70-prodfold') : null;
     if (fold) { fold.open = true; try { fold.scrollIntoView({ block: 'start' }); } catch (e) { } }
     return true;
