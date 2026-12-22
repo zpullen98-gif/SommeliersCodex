@@ -171,7 +171,7 @@ function v69ChapterHtml(a) {
 var V69_NAMES = null;
 function v69Names() {
   if (V69_NAMES) return V69_NAMES;
-  V69_NAMES = V69_ORDER.map(function (lv) { return { lv: lv, short: v69Short(lv) }; }).sort(function (x, y) { return y.short.length - x.short.length; });
+  V69_NAMES = V69_ORDER.map(function (lv) { return { lv: lv, short: v69Short(lv) }; }).sort(function (x, y) { return y.short.length-x.short.length; });
   return V69_NAMES;
 }
 function v69Courted(text) {
@@ -261,7 +261,7 @@ function v69Present(w) {
 /* every producer the page names: the reading's, the flagships', the list's */
 function v69Sources(a) {
   var out = [];
-  v69List(a && a.producers).forEach(function (p) { if (p && p.id) out.push({ src: 'lib', id: p.id, name: v69Str(p.name) }); });
+  v69List(a && a.producers).forEach(function (p) { if (p && p.id) out.push({ src: 'lib', id: p.id, name: v69Str(p.name) }); else if (p && v69Str(p.name)) out.push({ src: 'name', id: '', name: v69Str(p.name) }); });
   try {
     if (typeof v58GroupsOf === 'function' && typeof FLAGSHIPS !== 'undefined' && FLAGSHIPS) v58GroupsOf(a.slug).forEach(function (g) {
       v69List(g.ids).forEach(function (id) { var f = v69Own(FLAGSHIPS, id) ? FLAGSHIPS[id] : null; if (f) out.push({ src: 'flag', id: id, name: v69Str(f.producer) }); });
@@ -271,15 +271,28 @@ function v69Sources(a) {
   return out;
 }
 function v69Producers(a) {
-  var seen = {}, out = [];
+  var seen = {}, out = [], loose = [];
+  var J = v69J(), amb = {};
+  v69List(J && J.ambiguous).forEach(function (w) { amb[String(w)] = 1; });
   v69Sources(a).forEach(function (x) {
+    if (x.src === 'name') { loose.push(x); return; }
     var key = v69Join(x.src, x.id, x.name);
     var at = key ? 'k:' + key : 's:' + x.src + ':' + x.id;
-    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); return; }
+    if (v69Own(seen, at)) { seen[at].ids.push(x.src + ':' + x.id); seen[at].names.push(x.name); return; }
     var row = key ? v69KeyRow(key) : null;
-    var rec = { key: key, at: at, src: x.src, id: x.id, name: (row && v69Str(row[1])) || x.name, on: !!(row && row[5] === 1), ids: [x.src + ':' + x.id] };
+    var rec = { key: key, at: at, src: x.src, id: x.id, name: (row && v69Str(row[1])) || x.name, on: !!(row && row[5] === 1), ids: [x.src + ':' + x.id], names: [x.name] };
     seen[at] = rec;
     out.push(rec);
+  });
+  /* a name the reading prints with no id: the same row only where a source of it prints that name whole, an ambiguous word never */
+  loose.forEach(function (x) {
+    var hit = null;
+    if (!v69Own(amb, x.name)) out.some(function (r) { if (r.name === x.name || r.names.indexOf(x.name) >= 0) { hit = r; return true; } return false; });
+    if (hit) { hit.ids.push('name:' + x.name); return; }
+    var at = 'n:' + x.name;
+    if (v69Own(seen, at)) return;
+    seen[at] = { key: '', at: at, src: 'name', id: '', name: x.name, on: false, ids: ['name:' + x.name], names: [x.name] };
+    out.push(seen[at]);
   });
   return out.filter(function (p) { return !!p.name; }).sort(function (x, y) { return x.name.localeCompare(y.name); });
 }
@@ -288,9 +301,10 @@ function v69ProducersHtml(a) {
   if (!list.length) return '';
   return '<section class="v69-producers" id="v69-producers" aria-labelledby="v69-producers-h"><h2 class="v32-h2" id="v69-producers-h">' + v69Esc(v69W('prodH')) + '</h2>'
     + '<p class="v32-line">' + v69Esc(v69W('prodLine', { n: list.length })) + '</p><ul class="v25rows v32rows v69-prods">' + list.map(function (p) {
+      var mark = ' data-v69key="' + v69Esc(p.at) + '" data-v69ids="' + v69Esc(p.ids.join('|')) + '"><span class="v25row-name">' + v69Esc(p.name) + '</span>' + (p.on ? '<span class="v25row-line">' + v69Esc(v69W('prodOn')) + '</span>' : '');
+      if (p.src === 'name') return '<li><span class="v25row v69-prod v69-loose"' + mark + '</span></li>';
       var door = p.key ? 'data-v67="key" data-key="' + v69Esc(p.key) + '"' : 'data-v67="go" data-src="' + v69Esc(p.src) + '" data-id="' + v69Esc(p.id) + '"';
-      return '<li><button class="v25row v69-prod" type="button" ' + door + ' data-v69key="' + v69Esc(p.at) + '" data-v69ids="' + v69Esc(p.ids.join(' ')) + '"><span class="v25row-name">' + v69Esc(p.name) + '</span>'
-        + (p.on ? '<span class="v25row-line">' + v69Esc(v69W('prodOn')) + '</span>' : '') + '</button></li>';
+      return '<li><button class="v25row v69-prod" type="button" ' + door + mark + '</button></li>';
     }).join('') + '</ul></section>';
 }
 
@@ -310,7 +324,7 @@ function v69ListGroups(a) {
     if (!v69Own(by, d)) { by[d] = { name: d, wines: [] }; order.push(d); }
     by[d].wines.push(w);
   });
-  return order.sort(function (x, y) { return (!x) - (!y) || x.localeCompare(y); }).map(function (k) { return by[k]; });
+  return order.sort(function (x, y) { return (x ? 0 : 1)-(y ? 0 : 1) || x.localeCompare(y); }).map(function (k) { return by[k]; });
 }
 function v69ListHtml(a) {
   var groups = v69ListGroups(a);
@@ -559,6 +573,9 @@ function v69Click(ev) {
     if (!to) return;
     if (to.tagName === 'DETAILS') to.open = true;
     try { to.scrollIntoView({ block: 'start' }); } catch (e) { }
+    /* the section lands under the sticky chips, never behind them */
+    var nav = doc.getElementById('v69-chips');
+    if (nav) { try { var gap = to.getBoundingClientRect().top-nav.getBoundingClientRect().bottom-8; if (gap < 0) window.scrollBy(0, gap); } catch (e) { } }
     return;
   }
   if (act === 'all') {
