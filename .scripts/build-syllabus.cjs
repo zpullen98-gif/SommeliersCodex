@@ -119,6 +119,12 @@ const ESTATE = /^(?:domaine|domaines|chateau|maison|weingut|bodega|bodegas|tenut
 function whole(s) { return (' ' + fold(s) + ' ').replace(/ et(?= )/g, ' and').trim(); }
 function bare(s) { const f = whole(s); return f.replace(ESTATE, '').trim() || f; }
 function clean(s) { return String(s || '').replace(/\s+/g, ' ').replace(/^[\s*]+/, '').replace(/[\s;]+$/, '').trim(); }
+/* the Court's words said as words, as codex69 says its rows: a leading or listed hyphen off, a spaced one a comma,
+   a hyphen with a space after it alone a comma before a small letter and closed up before a capital */
+function said(s) {
+  return clean(String(s || '').replace(/(^|;\s*)-+\s+/g, '$1').replace(/\s+-{1,2}\s+/g, ', ').replace(/-{2,}/g, ', ')
+    .replace(/([^\s-])-\s+(?=\p{Ll})/gu, '$1, ').replace(/([^\s-])-\s+(?=\p{Lu})/gu, '$1-'));
+}
 
 /* a cell as one card or two: the text before a closing directive keeps the id */
 function split(text) {
@@ -188,11 +194,11 @@ function build() {
     const ch = s.map.chapters || {};
     const cards = [];
     s.rows.forEach((r, i) => {
-      const topic = clean(r.topic);
+      const topic = said(r.topic);
       const add = (base, text, lv) => {
         const parts = split(text);
-        cards.push([base, topic, clean(parts[0]), lv]);
-        if (parts.length === 2) { cards.push([base + 'd', topic, parts[1], lv]); split2.push(base); }
+        cards.push([base, topic, said(parts[0]), lv]);
+        if (parts.length === 2) { cards.push([base + 'd', topic, said(parts[1]), lv]); split2.push(base); }
       };
       if (clean(r.certified)) { add('cms:' + s.id + '/' + i, r.certified, 'c'); certCards++; }
       else if (clean(r.intro)) { add('cms:' + s.id + '/i' + i, r.intro, 'i'); introCards++; }
@@ -203,7 +209,7 @@ function build() {
         if (!/producer/i.test(r.topic)) return;
         uniq(producerNames(r.intro).concat(producerNames(r.certified))).forEach((n) => {
           const k = place(s.id, n);
-          if (k) { if (!producers.some((p) => p[1] === k)) producers.push([n, k]); }
+          if (k) { if (!producers.some((p) => p[1] === k)) producers.push([said(n), k]); }
           else left.push(s.id + ': ' + n);
         });
       });
