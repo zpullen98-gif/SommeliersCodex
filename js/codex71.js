@@ -116,7 +116,7 @@ function v71Say(s) {
 }
 
 var V71 = { whole: 0, panel: '', deduce: null, real: null, jump: false };
-var V71_REAL_SLOT = 'oot-codex-realglass-v1';
+var V71_REAL_KEEP = 30;
 
 /* =========== 2. the blind glass: the whole list of its colour =========== */
 
@@ -427,18 +427,35 @@ function v71DeduceHtml(d) {
 }
 
 /* Real glass: the Court's lines, nothing marked, the grape the reader's own */
-function v71RealKey() {
-  try { return (typeof OOT !== 'undefined' && OOT && OOT.profiles && typeof OOT.profiles.key === 'function') ? OOT.profiles.key(V71_REAL_SLOT) : V71_REAL_SLOT; } catch (e) { return V71_REAL_SLOT; }
-}
+/* the sheets kept in the main record (ST.v71real), which the backup carries; an import adds the rows this device lacks */
+if (typeof ST_DEFAULTS !== 'undefined' && ST_DEFAULTS && !v71Own(ST_DEFAULTS, 'v71real')) ST_DEFAULTS.v71real = [];
 function v71RealRec() {
-  try { var s = localStorage.getItem(v71RealKey()); var o = s ? JSON.parse(s) : null; return Array.isArray(o) ? o : []; } catch (e) { return []; }
+  if (typeof ST === 'undefined' || !ST) return [];
+  if (!Array.isArray(ST.v71real)) ST.v71real = [];
+  return ST.v71real;
 }
 function v71RealKeep(r) {
   var list = v71RealRec();
   list.push({ d: (typeof today === 'function') ? today() : new Date().toISOString().slice(0, 10), colour: r.colour, answers: r.answers });
-  if (list.length > 30) list = list.slice(-30);
-  try { localStorage.setItem(v71RealKey(), JSON.stringify(list)); } catch (e) { }
-  return list.length;
+  if (list.length > V71_REAL_KEEP) ST.v71real = list.slice(-V71_REAL_KEEP);
+  try { if (typeof stSave === 'function') stSave(); } catch (e) { }
+  return v71RealRec().length;
+}
+if (typeof mergeStats === 'function') {
+  var _v71MergeStats = mergeStats;
+  mergeStats = function (inc) {
+    var out = _v71MergeStats.apply(this, arguments);
+    try {
+      var b = v71List(inc && inc.stats && inc.stats.v71real).filter(function (x) { return x && typeof x === 'object' && typeof x.d === 'string'; });
+      if (out == null && b.length) {
+        var seen = {};
+        ST.v71real = v71RealRec().concat(b).filter(function (x) { var k = JSON.stringify(x); if (seen[k]) return false; seen[k] = 1; return true; })
+          .sort(function (x, y) { return x.d < y.d ? -1 : (x.d > y.d ? 1 : 0); }).slice(-V71_REAL_KEEP);
+        if (typeof stSave === 'function') stSave();
+      }
+    } catch (e) { }
+    return out;
+  };
 }
 function v71RealHtml(r) {
   var cw = v71W(r.colour === 'red' ? 'red' : 'white');

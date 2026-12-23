@@ -72,14 +72,14 @@ codex59 the Champagne houses of the house tab, codex60 the past wine list: their
 
 The review's wave 5, the first 5b row. `js/codex71.js`, loaded after codex70 and before boot (`?v=1`); the worker is
 `codex-v137`. It edits no earlier layer and no data body; every wrapper (`v53DealGlass`, `v53TastingDeal`,
-`v53GrapeAct`, `gridStart`, `v39GridStart`, `render`) is typeof guarded and outermost; every shown string is in
+`v53GrapeAct`, `gridStart`, `v39GridStart`, `mergeStats`, `render`) is typeof guarded and outermost; every shown string is in
 `V71_WORDS`; its CSS is in `v71-style`. Its gate is `.scripts/check-codex71.js` (nineteen checks, one mutation per
 check caught by name), driving a device through `.scripts/lib/device.cjs`; `CODEX_SHOTS` for the walk.
 
 - **The hub** (`#v71-hub`) at the top of Grapes' Tasting, and one door on CMS (`#v71-door`) under the sitting card:
   five rounds in the Court's words. Warm up (codex20's Blind Grid), Recall (a named glass on the Court's grid), Deduce
   (a read's structure lines, the grapes of the colour whose reads the structure allows as the short list), Blind glass
-  and Real glass (his own glass on the Court's lines, kept on the device under `oot-codex-realglass-v1`, nothing marked,
+  and Real glass (his own glass on the Court's lines, kept in the main record (`ST.v71real`, carried by the backup), nothing marked,
   no grape claimed). codex54's four Tasting rows (The Court's grid drill, The Village tasting, Warm up: call the
   structure, The deductive grid) fold under The earlier tasting rows (`#v71-older`), never taken off.
 - **The blind glass** offers every grape of its colour on the tasting list (`v53PourList`): all 8 whites or all 12
