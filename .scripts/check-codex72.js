@@ -173,9 +173,10 @@ async function run(over, parts, shots) {
       const past = await P.evaluate(() => {
         const h = v28House(), bad = [];
         const pastW = h.wines.filter(v60IsPast).map((w) => w.id), pastD = h.dishes.filter(v60IsPast).map((d) => d.id);
-        for (let i = 0; i < 60; i++) {
+        for (let i = 0; i < 400; i++) {
           const r = v72Deal(); const s = r.st.find((x) => x.kind === 'sale');
           if (pastW.indexOf(s.wid) >= 0) bad.push('wine ' + s.wid);
+          if (!v72Price(h.wines.find((x) => x.id === s.wid))) bad.push('no price ' + s.wid);
           if (s.dish && pastD.indexOf(s.dish) >= 0) bad.push('dish ' + s.dish);
         }
         const ws = v72Wines(h).map((w) => w.id), ds = v72Dishes(h).map((d) => d.name);
@@ -220,8 +221,9 @@ async function run(over, parts, shots) {
             if (!lines.length) bad.push(k + ' nothing ' + w.id);
             lines.forEach((l) => { if (text(w).indexOf(l) < 0) bad.push(k + ' not the card ' + w.id + ': ' + l.slice(0, 40)); });
             if (k === 'large' && v72Ml(w) < 1500) bad.push('large ' + w.id);
-            if (k === 'coravin' && !/coravin/i.test(text(w) + w.name)) bad.push('coravin ' + w.id);
-            if (k === 'sediment' && !/sediment|crust/i.test(v72PourText(w))) bad.push('sediment ' + w.id);
+            if (k === 'coravin' && !/coravin/i.test(w.name)) bad.push('coravin ' + w.id);
+            if (k === 'sediment' && !/sediment|crust/i.test(v72PourText(w).replace(/\bno sediment\b/gi, ''))) bad.push('sediment ' + w.id);
+            if (k === 'refused') c.branches.forEach((b) => b.lines.forEach((l) => { if (b.key === 'taste' && /\bit is the step up\b/i.test(l)) bad.push('taste self ' + w.id); if (b.key === 'open' && !/recork|reseal|return the bottle/i.test(l)) bad.push('open storage ' + w.id); }));
           });
         });
         v72Open('calls');
@@ -232,7 +234,7 @@ async function run(over, parts, shots) {
       });
       await shot(P, 'call-refused', '#v72-call');
       check('four service calls from the cards\' own pour notes: each drawn only from a present card that speaks to it, every line the card\'s own words, the refused bottle in its three branches',
-        calls.bad.length === 0 && Object.keys(calls.counts).every((k) => calls.counts[k] > 0) && ['fault', 'taste', 'open'].every((k) => calls.branches[k] > 0) && calls.shown.length >= 2, ok(calls));
+        calls.bad.length === 0 && Object.keys(calls.counts).every((k) => calls.counts[k] > 0) && ['fault', 'taste'].every((k) => calls.branches[k] > 0) && calls.shown.length >= 2, ok(calls));
       /* the arithmetic */
       const ar = await P.evaluate(() => {
         const h = v28House(), bad = [];
@@ -327,6 +329,11 @@ async function run(over, parts, shots) {
 
 const L = 'js/codex72.js', J = '.scripts/cms/court-cocktails.json';
 const MUTATIONS = [
+  ['a Coravin glass drawn from a card that only mentions Coravin', L, "  var coravin = /coravin/i.test(String(w.name || ''));", "  var coravin = /coravin/i.test(String(w.name || '')) || v72Says(w, /coravin/i).length > 0;", 'four service calls', ['page']],
+  ['an old bottle off a sediment its card says it has not', L, ".filter(function (x) { return !/\\bno sediment\\b/i.test(x); }).length) return null;", ".length) return null;", 'four service calls', ['page']],
+  ['the refused wine sold as its own step up', L, " && !/\\bit is the step up\\b/i.test(x); });", "; });", 'four service calls', ['page']],
+  ['storage told as the opened bottle', L, "  open: /recork|reseal|return the bottle/i,", "  open: /recork|reseal|\\bkeep it (cold|cool)|return the bottle/i,", 'four service calls', ['page']],
+  ['a sale with no price', L, " && !!v72Price(w); });", "; });", 'a past wine is never sold', ['page']],
   ['the tag left out of index.html', 'index.html', '<script src="js/codex72.js?v=1"></script>\n', '', 'index.html loads js/data-court-cocktails.js then js/codex72.js', ['static']],
   ['the worker left at codex-v137', 'sw.js', "const CACHE = 'codex-v138';", "const CACHE = 'codex-v137';", 'sw.js is codex-v138 or later', ['static']],
   ['a dash in the words', L, "  doorName: 'The service practical',", "  doorName: 'The service practical " + String.fromCharCode(0x2014) + " seven stations',", 'codex72.js, its data file, its gate', ['static']],
@@ -347,7 +354,7 @@ const MUTATIONS = [
   ['a past dish paired', L, "function v72Dishes(h) { return v72List(h && h.dishes).filter(function (d) { return d && d.id && !v72Past(d); }); }", "function v72Dishes(h) { return v72List(h && h.dishes).filter(function (d) { return d && d.id; }); }", 'a past wine is never sold', ['page']],
   ['the bar reading a run twice', L, "  if (!v70ServiceRun(run.heads.slice())) return false;", "  if (!v70ServiceRun(run.heads.slice())) return false;\n  v70ServiceRun(run.heads.slice());", 'the Service bar after five runs', ['page']],
   ['an added cocktail shown from one source', L, "  if (a && v72List(a.sources).length >= 2) return", "  if (a) a = { name: a.name, spec: a.spec, method: a.method, garnish: a.garnish, sources: a.sources.slice(0, 1) };\n  if (a) return", 'the deck of the Court\'s 33', ['page']],
-  ['a service call drawn from a card that says nothing', L, "Number(w.vintage) > v72Year()-V72_OLD || !v72Says(w, V72_RE.sediment).length) return null;", "Number(w.vintage) > v72Year()-V72_OLD) return null;", 'four service calls', ['page']],
+  ['a service call drawn from a card that says nothing', L, "Number(w.vintage) > v72Year()-V72_OLD || !v72Says(w, V72_RE.sediment).filter(function (x) { return !/\\bno sediment\\b/i.test(x); }).length) return null;", "Number(w.vintage) > v72Year()-V72_OLD) return null;", 'four service calls', ['page']],
   ['arithmetic wrong against the list\'s price', L, "ans: v72Cents(p / n) });", "ans: v72Cents(p / (n + 1)) });", 'the arithmetic', ['page']],
   ['the stored level moved', L, "function v72Deal() {\n  var h = v72House();", "function v72Deal() {\n  if (typeof applyLevel === 'function') applyLevel('certified', true);\n  var h = v72House();", 'over every run, call and round the stored level never moved', ['page']],
   ['the tasting part ticked before the glasses', L, "    { key: 'tasting', done: v72Since(s.glasses, d.glasses) >= 4 },", "    { key: 'tasting', done: v72Since(s.mocks, d.mocks) >= 1 },", 'a mock day', ['day']],

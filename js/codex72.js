@@ -248,7 +248,7 @@ function v72Deal() {
   var rites = v72Rites(), floor = v72Floor(), pairs = v72Pairs();
   var names = v72CourtNames().filter(function (n) { return !!v72Spec(n); });
   var qs = v72VintageQs();
-  var wines = v72Wines(h).filter(function (w) { return !!v72Kept(w, 'How do I sell it?'); });
+  var wines = v72Wines(h).filter(function (w) { return !!v72Kept(w, 'How do I sell it?') && !!v72Price(w); });
   if (!rites.length || floor.length < 2 || !pairs.length || !names.length || !qs.length || !wines.length) return null;
   var fl = v72Shuffle(floor.map(function (x, i) { return i; })).slice(0, 2);
   var w = v72Pick(wines);
@@ -396,7 +396,7 @@ var V72_CALLS = ['refused', 'coravin', 'sediment', 'large'];
 var V72_RE = {
   cork: /\bcorks?\b/i,
   coravin: /coravin|needle|cork left in/i,
-  open: /recork|reseal|\bkeep it (cold|cool)|return the bottle/i,
+  open: /recork|reseal|return the bottle/i,
   step: /\bstep(s)? (up|down)\b/i,
   sediment: /sediment|\bcrust\b/i,
   old: /sediment|\bcrust\b|decant|upright|two.prong|tongs|ah.so|crumble/i,
@@ -405,13 +405,13 @@ var V72_RE = {
 /* one call on one card: the lines the card gives it, or null when the card is silent */
 function v72Call(kind, w) {
   if (!w || v72Past(w)) return null;
-  var coravin = /coravin/i.test(String(w.name || '')) || v72Says(w, /coravin/i).length > 0;
+  var coravin = /coravin/i.test(String(w.name || ''));
   if (kind === 'refused') {
     if (coravin) return null;
     var br = [];
     var cork = v72Says(w, V72_RE.cork);
     if (cork.length && v72Str(w.bottle) && v72Str(w.bin)) br.push({ key: 'fault', facts: { bin: v72Str(w.bin), bottle: v72Str(w.bottle) }, lines: cork.slice(0, 2) });
-    var step = v72Sentences(v72Kept(w, 'How do I sell it?')).filter(function (x) { return V72_RE.step.test(x); });
+    var step = v72Sentences(v72Kept(w, 'How do I sell it?')).filter(function (x) { return V72_RE.step.test(x) && !/\bit is the step up\b/i.test(x); });
     if (step.length) br.push({ key: 'taste', facts: {}, lines: step.slice(0, 2) });
     var open = v72Says(w, V72_RE.open);
     if (open.length) br.push({ key: 'open', facts: v72Str(w.glass) ? { glass: v72Str(w.glass) } : {}, lines: open.slice(0, 2) });
@@ -423,7 +423,7 @@ function v72Call(kind, w) {
     return cl.length ? { kind: kind, wid: w.id, facts: v72Str(w.glass) ? { glass: v72Str(w.glass) } : {}, lines: cl } : null;
   }
   if (kind === 'sediment') {
-    if (!/^\d{4}$/.test(v72Str(w.vintage)) || Number(w.vintage) > v72Year()-V72_OLD || !v72Says(w, V72_RE.sediment).length) return null;
+    if (!/^\d{4}$/.test(v72Str(w.vintage)) || Number(w.vintage) > v72Year()-V72_OLD || !v72Says(w, V72_RE.sediment).filter(function (x) { return !/\bno sediment\b/i.test(x); }).length) return null;
     return { kind: kind, wid: w.id, facts: { vintage: v72Str(w.vintage) }, lines: v72Says(w, V72_RE.old) };
   }
   if (kind === 'large') {
@@ -503,7 +503,7 @@ function v72Arith() {
   var std = bottles.filter(function (w) { return v72Ml(w) === V72_STD; });
   var g = v72Pick(std);
   if (g) { var n = Math.floor(V72_STD / pour), p = v72Money(g.bottle); out.push({ kind: 'glass', wid: g.id, price: p, n: n, pour: pour, ans: v72Cents(p / n) }); }
-  var cor = ws.filter(function (w) { return v72Money(w.glass) > 0 && (/coravin/i.test(String(w.name || '')) || v72Says(w, /coravin/i).length > 0); });
+  var cor = ws.filter(function (w) { return v72Money(w.glass) > 0 && /coravin/i.test(String(w.name || '')); });
   var c = v72Pick(cor);
   if (c) { var cml = v72Ml(c) || V72_STD, cn = Math.floor(cml / pour), cg = v72Money(c.glass); out.push({ kind: 'coravin', wid: c.id, ml: cml, std: !v72Ml(c), glass: cg, n: cn, pour: pour, ans: v72Cents(cn * cg) }); }
   var sp = v72Pick(bottles);

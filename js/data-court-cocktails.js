@@ -215,7 +215,7 @@ var COURT_COCKTAILS = {
     {
       "name": "Greyhound",
       "spec": "Vodka or gin, about 50 ml, lengthened with grapefruit juice, about four parts juice to one of spirit",
-      "method": "Over ice in a highball or old fashioned glass, built or shaken and strained",
+      "method": "Shaken with ice and strained over ice in a highball or old fashioned glass",
       "garnish": "A grapefruit wheel, or a twist of lime or lemon; a salted rim makes it a Salty Dog",
       "sources": [
         {
