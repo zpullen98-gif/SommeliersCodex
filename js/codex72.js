@@ -157,7 +157,7 @@ function v72Str(s) { return typeof s === 'string' ? s.trim() : (typeof s === 'nu
 function v72Doc() { try { return (typeof document !== 'undefined' && document && typeof document.querySelector === 'function') ? document : null; } catch (e) { return null; } }
 function v72Frag(html) { var box = v72Doc().createElement('div'); box.innerHTML = html; return box.firstElementChild; }
 function v72Pick(a) { return a.length ? a[Math.floor(Math.random() * a.length)] : null; }
-function v72Shuffle(a) { var b = a.slice(); for (var i = b.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = b[i]; b[i] = b[j]; b[j] = t; } return b; }
+function v72Shuffle(a) { var b = a.slice(); for (var i = b.length-1; i > 0; i -= 1) { var j = Math.floor(Math.random() * (i + 1)); var t = b[i]; b[i] = b[j]; b[j] = t; } return b; }
 function v72Save() { try { if (typeof stSave === 'function') stSave(); } catch (e) { } }
 
 var V72 = { panel: '', run: null, tick: null, call: null, arith: null };
@@ -238,7 +238,7 @@ function v72DeckHtml() {
     if (sp) n++;
     return '<li data-cocktail="' + v72Esc(name) + '" data-held="' + (sp ? (sp.sources.length ? 'added' : 'table') : 'none') + '"><details><summary>' + v72Esc(name) + '</summary>' + (sp ? v72SpecHtml(sp) : '<p class="v32-line">' + v72Esc(v72W('noSpec')) + '</p>') + '</details></li>';
   }).join('');
-  return '<div class="v72-deck" id="v72-deck"><p class="v32-line">' + v72Esc(v72W('deckLine', { n: names.length, m: n, t: n - v72Added().length, a: v72Added().length })) + '</p><ul class="v72-decklist">' + rows + '</ul></div>';
+  return '<div class="v72-deck" id="v72-deck"><p class="v32-line">' + v72Esc(v72W('deckLine', { n: names.length, m: n, t: n-v72Added().length, a: v72Added().length })) + '</p><ul class="v72-decklist">' + rows + '</ul></div>';
 }
 
 /* =========== 1. the service practical =========== */
@@ -423,7 +423,7 @@ function v72Call(kind, w) {
     return cl.length ? { kind: kind, wid: w.id, facts: v72Str(w.glass) ? { glass: v72Str(w.glass) } : {}, lines: cl } : null;
   }
   if (kind === 'sediment') {
-    if (!/^\d{4}$/.test(v72Str(w.vintage)) || Number(w.vintage) > v72Year() - V72_OLD || !v72Says(w, V72_RE.sediment).length) return null;
+    if (!/^\d{4}$/.test(v72Str(w.vintage)) || Number(w.vintage) > v72Year()-V72_OLD || !v72Says(w, V72_RE.sediment).length) return null;
     return { kind: kind, wid: w.id, facts: { vintage: v72Str(w.vintage) }, lines: v72Says(w, V72_RE.old) };
   }
   if (kind === 'large') {
@@ -520,7 +520,7 @@ function v72AskOf(q) {
   if (q.kind === 'coravin') return v72W(q.std ? 'aCoravinStd' : 'aCoravin', { wine: name, glass: v72Dollars(q.glass), pour: q.pour, f: v72Format(q.ml) });
   return v72W('aSplit', { wine: name, price: v72Dollars(q.price), k: q.k });
 }
-function v72ArithRight(q) { var n = Number(String(q.got).replace(/[$,\s]/g, '')); return String(q.got).trim() !== '' && isFinite(n) && Math.abs(n - q.ans) < 0.006; }
+function v72ArithRight(q) { var n = Number(String(q.got).replace(/[$,\s]/g, '')); return String(q.got).trim() !== '' && isFinite(n) && Math.abs(n-q.ans) < 0.006; }
 function v72ArithHtml() {
   var r = V72.arith || [];
   var html = '<div class="v72-arith" id="v72-arith"><p class="v32-line">' + v72Esc(v72W('arithLine', { pour: v72Pour() })) + '</p><ol class="v72-aq">';
@@ -555,7 +555,7 @@ function v72Since(list, snap) {
   for (var d = 0; d <= s.length; d++) {
     var rest = s.slice(d), ok = rest.length <= c.length;
     for (var i = 0; ok && i < rest.length; i++) if (rest[i] !== c[i]) ok = false;
-    if (ok) return c.length - rest.length;
+    if (ok) return c.length-rest.length;
   }
   return c.length;
 }
@@ -661,14 +661,16 @@ function v72StopTick() { if (V72.tick) { try { clearInterval(V72.tick); } catch 
 function v72DoorHtml(id) {
   return '<ul class="v25rows v32rows v72-door" id="' + id + '"><li><button type="button" class="v25row" data-v72="open"><span class="v25row-name">' + v72Esc(v72W('doorName')) + '</span><span class="v25row-line">' + v72Esc(v72W('doorLine')) + '</span></button></li></ul>';
 }
+/* the door sits under the tasting hub's door and the sitting card; when those are drawn after it, it moves under them */
 function v72Cms(root) {
-  if (root.querySelector('#v72-door')) return;
+  var door = root.querySelector('#v72-door') || v72Frag(v72DoorHtml('v72-door'));
   var at = root.querySelector('#v71-door') || root.querySelector('#v70-sit');
-  var door = v72Frag(v72DoorHtml('v72-door'));
-  if (at && at.parentNode) at.parentNode.insertBefore(door, at.nextSibling);
+  if (at && at.parentNode) { if (at.nextElementSibling !== door) at.parentNode.insertBefore(door, at.nextSibling); }
+  else if (!door.parentNode) { var head = root.querySelector('.viewhead'); if (head && head.parentNode) head.parentNode.insertBefore(door, head.nextSibling); else root.insertBefore(door, root.firstChild); }
+  var had = root.querySelector('#v72-dayline');
+  if (had && had.parentNode) had.parentNode.removeChild(had);
   var dl = v72DayLineHtml();
   if (dl && door.parentNode) door.parentNode.insertBefore(v72Frag(dl), door.nextSibling);
-  else { var head = root.querySelector('.viewhead'); if (head && head.parentNode) head.parentNode.insertBefore(door, head.nextSibling); else root.insertBefore(door, root.firstChild); }
 }
 function v72Rehearse(root) {
   if (root.querySelector('#v72-rdoor')) return;
@@ -688,6 +690,8 @@ if (typeof render === 'function') {
   render = function () {
     var out = _v72Render.apply(this, arguments);
     try { v72AfterDraw(); } catch (e) { }
+    /* a layer that draws after the view is in place is read again once the draw settles */
+    try { setTimeout(function () { try { v72AfterDraw(); } catch (e) { } }, 0); } catch (e) { }
     return out;
   };
 }
@@ -701,9 +705,9 @@ function v72RunAct(act, node) {
   if (act === 'tgo' && s && s.kind === 'rite') {
     s.t0 = Date.now();
     v72StopTick();
-    V72.tick = setInterval(function () { var t = v72Doc() && v72Doc().getElementById('v72-time'); if (t && !s.shown) t.textContent = v72Clock(Date.now() - s.t0); else v72StopTick(); }, 500);
+    V72.tick = setInterval(function () { var t = v72Doc() && v72Doc().getElementById('v72-time'); if (t && !s.shown) t.textContent = v72Clock(Date.now()-s.t0); else v72StopTick(); }, 500);
   }
-  if (act === 'tstop' && s && s.kind === 'rite') { s.ms = Date.now() - s.t0; s.shown = true; v72StopTick(); }
+  if (act === 'tstop' && s && s.kind === 'rite') { s.ms = Date.now()-s.t0; s.shown = true; v72StopTick(); }
   if (act === 'opt' && s && !s.shown) s.pick = Number(node.getAttribute('data-i'));
   if (act === 'show' && s && s.kind !== 'rite') s.shown = true;
   if (act === 'next' && s && s.shown) run.i++;

@@ -15,13 +15,13 @@ const fs = require('node:fs'), path = require('node:path'), vm = require('node:v
 const args = process.argv.slice(2);
 if (args.includes('--help')) { console.log('node .scripts/build-court-cocktails.cjs [--check] [--report] [Codex root]'); process.exit(0); }
 const CHECK = args.includes('--check'), REPORT = args.includes('--report');
-const root = path.resolve(args.filter((a) => !a.startsWith('--'))[0] || path.join(__dirname, '..'));
+const root = path.resolve(args.filter((a) => !a.startsWith('-'))[0] || path.join(__dirname, '..'));
 const ALIAS = { 'Gibson': 'Dry Martini', 'Whiskey Sour': 'Whisky Sour' };
 const OUT = path.join(root, 'js', 'data-court-cocktails.js');
 
-function evalVar(file, name) {
+function evalVar(text, name) {
   const ctx = {}; vm.createContext(ctx);
-  vm.runInContext(fs.readFileSync(file, 'utf8').replace(/^(const|let) /gm, 'var ') + '\n;this.__out = ' + name + ';', ctx);
+  vm.runInContext(String(text).replace(/^(const|let) /gm, 'var ') + '\n;this.__out = ' + name + ';', ctx);
   return ctx.__out;
 }
 function dashes(s) {
@@ -33,11 +33,13 @@ function dashes(s) {
   return out;
 }
 
-function build(r) {
+/* read(rel) gives a file's text, the Codex root's own by default; a gate passes its own to build from a scratch copy */
+function build(r, read) {
+  const get = read || ((rel) => fs.readFileSync(path.join(r, rel), 'utf8'));
   const problems = [];
-  const cms = evalVar(path.join(r, 'js', 'data-cms.js'), 'CMS');
-  const ref = evalVar(path.join(r, 'js', 'data-service-ref.js'), 'SERVICE_REF');
-  const src = JSON.parse(fs.readFileSync(path.join(r, '.scripts', 'cms', 'court-cocktails.json'), 'utf8'));
+  const cms = evalVar(get('js/data-cms.js'), 'CMS');
+  const ref = evalVar(get('js/data-service-ref.js'), 'SERVICE_REF');
+  const src = JSON.parse(get('.scripts/cms/court-cocktails.json'));
   const subject = (cms.subjects || []).find((s) => s && s.id === 'cocktails');
   const names = (subject ? subject.rows : []).map((x) => String(x.topic || '').trim()).filter(Boolean);
   if (names.length !== 33) problems.push('the Court names ' + names.length + ' cocktails, not 33');
@@ -78,7 +80,7 @@ function build(r) {
     + '   court: the Court\'s 33 in its order, each held by the table (its row named) or added here. added: the specs the\n'
     + '   Codex lacked, each from two published sources, the IBA where it lists the drink, read ' + src.read + '. */\n\n'
     + 'var COURT_COCKTAILS = ' + JSON.stringify(data, null, 2) + ';\n';
-  return { problems, text, names, missing, held: court.length - missing.length };
+  return { problems, text, names, missing, held: court.length-missing.length };
 }
 
 module.exports = { build };
