@@ -647,7 +647,9 @@ function v73SubjectDoor(root) {
   if (sid) V73.last = sid;
   if (root.querySelector('#v73-test')) return;
   var study = root.querySelector('#v70-study');
-  if (!study || !study.parentNode || !v73TestQs(sid).length) return;
+  var d = v73Try(function () { return v70SubjectData(sid); }, null);
+  /* counted, not dealt: the Village keys are passed only when Test me deals */
+  if (!study || !study.parentNode || !d || !(v73List(d.questions).length + v73List(d.court).length)) return;
   study.parentNode.appendChild(v73Frag('<button type="button" class="btn ghost" data-v73="test" id="v73-test" data-subject="' + v73Esc(sid) + '">' + v73Esc(v73W('testBtn')) + '</button>'));
 }
 function v73PrimerOffer(root) {

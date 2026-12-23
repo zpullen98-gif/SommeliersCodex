@@ -68,6 +68,39 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The chained session (codex73, 23 December 2026)
+
+The review's wave 5, the 5c row. `js/codex73.js`, loaded after codex72 and before boot (`?v=1`); the worker is
+`codex-v139`. It edits no earlier layer and no data body; its one wrapper (`render`) is typeof guarded and outermost;
+every shown string is in `V73_WORDS`; its CSS is in `v73-style`. It draws one sheet (`#v73-sheet`) outside the view, so
+no address is minted, and it adds no storage key and no record: every grade goes to the store it already belongs to.
+Its gates are `.scripts/check-codex73.js` (twenty one checks) and `.scripts/check-session.js` (six), one mutation or
+more per check caught by name; both seed a device through `.scripts/lib/session-seed.cjs`; `CODEX_SHOTS` for the walk.
+
+- **Start** (`#v73-start`) on Home's Today card, under its summary: one sitting in order. The floor (Before service's
+  pours of the meal, codex65's `v65Pours`, when one is not yet said today; each marked through `v65Quick`, practice,
+  never a pass); the cards due as one deck (the house's `v65Due`, the Wine Atlas's `v56Due`, the Grapes', the
+  producers' and the Champagne houses' due cards, and the Court's `s:` and `r:` cards of `v63CourtDue`), each graded
+  through `v32Grade` on a one card run so every layer's wrapper writes its own store; the questions due as one pool
+  (`dueList`, the Wine Atlas's, the Court's `q:` keyed at Village), each question once, graded as core grades an answer
+  (the miss list, then `statRecord`); something new from the step in hand (the subject last opened, else the one last
+  marked read in `ST.sit.read`, else the first not done; its unlearnt cards or unmet questions, five); a line aloud (a
+  served dish and its glass, `sayIt`). Thirty at most of the cards and of the questions, the rest said to stay due.
+- **The rules**: a grade is written at the tap, before the session moves (`v73Move` is the one move); End stops at any
+  point and keeps what was done; a part with nothing due is skipped and said so; a fresh device is offered something
+  new, never an empty session. A past wine or dish is never dealt; a house drill counts toward no bar.
+- **Test me** (`#v73-test`) beside Study on a syllabus subject page: ten of the subject's own Village and Court
+  questions, keyed at Village. **Three questions first** (`#v73-offer`): drawn in the chapter page above its text, never
+  over it, when none of the chapter's questions has been met; Skip keeps it away for the visit. Never drawn on a page
+  opened by a tap on the floor (the floor's views, Rehearse, Before service) or from a door inside a run (a run view of
+  `V32_RUN`, a sheet).
+- **Progress** (`#v73-prog-door`, the top of More): by the Court's subject (questions held, cards learnt, and the
+  house column, Brennan's present wines of the subject by `v54SubjectFor` right last time in `ST.hsrs`); by Brennan's
+  section (wines, right last time, due today, not yet asked); the week (answers from `ST.days`, runs from `ST.hist`).
+  No share, no state: the sitting card stays the one readiness figure.
+- **No address minted; the stored level never moved.**
+- **Pins moved**: check-codex61 to 72 and check-winelist (their worker mutations start from `codex-v139`).
+
 ## The service practical (codex72, 23 December 2026)
 
 The review's wave 5, the second 5b row. `js/codex72.js`, loaded after codex71 and before boot (`?v=1`), with its data
