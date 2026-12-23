@@ -210,7 +210,7 @@ async function run(over, parts, shots) {
         const vis = (e) => { let x = e; while (x && x !== document.body) { if (x.tagName === 'DETAILS' && !x.open && !e.closest('summary')) return false; x = x.parentElement; } return !!(e.offsetWidth || e.offsetHeight); };
         const app = document.getElementById('app');
         const doors = [...document.querySelectorAll('#v65-doors > li')].map((li) => li.querySelector('summary > span, .v25row-name').textContent);
-        const loose = [...app.querySelectorAll('button.v25row, summary')].filter((e) => vis(e) && !e.closest('#v65-doors') && !e.closest('#v65-before') && !e.closest('nav') && !e.closest('.v51-entry'));
+        const loose = [...app.querySelectorAll('button.v25row, summary')].filter((e) => vis(e) && !e.closest('#v65-doors') && !e.closest('#v65-before') && !e.closest('nav') && !e.closest('.v51-entry') && !e.closest('#v72-rdoor'));
         return { doors, loose: loose.map((e) => e.textContent.slice(0, 30)), daily: !!app.querySelector('#v48-heading-today') || [...app.querySelectorAll('[data-v53="housedue"], [data-deck="list"], [data-deck="cellar-compass"]')].some(vis) };
       });
       check('Rehearse: nine doors in view, the three daily decks one row, the daily doors gone',
@@ -327,7 +327,7 @@ const BYSEC = Object.fromEntries(LIVE.map((w) => [w.id, w.section]));
 const L = 'js/codex65.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex65.js?v=1"></script>\n', '', 'index.html loads js/codex65.js once', ['static']],
-  ['the worker left at codex-v130', 'sw.js', "const CACHE = 'codex-v137';", "const CACHE = 'codex-v130';", 'sw.js is codex-v131 or later', ['static']],
+  ['the worker left at codex-v130', 'sw.js', "const CACHE = 'codex-v138';", "const CACHE = 'codex-v130';", 'sw.js is codex-v131 or later', ['static']],
   ['a dash in the words', L, "  before: 'Before service',", "  before: 'Before service " + String.fromCharCode(0x2014) + " now',", 'codex65.js: no dash of any spelling', ['static']],
   ['a let in the layer', L, "var V65_SAYALL = null;", "let V65_SAYALL = null;", 'codex65.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v27DealGuests === 'function') {\n  var _v65DealGuests", "if (true) {\n  var _v65DealGuests", 'codex65.js edits no earlier layer', ['static']],

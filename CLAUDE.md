@@ -68,6 +68,48 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The service practical (codex72, 23 December 2026)
+
+The review's wave 5, the second 5b row. `js/codex72.js`, loaded after codex71 and before boot (`?v=1`), with its data
+file `js/data-court-cocktails.js` just before it; the worker is `codex-v138`. It edits no earlier layer and no data body;
+its one wrapper (`render`) is typeof guarded and outermost; every shown string is in `V72_WORDS`; its CSS is in
+`v72-style`. It draws one sheet (`#v72-sheet`) outside the view, so no address is minted. Its gate is
+`.scripts/check-codex72.js` (twenty three checks, one mutation or more per check caught by name), driving a device
+through `.scripts/lib/device.cjs`; `CODEX_SHOTS` for the walk.
+
+- **The doors**: `#v72-door` on CMS under the tasting hub's door and the sitting card (moved under them when they are
+  drawn after it), and `#v72-rdoor` on Rehearse after codex65's doors. The sheet's menu: a service run, four service
+  calls, the Court's cocktails, the list's arithmetic, Sit a mock day.
+- **The service run**: seven stations dealt from data the Codex holds: one of the 7 rites (`SERVICE`), timed from Start
+  to Said it, its steps shown only after; two of the 28 floor situations (`FLOOR`); one of the 26 pairings (`PAIRS`); a
+  cocktail of the Court's with its spec; a Village question of the thread Producers and vintages; a sale from the
+  present list (a served dish beside it when its ladder names the wine). Then the four heads (the sale, the knowledge,
+  the task at the table, the welcome), none marked for him, Keep held until all four are; a whole run only is written,
+  through codex70's `v70ServiceRun`, so the Service bar fills. A house drill or a Régionale answer counts for nothing.
+- **The Court's cocktails**: the 33 CMS names. The service references' table holds 24 (the Gibson under the Dry
+  Martini, the Whiskey Sour under the Whisky Sour); the nine it lacked (Aviation, French Martini, Greyhound, John
+  Collins, Kamikaze, Pimm's Cup, Rusty Nail, Sea Breeze, White Russian) are written in `.scripts/cms/court-cocktails.json`
+  from two published sources each (the IBA where it lists the drink, Difford's Guide, Wikipedia), read 23 December
+  2026, and generated into `js/data-court-cocktails.js` (`COURT_COCKTAILS`) by `node .scripts/build-court-cocktails.cjs`
+  (`--check`, `--report`), which refuses a missing spec, fewer than two sources, a spec the table already holds and any
+  dash.
+- **Four service calls**, each from a present wine card's own pour notes (its serve line, How do I pour it?, What
+  should I watch for?, and for a refused bottle How do I sell it?), every line drawn the card's own words: a refused
+  bottle in three branches (faulty: the card's bin and bottle price with its cork line; not to the guest's taste: the
+  card's step up; the opened bottle: the card's recork line), drawn when two branches or more speak; a Coravin glass;
+  an old bottle (ten years or more from its vintage) whose card speaks of sediment; a large format (1.5 L or more).
+  Nothing is drawn where the card is silent.
+- **The list's arithmetic**: four sums from a present wine's own price and format at the service references' glass pour
+  (150 ml): pours per bottle, the glass at the bottle's price, a Coravin glass's yield (the standard 750 ml where the card
+  prints no format, said so), a split bill.
+- **Sit a mock day**: the theory mock (`V25_GO.mock`), the tasting run on the Court's grid (`V25_GO.villagetasting`,
+  codex71's run of four) and one service run, each ticked from the record it already writes in `ST.sit`; the day's
+  starting marks in `ST.v72day` in the main record (no storage key added; an import does not merge a day in progress). The Theory bar keeps a
+  Village mock only, so on another level the step says so and stays open; the level is never moved. A line on CMS
+  (`#v72-dayline`) while a day begun today is open.
+- **No address minted; the stored level never moved; nothing claims the Court's clocks or checklist or says ready.**
+- **Pins moved**: check-codex61 to 71 and check-winelist (their worker mutations start from `codex-v138`).
+
 ## The tasting hub (codex71, 23 December 2026)
 
 The review's wave 5, the first 5b row. `js/codex71.js`, loaded after codex70 and before boot (`?v=1`); the worker is
