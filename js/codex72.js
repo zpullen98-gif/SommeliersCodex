@@ -127,6 +127,21 @@ var V72_WORDS = {
   aRight: 'Right: {a}.',
   aWrong: 'The sum is {a}.',
   aAgain: 'Another round',
+  mDay: 'Sit a mock day',
+  mDayLine: 'The theory mock, the tasting run on the Court\'s grid and one service run, in a row',
+  dayLine: 'Three parts in a row, each kept where it is always kept: the theory mock beside the Theory bar, the four glasses on the Tasting bar, the run on the Service bar. Nothing here is the Court\'s own timing or checklist.',
+  dayGo: 'Begin the day',
+  d_theory: 'The theory mock',
+  d_tasting: 'The tasting run',
+  d_service: 'The service run',
+  dGo_theory: 'Sit the theory mock',
+  dGo_tasting: 'Pour the four glasses',
+  dGo_service: 'Run the service',
+  dDone: 'Done',
+  dOpen: 'To go',
+  dLevel: 'The Theory bar keeps the Village mock. The Codex is on another level, and nothing here moves it, so the mock you sit is practice and the step stays open.',
+  dAll: 'The day is sat: all three parts kept.',
+  dAgain: 'Begin the day again',
   none: 'none'
 };
 function v72W(key, vars) {
@@ -333,7 +348,7 @@ function v72HeadsHtml(run) {
   var all = run.heads.every(function (x) { return x === 0 || x === 1; });
   if (run.kept) {
     var m = run.heads.filter(function (x) { return x === 1; }).length;
-    html += '<p class="v72-verdict" id="v72-kept">' + v72Esc(v72W('kept', { m: m })) + '</p><div class="v28-btnrow"><button type="button" class="btn gold" data-v72="run" id="v72-again">' + v72Esc(v72W('again')) + '</button></div>';
+    html += '<p class="v72-verdict" id="v72-kept">' + v72Esc(v72W('kept', { m: m })) + '</p><div class="v28-btnrow"><button type="button" class="btn gold" data-v72="run" id="v72-again">' + v72Esc(v72W('again')) + '</button>' + (v72Day() ? '<button type="button" class="btn ghost" data-v72="day" id="v72-today">' + v72Esc(v72W('mDay')) + '</button>' : '') + '</div>';
   } else html += '<div class="v28-btnrow"><button type="button" class="btn gold" data-v72="keep" id="v72-keep"' + (all ? '' : ' disabled') + '>' + v72Esc(v72W('keep')) + '</button></div>';
   return html + '</div>';
 }
@@ -527,11 +542,82 @@ function v72TakeArith(e) {
   V72.arith[Number(i)].got = String(t.value || '');
 }
 
+
+/* =========== 4. sit a mock day =========== */
+
+/* the day's starting marks, kept in the main record: each list of ST.sit as it stood when the day began */
+if (typeof ST_DEFAULTS !== 'undefined' && ST_DEFAULTS && !v72Own(ST_DEFAULTS, 'v72day')) ST_DEFAULTS.v72day = null;
+function v72SitOf() { try { return (typeof v70Sit === 'function') ? v70Sit() : { mocks: [], glasses: [], service: [] }; } catch (e) { return { mocks: [], glasses: [], service: [] }; } }
+function v72Snap(list) { return v72List(list).map(function (r) { return JSON.stringify(r); }); }
+/* the rows added since the snapshot: the list keeps its newest rows, so the snapshot may have lost some from its front */
+function v72Since(list, snap) {
+  var c = v72Snap(list), s = v72List(snap);
+  for (var d = 0; d <= s.length; d++) {
+    var rest = s.slice(d), ok = rest.length <= c.length;
+    for (var i = 0; ok && i < rest.length; i++) if (rest[i] !== c[i]) ok = false;
+    if (ok) return c.length - rest.length;
+  }
+  return c.length;
+}
+function v72Day() {
+  var d = (typeof ST !== 'undefined' && ST) ? ST.v72day : null;
+  if (!d || typeof d !== 'object' || typeof d.d !== 'string') return null;
+  return d;
+}
+function v72DayStart() {
+  if (typeof ST === 'undefined' || !ST) return null;
+  var s = v72SitOf();
+  ST.v72day = { d: (typeof today === 'function') ? today() : new Date().toISOString().slice(0, 10), mocks: v72Snap(s.mocks), glasses: v72Snap(s.glasses), service: v72Snap(s.service) };
+  v72Save();
+  return ST.v72day;
+}
+/* the three steps, each read from the record it already writes */
+function v72DaySteps() {
+  var d = v72Day(), s = v72SitOf();
+  if (!d) return null;
+  return [
+    { key: 'theory', done: v72Since(s.mocks, d.mocks) >= 1 },
+    { key: 'tasting', done: v72Since(s.glasses, d.glasses) >= 4 },
+    { key: 'service', done: v72Since(s.service, d.service) >= 1 }
+  ];
+}
+function v72Village() { try { return typeof activeLevel !== 'undefined' && activeLevel === 'certified'; } catch (e) { return false; } }
+function v72DayHtml() {
+  var steps = v72DaySteps();
+  var html = '<div class="v72-day" id="v72-day"><p class="v32-line">' + v72Esc(v72W('dayLine')) + '</p>';
+  if (!steps) return html + '<div class="v28-btnrow"><button type="button" class="btn gold" data-v72="dstart" id="v72-dstart">' + v72Esc(v72W('dayGo')) + '</button></div></div>';
+  html += '<ol class="v72-steplist">';
+  var next = -1;
+  steps.forEach(function (x, i) {
+    if (next < 0 && !x.done) next = i;
+    html += '<li data-step="' + x.key + '" data-done="' + (x.done ? 1 : 0) + '"><span class="v72-hname">' + v72Esc(v72W('d_' + x.key)) + '</span><span class="v32-line">' + v72Esc(v72W(x.done ? 'dDone' : 'dOpen')) + '</span>'
+      + (!x.done ? '<button type="button" class="btn small ' + (next === i ? 'gold' : 'ghost') + '" data-v72="dstep" data-step="' + x.key + '">' + v72Esc(v72W('dGo_' + x.key)) + '</button>' : '') + '</li>';
+  });
+  html += '</ol>';
+  if (!v72Village() && !steps[0].done) html += '<p class="v32-line" id="v72-dlevel">' + v72Esc(v72W('dLevel')) + '</p>';
+  if (next < 0) html += '<p class="v72-verdict" id="v72-ddone">' + v72Esc(v72W('dAll')) + '</p>';
+  return html + '<div class="v28-btnrow"><button type="button" class="btn ghost" data-v72="dstart" id="v72-drestart">' + v72Esc(v72W('dAgain')) + '</button></div></div>';
+}
+function v72DayStep(key) {
+  if (key === 'service') { V72.run = v72Deal(); v72Open('run'); return; }
+  v72Close();
+  if (key === 'theory') { if (typeof V25_GO !== 'undefined' && V25_GO && typeof V25_GO.mock === 'function') V25_GO.mock(); else if (typeof startMock === 'function') startMock(); return; }
+  if (key === 'tasting') { if (typeof V25_GO !== 'undefined' && V25_GO && typeof V25_GO.villagetasting === 'function') V25_GO.villagetasting(); }
+}
+/* on CMS, a day begun today and not yet sat whole */
+function v72DayLineHtml() {
+  var d = v72Day(), steps = v72DaySteps();
+  var t = (typeof today === 'function') ? today() : '';
+  if (!d || !steps || d.d !== t || steps.every(function (x) { return x.done; })) return '';
+  var line = steps.map(function (x) { return v72W('d_' + x.key) + ' ' + v72W(x.done ? 'dDone' : 'dOpen').toLowerCase(); }).join(', ');
+  return '<ul class="v25rows v32rows v72-door" id="v72-dayline"><li><button type="button" class="v25row" data-v72="day"><span class="v25row-name">' + v72Esc(v72W('mDay')) + '</span><span class="v25row-line">' + v72Esc(line) + '</span></button></li></ul>';
+}
+
 /* =========== the sheet =========== */
 
 function v72MenuHtml() {
   var row = function (act, name, line) { return '<li><button type="button" class="v25row" data-v72="' + act + '"><span class="v25row-name">' + v72Esc(name) + '</span><span class="v25row-line">' + v72Esc(line) + '</span></button></li>'; };
-  var rows = row('run', v72W('mRun'), v72W('mRunLine')) + row('calls', v72W('mCalls'), v72W('mCallsLine')) + row('deck', v72W('mDeck'), v72W('mDeckLine')) + row('arith', v72W('mArith'), v72W('mArithLine'));
+  var rows = row('run', v72W('mRun'), v72W('mRunLine')) + row('calls', v72W('mCalls'), v72W('mCallsLine')) + row('deck', v72W('mDeck'), v72W('mDeckLine')) + row('arith', v72W('mArith'), v72W('mArithLine')) + row('day', v72W('mDay'), v72W('mDayLine'));
   return '<p class="v32-line">' + v72Esc(v72W('menuLine')) + '</p><ul class="v25rows v32rows v72-menu" id="v72-menu">' + rows + '</ul>';
 }
 function v72PanelHtml() {
@@ -539,6 +625,7 @@ function v72PanelHtml() {
   if (V72.panel === 'calls') return v72CallsHtml();
   if (V72.panel === 'deck') return v72DeckHtml();
   if (V72.panel === 'arith') return v72ArithHtml();
+  if (V72.panel === 'day') return v72DayHtml();
   return v72MenuHtml();
 }
 function v72Draw() {
@@ -579,6 +666,8 @@ function v72Cms(root) {
   var at = root.querySelector('#v71-door') || root.querySelector('#v70-sit');
   var door = v72Frag(v72DoorHtml('v72-door'));
   if (at && at.parentNode) at.parentNode.insertBefore(door, at.nextSibling);
+  var dl = v72DayLineHtml();
+  if (dl && door.parentNode) door.parentNode.insertBefore(v72Frag(dl), door.nextSibling);
   else { var head = root.querySelector('.viewhead'); if (head && head.parentNode) head.parentNode.insertBefore(door, head.nextSibling); else root.insertBefore(door, root.firstChild); }
 }
 function v72Rehearse(root) {
@@ -635,6 +724,9 @@ function v72Click(ev) {
   if (act === 'calls') { V72.call = null; v72Open('calls'); return; }
   if (act === 'deck') { v72Open('deck'); return; }
   if (act === 'arith') { V72.arith = v72Arith(); v72Open('arith'); return; }
+  if (act === 'day') { v72Open('day'); return; }
+  if (act === 'dstart') { v72DayStart(); v72Draw(); return; }
+  if (act === 'dstep') { v72DayStep(node.getAttribute('data-step') || ''); return; }
   if (act === 'amark') { (V72.arith || []).forEach(function (q) { q.marked = true; }); v72Draw(); return; }
   if (act === 'call') { v72DealCall(node.getAttribute('data-kind') || 'refused'); v72Draw(); return; }
   if (act === 'cshow') { if (V72.call) V72.call.shown = true; v72Draw(); return; }
@@ -681,6 +773,8 @@ function v72Click(ev) {
     '.v72-sheet .v72-sources{padding-left:20px}',
     '.v72-sheet .v72-aq{padding-left:20px}',
     '.v72-sheet .v72-ain{min-height:44px;width:10em;font-size:1em}',
+    '.v72-sheet .v72-steplist{list-style:none;padding:0}',
+    '.v72-sheet .v72-steplist li{display:grid;gap:4px;padding:8px 0;border-top:1px solid var(--line,#5a4c38)}',
     '.v72-sheet .v72-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}',
     '.v72-sheet .v72-says{list-style:none;padding:0;margin:4px 0 8px}',
     '.v72-sheet .v72-says li{margin:4px 0}',
