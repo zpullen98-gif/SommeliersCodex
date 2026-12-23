@@ -77,7 +77,7 @@ var V71_WORDS = {
   rKept: 'Kept on this device: {n} sheets of your own. The grid makes no call on the grape.',
   rClose: 'Close',
   sepH: 'What separates them',
-  sepLine: 'Where {called} parts from {poured} on the grid, by the reads the Codex holds:',
+  sepLine: 'Where {called} from {where} parts from {poured} on the grid:',
   sepOne: '{label}: {poured} for {pname}, {called} for {cname}',
   sepNone: 'On the grid\'s lines the two reads do not part; the place and the sale tell them apart.',
   bH: 'At Brennan\'s: sell it for this dish',
@@ -90,6 +90,8 @@ var V71_WORDS = {
   tSplurge: 'the splurge',
   tHalf: 'the half bottle',
   ltNext: 'Continue the level test',
+  ltH: 'The level test: the tasting',
+  ltSub: 'Four wines, two white then two red, on the Court\'s grid, with no clock',
   yes: 'Yes',
   no: 'No',
   none: 'none'
@@ -297,9 +299,9 @@ function v71SepHtml(gl) {
   var pn = v71Name(gl.grape), cn = v71Name(called);
   var html = '<section class="v71-sep" id="v71-sep" data-called="' + v71Esc(called) + '" data-read="' + sep.read + '"><h4 class="v71-h4">' + v71Esc(v71W('sepH')) + '</h4>';
   if (!sep.lines.length) return html + '<p class="v32-line">' + v71Esc(v71W('sepNone')) + '</p></section>';
-  html += '<p class="v32-line">' + v71Esc(v71W('sepLine', { called: cn, poured: pn })) + '</p><ul class="v71-seplist">';
+  html += '<p class="v32-line">' + v71Esc(v71W('sepLine', { called: cn, where: v71Str(v71Obj(v71ReadsOf(called)[sep.read]).region) || v71W('none'), poured: pn })) + '</p><ul class="v71-seplist">';
   sep.lines.forEach(function (x) {
-    html += '<li data-line="' + v71Esc(x.key) + '">' + v71Esc(v71W('sepOne', { label: v71Say(x.label), poured: v71Say(x.a.join(' or ')), pname: pn, called: v71Say(x.b.join(' or ')), cname: cn })) + '</li>';
+    html += '<li data-line="' + v71Esc(x.key) + '">' + v71Esc(v71W('sepOne', { label: v71Say(x.label), poured: v71Say(x.a.join(' or ')), pname: pn, called: v71Say(x.b.join(' or ')), cname: cn + ' from ' + (v71Str(v71Obj(v71ReadsOf(called)[sep.read]).region) || v71W('none')) })) + '</li>';
   });
   return html + '</ul></section>';
 }
@@ -312,12 +314,21 @@ function v71Served(d) {
   try { if (typeof v60IsPast === 'function') return !v60IsPast(d); } catch (e) { }
   return !/^\s*Past /.test(String(d.section || ''));
 }
+/* a wine is the grape's glass only when the grape leads it and it is not a sparkling wine */
+function v71OwnGrape(w, slug) {
+  try {
+    if (typeof v28Grapes !== 'function' || typeof v64GrapeSlug !== 'function') return false;
+    var g = v71List(v28Grapes(w));
+    if (!g.length || v64GrapeSlug(g[0]) !== slug) return false;
+    return !(typeof v64Kind === 'function' && v64Kind(w) === 'sparkling');
+  } catch (e) { return false; }
+}
 /* the served dishes whose pairing ladder names a wine of the grape on the present list, in the pack's order */
 function v71DishesFor(slug) {
   var h = v71House();
   if (!h || typeof v64GrapeWines !== 'function' || typeof v64Ladder !== 'function') return [];
   var ids = {};
-  v64GrapeWines(h, slug).forEach(function (w) { ids[w.id] = w; });
+  v64GrapeWines(h, slug).filter(function (w) { return v71OwnGrape(w, slug); }).forEach(function (w) { ids[w.id] = w; });
   var out = [];
   v71List(h.dishes).filter(v71Served).forEach(function (d) {
     var hits = v64Ladder(h, d).filter(function (x) { return v71Own(ids, x.id); });
@@ -532,6 +543,9 @@ function v71Run(root) {
   if (!tg || tg.v71 !== 'test') return;
   var clock = root.querySelector('#v53-clock');
   if (clock) clock.hidden = true;
+  var hd = root.querySelector('.viewhead .v32-h'), sub = root.querySelector('.viewhead .sub');
+  if (hd) hd.textContent = v71W('ltH');
+  if (sub) sub.textContent = v71W('ltSub');
   if (tg.idx < v71List(tg.deck).length) return;
   var again = root.querySelector('#v53-gagain');
   var row = again ? again.parentNode : null;
@@ -569,7 +583,7 @@ function v71Click(ev) {
   var act = node.getAttribute('data-v71');
   ev.preventDefault();
   if (act === 'hub') { V71.jump = true; if (typeof v32Go === 'function') v32Go({ view: 'grapes', arg: '' }, 'push'); return; }
-  if (act === 'warm') { if (typeof V25_GO !== 'undefined' && V25_GO && typeof V25_GO.grid === 'function') V25_GO.grid(); else if (typeof gridStart === 'function') gridStart(6); return; }
+  if (act === 'warm') { S._fin = null; S._v25lt = null; if (typeof V25_GO !== 'undefined' && V25_GO && typeof V25_GO.grid === 'function') V25_GO.grid(); else if (typeof gridStart === 'function') gridStart(6); return; }
   if (act === 'recall') { v71Recall(''); return; }
   if (act === 'blind') { v71Blind(node.getAttribute('data-colour') || 'white'); return; }
   if (act === 'deduce') { V71.deduce = v71DeduceNew(); V71.panel = 'deduce'; v71DrawPanel(); return; }

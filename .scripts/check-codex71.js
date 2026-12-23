@@ -128,7 +128,7 @@ async function run(over, parts, shots) {
         await P.waitForTimeout(250);
         seps.push(await P.evaluate((g) => {
           const s = document.getElementById('v71-sep');
-          return { g, has: !!s, called: s ? s.getAttribute('data-called') : '', read: s ? Number(s.getAttribute('data-read')) : -1, lines: s ? [...s.querySelectorAll('li[data-line]')].map((l) => l.getAttribute('data-line')) : [], rec: v70Sit().glasses.slice(-1)[0] };
+          return { g, has: !!s, called: s ? s.getAttribute('data-called') : '', read: s ? Number(s.getAttribute('data-read')) : -1, lines: s ? [...s.querySelectorAll('li[data-line]')].map((l) => l.getAttribute('data-line')) : [], lead: s && s.querySelector('p.v32-line') ? s.querySelector('p.v32-line').textContent : '', rec: v70Sit().glasses.slice(-1)[0] };
         }, g1));
         await shot(P, 'blind-' + colour + '-wrong', '#v53-verdict');
         if (colour === 'white') await shot(P, 'at-brennans', '#v71-brennans');
@@ -160,10 +160,11 @@ async function run(over, parts, shots) {
           if (!b) return { bad: 'no read', s };
           const want = [];
           v53SheetLines(s.g.colour).forEach((p) => p.lines.forEach((l) => { const x = val(a, l), y = val(b, l); if (x && y && x.length && y.length && !x.some((v) => y.indexOf(v) >= 0)) want.push(l.key); }));
-          return { ok: s.has && s.called === s.g.called && want.join() === s.lines.join(), want, got: s.lines };
+          const where = String(b.region || '');
+          return { ok: s.has && s.called === s.g.called && want.join() === s.lines.join() && !!where && s.lead.indexOf(' from ' + where) >= 0, want, got: s.lines, lead: s.lead, where };
         });
       }, seps);
-      check('What separates them, after a wrong grape: the grid lines on which the called grape\'s read parts from the poured one, from GRID_READS only, and nothing after a right grape',
+      check('What separates them, after a wrong grape, naming the read compared: the grid lines on which the called grape\'s read parts from the poured one, from GRID_READS only, and nothing after a right grape',
         sepOk.length === 2 && sepOk.every((x) => x.ok) && seps.filter((s) => s.right).every((s) => !s.right.sep), ok(sepOk));
       /* a six choice glass, from the old drill, counts for nothing */
       const six = await P.evaluate(() => {
@@ -226,7 +227,7 @@ async function run(over, parts, shots) {
         S._v25lt = { lv: activeLevel, theory: [], grid: [], floor: [], gridSat: false, floorSat: false };
         gridStart(4);
         const t = S._v53tg;
-        out.test = { view: S.view, kind: t && t.v71, whole: t ? t.deck.every((g) => g.choices.length === v53PourList(g.colour).length) : false, clock: !!document.querySelector('#view #v53-clock:not([hidden])') };
+        out.test = { view: S.view, kind: t && t.v71, whole: t ? t.deck.every((g) => g.choices.length === v53PourList(g.colour).length) : false, clock: !!document.querySelector('#view #v53-clock:not([hidden])'), head: (document.querySelector('#view .viewhead') || { textContent: '' }).textContent };
         t.deck.forEach((g) => { g.answers.grape = g.grape; g.marked = v53GlassGrade(g); });
         t.idx = t.deck.length;
         render();
@@ -240,20 +241,30 @@ async function run(over, parts, shots) {
         return out;
       });
       check('the level test and the mock deal the Court\'s grid: four glasses on its lines, every grape of the colour offered, the level test with no clock going on to the floor; Warm up keeps codex20\'s grid',
-        deal.mock.view === 'courttasting' && deal.mock.kind === 'mock' && deal.mock.whole && deal.test.view === 'courttasting' && deal.test.kind === 'test' && deal.test.whole && !deal.test.clock
+        deal.mock.view === 'courttasting' && deal.mock.kind === 'mock' && deal.mock.whole && deal.test.view === 'courttasting' && deal.test.kind === 'test' && deal.test.whole && !deal.test.clock && deal.test.head.indexOf('level test') >= 0 && !/minute/i.test(deal.test.head)
         && deal.next && deal.after.grid && deal.after.grid.n > 0 && deal.after.sat && deal.after.view !== 'courttasting' && deal.warm === 'grid', ok(deal));
+      /* Warm up after a level test left mid flight */
+      await P.evaluate(() => {
+        S._fin = { phase: 'grid', theory: { c: 30, n: 40 }, grid: null, floor: null };
+        S._v25lt = { lv: activeLevel, theory: [], grid: [], floor: [], gridSat: false, floorSat: false };
+        gridStart(4);
+      });
+      await go(P, '#/v/grapes');
+      const warm2 = await P.evaluate(() => { document.querySelector('#v71-hub button[data-v71="warm"]').click(); return { view: S.view, fin: S._fin, lt: S._v25lt }; });
+      check('Warm up after a level test left mid flight deals codex20\'s grid, not the level test again',
+        warm2.view === 'grid' && !warm2.fin && !warm2.lt, ok(warm2));
       /* At Brennan's */
       const br = await P.evaluate(() => {
         const out = { bad: [], none: [], plin: false };
         v53PourList('').forEach((x) => {
           const list = v71DishesFor(x.slug);
-          list.forEach((d) => { if (v60IsPast(d.dish)) out.bad.push(x.slug + ':' + d.dish.name); if (d.dish.name === 'Agnolotti del Plin') out.plin = true; });
+          list.forEach((d) => { if (v60IsPast(d.dish)) out.bad.push(x.slug + ':' + d.dish.name); if (v64GrapeSlug(v28Grapes(d.wine)[0]) !== x.slug || v64Kind(d.wine) === 'sparkling') out.bad.push(x.slug + ': not its glass, ' + d.wine.name); if (d.dish.name === 'Agnolotti del Plin') out.plin = true; });
           if (!list.length) { out.none.push(x.slug); if (v71BrennansHtml(x.slug) !== '') out.bad.push(x.slug + ': drawn with none'); }
         });
         return out;
       });
       const drawn = await P.evaluate(() => { const s = document.getElementById('v71-brennans'); return s ? s.getAttribute('data-dish') : null; });
-      check('At Brennan\'s, sell it for this dish: one served dish whose pairing names a wine of the grape, a past dish never, nothing drawn when none',
+      check('At Brennan\'s, sell it for this dish: one served dish whose pairing names a still wine the grape leads, a past dish never, nothing drawn when none',
         br.bad.length === 0 && br.plin && br.none.length >= 1 && glasses.length === 4, ok({ br, drawn }));
       /* twelve whole list glasses, then the sitting card */
       await P.evaluate(() => { v70Sit().glasses = []; stSave(); });
@@ -299,6 +310,10 @@ const MUTATIONS = [
   ['the real glass claiming a grape', L, "  html += '</form>';\n  if (r.kept)", "  html += '</form><p>' + v71Esc(v71Name(v71Whole(r.colour)[0])) + '</p>';\n  if (r.kept)", 'the real glass', ['page']],
   ['the level test left on codex20\'s grid', L, "      if (S._fin && S._fin.phase === 'grid' && v71CourtOk()) { if (v71CourtRun('test')) return; }", "", 'the level test and the mock deal the Court\'s grid', ['page']],
   ['a past dish under At Brennan\'s', L, "  v71List(h.dishes).filter(v71Served).forEach(", "  v71List(h.dishes).forEach(", 'At Brennan\'s', ['page']],
+  ['At Brennan\'s offering a blend the grape does not lead', L, ".filter(function (w) { return v71OwnGrape(w, slug); }).forEach(", ".forEach(", 'At Brennan\'s', ['page']],
+  ['Warm up dealing the level test again', L, "S._fin = null; S._v25lt = null; if (typeof V25_GO", "if (typeof V25_GO", 'Warm up after a level test left mid flight', ['page']],
+  ['the level test headed with the Village tasting\'s minutes', L, "  if (hd) hd.textContent = v71W('ltH');\n  if (sub) sub.textContent = v71W('ltSub');\n", "", 'the level test and the mock deal the Court\'s grid', ['page']],
+  ['What separates them not naming the read', L, "  sepLine: 'Where {called} from {where} parts from {poured} on the grid:',", "  sepLine: 'Where {called} parts from {poured} on the grid:',", 'What separates them', ['page']],
   ['the stored level moved', L, "  if (!s || typeof v53DealGlass !== 'function') return false;", "  if (!s || typeof v53DealGlass !== 'function') return false;\n  if (typeof applyLevel === 'function') applyLevel('certified', true);", 'the Tasting bar counts twelve whole list glasses', ['page']],
   ['Grapes drawn without the hub', L, "  if (view === 'grapes') { try { v71Grapes(root); } catch (e) { } }", "", 'Grapes drawn cold keeps one hub', ['cold']],
   ['a page error', L, "function v71Click(ev) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v71Click(ev) {", 'no page error on the walk', ['cold']]

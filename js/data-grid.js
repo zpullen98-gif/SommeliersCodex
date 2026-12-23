@@ -171,7 +171,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Haut-Médoc and Graves",
-    "sell": "A Left Bank Bordeaux of Cabernet Sauvignon: blackcurrant, cedar and graphite over firm, fine tannin and toasty oak. Decant it for lamb or a rib of beef.",
+    "sell": "A Left Bank Bordeaux led by Cabernet Sauvignon: blackcurrant, cedar and graphite over firm, fine tannin and toasty oak. Decant it for lamb or a rib of beef.",
     "structure": {
      "acidity": [
       "Medium +"
