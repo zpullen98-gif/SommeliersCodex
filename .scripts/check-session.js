@@ -71,7 +71,7 @@ async function run(over, parts, shots) {
     for (const h of half) keptAfter.push((await SS.entry(P, h.it)) === h.after);
     await go(P, '#/');
     await P.evaluate(() => document.getElementById('v73-start').click());
-    const again = await P.evaluate(() => { const o = []; V73.run.parts.forEach((p) => p.items.forEach((x) => o.push(x.t === 'q' ? x.q.id : (x.t === 'card' ? x.c.id : (x.id || x.wine))))); return o; });
+    const again = await P.evaluate(() => { const o = []; V73.run.parts.forEach((p) => p.items.forEach((x) => { if (x.t !== 'aloud') o.push(x.t === 'q' ? x.q.id : (x.t === 'card' ? x.c.id : (x.id || x.wine))); })); return o; });
     const graded = half.filter((h) => h.it.t !== 'aloud').map((h) => h.it.id);
     const redealt = graded.filter((id) => again.indexOf(id) >= 0);
     check('End stops cleanly halfway and keeps what was done: every grade still in its store after a reload, the summary counts them, and the next session deals none of them again and the rest still due',
