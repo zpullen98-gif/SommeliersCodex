@@ -108,6 +108,12 @@ var V72_WORDS = {
   cVintage: 'The vintage on the card: {vintage}.',
   cFormat: 'The format on the card: {f}, {bottle} on the list.',
   cAgain: 'Another card',
+  mDeck: 'The Court\'s cocktails',
+  mDeckLine: 'The 33 the Court names: base spirit, mixers and garnish',
+  deckLine: 'The {n} cocktails the Court names, {m} with a spec in the Codex: {t} from the service references and {a} written from two published sources each.',
+  underRow: 'Held under the {row} in the service references.',
+  fromSources: 'Written from two published sources:',
+  noSpec: 'The Codex holds no spec for this drink.',
   none: 'none'
 };
 function v72W(key, vars) {
@@ -184,12 +190,27 @@ function v72Spec(name) {
   if (row) return { name: name, row: row[0], spec: v72Str(row[1]), method: v72Str(row[2]), garnish: v72Str(row[3]), sources: [] };
   var a = null;
   v72Added().forEach(function (x) { if (!a && x && x.name === name) a = x; });
-  if (a && v72List(a.sources).length >= 2) return { name: name, row: '', spec: v72Str(a.spec), method: v72Str(a.method), garnish: v72Str(a.garnish), sources: a.sources };
+  if (a && v72List(a.sources).length >= 2) return { name: name, row: '', spec: v72Str(a.spec), method: v72Str(a.method), garnish: v72Str(a.garnish), note: v72Str(a.note), sources: a.sources };
   return null;
 }
 function v72SpecHtml(sp) {
   if (!sp) return '';
-  return '<dl class="v72-spec"><dt>' + v72Esc(v72W('spec')) + '</dt><dd>' + v72Esc(sp.spec) + '</dd><dt>' + v72Esc(v72W('method')) + '</dt><dd>' + v72Esc(sp.method) + '</dd><dt>' + v72Esc(v72W('garnish')) + '</dt><dd>' + v72Esc(sp.garnish) + '</dd></dl>';
+  var html = '<dl class="v72-spec"><dt>' + v72Esc(v72W('spec')) + '</dt><dd>' + v72Esc(sp.spec) + '</dd><dt>' + v72Esc(v72W('method')) + '</dt><dd>' + v72Esc(sp.method) + '</dd><dt>' + v72Esc(v72W('garnish')) + '</dt><dd>' + v72Esc(sp.garnish) + '</dd></dl>';
+  if (sp.note) html += '<p class="v32-line">' + v72Esc(sp.note) + '</p>';
+  if (sp.row && sp.row !== sp.name) html += '<p class="v32-line">' + v72Esc(v72W('underRow', { row: sp.row })) + '</p>';
+  if (v72List(sp.sources).length) html += '<p class="v32-line">' + v72Esc(v72W('fromSources')) + '</p><ul class="v72-sources">' + sp.sources.map(function (x) { return '<li><a href="' + v72Esc(x.url) + '" target="_blank" rel="noopener">' + v72Esc(x.name) + '</a>: ' + v72Esc(x.says) + '</li>'; }).join('') + '</ul>';
+  return html;
+}
+/* the deck of the Court's 33, each with the spec the Codex holds */
+function v72DeckHtml() {
+  var names = v72CourtNames();
+  var n = 0;
+  var rows = names.map(function (name) {
+    var sp = v72Spec(name);
+    if (sp) n++;
+    return '<li data-cocktail="' + v72Esc(name) + '" data-held="' + (sp ? (sp.sources.length ? 'added' : 'table') : 'none') + '"><details><summary>' + v72Esc(name) + '</summary>' + (sp ? v72SpecHtml(sp) : '<p class="v32-line">' + v72Esc(v72W('noSpec')) + '</p>') + '</details></li>';
+  }).join('');
+  return '<div class="v72-deck" id="v72-deck"><p class="v32-line">' + v72Esc(v72W('deckLine', { n: names.length, m: n, t: n - v72Added().length, a: v72Added().length })) + '</p><ul class="v72-decklist">' + rows + '</ul></div>';
 }
 
 /* =========== 1. the service practical =========== */
@@ -436,12 +457,13 @@ function v72DealCall(kind) {
 
 function v72MenuHtml() {
   var row = function (act, name, line) { return '<li><button type="button" class="v25row" data-v72="' + act + '"><span class="v25row-name">' + v72Esc(name) + '</span><span class="v25row-line">' + v72Esc(line) + '</span></button></li>'; };
-  var rows = row('run', v72W('mRun'), v72W('mRunLine')) + row('calls', v72W('mCalls'), v72W('mCallsLine'));
+  var rows = row('run', v72W('mRun'), v72W('mRunLine')) + row('calls', v72W('mCalls'), v72W('mCallsLine')) + row('deck', v72W('mDeck'), v72W('mDeckLine'));
   return '<p class="v32-line">' + v72Esc(v72W('menuLine')) + '</p><ul class="v25rows v32rows v72-menu" id="v72-menu">' + rows + '</ul>';
 }
 function v72PanelHtml() {
   if (V72.panel === 'run') return v72RunHtml(V72.run);
   if (V72.panel === 'calls') return v72CallsHtml();
+  if (V72.panel === 'deck') return v72DeckHtml();
   return v72MenuHtml();
 }
 function v72Draw() {
@@ -536,6 +558,7 @@ function v72Click(ev) {
   if (act === 'menu') { v72StopTick(); v72Open('menu'); return; }
   if (act === 'run') { V72.run = v72Deal(); v72Open('run'); return; }
   if (act === 'calls') { V72.call = null; v72Open('calls'); return; }
+  if (act === 'deck') { v72Open('deck'); return; }
   if (act === 'call') { v72DealCall(node.getAttribute('data-kind') || 'refused'); v72Draw(); return; }
   if (act === 'cshow') { if (V72.call) V72.call.shown = true; v72Draw(); return; }
   v72RunAct(act, node);
@@ -575,6 +598,10 @@ function v72Click(ev) {
     '.v72-sheet .v72-hbtns{display:flex;gap:6px}',
     '.v72-sheet .v72-spec dt{font-weight:600;margin-top:6px}',
     '.v72-sheet .v72-spec dd{margin:0}',
+    '.v72-sheet .v72-decklist{list-style:none;padding:0}',
+    '.v72-sheet .v72-decklist li{border-top:1px solid var(--line,#5a4c38);padding:4px 0}',
+    '.v72-sheet .v72-decklist summary{cursor:pointer;min-height:44px;display:flex;align-items:center}',
+    '.v72-sheet .v72-sources{padding-left:20px}',
     '.v72-sheet .v72-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}',
     '.v72-sheet .v72-says{list-style:none;padding:0;margin:4px 0 8px}',
     '.v72-sheet .v72-says li{margin:4px 0}',

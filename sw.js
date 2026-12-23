@@ -182,6 +182,7 @@ const ASSETS = [
   './js/data-syllabus.js',
   './js/codex70.js',
   './js/codex71.js',
+  './js/data-court-cocktails.js',
   './js/codex72.js',
   './js/boot.js',
   './fonts/cinzel-normal-400-900-latin.woff2',
