@@ -47,7 +47,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Rías Baixas",
-    "sell": "Albariño from the Atlantic coast of Galicia: white peach, lime and a breath of sea salt, crisp and bone dry with no oak at all. It is made for the raw bar, so think oysters, grilled prawns or octopus.",
+    "sell": "Albariño from the Atlantic coast of Galicia: white peach, lime and a breath of sea salt, crisp, bone dry and unoaked. Think oysters, grilled prawns or octopus.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -108,7 +108,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Chinon and Bourgueil",
-    "sell": "A Loire red of raspberry, red currant and violet with a pencil lead edge, light on its feet and bright with acidity. Served a little cool, it is lovely with charcuterie, roast chicken or goat's cheese.",
+    "sell": "A Loire red of raspberry, red currant and violet with a pencil lead edge, light, bright with acidity. Served cool, it suits charcuterie, roast chicken or goat's cheese.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -171,7 +171,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Haut-Médoc and Graves",
-    "sell": "A Left Bank Bordeaux built on Cabernet Sauvignon, with blackcurrant, cedar and graphite over firm, fine tannin and a frame of toasty oak. Decant it and serve it with lamb or a rib of beef.",
+    "sell": "A Left Bank Bordeaux of Cabernet Sauvignon: blackcurrant, cedar and graphite over firm, fine tannin and toasty oak. Decant it for lamb or a rib of beef.",
     "structure": {
      "acidity": [
       "Medium +"
@@ -290,7 +290,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Chablis",
-    "sell": "A lean, steely Chardonnay from the cool north of Burgundy, green apple and lemon over a chalky, oyster shell edge. Bright and dry with no new oak, it wants oysters or a simply grilled sole.",
+    "sell": "A lean, steely Chardonnay from the cool north of Burgundy: green apple, lemon and a chalky, oyster shell edge, dry with no new oak. It wants oysters or grilled sole.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -346,7 +346,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Côte de Beaune",
-    "sell": "A fuller white Burgundy from the Côte de Beaune, yellow apple and peach wrapped in cream, hazelnut and a little toast from new oak. Dry, structured and long, it is a wine for roast chicken, lobster or a butter sauce.",
+    "sell": "A fuller white Burgundy from the Côte de Beaune: yellow apple and peach in cream, hazelnut and toast from new oak. Dry, long, for roast chicken, lobster or butter sauce.",
     "structure": {
      "acidity": [
       "Medium",
@@ -402,7 +402,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Mâconnais",
-    "sell": "A sunny, rounded white Burgundy from the Mâconnais, ripe peach and yellow apple with a creamy texture and a gentle frame of new oak. Generous and dry, it suits roast chicken, pork or a creamy mushroom dish.",
+    "sell": "A rounded white Burgundy from the Mâconnais: ripe peach and yellow apple, creamy, in a gentle frame of new oak. Dry, it suits roast chicken, pork or creamy mushrooms.",
     "structure": {
      "acidity": [
       "Medium",
@@ -461,7 +461,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Napa Valley, Sonoma County and Central Coast",
-    "sell": "A rich, sun ripened California Chardonnay, pineapple, peach and baked apple folded into butter, vanilla and toast. Full bodied and dry, it stands up to lobster, crab cakes or roast chicken in a cream sauce.",
+    "sell": "A rich California Chardonnay: pineapple, peach and baked apple in butter, vanilla and toast. Full bodied and dry, it stands up to lobster, crab cakes or chicken in cream.",
     "structure": {
      "acidity": [
       "Medium",
@@ -524,7 +524,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Vouvray",
-    "sell": "A demi-sec Vouvray from the Loire: quince, yellow apple and honey, a touch of sweetness held in line by bright, mouthwatering acidity. It is lovely with pork, spiced dishes or a fruit tart, and far more versatile than its sweetness suggests.",
+    "sell": "A demi-sec Vouvray from the Loire: quince, yellow apple and honey, its touch of sweetness held by bright acidity. Try it with pork, spiced dishes or a fruit tart.",
     "structure": {
      "acidity": [
       "High"
@@ -583,7 +583,7 @@ var GRID_READS = {
      "carbonic"
     ],
     "region": "Beaujolais",
-    "sell": "A bright, juicy Beaujolais of red cherry, raspberry and violets, with the playful banana lift of whole bunch fermentation and almost no tannin. Serve it lightly chilled with charcuterie, roast chicken or a bistro lunch.",
+    "sell": "A juicy Beaujolais of red cherry, raspberry and violets, a banana lift from whole bunch fermentation and almost no tannin. Serve it lightly chilled with charcuterie or roast chicken.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -650,7 +650,7 @@ var GRID_READS = {
      "variety-spice"
     ],
     "region": "Alsace",
-    "sell": "An off-dry Alsace Gewurztraminer, heady with lychee, rose petal and ginger, rich and silky with just a kiss of sweetness. It is the wine for spice: Thai or Creole dishes, foie gras or a pungent washed rind cheese.",
+    "sell": "An off-dry Alsace Gewurztraminer of lychee, rose petal and ginger, silky with a kiss of sweetness. For spice: Thai or Creole dishes, foie gras, washed rind cheese.",
     "structure": {
      "acidity": [
       "Low to Medium -"
@@ -711,7 +711,7 @@ var GRID_READS = {
      "earth"
     ],
     "region": "Châteauneuf-du-Pape and Gigondas",
-    "sell": "A warm, generous red from the southern Rhône, with kirsch, strawberry jam and the dried herbs of the garrigue, soft in tannin and long in the glass. It loves lamb with rosemary, a daube or a hearty stew.",
+    "sell": "A warm southern Rhône red of kirsch, strawberry jam and garrigue herbs, soft in tannin and long. It loves lamb with rosemary, a daube or a hearty stew.",
     "structure": {
      "acidity": [
       "Low to Medium -",
@@ -773,7 +773,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Mendoza",
-    "sell": "A plush Argentine Malbec from the high vineyards of Mendoza, with black plum, blueberry and violets over soft, ripe tannin and a touch of mocha. It was born for grilled steak and chimichurri.",
+    "sell": "A plush Malbec from the high vineyards of Mendoza: black plum, blueberry and violets over soft, ripe tannin and a touch of mocha. Pour it with grilled steak and chimichurri.",
     "structure": {
      "acidity": [
       "Medium"
@@ -835,7 +835,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Pomerol and Saint-Émilion",
-    "sell": "A Right Bank Bordeaux led by Merlot, with plum, black cherry and a little truffle and chocolate on a round, velvety palate. It is gentle enough to open young and lovely with duck, mushrooms or a braise.",
+    "sell": "A Right Bank Bordeaux led by Merlot: plum, black cherry, a little truffle and chocolate, round and velvety. Gentle enough to open young, it suits duck, mushrooms or a braise.",
     "structure": {
      "acidity": [
       "Medium",
@@ -889,7 +889,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Napa Valley and Sonoma County",
-    "sell": "A plush California Merlot of black cherry and plum, wrapped in mocha, vanilla and toast from new oak on a soft, round palate. It is an easy match for roast pork, short ribs or a mushroom risotto.",
+    "sell": "A plush California Merlot of black cherry and plum, mocha, vanilla and toast from new oak, soft and round. Pour it with roast pork, short ribs or mushroom risotto.",
     "structure": {
      "acidity": [
       "Medium"
@@ -954,7 +954,7 @@ var GRID_READS = {
      "earth"
     ],
     "region": "Barolo and Barbaresco",
-    "sell": "Barolo and Barbaresco are Nebbiolo at its noblest: pale in the glass but powerful, with sour cherry, roses, tar and dried herbs over firm tannin and bright acidity. Decant it and pour it with braised beef, a mushroom risotto or anything with truffle.",
+    "sell": "Barolo and Barbaresco: Nebbiolo pale in the glass but powerful, sour cherry, roses, tar and dried herbs over firm tannin and bright acidity. Decant it for braised beef or truffle.",
     "structure": {
      "acidity": [
       "High"
@@ -1016,7 +1016,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Friuli and Trentino-Alto Adige",
-    "sell": "A crisp, dry Pinot Grigio from the foothills of the Alps, pear, green apple and white peach with a clean, stony finish. Light and refreshing, it suits antipasti, trout or a seafood risotto.",
+    "sell": "A crisp, dry Pinot Grigio from the foothills of the Alps: pear, green apple and white peach with a clean, stony finish. Light, it suits antipasti, trout or seafood risotto.",
     "structure": {
      "acidity": [
       "Medium",
@@ -1076,7 +1076,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Côte d'Or",
-    "sell": "A red Burgundy from the Côte d'Or, silky and fine, with red cherry, raspberry and rose over a quiet earthiness of forest floor. It is a perfect partner for roast duck, game birds or a mushroom dish.",
+    "sell": "A silky red Burgundy from the Côte d'Or: red cherry, raspberry and rose over quiet forest floor earthiness. Pour it with roast duck, game birds or a mushroom dish.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -1129,7 +1129,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Napa Valley (Carneros), Sonoma County and Central Coast",
-    "sell": "A riper California Pinot Noir, with black cherry, raspberry and a hint of cola and vanilla spice on a silky, generous palate. It is lovely with salmon, roast pork or mushrooms.",
+    "sell": "A riper California Pinot Noir: black cherry, raspberry and a hint of cola and vanilla spice, silky and generous. It suits salmon, roast pork or mushrooms.",
     "structure": {
      "acidity": [
       "Medium",
@@ -1252,7 +1252,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Mosel and Rheingau",
-    "sell": "A German Riesling at Kabinett or Spätlese, lime, green apple and white peach over wet slate, its touch of sweetness balanced by electric acidity. Light and low in alcohol, it is superb with Thai or Vietnamese dishes, crab or smoked trout.",
+    "sell": "A German Riesling at Kabinett or Spätlese: lime, green apple and white peach over wet slate, its sweetness balanced by electric acidity. For Thai dishes, crab or smoked trout.",
     "structure": {
      "acidity": [
       "High"
@@ -1313,7 +1313,7 @@ var GRID_READS = {
      "earth"
     ],
     "region": "Brunello di Montalcino and Chianti Classico",
-    "sell": "Tuscan Sangiovese, from Chianti Classico or Brunello di Montalcino, with sour cherry, tomato leaf, dried herbs and a little leather on bright acidity and dusty tannin. It sings with tomato sauces, roast meats and aged pecorino.",
+    "sell": "Tuscan Sangiovese from Chianti Classico or Brunello di Montalcino: sour cherry, tomato leaf, dried herbs and leather on bright acidity and dusty tannin. For tomato sauces and roast meats.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -1377,7 +1377,7 @@ var GRID_READS = {
      "mineral"
     ],
     "region": "Sancerre and Pouilly-Fumé",
-    "sell": "Sauvignon Blanc from the upper Loire, grapefruit, lime and cut grass with a smoky, flinty edge, crisp and bone dry. Pour it with goat's cheese, shellfish or a herb crusted fish.",
+    "sell": "Sauvignon Blanc from the upper Loire: grapefruit, lime and cut grass with a smoky, flinty edge, crisp and bone dry. Pour it with goat's cheese, shellfish or herb crusted fish.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -1546,7 +1546,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "South Australia, Western Australia and Victoria",
-    "sell": "An opulent Australian Shiraz, full of blackberry and blueberry, with dark chocolate, sweet spice and a lift of eucalyptus over vanilla and toast from new oak. It stands up to barbecue, braised short rib or a peppered steak.",
+    "sell": "An opulent Australian Shiraz: blackberry, blueberry, dark chocolate, sweet spice and eucalyptus over vanilla and toast from new oak. It stands up to barbecue, short rib or peppered steak.",
     "structure": {
      "acidity": [
       "Medium"
@@ -1608,7 +1608,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Rioja",
-    "sell": "A Rioja Reserva or Gran Reserva, long aged in American oak, with dried red cherry and strawberry woven through vanilla, dill, coconut and soft leather. It is a classic with roast lamb, chorizo or Manchego.",
+    "sell": "A Rioja Reserva or Gran Reserva, aged long in American oak: dried red cherry and strawberry with vanilla, dill, coconut and soft leather. For roast lamb, chorizo or Manchego.",
     "structure": {
      "acidity": [
       "Medium",
@@ -1671,7 +1671,7 @@ var GRID_READS = {
      "flowers"
     ],
     "region": "Salta and Mendoza",
-    "sell": "Argentina's own white grape, grown high in the Andes: rose petal, jasmine and peach on the nose, yet dry and fresh on the palate. Try it with empanadas, ceviche or anything with a little chilli heat.",
+    "sell": "Argentina's own white, grown high in the Andes: rose petal, jasmine and peach on the nose, dry and fresh on the palate. Try it with empanadas, ceviche or chilli heat.",
     "structure": {
      "acidity": [
       "Medium +",
@@ -1732,7 +1732,7 @@ var GRID_READS = {
      "new-oak"
     ],
     "region": "Napa Valley and Sonoma County",
-    "sell": "A big, brambly California Zinfandel of blackberry jam and raspberry, with black pepper, sweet spice and vanilla from new oak and a warm, generous finish. It is perfect with barbecue, ribs or a spiced sausage.",
+    "sell": "A brambly California Zinfandel of blackberry jam and raspberry, black pepper, sweet spice and vanilla from new oak, warm and generous. Pour it with barbecue, ribs or a spiced sausage.",
     "structure": {
      "acidity": [
       "Medium",

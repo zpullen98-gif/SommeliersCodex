@@ -27,7 +27,7 @@
    not in the stem; a short answer with ans and a lower case accept list, neither the answer nor any accepted form in
    the stem, the key, the answer and each form sought with and without a leading article; an explanation of at least eight words; no
    NOT, EXCEPT, all or none of the above; a stem unique in the bank), a grid read whose keys are not the grid lines of
-   its colour or whose options are not the printed ones or whose sell runs past two sentences, and a tasting list
+   its colour or whose options are not the printed ones or whose sell runs past two sentences or thirty words, and a tasting list
    that is not eight whites and twelve reds. The full set of 44 subjects, the syllabus, the tasting list and the grid
    are required unless --partial, which builds what exists and lists what is missing.
 
@@ -165,6 +165,9 @@ const SYLLABUS_SECTIONS = ['tasting', 'theory', 'service'];
 const MIN_ROWS = 3;
 const MIN_EXP_WORDS = 8;
 const MAX_SELL_SENTENCES = 2;
+/* programme J (codex71, 23 December 2026): a grid read's sale line is said at the table, thirty words or fewer. */
+const MAX_SELL_WORDS = 30;
+function words(s) { return String(s || '').trim().split(/\s+/).filter(Boolean).length; }
 
 /* The mint. */
 function mintId(subject, stem) { return 'e-' + BR.b36(BR.fnv1a64(JSON.stringify(['cms:' + subject, stem])), 8); }
@@ -587,6 +590,7 @@ function readsProblems(frag, w, grid, tastingNames) {
     inList(r.age, sheet && sheet.conclusion && sheet.conclusion.age ? sheet.conclusion.age.options : null, rw + '.age', 'the printed age ranges that fit');
     if (typeof r.sell !== 'string' || !r.sell.trim()) out.push(rw + '.sell: two sentences a server could say');
     else if (sentences(r.sell) > MAX_SELL_SENTENCES) out.push(rw + '.sell: at most ' + MAX_SELL_SENTENCES + ' sentences (' + sentences(r.sell) + ')');
+    else if (words(r.sell) > MAX_SELL_WORDS) out.push(rw + '.sell: at most ' + MAX_SELL_WORDS + ' words (' + words(r.sell) + ')');
     if (!r.why || typeof r.why !== 'object' || typeof r.why.grape !== 'string' || typeof r.why.climate !== 'string') out.push(rw + '.why: { grape, climate } lines');
     else unknownFields(r.why, ['grape', 'climate'], rw + '.why', out, 'why');
   });
@@ -797,7 +801,7 @@ function build(opts) {
   return { problems, notes, missing, cms, grid, writeBack, stats };
 }
 
-module.exports = { build, loadNames, nameSets, mintId, ID_RE, SUBJECTS, SUBJECT_BY_ID, GROUPS, GRID_KEYS, COLOURS, EMPTY_MAP, RED_SUBJECT, NAMES_ONLY_SUBJECT, DOC_PROVENANCE, TASTING_COUNTS, SYLLABUS_SECTIONS, quotedPath, dashProblems, voiceWalk, americanProblems, sentences, headerFor, fragmentsOf, questionProblems, dealOptions, mapProblems, readsProblems, tastingProblems, gridProblems, syllabusProblems, MIN_ROWS, MIN_EXP_WORDS, MAX_SELL_SENTENCES, rel, ROOT };
+module.exports = { build, loadNames, nameSets, mintId, ID_RE, SUBJECTS, SUBJECT_BY_ID, GROUPS, GRID_KEYS, COLOURS, EMPTY_MAP, RED_SUBJECT, NAMES_ONLY_SUBJECT, DOC_PROVENANCE, TASTING_COUNTS, SYLLABUS_SECTIONS, quotedPath, dashProblems, voiceWalk, americanProblems, sentences, headerFor, fragmentsOf, questionProblems, dealOptions, mapProblems, readsProblems, tastingProblems, gridProblems, syllabusProblems, MIN_ROWS, MIN_EXP_WORDS, MAX_SELL_SENTENCES, MAX_SELL_WORDS, words, rel, ROOT };
 
 if (require.main === module) {
   let opts;
