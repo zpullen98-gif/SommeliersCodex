@@ -68,6 +68,36 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The tasting hub (codex71, 23 December 2026)
+
+The review's wave 5, the first 5b row. `js/codex71.js`, loaded after codex70 and before boot (`?v=1`); the worker is
+`codex-v137`. It edits no earlier layer and no data body; every wrapper (`v53DealGlass`, `v53TastingDeal`,
+`v53GrapeAct`, `gridStart`, `v39GridStart`, `render`) is typeof guarded and outermost; every shown string is in
+`V71_WORDS`; its CSS is in `v71-style`. Its gate is `.scripts/check-codex71.js` (nineteen checks, one mutation per
+check caught by name), driving a device through `.scripts/lib/device.cjs`; `CODEX_SHOTS` for the walk.
+
+- **The hub** (`#v71-hub`) at the top of Grapes' Tasting, and one door on CMS (`#v71-door`) under the sitting card:
+  five rounds in the Court's words. Warm up (codex20's Blind Grid), Recall (a named glass on the Court's grid), Deduce
+  (a read's structure lines, the grapes of the colour whose reads the structure allows as the short list), Blind glass
+  and Real glass (his own glass on the Court's lines, kept on the device under `oot-codex-realglass-v1`, nothing marked,
+  no grape claimed). codex54's four Tasting rows (The Court's grid drill, The Village tasting, Warm up: call the
+  structure, The deductive grid) fold under The earlier tasting rows (`#v71-older`), never taken off.
+- **The blind glass** offers every grape of its colour on the tasting list (`v53PourList`): all 8 whites or all 12
+  reds, through codex53's grid glass, so codex70 keeps it with `all: 1` and the Tasting bar counts it. Pour another
+  glass after it pours another whole list glass. The old drill's six choice glass still counts for nothing.
+- **What separates them** (`#v71-sep`), after a wrong grape: the grid lines on which the called grape's nearest read
+  shares no option with the poured read, from `GRID_READS` alone; nothing after a right grape.
+- **The level test and the mock**: the level test's glasses (codex21's grid phase) and the Village tasting mock
+  (codex39's `v39GridStart`) deal codex53's run of four on the Court's lines, every grape of the colour offered; the
+  level test keeps no clock and goes on to the floor with its tasting share and misses. Warm up keeps codex20's grid.
+- **The sale lines** (programme J): the 29 `sell` lines of `.scripts/cms/grid` at thirty words or fewer, cut from
+  each line's own words; `build-cms.cjs` refuses a longer one (`MAX_SELL_WORDS`); `js/data-grid.js` regenerated.
+- **At Brennan's: sell it for this dish** (`#v71-brennans`) on a glass's result: the first served dish, in the pack's
+  order, whose pairing ladder names a wine of the grape on the present list, with the wine, its rung and the house's
+  words. A past dish never (`v60IsPast`); nothing drawn when none (Torrontés, Malbec, Sangiovese today).
+- **No address minted; the stored level never moved.**
+- **Pins moved**: check-codex61 to 70 and check-winelist (their worker mutations start from `codex-v137`).
+
 ## The syllabus and the sitting card (codex70, 22 December 2026)
 
 The review's wave 5, its two 5a rows. `js/codex70.js`, loaded after codex69 and before boot (`?v=1`), with its data file
