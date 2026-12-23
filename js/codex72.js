@@ -88,6 +88,26 @@ var V72_WORDS = {
   tClassic: 'the classic bottle',
   tSplurge: 'the splurge',
   tHalf: 'the half bottle',
+  mCalls: 'Four service calls',
+  mCallsLine: 'A refused bottle, a Coravin glass, an old bottle off its sediment, a large format: from the cards\' own pour notes',
+  callsLine: 'Each call is dealt from a wine on the present list whose card speaks to it. Where a card is silent, nothing is drawn.',
+  c_refused: 'A refused bottle',
+  c_coravin: 'A Coravin glass',
+  c_sediment: 'An old bottle off its sediment',
+  c_large: 'A large format',
+  cAsk_refused: 'The host refuses the {wine}. Say what you do, in each case the card speaks to.',
+  cAsk_coravin: 'A glass of the {wine} is ordered. Say how you pour it.',
+  cAsk_sediment: 'The {wine} is ordered. Say how you bring it to the glass off its sediment.',
+  cAsk_large: 'The {wine} is ordered for the table. Say how you serve it.',
+  cardSays: 'What the card says:',
+  b_fault: 'If the wine is faulty',
+  b_taste: 'If the wine is sound but not to the guest\'s taste',
+  b_open: 'The opened bottle',
+  bFault: 'The card\'s bottle: bin {bin}, {bottle} on the list.',
+  bGlass: 'The card prints a glass at {glass}.',
+  cVintage: 'The vintage on the card: {vintage}.',
+  cFormat: 'The format on the card: {f}, {bottle} on the list.',
+  cAgain: 'Another card',
   none: 'none'
 };
 function v72W(key, vars) {
@@ -106,7 +126,7 @@ function v72Pick(a) { return a.length ? a[Math.floor(Math.random() * a.length)] 
 function v72Shuffle(a) { var b = a.slice(); for (var i = b.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = b[i]; b[i] = b[j]; b[j] = t; } return b; }
 function v72Save() { try { if (typeof stSave === 'function') stSave(); } catch (e) { } }
 
-var V72 = { panel: '', run: null, tick: null };
+var V72 = { panel: '', run: null, tick: null, call: null };
 
 /* =========== what the Codex already holds =========== */
 
@@ -288,15 +308,140 @@ function v72RunHtml(run) {
   return '<div class="v72-run" id="v72-run">' + (run.i < run.st.length ? v72StationHtml(run) : v72HeadsHtml(run)) + '</div>';
 }
 
+
+/* =========== 3. four service calls from the cards' own pour notes =========== */
+
+/* a card's sentences, each as the card prints it */
+function v72Sentences(text) {
+  return String(text == null ? '' : text).split(/\n+/).map(function (x) { return x.trim(); }).filter(Boolean).reduce(function (acc, para) {
+    return acc.concat(para.split(/(?<=[.!?\u201d])\s+(?=[A-Z\u201c])/).map(function (x) { return x.trim(); }).filter(Boolean));
+  }, []);
+}
+/* the card's pour notes: how it is served, how it is poured and what to watch for */
+function v72PourText(w) { return [v72Val(w, 'serve'), v72Kept(w, 'How do I pour it?'), v72Kept(w, 'What should I watch for?')].filter(Boolean).join('\n'); }
+function v72Says(w, re) {
+  var seen = {};
+  return v72Sentences(v72PourText(w)).filter(function (x) { if (!re.test(x) || seen[x]) return false; seen[x] = 1; return true; });
+}
+/* the bottle's format in millilitres, as the card prints it: its size, its name or its price line; 0 when it prints none */
+function v72Ml(w) {
+  var read = function (t) {
+    var m = /(\d+(?:\.\d+)?)\s*(ml|l)\b/i.exec(String(t || '').replace(/\s+/g, ' '));
+    if (!m) return 0;
+    var n = Number(m[1]) * (/^l$/i.test(m[2]) ? 1000 : 1);
+    return isFinite(n) && n >= 100 ? Math.round(n) : 0;
+  };
+  var a = read(v72Str(w && w.size));
+  if (a) return a;
+  var b = read((/\(([^)]*\b(?:ml|L)\b[^)]*)\)/.exec(String(w && w.name || '')) || [])[1]);
+  if (b) return b;
+  var c = 0;
+  v72List(w && w.prices).forEach(function (p) { if (!c && p) c = read(p.meal); });
+  return c;
+}
+function v72Money(s) { var m = /\$\s*([0-9][0-9,]*(?:\.[0-9]+)?)/.exec(String(s == null ? '' : s)); if (!m) return 0; var n = Number(m[1].replace(/,/g, '')); return isFinite(n) ? n : 0; }
+/* an old bottle: ten years or more from its vintage */
+var V72_OLD = 10;
+function v72Year() { try { return Number(((typeof today === 'function') ? today() : new Date().toISOString()).slice(0, 4)) || 2026; } catch (e) { return 2026; } }
+var V72_CALLS = ['refused', 'coravin', 'sediment', 'large'];
+var V72_RE = {
+  cork: /\bcorks?\b/i,
+  coravin: /coravin|needle|cork left in/i,
+  open: /recork|reseal|\bkeep it (cold|cool)|return the bottle/i,
+  step: /\bstep(s)? (up|down)\b/i,
+  sediment: /sediment|\bcrust\b/i,
+  old: /sediment|\bcrust\b|decant|upright|two.prong|tongs|ah.so|crumble/i,
+  large: /magnum|nebuchadnezzar|double magnum|jeroboam|two hands|deep (ice )?bucket|\bpunt\b|large format/i
+};
+/* one call on one card: the lines the card gives it, or null when the card is silent */
+function v72Call(kind, w) {
+  if (!w || v72Past(w)) return null;
+  var coravin = /coravin/i.test(String(w.name || '')) || v72Says(w, /coravin/i).length > 0;
+  if (kind === 'refused') {
+    if (coravin) return null;
+    var br = [];
+    var cork = v72Says(w, V72_RE.cork);
+    if (cork.length && v72Str(w.bottle) && v72Str(w.bin)) br.push({ key: 'fault', facts: { bin: v72Str(w.bin), bottle: v72Str(w.bottle) }, lines: cork.slice(0, 2) });
+    var step = v72Sentences(v72Kept(w, 'How do I sell it?')).filter(function (x) { return V72_RE.step.test(x); });
+    if (step.length) br.push({ key: 'taste', facts: {}, lines: step.slice(0, 2) });
+    var open = v72Says(w, V72_RE.open);
+    if (open.length) br.push({ key: 'open', facts: v72Str(w.glass) ? { glass: v72Str(w.glass) } : {}, lines: open.slice(0, 2) });
+    return br.length >= 2 ? { kind: kind, wid: w.id, branches: br } : null;
+  }
+  if (kind === 'coravin') {
+    if (!coravin) return null;
+    var cl = v72Says(w, V72_RE.coravin);
+    return cl.length ? { kind: kind, wid: w.id, facts: v72Str(w.glass) ? { glass: v72Str(w.glass) } : {}, lines: cl } : null;
+  }
+  if (kind === 'sediment') {
+    if (!/^\d{4}$/.test(v72Str(w.vintage)) || Number(w.vintage) > v72Year() - V72_OLD || !v72Says(w, V72_RE.sediment).length) return null;
+    return { kind: kind, wid: w.id, facts: { vintage: v72Str(w.vintage) }, lines: v72Says(w, V72_RE.old) };
+  }
+  if (kind === 'large') {
+    var ml = v72Ml(w);
+    if (ml < 1500) return null;
+    var ll = v72Says(w, V72_RE.large);
+    return ll.length ? { kind: kind, wid: w.id, facts: { ml: ml, bottle: v72Str(w.bottle) }, lines: ll } : null;
+  }
+  return null;
+}
+function v72CallsOf(kind) {
+  var out = [];
+  v72Wines(v72House()).forEach(function (w) { var c = v72Call(kind, w); if (c) out.push(c); });
+  return out;
+}
+function v72Format(ml) { return ml >= 1000 ? (String(ml / 1000) + ' L') : (ml + ' ml'); }
+function v72CallHtml(c) {
+  var w = null;
+  v72Wines(v72House()).forEach(function (x) { if (x.id === c.wid) w = x; });
+  if (!w) return '';
+  var lines = function (l) { return '<ul class="v72-says">' + l.map(function (x) { return '<li class="v72-card">' + v72Esc(x) + '</li>'; }).join('') + '</ul>'; };
+  var html = '<div class="v72-call" id="v72-call" data-kind="' + c.kind + '" data-wine="' + v72Esc(w.id) + '"><h4 class="v72-h4">' + v72Esc(v72W('c_' + c.kind)) + '</h4>'
+    + '<p class="v72-ask">' + v72Esc(v72W('cAsk_' + c.kind, { wine: w.name })) + '</p>';
+  if (!c.shown) return html + '<div class="v28-btnrow"><button type="button" class="btn gold" data-v72="cshow" id="v72-cshow">' + v72Esc(v72W('show')) + '</button></div></div>';
+  html += '<p class="v32-line">' + v72Esc(v72W('cardSays')) + '</p>';
+  if (c.kind === 'refused') {
+    c.branches.forEach(function (b) {
+      html += '<section class="v72-branch" data-branch="' + b.key + '"><h5 class="v72-h5">' + v72Esc(v72W('b_' + b.key)) + '</h5>';
+      if (b.key === 'fault') html += '<p class="v32-line">' + v72Esc(v72W('bFault', b.facts)) + '</p>';
+      if (b.key === 'open' && b.facts.glass) html += '<p class="v32-line">' + v72Esc(v72W('bGlass', b.facts)) + '</p>';
+      html += lines(b.lines) + '</section>';
+    });
+  } else {
+    if (c.kind === 'coravin' && c.facts.glass) html += '<p class="v32-line">' + v72Esc(v72W('bGlass', c.facts)) + '</p>';
+    if (c.kind === 'sediment') html += '<p class="v32-line">' + v72Esc(v72W('cVintage', c.facts)) + '</p>';
+    if (c.kind === 'large') html += '<p class="v32-line">' + v72Esc(v72W('cFormat', { f: v72Format(c.facts.ml), bottle: c.facts.bottle })) + '</p>';
+    html += lines(c.lines);
+  }
+  return html + '<div class="v28-btnrow"><button type="button" class="btn gold" data-v72="call" data-kind="' + c.kind + '" id="v72-cagain">' + v72Esc(v72W('cAgain')) + '</button></div></div>';
+}
+function v72CallsHtml() {
+  var html = '<div class="v72-calls" id="v72-calls"><p class="v32-line">' + v72Esc(v72W('callsLine')) + '</p><div class="v72-chips">';
+  V72_CALLS.forEach(function (k) {
+    var n = v72CallsOf(k).length;
+    html += '<button type="button" class="btn small ' + (V72.call && V72.call.kind === k ? 'gold' : 'ghost') + '" data-v72="call" data-kind="' + k + '"' + (n ? '' : ' disabled') + '>' + v72Esc(v72W('c_' + k)) + ' (' + n + ')</button>';
+  });
+  html += '</div>';
+  if (V72.call) html += v72CallHtml(V72.call);
+  return html + '</div>';
+}
+function v72DealCall(kind) {
+  var list = v72CallsOf(kind);
+  var c = v72Pick(list);
+  if (c) c.shown = false;
+  V72.call = c;
+}
+
 /* =========== the sheet =========== */
 
 function v72MenuHtml() {
   var row = function (act, name, line) { return '<li><button type="button" class="v25row" data-v72="' + act + '"><span class="v25row-name">' + v72Esc(name) + '</span><span class="v25row-line">' + v72Esc(line) + '</span></button></li>'; };
-  var rows = row('run', v72W('mRun'), v72W('mRunLine'));
+  var rows = row('run', v72W('mRun'), v72W('mRunLine')) + row('calls', v72W('mCalls'), v72W('mCallsLine'));
   return '<p class="v32-line">' + v72Esc(v72W('menuLine')) + '</p><ul class="v25rows v32rows v72-menu" id="v72-menu">' + rows + '</ul>';
 }
 function v72PanelHtml() {
   if (V72.panel === 'run') return v72RunHtml(V72.run);
+  if (V72.panel === 'calls') return v72CallsHtml();
   return v72MenuHtml();
 }
 function v72Draw() {
@@ -390,6 +535,9 @@ function v72Click(ev) {
   if (act === 'close') { v72Close(); return; }
   if (act === 'menu') { v72StopTick(); v72Open('menu'); return; }
   if (act === 'run') { V72.run = v72Deal(); v72Open('run'); return; }
+  if (act === 'calls') { V72.call = null; v72Open('calls'); return; }
+  if (act === 'call') { v72DealCall(node.getAttribute('data-kind') || 'refused'); v72Draw(); return; }
+  if (act === 'cshow') { if (V72.call) V72.call.shown = true; v72Draw(); return; }
   v72RunAct(act, node);
 }
 (function () {
@@ -427,6 +575,11 @@ function v72Click(ev) {
     '.v72-sheet .v72-hbtns{display:flex;gap:6px}',
     '.v72-sheet .v72-spec dt{font-weight:600;margin-top:6px}',
     '.v72-sheet .v72-spec dd{margin:0}',
+    '.v72-sheet .v72-chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}',
+    '.v72-sheet .v72-says{list-style:none;padding:0;margin:4px 0 8px}',
+    '.v72-sheet .v72-says li{margin:4px 0}',
+    '.v72-sheet .v72-branch{border-top:1px solid var(--line,#5a4c38);margin-top:8px}',
+    '.v72-sheet .v72-h5{margin:8px 0 2px;font-size:1em}',
     '.wrap .v72-door{margin:0 0 14px}'
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
