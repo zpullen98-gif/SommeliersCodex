@@ -112,7 +112,7 @@ var V73_WORDS = {
   cSubject: 'Subject',
   cHeld: 'Questions held',
   cCards: 'Cards learnt',
-  cHouse: 'Brennan\'s wines',
+  cHouse: 'Brennan\'s wines, right last time',
   cSection: 'Section',
   cWines: 'Wines',
   cRight: 'Right last time',
@@ -361,7 +361,7 @@ function v73Act(act, node) {
       v73GradeQ(q, st.ok); v73Log(run, it, st.ok, v73Key(q));
       return;
     }
-    if (act === 'hadit' && st.ok === 0 && !st.over) { st.over = 1; st.ok = 1; try { if (typeof missRemove === 'function') missRemove(q); statOverride(q, true); } catch (e) { } run.log[run.log.length - 1].ok = 1; return; }
+    if (act === 'hadit' && st.ok === 0 && !st.over) { st.over = 1; st.ok = 1; try { if (typeof missRemove === 'function') missRemove(q); statOverride(q, true); } catch (e) { } run.log[run.log.length-1].ok = 1; return; }
     if (act === 'next' && st.ok != null) { v73Move(run); return; }
   }
 }
@@ -549,7 +549,7 @@ function v73FromWhere(t) {
 function v73OfferFor() {
   var key = v73PrimerKey();
   if (V73.page && V73.page.key === key) return V73.page.offer;
-  var from = (V73.tap && Date.now() - V73.tap.t < 3000) ? V73.tap.from : '';
+  var from = (V73.tap && Date.now()-V73.tap.t < 3000) ? V73.tap.from : '';
   var p = v73Primer(), qs = v73ChapterQs(p);
   var offer = !from && !V73.skipped[key] && qs.length >= V73_OFFER && qs.every(v73Unseen);
   V73.page = { key: key, offer: offer, from: from };
@@ -599,8 +599,8 @@ function v73ProgSections() {
 function v73ProgWeek() {
   var days = v73Obj(typeof ST !== 'undefined' && ST ? ST.days : null), hist = v73List(typeof ST !== 'undefined' && ST ? ST.hist : null);
   var out = [], t = Date.now();
-  for (var i = 6; i >= 0; i--) {
-    var d = new Date(t - i * 864e5).toISOString().slice(0, 10);
+  for (var i = 6; i >= 0; i -= 1) {
+    var d = new Date(t-i * 864e5).toISOString().slice(0, 10);
     out.push({ d: d, answers: Number(days[d]) || 0, runs: hist.filter(function (x) { return x && x.d === d; }).length });
   }
   return out;

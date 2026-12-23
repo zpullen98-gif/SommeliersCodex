@@ -105,7 +105,7 @@ const MUTATIONS = [
   ['a card graded after the session moves', L, "{ v73GradeCard(it.c, act === 'got'); v73Log(run, it, act === 'got'); v73Move(run); return; }", "{ v73Move(run); v73GradeCard(it.c, act === 'got'); v73Log(run, it, act === 'got'); return; }", 'every grade is written to its own store', null],
   ['a question as something new dealt again', L, "return v73Unseen(q) && !seen[q.id] && !seen['k:' + v73Key(q)]; });", "return v73Unseen(q); });", 'each question once', null],
   ['End losing the questions answered', L, "  run.ended = 1;\n  v73Save();", "  run.ended = 1;\n  run.log.forEach(function (x) { if (x.key && ST.q) delete ST.q[x.key]; if (x.t === 'pour' && ST.hmarks) delete ST.hmarks['say:' + x.id]; });\n  v73Save();", 'End stops cleanly halfway', null],
-  ['the summary missing a grade', L, "    var n = run.log.length;", "    var n = Math.max(0, run.log.length - 1);", 'the whole session ends cleanly', null],
+  ['the summary missing a grade', L, "    var n = run.log.length;", "    var n = Math.max(0, run.log.length-1);", 'the whole session ends cleanly', null],
   ['a page error', L, "function v73Click(ev) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v73Click(ev) {", 'no page error on the walk', null]
 ];
 
