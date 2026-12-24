@@ -68,6 +68,39 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The lines he says (codex75, 24 December 2026)
+
+The review's wave 6b. `js/codex75.js`, loaded after codex74 and before boot (`?v=1`), with its data file
+`js/data-requests.js` (`var CODEX_REQUESTS`, built by `.scripts/requests/build-requests.cjs` from `requests.json`,
+loaded after `js/data-champagne.js`); the worker is `codex-v141` and lists both. It edits no earlier layer and no data
+body; its wrappers (`v28CardHtml`, `render`) are typeof guarded and outermost; every shown string is in `V75_WORDS`;
+its CSS is in `v75-style`. It adds no storage key and no record. Its gate is `.scripts/check-codex75.js` (twenty
+checks, one mutation or more per check caught by name; `CODEX_SHOTS` for the walk).
+
+- **The writing builds** of the edition's text were run: the Champagne closes (`js/data-champagne.js`), the grape
+  twenties and sale lines (`js/data-grapes-table.js`) and the appellation lines (`js/data-regions.js` and the reading
+  files under `js/regions/`, whose wines[] entries now carry an optional `ten` and `twenty`). No id moved: both frozen
+  keys files are the builds' own.
+- **The cuvee ladder** (`#v75-ladder`, under the wine's name and codex74's keys): on a served card of a Champagne house
+  (codex59's own match of a house to its wines) whose record names two cuvees or more, the house's prestige cuvees in
+  the house's order: the record's `also` first where it stands before the cuvee, then the cuvee and its `forms` in the
+  record's order, then an `also` that stands beside or after it. Names only, never a price; the rung that is this
+  bottle is marked (the longest rung name its name holds, else the cuvee where the library files the wine under the
+  cuvee's own producer), and the card's own vintage is said under the ladder. Never on a past wine. 23 served cards
+  carry one, 6 of them a rung.
+- **The guest asks for a wine** (`#v75-requests`): the twenty request workshops, each the ask, the one question that
+  splits it and two or three roads (a reason and the line to say), drawn after the dish workshops in the Cellar
+  Compass (`#/v/cellarcompass/workshops`, after `.v40-overview`) and at the foot of The guest says (`#v74-guest`),
+  each road a door to its card. A road to a wine gone past is left out, and an ask left with one road leaves whole.
+- **The appellation lines** (`#v75-lines`, beside codex69's `#v69-chapter`): each appellation's ten in view and its
+  twenty folded, as the reading gives them.
+- **The gate's data checks**: no Champagne close shape (a choice of two, a question, timing, a pour offer) more than
+  twice in a row and no "Shall I"; every request road a served wine of the pack; all 75 grape twenties at 40 to 55
+  words; no capitalised name in an appellation line that its record or its reading file lacks (a spot test by
+  tokens); every data file the build of its sources (each build's `--check`, and the served bytes the built ones).
+- **No stored level moved.**
+- **Pins moved**: check-codex61 to 74 and check-winelist (their worker mutations start from `codex-v141`).
+
 ## At the card (codex74, 24 December 2026)
 
 The review's wave 6, its small layer. `js/codex74.js`, loaded after codex73 and before boot (`?v=1`); the worker is

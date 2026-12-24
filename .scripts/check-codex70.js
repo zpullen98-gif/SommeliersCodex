@@ -232,7 +232,7 @@ function S_isHome(h) { return h === '#/'; }
 const L = 'js/codex70.js', Y = 'js/data-syllabus.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex70.js?v=1"></script>\n', '', 'index.html loads js/data-syllabus.js and js/codex70.js', ['static']],
-  ['the worker left at codex-v135', 'sw.js', "const CACHE = 'codex-v140';", "const CACHE = 'codex-v135';", 'sw.js is codex-v136 or later', ['static']],
+  ['the worker left at codex-v135', 'sw.js', "const CACHE = 'codex-v141';", "const CACHE = 'codex-v135';", 'sw.js is codex-v136 or later', ['static']],
   ['a dash in the words', L, "  sitH: 'The sitting',", "  sitH: 'The sitting " + String.fromCharCode(0x2014) + " now',", 'codex70.js, its build, its data and its gates: no dash', ['static']],
   ['a let in the layer', L, "var V70_STATES = ['none', 'thin', 'below', 'at'];", "let V70_STATES = ['none', 'thin', 'below', 'at'];", 'codex70.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v70Render", "if (true) {\n  var _v70Render", 'codex70.js edits no earlier layer', ['static']],
