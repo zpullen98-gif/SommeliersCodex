@@ -67,3 +67,8 @@ course notes that exist already, the chapters, the TERROIR rows and the house's 
   per `schema.json`. Write nothing else anywhere. Then run `node .scripts/regions/check-fragment.cjs
   .scripts/regions/fragments/<sheet>.json` and repair until it passes; it tells you the rule and the field.
 - Your final message is the structured report your prompt asks for, nothing more.
+
+**Appellation lines (codex75).** A wine in `wines` may carry `ten` (at most 25 words) and `twenty` (40 to 55),
+both or neither: what the server says at the table, in the first person, with the sweetness said. No
+temperature, glass name, tier word, price, age or more than three flavours, and no sentence over 25 words. Use
+only what the record and its sources hold. They are not counted in the prose totals.

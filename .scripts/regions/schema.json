@@ -27,7 +27,7 @@
       "water": "0 to 160 words: rivers, lakes, seas and their effect, or empty"
     },
     "grapes": [{ "name": "a grape name as GRAPES, GRAPES_PLUS or INTRO_GRAPES spell it, else plain: 1", "plain": "1 only when the name is in no grape list", "role": "lead | blending | minor | rising", "styles": "one or two sentences on what it makes here" }],
-    "wines": [{ "style": "the wine as the list names it (Chablis, Barolo, Brut NV)", "colour": "white | red | rose | sparkling | sweet | fortified | orange", "note": "one to three sentences: what it tastes like, how it is served, what it goes with" }],
+    "wines": [{ "style": "the wine as the list names it (Chablis, Barolo, Brut NV)", "colour": "white | red | rose | sparkling | sweet | fortified | orange", "note": "one to three sentences: what it tastes like, how it is served, what it goes with", "ten": "optional, with twenty: the appellation line a server says, first person, at most 25 words", "twenty": "optional, with ten: 40 to 55 words, the guest, the name once, one picture, the glass honestly with sweetness said, a bridge to a dish; no temperature, price, tier word or age; no sentence over 25 words; facts from this record only" }],
     "made": {
       "viticulture": "60 to 300 words: training, density, harvest, the hazards, the choices that mark the region",
       "winemaking": "60 to 300 words: the techniques that mark the region (method, vessel, lees, oak, blending, ageing rules, sweetening, fortification)"

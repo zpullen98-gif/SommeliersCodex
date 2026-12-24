@@ -279,6 +279,17 @@ function checkGrapes(list, where, out, codex) {
     if (typeof g.styles !== 'string' || words(g.styles) < 5) out.push(w + '.styles: a sentence or two');
   });
 }
+/* The appellation lines (codex75, programme M): an optional pair a server says at the table. Both or neither, a
+   ten of at most 25 words and a twenty of 40 to 55, no sentence over 25 words. They are not counted in the
+   article's prose totals. */
+function checkWineLines(x, w, out) {
+  if (x.ten === undefined && x.twenty === undefined) return;
+  [['ten', 1, 25], ['twenty', 40, 55]].forEach(([k, lo, hi]) => {
+    const s = x[k];
+    if (typeof s !== 'string' || words(s) < lo || words(s) > hi) { out.push(w + '.' + k + ': ' + lo + ' to ' + hi + ' words, and ten and twenty come together'); return; }
+    if (s.split(/[.!?]+\s+/).some((t) => words(t) > 25)) out.push(w + '.' + k + ': a sentence over 25 words');
+  });
+}
 function checkWines(list, where, out) {
   if (!Array.isArray(list) || !list.length) { out.push(where + ': at least one wine'); return 0; }
   let n = 0;
@@ -287,6 +298,7 @@ function checkWines(list, where, out) {
     if (!x || !x.style) out.push(w + '.style: required');
     if (COLOURS.indexOf(x && x.colour) < 0) out.push(w + '.colour: ' + COLOURS.join(', '));
     if (!x || typeof x.note !== 'string' || words(x.note) < 8) out.push(w + '.note: at least eight words');
+    if (x) checkWineLines(x, w, out);
     n += words(x && x.note);
   });
   return n;
