@@ -298,6 +298,8 @@ function v75Click(ev) {
     '.wrap .v75-ladder{margin:6px 0 12px}',
     '.wrap .v75-fold summary{min-height:44px;display:flex;align-items:center;cursor:pointer}',
     '.wrap .v75-sum{font-variant:small-caps;letter-spacing:.04em;font-weight:600}',
+    '.wrap .v75-fold summary::after{content:"\\203A";margin-left:auto;padding-left:10px;font-size:1.2em;transition:transform .15s}',
+    '.wrap .v75-fold[open] summary::after{transform:rotate(90deg)}',
     '.wrap .v75-rungs{margin:4px 0;padding-left:22px}',
     '.wrap .v75-rung{margin:3px 0}',
     '.wrap .v75-this .v75-rname{font-weight:600}',
