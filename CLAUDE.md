@@ -68,6 +68,48 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The list and the rows (codex76, 24 December 2026)
+
+The review's wave 6c. `js/codex76.js`, loaded after codex75 and before boot (`?v=1`); the worker is `codex-v142`. It
+edits no earlier layer and no data body; its wrappers (`v29DetailHtml`, `render`) are typeof guarded and outermost;
+every shown string is in `V76_WORDS`; its CSS is in `v76-style`. It adds no storage key and no record. Its gate is
+`.scripts/check-codex76.js` (one mutation or more per check caught by name; `CODEX_SHOTS` for the walk; it reads the
+say dictionary from WorldTable's `tools/house/say.json`, through `WORLDTABLE_SRC` or two folders up from
+`OOT_SHARED`). The pack and the list are the Wave 6c edition (WorldTable 4dff1e0, edition `2026-12-24T09:00:00.000Z`),
+whose list splits every place line into `guest` and `note`.
+
+- **The guest's sentence and the note** (`.v76-place`): on an open list row the place reads its `guest` sentence in
+  view, under Say it, and the `note` folded under it (The note for you); the section's own line the same. On a served
+  card the list prints, the same block (`#v76-cardplace`, Where the list prints it) before codex74's Yours to answer,
+  the list read lazily on the card. The old `line` stays in the file, unread here; a place with no guest sentence
+  draws as before. Never on a past card.
+- **The assembled line** (`section.v76-asm`, `data-assembled`): on every list row with no card (3,273 of 3,560), one
+  line put together from the producer and its region by the join (`CODEX_JOIN.list` to `CODEX_JOIN.keys`), the year
+  the list prints (or non vintage) and the place's guest sentence, marked Assembled. Never drawn as a card (no card
+  door, no card class) and never with a vintage verdict: `v76VintageNote` is Wave 7's hook for the vintage table and
+  says nothing in this layer. Never on a row with a card, never on a past row (codex60's).
+- **Poured tonight** (`#v76-tonight`, after the flagship page's `section.v58-table`): where a flagship's house is
+  poured tonight, each served card of the house, its ten (`lines.s10`) and its first dish (the card's own first pick,
+  else the first dish that names it as its pick, else the first that offers it among its bottles; never a past
+  dish), each a door to its card. Joined by key alone: `CODEX_JOIN.flag` of the flagship equal to `CODEX_JOIN.wine`
+  of the wine; a producer name the join holds ambiguous (read whole or bare) is never joined; a past wine is never
+  drawn. 81 flagships, 124 cards, 65 with a first dish.
+- **Row 34, the retired stem**: the Grand Cru stem `m-web6mt5j` ("its cult biodynamic estate", answered by two
+  estates) is kept whole with its id in `MASTER_RETIRED` in `js/data-master.js` (a `retired` date and a `why`), never
+  dealt; its place in `MASTER_QUESTIONS` is a new stem with one answer (Pyramid Valley Vineyards, from the flagship
+  records), minted by `.scripts/mint-ids.py` as `m-gkcp2l0s`. 576 questions as before. This is how a Grand Cru stem is
+  retired from now on: moved to `MASTER_RETIRED`, never deleted.
+- **Rows 21 and 33 in the Codex's fragments**: `Lambrusco Marani` is an alias of the Lambrusco grape
+  (`.scripts/grapes/plan.json` and its fragment, through the grapes build), so the pack's newly graped wines stand on
+  their grape pages; the say respellings of the Champagne houses (Bollinger, Delamotte, Salon, Drappier), the grapes
+  (Sémillon, Melon de Bourgogne) and the flagships (Bollinger, Egon Müller, Cheval des Andes, Pazo de Señorans) follow
+  the dictionary, each through its fragment and its build. The seven Court grapes the dictionary respells otherwise
+  (Albariño, Gewürztraminer, Cabernet Franc, Cabernet Sauvignon, Gamay, Nebbiolo, Zinfandel) keep the Court's own grid
+  respelling, as the grapes schema requires: the gate's say check lets the Court's grid stand.
+- **No stored level moved.**
+- **Pins moved**: check-codex61 to 75 and check-winelist (their worker mutations start from `codex-v142`);
+  check-grapes-table (the table's alias map holds 23, Lambrusco Marani the new one).
+
 ## The lines he says (codex75, 24 December 2026)
 
 The review's wave 6b. `js/codex75.js`, loaded after codex74 and before boot (`?v=1`), with its data file

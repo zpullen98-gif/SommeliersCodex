@@ -3,7 +3,7 @@
  "functions": 256,
  "map": {
   "render": {
-   "depth": 48,
+   "depth": 49,
    "layers": [
     "codex2",
     "codex3",
@@ -52,7 +52,8 @@
     "codex72",
     "codex73",
     "codex74",
-    "codex75"
+    "codex75",
+    "codex76"
    ]
   },
   "v32ParentRoute": {
@@ -606,6 +607,15 @@
     "codex64"
    ]
   },
+  "v29DetailHtml": {
+   "depth": 4,
+   "layers": [
+    "codex38",
+    "codex52",
+    "codex64",
+    "codex76"
+   ]
+  },
   "v32LibraryHtml": {
    "depth": 4,
    "layers": [
@@ -722,14 +732,6 @@
    "layers": [
     "codex41",
     "codex48",
-    "codex64"
-   ]
-  },
-  "v29DetailHtml": {
-   "depth": 3,
-   "layers": [
-    "codex38",
-    "codex52",
     "codex64"
    ]
   },
