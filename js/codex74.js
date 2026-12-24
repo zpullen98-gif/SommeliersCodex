@@ -273,7 +273,7 @@ function v74FindKeysHtml(q) {
 
 /* A lineup check: stock, the vintage in tonight or the house's policy. It is the wine director's, never a guest's answer. */
 var V74_LINEUP = {
-  stock: /\b(check the cellar|before i promise|availability|in tonight|open tonight|on hand|in stock|sold out)\b/i,
+  stock: /\b(check the cellar|before i promise|availability|in tonight|open tonight|on hand|in stock|sold out|confirm tonight|how long we keep (it|a bottle|the bottle|an open bottle) open)\b/i,
   vintage: /\b(which|what) (vintage|edition|harvest) is (open|in|poured)|\bnumber on our bottle\b|\bconfirm which\b/i,
   policy: /\b(manager|wine director|policy|corkage|take (the|a|it) (bottle )?home|price all night|be rung|a la carte|à la carte)\b/i,
   ask: /^(can|may) (i|we) (order|have|take|get|buy)\b|^do you have\b|^is (it|that) (that |the )?price\b|^is that the price\b|^which (vintage|edition)\b/i
