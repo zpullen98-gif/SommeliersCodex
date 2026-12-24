@@ -41,7 +41,7 @@ const RETIRED = [['master', 'js/data-master.js', 'MASTER_QUESTIONS', 'MASTER_RET
 const SKIP = /\.(?:id|cat|key|src|url|href|img|image|alt)$|\.sources\.\d+\.(?:title|url|publisher)$|\.accept\.\d+$|^cms\.subjects\.\d+\.(?:outcome|rows)\b|^cms\.(?:syllabus|grid)\b/;
 
 /* Plain uses the word list reads as praise: a share (the great majority, the great part), kin (great grandparents),
-   a place (the Great Plain), a name's own translation (La Grande Annee, the great year), a house's judgement reported
+   a place (the Great Plain, the great bend of the Rhine), a name's own translation (La Grande Annee, the great year), a house's judgement reported
    as the house's (years the house judges exceptional), a published scale's own tier names (Langton's Exceptional and
    Outstanding), Madeira's Finest category, a market index (Liv-ex's benchmark), and a saying quoted as said; and the measurable or practical senses (the greatest number or share, a great deal, the
    best chance, at its best, the finest grain). */
@@ -49,6 +49,7 @@ const ALLOW = [
   /\bgreat(?:er)? (?:majority|part|share)\b/gi,
   /\bgreat[ -]grand(?:parents?|father|mother|son|daughter|children|nephew)\b/gi,
   /\bGreat (?:Plain|Hungarian Plain|Southern|Dividing)\b/g,
+  /\bthe great (?:bend of the Rhine|sandy plain|river)\b/g,
   /\bthe great (?:year|classified vineyard|charter|plot of cinders|brands)\b/gi,
   /\b(?:judges?|judged|judging|does not judge|did not judge)(?: it| them| the year)? exceptional\b/gi,
   /\b(?:year|years|vintages?) (?:it|he|she|they|the house|the family|the estate|the producer|the co-operative|the foundation) (?:judges?|judged) exceptional\b/gi,
