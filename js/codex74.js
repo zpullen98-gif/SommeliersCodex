@@ -218,7 +218,7 @@ function v74ListFilters(root) {
   if (!bar || !bar.parentNode || root.querySelector('#v28-card')) return;
   var st = v74Try(function () { return v28State(); }, {});
   var t = root.ownerDocument.createElement('div');
-  t.innerHTML = v74FilterRowHtml('v28-chips v74-filters', 'filter', st.v74f || '', v74ListRows());
+  t.innerHTML = v74FilterRowHtml('v74-filters', 'filter', st.v74f || '', v74ListRows());
   bar.parentNode.insertBefore(t.firstChild, bar.nextSibling);
 }
 /* Find: the words a guest uses for the keys, read off a query, and the served wines the card calls so. */
@@ -467,7 +467,7 @@ function v74FindChips(root) {
     if (!box || box.querySelector('.v74-findkeys')) return;
     var line = input.closest('.v66-line') || input;
     var t = root.ownerDocument.createElement('div');
-    t.innerHTML = v74FilterRowHtml('v28-chips v74-findkeys', 'findkey', '', v74ListRows());
+    t.innerHTML = v74FilterRowHtml('v74-findkeys', 'findkey', '', v74ListRows());
     var row = t.firstChild;
     row.id = 'v74-findkeys-' + id;
     row.setAttribute('data-for', id);
@@ -819,7 +819,7 @@ function v74Click(ev) {
     '.wrap .v74-keys{list-style:none;display:flex;flex-wrap:wrap;gap:6px;padding:0;margin:4px 0 10px}',
     '.wrap .v74-key{border:1px solid var(--line,#5a4c38);border-radius:999px;padding:2px 10px;font-size:.88em;line-height:1.6}',
     '.wrap .v74-filters,.wrap .v74-findkeys{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}',
-    '.wrap .v74-chip{min-height:40px}',
+    '.wrap .v74-chip{min-height:44px}',
     '.wrap .v74-lead,.wrap .v74-soft{margin:4px 0;opacity:.9}',
     '.wrap .v74-soft{font-size:.92em}',
     '.wrap .v74-yours,.wrap .v74-note{margin:14px 0}',
