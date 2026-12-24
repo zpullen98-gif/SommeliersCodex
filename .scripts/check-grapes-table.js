@@ -537,7 +537,7 @@ async function main() {
       S.nameParts(TABLE[s].name).concat(TABLE[s].aliases).forEach((n) => { const k = key(D.G, n); if (k !== s) aliasBad.push(n + ' to ' + (k || 'nothing') + ', not ' + s); });
     });
     Object.keys(ALIASES).forEach((k) => { const s = ALIASES[k]; if (!TABLE[s] || TABLE[s].aliases.map(fold).indexOf(k) < 0) aliasBad.push('GRAPE_TABLE_ALIASES ' + k + ' to ' + s + ', not its record\'s'); });
-    check('every name and alias of the table (' + slugs.reduce((n, s) => n + TABLE[s].aliases.length, 0) + ' aliases) resolves to its own grape and to no other; GRAPE_TABLE_ALIASES maps each to its own', aliasBad.length === 0 && Object.keys(ALIASES).length === 22, few(aliasBad, 5));
+    check('every name and alias of the table (' + slugs.reduce((n, s) => n + TABLE[s].aliases.length, 0) + ' aliases) resolves to its own grape and to no other; GRAPE_TABLE_ALIASES maps each to its own', aliasBad.length === 0 && Object.keys(ALIASES).length === 23, few(aliasBad, 5));
     const stay = PLAN.unresolved.filter((n) => key(D.G, n) !== '');
     check('the names that must stay unresolved still resolve to nothing (' + PLAN.unresolved.join(', ') + ')', stay.length === 0 && PLAN.unresolved.length >= 10, stay.map((n) => n + ' to ' + key(D.G, n)).join(' | '));
     BT = baseTree();
