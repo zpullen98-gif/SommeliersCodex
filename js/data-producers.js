@@ -13279,7 +13279,7 @@ var WINE_PRODUCERS = [
     holdings: 'EMPTY (delete the ownership clause; keep Cullity and 1967)',
     style: 'Cool maritime Bordeaux blends with leafy lift and firm acid, and worked Chardonnay of grapefruit and struck flint.',
     t: 'Margaret River\'s first vineyard: leafy Cabernet, taut barrel-worked Chardonnay',
-    why: 'The date to know for Margaret River\'s founding, following a scientist\'s research identifying the region\'s suitability in the mid 1960s.',
+    why: 'The date to know for Margaret River\'s founding, following Dr John Gladstones\' research identifying the region\'s suitability in the mid 1960s.',
     wines: [
       { n: 'Tom Cullity', grape: 'Cabernet Sauvignon with Malbec', note: 'The flagship red, named for the founder and drawn from the original plantings' },
       { n: 'Heytesbury', grape: 'Cabernet Sauvignon led blend', note: 'The long-standing Margaret River Cabernet blend' },

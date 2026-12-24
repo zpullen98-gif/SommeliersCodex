@@ -43,7 +43,7 @@ const SKIP = /\.(?:id|cat|key|src|url|href|img|image|alt)$|\.sources\.\d+\.(?:ti
 /* Plain uses the word list reads as praise: a share (the great majority, the great part), kin (great grandparents),
    a place (the Great Plain), a name's own translation (La Grande Annee, the great year), a house's judgement reported
    as the house's (years the house judges exceptional), a published scale's own tier names (Langton's Exceptional and
-   Outstanding), Madeira's Finest category, and a market index (Liv-ex's benchmark). */
+   Outstanding), Madeira's Finest category, a market index (Liv-ex's benchmark), and a saying quoted as said. */
 const ALLOW = [
   /\bgreat(?:er)? (?:majority|part|share)\b/gi,
   /\bgreat[ -]grand(?:parents?|father|mother|son|daughter|children|nephew)\b/gi,
@@ -54,7 +54,8 @@ const ALLOW = [
   /\b(?:the year|when the year) is exceptional\b/g,
   /\bExceptional, Outstanding and Excellent\b/g,
   /\b(?:three|five|ten)-year Finest\b|\bFinest, Reserve\b/g,
-  /\bLiv-ex[^.;]{0,80}benchmark\b|\bblue-chip benchmark\b|\bbenchmark trading\b/g
+  /\bLiv-ex[^.;]{0,80}benchmark\b|\bblue-chip benchmark\b|\bbenchmark trading\b/g,
+  /'There are no great wines, only great bottles'/g
 ];
 
 const KV = (t, name) => { const box = {}; new Function('box', t.replace(new RegExp('^var ' + name + ' ?=', 'm'), 'box.' + name + ' =') + '\n;return box;')(box); return box[name]; };
@@ -73,7 +74,8 @@ async function lists(over) {
   const houses = [].concat(W.map((w) => w.p), [].concat.apply([], W.map((w) => (w.wines || []).map((x) => x.n))), Object.keys(F).map((k) => F[k].producer), Object.keys(F).map((k) => F[k].wine && F[k].wine.name), [].concat.apply([], Object.keys(F).map((k) => (F[k].others || []).map((o) => o.name))), C.houses.map((h) => h.house)).filter(Boolean).map(fold);
   const houseNamed = new Set(wtPeople.filter((p) => p.houseName).map((p) => fold(p.name)));
   const all = new Set([].concat(wtPeople.filter((p) => p.living && !p.houseName).map((p) => p.name), people.people.map((p) => p.name), fl, ch).map(fold));
-  const living = [...all].filter((n) => !houseNamed.has(n) && !houses.some((h) => new RegExp('(?<![\\p{L}])' + esc(n) + '(?![\\p{L}])', 'u').test(h)));
+  const dead = new Set((people.dead || []).map((p) => fold(p.name)));
+  const living = [...all].filter((n) => !houseNamed.has(n) && !dead.has(n) && !houses.some((h) => new RegExp('(?<![\\p{L}])' + esc(n) + '(?![\\p{L}])', 'u').test(h)));
   const re = new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => b.length - a.length).map(esc).join('|') + ')(?![\\p{L}])', 'gu');
   return { praiseFaults: lint.praiseFaults, words: lint.PRAISE_WORDS, re, living, read };
 }

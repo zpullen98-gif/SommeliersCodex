@@ -1,16 +1,79 @@
 {
-  "about": "Living people the Codex bodies have named that neither WorldTable's tools/house/people.json nor the flagship and Champagne lists hold (codex77). Read by .scripts/check-people.js with those lists. A name is matched folded (no accents, no case of quote marks) as whole words, and a name that is also a house's own (a Library producer, a flagship producer or wine, a Champagne house) is not refused. A new name met in a body is added here with its source.",
+  "about": "Living people the Codex bodies have named that neither WorldTable's tools/house/people.json nor the flagship and Champagne lists hold (codex77). Read by .scripts/check-people.js with those lists. A name is matched folded (no accents, no case of quote marks) as whole words, and a name that is also a house's own (a Library producer, a flagship producer or wine, a Champagne house) is not refused. A new name met in a body is added here with its source. The dead list names people another list holds as living whom two sources record as dead; they are named freely.",
   "people": [
-    { "name": "Robert Parker", "what": "American critic", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Hugh Johnson", "what": "English wine writer, a founding partner of the Royal Tokaji Wine Company", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Michel Rolland", "what": "consultant oenologist", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Alberto Antonini", "what": "consultant oenologist", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Paul Hobbs", "what": "winemaker and consultant", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Jancis Robinson", "what": "English critic", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Peter Vinding-Diers", "what": "winemaker, a founding partner of the Royal Tokaji Wine Company", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Ben Howkins", "what": "wine trade figure, a founding partner of the Royal Tokaji Wine Company", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Richard Smart", "what": "viticulturist", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "Derek Milne", "what": "soil scientist", "living": true, "source": "no death recorded; treated as living on 24 December 2026" },
-    { "name": "David Hohnen", "what": "founder of Cape Mentelle and Cloudy Bay", "living": true, "source": "no death recorded; treated as living on 24 December 2026" }
+    {
+      "name": "Robert Parker",
+      "what": "American critic",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Hugh Johnson",
+      "what": "English wine writer, a founding partner of the Royal Tokaji Wine Company",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Michel Rolland",
+      "what": "consultant oenologist",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Alberto Antonini",
+      "what": "consultant oenologist",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Paul Hobbs",
+      "what": "winemaker and consultant",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Jancis Robinson",
+      "what": "English critic",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Peter Vinding-Diers",
+      "what": "winemaker, a founding partner of the Royal Tokaji Wine Company",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Ben Howkins",
+      "what": "wine trade figure, a founding partner of the Royal Tokaji Wine Company",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "Derek Milne",
+      "what": "soil scientist",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    },
+    {
+      "name": "David Hohnen",
+      "what": "founder of Cape Mentelle and Cloudy Bay",
+      "living": true,
+      "source": "no death recorded; treated as living on 24 December 2026"
+    }
+  ],
+  "dead": [
+    {
+      "name": "John Gladstones",
+      "what": "agricultural scientist, the 1965 Margaret River climate papers",
+      "living": false,
+      "source": "died 2024 aged 92: Decanter, https://www.decanter.com/wine-news/margaret-river-wine-industry-pioneer-john-gladstones-dies-aged-92-530619 ; UWA, https://www.uwa.edu.au/news/article/2024/september/vale-dr-john-gladstones-1932---2024"
+    },
+    {
+      "name": "Richard Smart",
+      "what": "viticulturist, Sunlight into Wine",
+      "living": false,
+      "source": "died July 2025 aged 80: JancisRobinson.com, https://www.jancisrobinson.com/articles/dr-richard-e-smart-1945-2025 ; BKWine, https://www.bkwine.com/news/richard-smart-has-passed-away"
+    }
   ]
 }
