@@ -74,7 +74,7 @@ var WINE_PRODUCERS = [
     country: 'France, Bordeaux and the South West', r: 'Saint-Émilion', sub: 'Premier Grand Cru Classé A until it withdrew before the 2022 revision',
     founded: '',
     holdings: 'Around seven hectares on the limestone côte directly below the town of Saint-Émilion, with cellars cut into the rock; named for the Roman poet Ausonius.',
-    style: 'Cold, mineral and tightly wound: crushed stone, blood orange and dark spice, the most austere of the great Right Bank wines.',
+    style: 'Cold, mineral and tightly wound: crushed stone, blood orange and dark spice, the most austere wine of the Right Bank.',
     t: 'Crushed limestone and blood orange: the coldest wine on the côte',
     why: 'The limestone counterweight to gravel-grown Cheval Blanc, and one of the three A estates that walked away from the 2022 classification.',
     wines: [
@@ -141,7 +141,7 @@ var WINE_PRODUCERS = [
     country: 'France, Bordeaux and the South West', r: 'Saint-Estèphe', sub: 'Troisième Cru Classé (1855)',
     founded: '',
     holdings: 'The northernmost classed growth of the Médoc, a walled block around the village of Saint-Estèphe on clay-rich gravel.',
-    style: 'Firm, dark-fruited and old-fashioned in the best sense: blackcurrant, damp earth and a dry, savoury finish.',
+    style: 'Firm, dark-fruited and old-fashioned: blackcurrant, damp earth and a dry, savoury finish.',
     t: 'A heart on the label, dark earth in the glass: the Médoc\'s northern edge',
     why: 'Named for the Marquis de Ségur, who owned Lafite and Latour and said his heart was at Calon. The heart on the label is one of the few visual cues examiners use directly.',
     wines: [
@@ -192,7 +192,7 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'Gravel and clay parcels in Moulis, the smallest of the Médoc\'s six communal appellations.',
     style: 'Sturdy, savoury and dry-finishing: blackberry, earth and tobacco, built for the table rather than the auction.',
-    t: 'Blackberry, earth and tobacco: the Médoc\'s best-value claret',
+    t: 'Blackberry, earth and tobacco: a Médoc claret outside the 1855 classification',
     why: 'The usual answer when an examiner asks for a leading estate in Moulis. The Cru Bourgeois category, reorganised after the 2003 list was annulled, is a revisable classification that several leading Médoc estates, this one among them, have declined to enter.',
     wines: [
       { n: 'Château Chasse-Spleen', grape: 'Cabernet Sauvignon and Merlot with Petit Verdot', note: 'The reference name for Moulis and for the Cru Bourgeois tier' }
@@ -259,13 +259,13 @@ var WINE_PRODUCERS = [
     id: 'p-ch-coutet', p: 'Château Coutet',
     country: 'France, Bordeaux and the South West', r: 'Barsac', sub: 'Premier Cru Classé (1855)',
     founded: '',
-    holdings: 'The largest classed-growth vineyard in Barsac, on limestone with a long underground cellar; in exceptional years a tiny selection is bottled as Cuvée Madame.',
+    holdings: 'The largest classed-growth vineyard in Barsac, on limestone with a long underground cellar; in declared years a tiny selection is bottled as Cuvée Madame.',
     style: 'The taut Barsac: lime, white flowers and a cutting mineral finish, less unctuous and more nervy than a Sauternes from the hills.',
     t: 'Lime, white flower and a steel edge: Barsac at its most nervy',
     why: 'Paired with Climens as the two Barsac premiers crus. Coutet also illustrates the rule that Barsac sits inside the Sauternes zone and may use either name.',
     wines: [
       { n: 'Château Coutet', grape: 'Sémillon with Sauvignon Blanc and Muscadelle', note: 'A Barsac premier cru of famous vivacity' },
-      { n: 'Cuvée Madame', grape: 'Sémillon', note: 'A rare selection made only in outstanding years' }
+      { n: 'Cuvée Madame', grape: 'Sémillon', note: 'A rare selection made only in declared years' }
     ],
     traps: [
       'Barsac is one of the five communes entitled to the Sauternes appellation',
@@ -281,7 +281,7 @@ var WINE_PRODUCERS = [
     t: 'Blackberry, leather and iron: Tannat as the Béarn drinks it',
     why: 'A second Madiran voice to set against Montus, and its fortified red shows that Tannat is not only a dry table wine.',
     wines: [
-      { n: 'Château d\'Aydie', grape: 'Tannat', note: 'The estate\'s benchmark Madiran, all Tannat' },
+      { n: 'Château d\'Aydie', grape: 'Tannat', note: 'The estate\'s leading Madiran, all Tannat' },
       { n: 'Maydie', grape: 'Tannat', note: 'A fortified sweet red in the vin doux naturel manner' }
     ],
     traps: [
@@ -353,7 +353,7 @@ var WINE_PRODUCERS = [
     t: 'Polished currant and cedar over big river stones: Saint-Julien\'s poise',
     why: 'The commune\'s stylistic reference point and a staple super-second. Its name is also the easiest way to make a candidate explain what a croupe of gravel does.',
     wines: [
-      { n: 'Château Ducru-Beaucaillou', grape: 'Cabernet Sauvignon led with Merlot', note: 'The most refined expression of Saint-Julien' },
+      { n: 'Château Ducru-Beaucaillou', grape: 'Cabernet Sauvignon led with Merlot', note: 'The grand vin, a deuxième cru of Saint-Julien' },
       { n: 'La Croix Ducru-Beaucaillou', grape: 'Cabernet Sauvignon and Merlot', note: 'The second wine' }
     ],
     traps: [
@@ -383,7 +383,7 @@ var WINE_PRODUCERS = [
     id: 'p-ch-gilette', p: 'Château Gilette',
     country: 'France, Bordeaux and the South West', r: 'Sauternes', sub: 'Preignac, unclassified in 1855',
     founded: '',
-    holdings: 'A tiny estate at Preignac whose finest wine is kept for close to twenty years in small concrete vats and never sees oak.',
+    holdings: 'A tiny estate at Preignac whose top wine is kept for close to twenty years in small concrete vats and never sees oak.',
     style: 'Sauternes released already mature, decades after the harvest: deep, caramel-toned and still fresh.',
     t: 'Crème brûlée and dried apricot, decades in concrete before release',
     why: 'Unranked in 1855, it is a Sauternes known for its method rather than its rank: aged in concrete, not oak, and released already decades old.',
@@ -401,7 +401,7 @@ var WINE_PRODUCERS = [
     country: 'France, Bordeaux and the South West', r: 'Pauillac', sub: 'Cinquième Cru Classé (1855)',
     founded: '',
     holdings: 'A single block on a gravel rise inland from the river in Pauillac, run by the Borie family.',
-    style: 'Pure, unfussy, Cabernet-dominant Pauillac: cassis and graphite with no cosmetic oak, a classicist\'s benchmark.',
+    style: 'Pure, unfussy, Cabernet-dominant Pauillac: cassis and graphite with no cosmetic oak, made in a classical style.',
     t: 'Cassis and graphite with nothing added: Pauillac in plain speech',
     why: 'Cited as the model of honest classical Pauillac and paired with Grand-Puy-Ducasse, a separate fifth growth, to test whether a candidate hears the difference in the name.',
     wines: [
@@ -559,7 +559,7 @@ var WINE_PRODUCERS = [
     t: 'Tar, hot stone and roast coffee: Pessac at its darkest',
     why: 'Classified in 1959 for red and white but never in 1855, it is the standard test of whether a candidate knows the two Graves classifications are separate events.',
     wines: [
-      { n: 'Château La Mission Haut-Brion', grape: 'Merlot and Cabernet Sauvignon with Cabernet Franc', note: 'The most serious rival to Haut-Brion inside its own appellation' },
+      { n: 'Château La Mission Haut-Brion', grape: 'Merlot and Cabernet Sauvignon with Cabernet Franc', note: 'The grand vin, Haut-Brion\'s neighbour and rival inside its own appellation' },
       { n: 'Château La Mission Haut-Brion Blanc', grape: 'Sémillon and Sauvignon Blanc', note: 'The former Château Laville Haut-Brion, renamed from the 2009 vintage' },
       { n: 'La Chapelle de La Mission Haut-Brion', grape: 'Merlot and Cabernet Sauvignon', note: 'The second wine' }
     ],
@@ -577,7 +577,7 @@ var WINE_PRODUCERS = [
     t: 'Cedar, graphite, cassis: the most perfumed and aristocratic First',
     why: 'One of the four original 1855 First Growths and the most frequently confused with its second wine. Its Sauternes and Pomerol holdings make it a useful thread across all three banks.',
     wines: [
-      { n: 'Château Lafite Rothschild', grape: 'Cabernet Sauvignon with Merlot, Cabernet Franc, Petit Verdot', note: 'The grand vin, the benchmark for aristocratic Pauillac' },
+      { n: 'Château Lafite Rothschild', grape: 'Cabernet Sauvignon with Merlot, Cabernet Franc, Petit Verdot', note: 'The grand vin, a premier cru of Pauillac' },
       { n: 'Carruades de Lafite', grape: 'Cabernet Sauvignon and Merlot', note: 'The second wine, named for the Carruades plateau parcels' }
     ],
     traps: [
@@ -594,7 +594,7 @@ var WINE_PRODUCERS = [
     t: 'Violet, redcurrant and iron: the wildest few hectares in Pomerol',
     why: 'A tiny unclassified estate held up against Pétrus to show how varied the plateau is, and the clearest Pomerol case of Cabernet Franc leading the aromatics.',
     wines: [
-      { n: 'Château Lafleur', grape: 'Merlot and Cabernet Franc in near-equal parts', note: 'The most Cabernet Franc-driven of the great Pomerols' },
+      { n: 'Château Lafleur', grape: 'Merlot and Cabernet Franc in near-equal parts', note: 'A Pomerol with an unusually high share of Cabernet Franc' },
       { n: 'Pensées de Lafleur', grape: 'Merlot and Cabernet Franc', note: 'The second wine' }
     ],
     traps: [
@@ -642,7 +642,7 @@ var WINE_PRODUCERS = [
     id: 'p-ch-le-tertre-roteboeuf', p: 'Château Le Tertre Roteboeuf',
     country: 'France, Bordeaux and the South West', r: 'Saint-Émilion', sub: 'Saint-Émilion Grand Cru, unclassified by choice',
     founded: '',
-    holdings: 'About six hectares on a steep south-facing slope at Saint-Laurent-des-Combes, worked by François Mitjavile, who picks very late and uses no second wine.',
+    holdings: 'About six hectares on a steep south-facing slope at Saint-Laurent-des-Combes, worked by the Mitjavile family, who pick very late and uses no second wine.',
     style: 'Extravagantly ripe yet lifted: kirsch, blood orange, incense and sweet spice, unmistakable in a blind flight.',
     t: 'Kirsch, blood orange and incense: the slope that answers to nobody',
     why: 'An estate that has never submitted to the Saint-Émilion classification, which makes it the clean illustration that entry is voluntary and must be applied for.',
@@ -781,7 +781,7 @@ var WINE_PRODUCERS = [
     id: 'p-ch-montus', p: 'Château Montus',
     country: 'France, Bordeaux and the South West', r: 'Madiran', sub: 'Also Pacherenc du Vic-Bilh',
     founded: '',
-    holdings: 'Gravel and clay hillsides bought by Alain Brumont from 1980, worked alongside his family property Château Bouscasse; both make red Madiran and white Pacherenc du Vic-Bilh.',
+    holdings: 'Gravel and clay hillsides bought by the Brumont family from 1980, worked alongside their older property Château Bouscasse; both make red Madiran and white Pacherenc du Vic-Bilh.',
     style: 'Tannat at full strength: black fruit, graphite, smoke and massive tannin tamed by long ageing in new oak.',
     t: 'Graphite, smoke and black fruit under vast tannin: Tannat unbowed',
     why: 'The name that revived Madiran. Tannat\'s tannin also explains why micro-oxygenation was developed in this appellation in the 1990s.',
@@ -1010,7 +1010,7 @@ var WINE_PRODUCERS = [
     why: 'Named for the English commander John Talbot, killed at Castillon in 1453. Its Caillou Blanc is the standard Saint-Julien example of a white declassified to Bordeaux Blanc.',
     wines: [
       { n: 'Château Talbot', grape: 'Cabernet Sauvignon and Merlot with Petit Verdot', note: 'A dependable fourth growth of some size' },
-      { n: 'Caillou Blanc du Château Talbot', grape: 'Sauvignon Blanc and Sémillon', note: 'AOC Bordeaux Blanc, the best known white from a Saint-Julien estate' }
+      { n: 'Caillou Blanc du Château Talbot', grape: 'Sauvignon Blanc and Sémillon', note: 'AOC Bordeaux Blanc, the most widely known white from a Saint-Julien estate' }
     ],
     traps: [
       'Caillou Blanc is AOC Bordeaux Blanc, not Saint-Julien',
@@ -1021,13 +1021,13 @@ var WINE_PRODUCERS = [
     id: 'p-ch-tirecul-la-graviere', p: 'Château Tirecul La Gravière',
     country: 'France, Bordeaux and the South West', r: 'Monbazillac', sub: 'Bergerac',
     founded: '',
-    holdings: 'North-facing slopes above the Dordogne at Monbazillac, worked by Claudie and Bruno Bilancini, with an unusually high share of Muscadelle.',
+    holdings: 'North-facing slopes above the Dordogne at Monbazillac, worked by the Bilancini family, with an unusually high share of Muscadelle.',
     style: 'Intense botrytis sweetness with grip: mango, saffron, bitter orange and a long, salty finish.',
     t: 'Mango, saffron and bitter orange: Monbazillac taken seriously',
     why: 'Monbazillac is the sweet appellation of Bergerac, made from the same varieties as Sauternes, and this estate is the usual proof that it can reach that level.',
     wines: [
       { n: 'Château Tirecul La Gravière', grape: 'Sémillon and Muscadelle', note: 'The estate that made Monbazillac a serious answer again' },
-      { n: 'Cuvée Madame', grape: 'Sémillon and Muscadelle', note: 'A selection made only in exceptional botrytis years' }
+      { n: 'Cuvée Madame', grape: 'Sémillon and Muscadelle', note: 'A selection made only in years of heavy botrytis' }
     ],
     traps: [
       'Monbazillac is in Bergerac on the Dordogne, not in the Bordeaux region',
@@ -1087,7 +1087,7 @@ var WINE_PRODUCERS = [
     id: 'p-clos-leglise', p: 'Clos L\'Église',
     country: 'France, Bordeaux and the South West', r: 'Pomerol', sub: 'Unclassified, as all of Pomerol is',
     founded: '',
-    holdings: 'A small estate in Pomerol, bought in 1997 by Sylviane Garcin-Cathiard.',
+    holdings: 'A small estate in Pomerol, bought in 1997 by the Garcin-Cathiard family.',
     style: 'Rich and polished Merlot with Cabernet Franc, aged sixteen to twenty-four months in new French oak: black cherry, plum and mocha.',
     t: 'Black cherry and mocha, polished by new oak: rich Pomerol',
     why: 'One of three Pomerol properties whose names share L\'Église, and the name to keep apart from Château L\'Église-Clinet and Domaine de l\'Église.',
@@ -1154,7 +1154,7 @@ var WINE_PRODUCERS = [
     id: 'p-dom-cauhape', p: 'Domaine Cauhapé',
     country: 'France, Bordeaux and the South West', r: 'Jurançon', sub: 'Monein',
     founded: '',
-    holdings: 'Steep terraces in the foothills of the Pyrenees at Monein, built up by Henri Ramonteu, planted to Petit Manseng and Gros Manseng.',
+    holdings: 'Steep terraces in the foothills of the Pyrenees at Monein, built up by the Ramonteu family, planted to Petit Manseng and Gros Manseng.',
     style: 'Sweet wines of pineapple, quince and candied citrus cut by piercing acidity; dry wines of grapefruit and smoke.',
     t: 'Pineapple and quince on a wire of acid: the Pyrenean sweet wine',
     why: 'The reference estate for Jurançon and the standard demonstration that its sweetness comes from passerillage, grapes raisining on the vine, not from botrytis.',
@@ -1190,7 +1190,7 @@ var WINE_PRODUCERS = [
     country: 'France, Bordeaux and the South West', r: 'Gaillac', sub: '',
     founded: '',
     holdings: 'A family estate on the Tarn that has recovered and replanted local varieties, including several strains of Mauzac and the near-extinct Ondenc and Prunelart.',
-    style: 'Distinctive and unpolished in the best sense: apple-skin and quince whites, peppery reds, and a flor-aged oxidative white.',
+    style: 'Distinctive and unpolished: apple-skin and quince whites, peppery reds, and a flor-aged oxidative white.',
     t: 'Apple skin, quince and flor: the Tarn\'s lost grapes brought back',
     why: 'Gaillac is the South West\'s variety museum, and this estate is the standard source for Mauzac, Ondenc, Len de l\'El, Braucol and Prunelart.',
     wines: [
@@ -1211,7 +1211,7 @@ var WINE_PRODUCERS = [
     holdings: 'About eleven hectares on the buttonhole of blue clay at the high point of the Pomerol plateau, distributed by the Moueix house of Libourne.',
     style: 'Merlot at maximum depth without weight: truffle, dark plum, iron and a mid-palate that seems to have no end.',
     t: 'Blue-clay Merlot: truffle, plum velvet, endless mid-palate',
-    why: 'The proof that classification and price are unrelated. Pomerol has never been classified, so the appellation\'s most famous wine carries no rank at all.',
+    why: 'The proof that classification and price are unrelated. Pomerol has never been classified, so even Pétrus carries no rank at all.',
     wines: [
       { n: 'Pétrus', grape: 'Merlot, effectively the whole blend', note: 'The single vineyard of Merlot on the blue clay at the high point of the plateau' }
     ],
@@ -1260,7 +1260,7 @@ var WINE_PRODUCERS = [
     by: 'p-ch-montus',
     country: 'France, Bordeaux and the South West', r: 'Madiran', sub: '',
     founded: '',
-    holdings: 'Old Tannat on the gravel hillsides of Alain Brumont\'s Montus estate, aged in a high proportion of new oak.',
+    holdings: 'Old Tannat on the gravel hillsides of the Brumont family\'s Montus estate, aged in a high proportion of new oak.',
     style: 'Enormous and slow: black fruit, graphite, smoke and tannin that takes a decade to loosen its grip.',
     t: 'Graphite, smoke and a wall of tannin: Tannat\'s proof of seriousness',
     why: 'The wine that lifted Madiran out of local obscurity in the 1980s and the standard example when Tannat\'s tannin, and the micro-oxygenation developed to handle it, come up.',
@@ -1276,7 +1276,7 @@ var WINE_PRODUCERS = [
     id: 'w-chateau-valandraud', p: 'Château Valandraud',
     country: 'France, Bordeaux and the South West', r: 'Saint-Émilion', sub: 'Premier Grand Cru Classé B (from 2012)',
     founded: '1991',
-    holdings: 'Assembled from small parcels around Saint-Émilion by Jean-Luc Thunevin and Murielle Andraud, beginning with less than a hectare.',
+    holdings: 'Assembled from small parcels around Saint-Émilion by a husband and wife, beginning with less than a hectare.',
     style: 'Dense, dark and heavily worked: black fruit, espresso and sweet oak, made by severe selection and low yields.',
     t: 'Espresso, black fruit and new oak: the garage that climbed the ladder',
     why: 'The Saint-Émilion garagiste that went from nothing in 1991 to Premier Grand Cru Classé B in 2012, which is the strongest evidence that this classification genuinely moves.',
@@ -1472,8 +1472,8 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'A small Meursault estate with premiers crus Perrières and Genevrières, village lieux-dits including Les Rougeots and Les Narvaux, a fraction of Corton-Charlemagne, and reds from Volnay, Monthelie and Auxey-Duresses.',
     style: 'Deliberate reduction, long lees ageing and old barrels; struck-match aromatics over citrus and a saline finish.',
-    t: 'Struck-match reduction, citrus oil, saline drive: the cult white style',
-    why: 'The reference for reductive white Burgundy, an approach that spread worldwide, and a reminder that Meursault\'s greatest sites are premier cru only.',
+    t: 'Struck-match reduction, citrus oil, saline drive: the reductive white style',
+    why: 'The reference for reductive white Burgundy, an approach that spread worldwide, and a reminder that Meursault\'s highest-ranked sites are premier cru only.',
     wines: [
       { n: 'Meursault Perrières', grape: 'Chardonnay', note: 'The premier cru most often argued deserving of grand cru' },
       { n: 'Corton-Charlemagne', grape: 'Chardonnay', note: 'A few barrels a year, the rarest wine in the range' },
@@ -1518,7 +1518,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Bouzeron is an Aligoté appellation, not a Chardonnay one',
-      'Aubert de Villaine\'s own estate is in the Côte Chalonnaise, not in Vosne'
+      'The de Villaine family\'s own estate is in the Côte Chalonnaise, not in Vosne'
     ]
   },
   {
@@ -1548,7 +1548,7 @@ var WINE_PRODUCERS = [
     t: 'Gevrey\'s spine: black cherry, licorice, iron and a long savoury tail',
     why: 'One of the estates that pioneered domaine bottling in the 1930s, and the yardstick for Chambertin against Clos de Bèze.',
     wines: [
-      { n: 'Chambertin-Clos de Bèze', grape: 'Pinot Noir', note: 'The estate\'s most complete wine, from the older of the two crus' },
+      { n: 'Chambertin-Clos de Bèze', grape: 'Pinot Noir', note: 'The estate\'s top wine, from the older of the two crus' },
       { n: 'Chambertin', grape: 'Pinot Noir', note: 'Denser and more tannic than the Beze, and slower to open' },
       { n: 'Gevrey-Chambertin Clos Saint-Jacques', grape: 'Pinot Noir', note: 'Premier cru routinely argued deserving of grand cru' },
       { n: 'Ruchottes-Chambertin Clos des Ruchottes', grape: 'Pinot Noir', note: 'A walled monopole inside the grand cru' }
@@ -1586,7 +1586,7 @@ var WINE_PRODUCERS = [
     why: 'Marsannay is the only Burgundian village appellation for red, white and rose, and Bruno Clair is its reference producer. The estate was reconstituted from the dispersed Clair-Dau holdings.',
     wines: [
       { n: 'Gevrey-Chambertin Clos Saint-Jacques', grape: 'Pinot Noir', note: 'One of the five parcels in the premier cru' },
-      { n: 'Marsannay Les Longeroies', grape: 'Pinot Noir', note: 'The benchmark lieu-dit bottling of the village' },
+      { n: 'Marsannay Les Longeroies', grape: 'Pinot Noir', note: 'The village\'s lieu-dit bottling' },
       { n: 'Chambertin-Clos de Bèze', grape: 'Pinot Noir', note: 'Grand cru from old vines' },
       { n: 'Marsannay Rosé', grape: 'Pinot Noir', note: 'The only Burgundian village appellation covering rose' }
     ],
@@ -1615,13 +1615,13 @@ var WINE_PRODUCERS = [
     id: 'p-dom-auvenay', p: 'Domaine d\'Auvenay',
     country: 'France, Burgundy and Beaujolais', r: 'Saint-Romain', sub: 'Côte de Beaune',
     founded: '',
-    holdings: 'Lalou Bize-Leroy\'s own small estate, based at Saint-Romain, with fractions of Criots-Bâtard-Montrachet, Chevalier-Montrachet, Mazis-Chambertin and Bonnes-Mares alongside Meursault and Auxey-Duresses premiers crus.',
+    holdings: 'The Leroy family\'s own small estate, based at Saint-Romain, with fractions of Criots-Bâtard-Montrachet, Chevalier-Montrachet, Mazis-Chambertin and Bonnes-Mares alongside Meursault and Auxey-Duresses premiers crus.',
     style: 'Biodynamic, tiny yields, long elevage; whites of extreme tension and concentration in quantities measured in barrels.',
     t: 'Fractions of barrels, glacial white intensity: Lalou\'s private cellar',
     why: 'Examinable as the third Leroy entity. Candidates who know Domaine Leroy and Maison Leroy still miss that d\'Auvenay is a separate estate and is based in the Côte de Beaune, not Vosne.',
     wines: [
       { n: 'Criots-Bâtard-Montrachet', grape: 'Chardonnay', note: 'From the smallest of the Montrachet grands crus, a barrel or two' },
-      { n: 'Chevalier-Montrachet', grape: 'Chardonnay', note: 'The estate\'s most sought white' },
+      { n: 'Chevalier-Montrachet', grape: 'Chardonnay', note: 'The estate\'s scarcest white' },
       { n: 'Meursault Les Narvaux', grape: 'Chardonnay', note: 'Village land treated with grand cru severity' }
     ],
     traps: [
@@ -1711,7 +1711,7 @@ var WINE_PRODUCERS = [
     t: 'Meursault at full breadth: hazelnut, ripe pear, brown butter, long acid',
     why: 'Volnay Santenots is the standard appellation puzzle, since red wine from a Meursault vineyard takes the Volnay name while white from the same ground is Meursault.',
     wines: [
-      { n: 'Meursault Perrières', grape: 'Chardonnay', note: 'The estate\'s most complete premier cru' },
+      { n: 'Meursault Perrières', grape: 'Chardonnay', note: 'The estate\'s top premier cru' },
       { n: 'Le Montrachet', grape: 'Chardonnay', note: 'A small parcel of the grand cru' },
       { n: 'Meursault Clos de la Barre', grape: 'Chardonnay', note: 'Village monopole around the family house' },
       { n: 'Volnay Santenots-du-Milieu', grape: 'Pinot Noir', note: 'Red premier cru from vineyard land inside Meursault' }
@@ -1764,9 +1764,9 @@ var WINE_PRODUCERS = [
     holdings: 'Owner of the Clos des Épeneaux monopole, a walled premier cru of about five hectares in the heart of Pommard, with additional vines in Auxey-Duresses and Volnay; biodynamic.',
     style: 'Parcels vinified by vine age and blended; dense, tannic Pommard that softens slowly into dark fruit and earth.',
     t: 'Pommard clay: black plum, tobacco leaf, broad tannin that needs a decade',
-    why: 'The best-known monopole in the Côte de Beaune and the reference for Pommard\'s structure against Volnay\'s perfume.',
+    why: 'The most widely known monopole in the Côte de Beaune and the reference for Pommard\'s structure against Volnay\'s perfume.',
     wines: [
-      { n: 'Pommard Clos des Épeneaux', grape: 'Pinot Noir', note: 'Premier cru monopole, the estate\'s single great wine' },
+      { n: 'Pommard Clos des Épeneaux', grape: 'Pinot Noir', note: 'Premier cru monopole, the estate\'s single wine' },
       { n: 'Auxey-Duresses', grape: 'Pinot Noir', note: 'The estate\'s lighter red, from behind the main slope' }
     ],
     traps: [
@@ -1813,12 +1813,12 @@ var WINE_PRODUCERS = [
     id: 'p-dom-dujac', p: 'Domaine Dujac',
     country: 'France, Burgundy and Beaujolais', r: 'Morey-Saint-Denis', sub: 'Côte de Nuits',
     founded: '1967',
-    holdings: 'Founded by Jacques Seysses on the former Domaine Graillet; grand cru holdings across Clos de la Roche, Clos Saint-Denis, Bonnes-Mares, Charmes-Chambertin, Echezeaux and Romanée-Saint-Vivant, with premiers crus in Morey, Gevrey, Chambolle and Vosne.',
+    holdings: 'Founded by the Seysses family on the former Domaine Graillet; grand cru holdings across Clos de la Roche, Clos Saint-Denis, Bonnes-Mares, Charmes-Chambertin, Echezeaux and Romanée-Saint-Vivant, with premiers crus in Morey, Gevrey, Chambolle and Vosne.',
     style: 'Close to full whole-cluster fermentation, gentle extraction, pale colour and a stem-driven savoury perfume that ages into sous-bois.',
     t: 'Whole-bunch lift: dried rose, black tea, forest floor over pale red fruit',
     why: 'The modern reference for whole-cluster Burgundy, and the label a candidate must separate from its own negociant arm.',
     wines: [
-      { n: 'Clos de la Roche', grape: 'Pinot Noir', note: 'Morey\'s largest grand cru and the domaine\'s benchmark' },
+      { n: 'Clos de la Roche', grape: 'Pinot Noir', note: 'Morey\'s largest grand cru and the domaine\'s leading wine' },
       { n: 'Clos Saint-Denis', grape: 'Pinot Noir', note: 'The more perfumed of the estate\'s two Morey grands crus' },
       { n: 'Morey-Saint-Denis Premier Cru', grape: 'Pinot Noir', note: 'A blend of premier cru parcels, the house style in miniature' }
     ],
@@ -1868,7 +1868,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Nuits-Saint-Georges', sub: 'Côte de Nuits and Côte Chalonnaise',
     founded: '1825',
     holdings: 'One of the largest owners in Burgundy, with the Corton grand cru monopole Clos des Cortons Faiveley, parcels in Chambertin-Clos de Bèze, Mazis-Chambertin, Latricieres and Echezeaux, and extensive holdings in Mercurey.',
-    style: 'Historically firm and extracted; markedly finer and more aromatic since Erwan Faiveley took over in 2005.',
+    style: 'Historically firm and extracted; markedly finer and more aromatic since the family\'s next generation took over in 2005.',
     t: 'Broad-shouldered Burgundy: dark fruit, spice and tannin that wants time',
     why: 'Faiveley is both domaine and maison, and the only grand cru in Burgundy whose official name carries a family surname.',
     wines: [
@@ -1957,7 +1957,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Chambolle-Musigny', sub: 'Côte de Nuits',
     founded: '1924',
     holdings: 'About twelve hectares including one of the larger holdings in Bonnes-Mares, a sliver of Musigny giving a few hundred bottles, Chambolle Les Amoureuses, Ruchottes-Chambertin and the Morey-Saint-Denis monopole Clos de la Bussiere.',
-    style: 'Whole bunches used sparingly, restrained oak, cool-toned red fruit and a stony, almost austere finish under Christophe Roumier.',
+    style: 'Whole bunches used sparingly, restrained oak, cool-toned red fruit and a stony, almost austere finish under the founder\'s grandson.',
     t: 'Red currant, crushed rock, rose stem: Chambolle drawn fine and cold',
     why: 'The monopole is examinable and so is the Bonnes-Mares split, since the grand cru\'s terres rouges and terres blanches divide the vineyard internally, and separately a small northern portion of the cru lies in Morey-Saint-Denis.',
     wines: [
@@ -2083,10 +2083,10 @@ var WINE_PRODUCERS = [
     id: 'p-dom-leroy', p: 'Domaine Leroy',
     country: 'France, Burgundy and Beaujolais', r: 'Vosne-Romanée', sub: 'Côte de Nuits',
     founded: '1988',
-    holdings: 'Assembled by Lalou Bize-Leroy from the purchase of Domaine Charles Noellat in Vosne and Domaine Philippe-Remy in Gevrey; grand cru parcels include Musigny, Richebourg, Romanée-Saint-Vivant, Chambertin and Clos de la Roche.',
+    holdings: 'Assembled by the Leroy family from the purchase of Domaine Charles Noellat in Vosne and Domaine Philippe-Remy in Gevrey; grand cru parcels include Musigny, Richebourg, Romanée-Saint-Vivant, Chambertin and Clos de la Roche.',
     style: 'Biodynamic from the outset, whole-cluster, microscopic yields; dense, high-toned and structured for decades.',
-    t: 'Whole-cluster perfume, ferocious purity: Lalou Bize-Leroy\'s grails',
-    why: 'The Leroy name splits three ways and the Court tests whether a candidate can separate them. Lalou Bize-Leroy was also co-director of DRC until 1992.',
+    t: 'Whole-cluster perfume, ferocious purity: the Leroy grails',
+    why: 'The Leroy name splits three ways and the Court tests whether a candidate can separate them. The domaine\'s owner was also co-director of DRC until 1992.',
     wines: [
       { n: 'Musigny', grape: 'Pinot Noir', note: 'A few hundred bottles a year, the scarcest wine in the range' },
       { n: 'Richebourg', grape: 'Pinot Noir', note: 'The Noellat parcel that made the domaine\'s reputation' },
@@ -2094,7 +2094,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Domaine Leroy (estate, 1988) is not Maison Leroy (negociant, founded 1868 in Auxey-Duresses)',
-      'Domaine d\'Auvenay is Lalou Bize-Leroy\'s separate personal estate, not a Leroy label',
+      'Domaine d\'Auvenay is the owner\'s separate personal estate, not a Leroy label',
       'The Leroy family still holds a share of Domaine de la Romanée-Conti'
     ]
   },
@@ -2174,7 +2174,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Vosne-Romanée', sub: 'Côte de Nuits',
     founded: '',
     holdings: 'Built on Etienne Camuzet\'s early twentieth-century purchases, including a large Clos de Vougeot parcel; holdings run to Richebourg, Corton, Echezeaux and the Vosne premier cru Cros Parantoux. Henri Jayer farmed the vines as metayer until 1988.',
-    style: 'Destemmed, generous new oak in youth, deep-fruited and polished; Jayer\'s technique carried forward by Jean-Nicolas Meo.',
+    style: 'Destemmed, generous new oak in youth, deep-fruited and polished; Jayer\'s technique carried forward by the Méo family.',
     t: 'Vosne in a velvet glove: black cherry, cocoa, sweet oak, long finish',
     why: 'The Camuzet family owned the Château du Clos de Vougeot before passing it to the Confrérie des Chevaliers du Tastevin, and the domaine is the living link to Henri Jayer.',
     wines: [
@@ -2196,7 +2196,7 @@ var WINE_PRODUCERS = [
     t: 'Mercurey with real grip: black cherry, earth, dry stone, honest length',
     why: 'Mercurey is the largest Chalonnaise appellation and has premiers crus but no grand cru, a distinction candidates routinely miss.',
     wines: [
-      { n: 'Mercurey Clos des Barraults', grape: 'Pinot Noir', note: 'Premier cru and the estate\'s benchmark red' },
+      { n: 'Mercurey Clos des Barraults', grape: 'Pinot Noir', note: 'Premier cru and the estate\'s leading red' },
       { n: 'Corton-Charlemagne', grape: 'Chardonnay', note: 'A Chalonnaise estate holding grand cru on the Corton hill' },
       { n: 'Mercurey Blanc', grape: 'Chardonnay', note: 'White from a commune better known for red' }
     ],
@@ -2212,7 +2212,7 @@ var WINE_PRODUCERS = [
     holdings: 'Volnay premiers crus Clos des Chenes and Caillerets, the monopole Volnay Clos du Château des Ducs, plus Beaune Greves and village Meursault; biodynamic since the turn of the century.',
     style: 'Cool, taut and transparent, with restrained oak and firm acidity; Volnay built to age rather than to charm early.',
     t: 'Cold-toned Volnay: red currant, rose stem, chalk and quiet persistence',
-    why: 'A second Volnay monopole to hold alongside Clos des Ducs, and one of the few benchmark Passetoutgrains, which the Court uses to test the appellation\'s grape rules.',
+    why: 'A second Volnay monopole to hold alongside Clos des Ducs, and one of the few Passetoutgrains bottled as a domaine\'s own, which the Court uses to test the appellation\'s grape rules.',
     wines: [
       { n: 'Volnay Clos des Chênes', grape: 'Pinot Noir', note: 'High premier cru of marked minerality' },
       { n: 'Volnay Clos du Château des Ducs', grape: 'Pinot Noir', note: 'Premier cru monopole of the estate' },
@@ -2270,7 +2270,7 @@ var WINE_PRODUCERS = [
     why: 'Pierre Ramonet was among the first Chassagne growers to bottle and export his own wine, and the estate remains the reference for Chassagne against Puligny in a blind pair.',
     wines: [
       { n: 'Le Montrachet', grape: 'Chardonnay', note: 'A small parcel of the grand cru' },
-      { n: 'Chassagne-Montrachet Les Ruchottes', grape: 'Chardonnay', note: 'The estate\'s most celebrated premier cru' },
+      { n: 'Chassagne-Montrachet Les Ruchottes', grape: 'Chardonnay', note: 'The estate\'s most widely known premier cru' },
       { n: 'Bâtard-Montrachet', grape: 'Chardonnay', note: 'From the Chassagne side of the grand cru' }
     ],
     traps: [
@@ -2285,7 +2285,7 @@ var WINE_PRODUCERS = [
     holdings: 'Around nine hectares, small for Chablis, with grand cru parcels in Les Clos, Valmur and Blanchot and premiers crus including Montee de Tonnerre, Chapelot, Butteaux, Forets and Vaillons.',
     style: 'Fermented and aged partly in old barrels with long lees contact; tight, saline and slow, built for fifteen years or more.',
     t: 'Oyster shell, iodine, green apple steel: Chablis at maximum tension',
-    why: 'The benchmark for barrel-influenced Chablis that still tastes of Kimmeridgian stone, and the counterweight to the assumption that Chablis is always unoaked.',
+    why: 'The standard example of barrel-influenced Chablis that still tastes of Kimmeridgian stone, and the counterweight to the assumption that Chablis is always unoaked.',
     wines: [
       { n: 'Chablis Les Clos', grape: 'Chardonnay', note: 'The largest and most structured of the grands crus' },
       { n: 'Chablis Montée de Tonnerre', grape: 'Chardonnay', note: 'The premier cru beside the grand cru slope' },
@@ -2306,7 +2306,7 @@ var WINE_PRODUCERS = [
     t: 'Bramble, game and iron filings: the taste of Nuits premier cru itself',
     why: 'The reference domaine for reading Nuits-Saint-Georges premiers crus against one another in a blind flight.',
     wines: [
-      { n: 'Nuits-Saint-Georges Les Saint-Georges', grape: 'Pinot Noir', note: 'Old vines in the village\'s most celebrated premier cru' },
+      { n: 'Nuits-Saint-Georges Les Saint-Georges', grape: 'Pinot Noir', note: 'Old vines in the village\'s most widely known premier cru' },
       { n: 'Nuits-Saint-Georges Les Vaucrains', grape: 'Pinot Noir', note: 'The firmest and slowest of the estate\'s crus' },
       { n: 'Nuits-Saint-Georges Les Cailles', grape: 'Pinot Noir', note: 'The most perfumed, sitting beside Les Saint-Georges' }
     ],
@@ -2344,7 +2344,7 @@ var WINE_PRODUCERS = [
       { n: 'Meursault Charmes', grape: 'Chardonnay', note: 'In the 1973 vintage, second among the whites at the 1976 Paris tasting' }
     ],
     traps: [
-      'The 1973 Charmes of the 1976 Paris tasting was made by Guy Roulot, before Jean-Marc Roulot took over in 1989',
+      'The 1973 Charmes of the 1976 Paris tasting was made by Guy Roulot, before his son took over in 1989',
       'Les Luchets and Les Tessons are village lieux-dits, not premiers crus'
     ]
   },
@@ -2355,7 +2355,7 @@ var WINE_PRODUCERS = [
     holdings: 'A few hectares across Romanée-Saint-Vivant, the Vosne premiers crus Les Malconsorts, Aux Reignots and Les Suchots, and Nuits-Saint-Georges Aux Thorey.',
     style: 'Destemmed, generous but finely grained oak; dark-fruited Vosne with polish and a firm spine.',
     t: 'Dark cherry, graphite, cedar: Vosne premier cru with grand cru posture',
-    why: 'A working example that Vosne\'s best premiers crus border the grands crus directly, which is the basis of the promotion argument the Court likes to set.',
+    why: 'A working example that several of Vosne\'s premiers crus border the grands crus directly, which is the basis of the promotion argument the Court likes to set.',
     wines: [
       { n: 'Romanée-Saint-Vivant', grape: 'Pinot Noir', note: 'The estate\'s single grand cru, in tiny quantity' },
       { n: 'Vosne-Romanée Les Malconsorts', grape: 'Pinot Noir', note: 'Premier cru on the La Tâche boundary' },
@@ -2411,7 +2411,7 @@ var WINE_PRODUCERS = [
     t: 'Crushed shell and lemon rind over chalk: Chablis with quiet texture',
     why: 'Paired constantly with Raveneau as the two reference Chablis domaines, and useful for testing whether a candidate knows the premier cru names on the left bank of the Serein.',
     wines: [
-      { n: 'Chablis Les Clos', grape: 'Chardonnay', note: 'The estate\'s most complete grand cru' },
+      { n: 'Chablis Les Clos', grape: 'Chardonnay', note: 'The estate\'s top grand cru' },
       { n: 'Chablis Les Preuses', grape: 'Chardonnay', note: 'Rounder grand cru at the western end of the slope' },
       { n: 'Chablis La Forest', grape: 'Chardonnay', note: 'Premier cru that is the estate\'s calling card' }
     ],
@@ -2534,7 +2534,7 @@ var WINE_PRODUCERS = [
     holdings: 'Meursault village lieux-dits only, among them Les Chevalières, with a small parcel of the Puligny-Montrachet premier cru Les Referts and vines in Monthelie and Auxey-Duresses.',
     style: 'Taut and mineral, clarity and texture before richness, with restrained lees stirring.',
     t: 'Lemon, chalk and a little hazelnut: Meursault drawn tight',
-    why: 'A grower who lost his best sources in the 1990s and rebuilt on leased village sites, showing how much a named lieu-dit can say without a premier cru on the label.',
+    why: 'A grower who lost his main sources in the 1990s and rebuilt on leased village sites, showing how much a named lieu-dit can say without a premier cru on the label.',
     wines: [
       { n: 'Meursault Les Chevalières', grape: 'Chardonnay', note: 'A village lieu-dit on the slope shared with the premiers crus' },
       { n: 'Puligny-Montrachet Les Referts', grape: 'Chardonnay', note: 'Premier cru in Puligny' },
@@ -2657,7 +2657,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Morgon', sub: 'Beaujolais',
     founded: '',
     holdings: 'Old Gamay vines at Villie-Morgon, including parcels on the Côte du Py, farmed without herbicides.',
-    style: 'Whole-bunch semi-carbonic fermentation with indigenous yeasts, no chaptalisation and little or no added sulphur; juicy, pure and volatile in the best sense.',
+    style: 'Whole-bunch semi-carbonic fermentation with indigenous yeasts, no chaptalisation and little or no added sulphur; juicy, pure and a little volatile.',
     t: 'Crushed raspberry, iron, cold cellar air: Gamay with nothing added',
     why: 'Lapierre was the central figure of the Beaujolais natural wine movement, with Jean Foillard, Jean-Paul Thévenet and Guy Breton, working from the teaching of the chemist Jules Chauvet.',
     wines: [
@@ -2796,7 +2796,7 @@ var WINE_PRODUCERS = [
     id: 'w-clos-saint-jacques', p: 'Gevrey-Chambertin Clos Saint-Jacques',
     country: 'France, Burgundy and Beaujolais', r: 'Gevrey-Chambertin', sub: 'Côte de Nuits',
     founded: '',
-    holdings: 'A walled premier cru of about 6.7 ha on the slope west of the village, divided among five owners: Armand Rousseau, Bruno Clair, Fourrier, Louis Jadot and Sylvie Esmonin.',
+    holdings: 'A walled premier cru of about 6.7 ha on the slope west of the village, divided among five owners: Armand Rousseau, Bruno Clair, Fourrier, Louis Jadot and the Esmonin domaine.',
     style: 'Perfumed and firm, combining Gevrey\'s structure with an aromatic lift the grands crus on the flatter southern slope do not always show.',
     t: 'Red cherry, rose, warm stone: the premier cru that argues for promotion',
     why: 'The standard case study for premiers crus that outperform their rank, and one of the few vineyards where a candidate is expected to name every owner.',
@@ -2868,7 +2868,7 @@ var WINE_PRODUCERS = [
     t: 'Hazelnut, honeyed lemon, hot stone: white Burgundy at maximum weight',
     why: 'The Montrachet family of grands crus is the most heavily tested set of commune boundaries in the Côte de Beaune.',
     wines: [
-      { n: 'Le Montrachet', grape: 'Chardonnay', note: 'The benchmark white grand cru, made by many owners' }
+      { n: 'Le Montrachet', grape: 'Chardonnay', note: 'The white grand cru, made by many owners' }
     ],
     traps: [
       'Le Montrachet and Bâtard-Montrachet straddle both communes',
@@ -2883,7 +2883,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Chambolle-Musigny', sub: 'Côte de Nuits',
     founded: '',
     holdings: 'A grand cru of 10.86 ha at the southern end of Chambolle, above Clos de Vougeot, including the parcel Les Petits Musigny; Comte Georges de Vogüé is by far the largest owner, with Roumier, Mugnier, Leroy and others holding small shares.',
-    style: 'The most perfumed of the great Côte de Nuits crus: silk over a firm mineral frame, slow to show itself.',
+    style: 'The most perfumed of the Côte de Nuits grands crus: silk over a firm mineral frame, slow to show itself.',
     t: 'Rose, raspberry, powdered stone: the most scented ground in the Côte de Nuits',
     why: 'The one Côte de Nuits grand cru that may legally produce white, which is a standard question, and the de Vogüé declassification since 1994 is its follow-up.',
     wines: [
@@ -2977,7 +2977,7 @@ var WINE_PRODUCERS = [
     holdings: 'Biodynamic parcels in the Furstentum, Schlossberg, Hengst, Steingrubler and Pfersigberg grands crus.',
     style: 'Dry and precise across the white varieties, with Pinot Noir taken as seriously as the whites.',
     t: 'Biodynamic across five grands crus, and Pinot Noir taken seriously',
-    why: 'One of the estates carrying the argument that Alsace Pinot Noir belongs on the best slopes, which is why the 2022 rule change is examinable.',
+    why: 'One of the estates carrying the argument that Alsace Pinot Noir belongs on the grand cru slopes, which is why the 2022 rule change is examinable.',
     wines: [
       { n: 'Riesling Schlossberg', grape: 'Riesling', note: 'granite at Kientzheim, the estate\'s most tightly drawn Riesling' },
       { n: 'Gewürztraminer Furstentum', grape: 'Gewürztraminer', note: 'old vines on limestone, dry in style' },
@@ -3092,7 +3092,7 @@ var WINE_PRODUCERS = [
     t: 'One parcel, one year, no dosage: still-wine clarity with a whisper of foam',
     why: 'The purest statement of single-parcel Champagne, and the reason examiners ask about the Côte des Bar, the Aube district nearer Chablis than Reims.',
     wines: [
-      { n: 'Les Ursules', grape: 'Pinot Noir', note: 'a single parcel blanc de noirs, the estate\'s best known bottling' },
+      { n: 'Les Ursules', grape: 'Pinot Noir', note: 'a single parcel blanc de noirs, the estate\'s most widely known bottling' },
       { n: 'La Bolorée', grape: 'Pinot Blanc', note: 'one of the rarer permitted varieties, from a single old parcel' },
       { n: 'Côte de Val Vilaine', grape: 'Pinot Noir', note: 'the most available of the parcels, and the way most candidates meet the house' }
     ],
@@ -3162,7 +3162,7 @@ var WINE_PRODUCERS = [
     holdings: 'Parcels around Merfy on sand and clay over chalk, the sand in places almost three metres deep, including ungrafted Meunier in Les Barres.',
     style: 'Single parcels bottled apart to show their soils: savoury rather than fruity.',
     t: 'Sand over chalk, parcel by parcel: savoury, saline, ungrafted Meunier',
-    why: 'A grower in Merfy, north-west of Reims, from the generation that learned from Anselme Selosse, bottling single parcels apart to show what sand over chalk gives.',
+    why: 'A grower in Merfy, north-west of Reims, from the generation that learned at Jacques Selosse, bottling single parcels apart to show what sand over chalk gives.',
     wines: [
       { n: 'Cuvée Sainte Anne', grape: 'Pinot Noir and Chardonnay', note: 'the blend that introduces the estate and the village' },
       { n: 'Les Barres', grape: 'Meunier', note: 'ungrafted vines planted in 1952 in deep sand over chalk' },
@@ -3180,7 +3180,7 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'A small holding of old Cabernet Franc at Chace in Saumur-Champigny, plus Chenin on the Breze hill; farmed by the Foucault family for generations before the 2017 sale.',
     style: 'Barrel aged and unfiltered, with new oak reserved for Le Bourg: raspberry, graphite and a Burgundian texture from Cabernet Franc.',
-    t: 'Cult Cabernet Franc: raspberry, graphite, Burgundian silk',
+    t: 'Scarce, allocated Cabernet Franc: raspberry, graphite, Burgundian silk',
     why: 'The estate that proved Cabernet Franc could make a serious ageing wine, and the reference point for every Loire red that followed.',
     wines: [
       { n: 'Le Bourg', grape: 'Cabernet Franc', note: 'a single old parcel, the most structured of the three reds' },
@@ -3259,7 +3259,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Granite', grape: 'Melon de Bourgogne', note: 'the ripest and roundest of the soil cuvees' },
       { n: 'Gneiss', grape: 'Melon de Bourgogne', note: 'the most floral of the three' },
-      { n: 'Orthogneiss', grape: 'Melon de Bourgogne', note: 'the tightest and most saline, the estate\'s usual benchmark' }
+      { n: 'Orthogneiss', grape: 'Melon de Bourgogne', note: 'the tightest and most saline, the estate\'s usual reference' }
     ],
     traps: [
       'The cuvee names are soil types, not vineyards or crus',
@@ -3314,7 +3314,7 @@ var WINE_PRODUCERS = [
     t: 'Anjou Chenin both ways: taut Savennières and lifted, clean Quarts de Chaume',
     why: 'The estate that carries both faces of Anjou Chenin, dry Savennières and sweet Quarts de Chaume, so it answers the appellation question from either side.',
     wines: [
-      { n: 'Savennières Clos du Papillon', grape: 'Chenin Blanc', note: 'dry Chenin from one of the appellation\'s best known lieux-dits' },
+      { n: 'Savennières Clos du Papillon', grape: 'Chenin Blanc', note: 'dry Chenin from one of the appellation\'s most widely known lieux-dits' },
       { n: 'Quarts de Chaume', grape: 'Chenin Blanc', note: 'the Loire\'s only grand cru, a small enclave inside Coteaux du Layon' },
       { n: 'Clos Sainte Catherine', grape: 'Chenin Blanc', note: 'Coteaux du Layon at moderate sweetness, a bridge between the dry and the botrytised styles' }
     ],
@@ -3335,7 +3335,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Vouvray Sec', grape: 'Chenin Blanc', note: 'dry Vouvray at its most uncompromising' },
       { n: 'Vouvray Moelleux Réserve', grape: 'Chenin Blanc', note: 'botrytis-influenced sweet Chenin made only in suitable years' },
-      { n: 'Goutte d\'Or', grape: 'Chenin Blanc', note: 'the sweetest bottling, made only in exceptional vintages' },
+      { n: 'Goutte d\'Or', grape: 'Chenin Blanc', note: 'the sweetest bottling, made only in vintages of heavy botrytis' },
       { n: 'Pétillant', grape: 'Chenin Blanc', note: 'traditional-method sparkling from the same parcels' }
     ],
     traps: [
@@ -3370,7 +3370,7 @@ var WINE_PRODUCERS = [
     holdings: 'Parcels across Bergheim and neighbouring villages, many co-planted with several varieties in the same rows, including the Altenberg de Bergheim, Schoenenbourg and Mambourg grands crus.',
     style: 'Field blends picked and fermented together and labelled by place rather than grape, frequently with some residual sugar.',
     t: 'Varieties co-planted and picked together: place before grape, on purpose',
-    why: 'Jean-Michel Deiss fought for the right to label Alsace by site instead of variety. He is the counter-argument to varietal labelling and the reason the blended grands crus are examinable.',
+    why: 'The Deiss family fought for the right to label Alsace by site instead of variety. He is the counter-argument to varietal labelling and the reason the blended grands crus are examinable.',
     wines: [
       { n: 'Altenberg de Bergheim', grape: 'co-planted field blend', note: 'the grand cru whose rules were changed to allow the blend Deiss argued for' },
       { n: 'Schoenenbourg', grape: 'co-planted field blend', note: 'the Riquewihr grand cru, celebrated long before the modern classification' },
@@ -3390,7 +3390,7 @@ var WINE_PRODUCERS = [
     holdings: 'Biodynamic parcels around Epfig in the Bas-Rhin, with Riesling in the Muenchberg grand cru.',
     style: 'Burgundian handling, including barrel for Pinot Gris, organised by the estate into three self-declared families of wine.',
     t: 'Burgundian hands in the Bas-Rhin: barrel-touched Pinot Gris, Muenchberg Riesling',
-    why: 'The best known Bas-Rhin estate, which matters because candidates default to the Haut-Rhin, and an early user of barrel in a region that resisted it.',
+    why: 'The most widely known Bas-Rhin estate, which matters because candidates default to the Haut-Rhin, and an early user of barrel in a region that resisted it.',
     wines: [
       { n: 'Muenchberg Riesling', grape: 'Riesling', note: 'a volcanic sandstone grand cru in the Bas-Rhin' },
       { n: 'Fronholz Riesling', grape: 'Riesling', note: 'a lieu-dit at Epfig, the estate\'s home slope' },
@@ -3466,7 +3466,7 @@ var WINE_PRODUCERS = [
     holdings: 'Biodynamic parcels in the Rangen de Thann, Brand, Hengst and Goldert grands crus, plus the walled Clos Windsbuhl, Clos Jebsal and Clos Hauserer.',
     style: 'Very low yields, whole-cluster pressing and long native-yeast ferments in old foudres, often stopping with residual sugar: rich, oily and concentrated.',
     t: 'Volcanic Rangen to walled Windsbuhl: oily, low-yield, unmistakably concentrated',
-    why: 'Olivier Humbrecht was the first French Master of Wine, and the estate prints its own sweetness index: the answer when an examiner asks how Alsace addressed sweetness ambiguity before the law did.',
+    why: 'The family\'s winemaker was the first French Master of Wine, and the estate prints its own sweetness index: the answer when an examiner asks how Alsace addressed sweetness ambiguity before the law did.',
     wines: [
       { n: 'Rangen de Thann Clos Saint Urbain Riesling', grape: 'Riesling', note: 'volcanic soil on Alsace\'s steepest and southernmost grand cru' },
       { n: 'Clos Windsbuhl Riesling', grape: 'Riesling', note: 'a high, cool limestone clos at Hunawihr, slow to ripen and slow to open' },
@@ -3489,7 +3489,7 @@ var WINE_PRODUCERS = [
     why: 'Four grands crus sit above one town and one estate dominates all four: the clearest case that a cru is a place a producer can dominate without owning it outright.',
     wines: [
       { n: 'Kitterlé Riesling', grape: 'Riesling', note: 'sandstone terraces on the steepest of the four Guebwiller crus' },
-      { n: 'Saering Riesling', grape: 'Riesling', note: 'marl and sandstone, the most elegant of the estate\'s Rieslings' },
+      { n: 'Saering Riesling', grape: 'Riesling', note: 'marl and sandstone, the lightest of the estate\'s Rieslings' },
       { n: 'Kessler Gewürztraminer', grape: 'Gewürztraminer', note: 'a warm, sheltered cru giving the estate\'s richest aromatic wine' },
       { n: 'Les Princes Abbés', grape: 'varietal range', note: 'the village-level range that carries the house style at volume' }
     ],
@@ -3525,7 +3525,7 @@ var WINE_PRODUCERS = [
     holdings: 'A very small holding on the Kimmeridgian marl of Les Monts Damnés at Chavignol.',
     style: 'Late picked, fermented slowly and held for years before release, with no new oak: Sancerre built like a white Burgundy.',
     t: 'Chalk marl, lemon oil and smoke: the Sancerre that refuses to taste like Sancerre',
-    why: 'The benchmark for Sancerre as a wine that ages, and the proof that Chavignol\'s marl behaves differently from the caillottes limestone nearer the town.',
+    why: 'The standard example of Sancerre as a wine that ages, and the proof that Chavignol\'s marl behaves differently from the caillottes limestone nearer the town.',
     wines: [
       { n: 'Clos la Néore', grape: 'Sauvignon Blanc', note: 'the estate\'s single wine, from the steep marl of Les Monts Damnés' }
     ],
@@ -3597,7 +3597,7 @@ var WINE_PRODUCERS = [
     t: 'Picked ripe on Chavignol\'s marl: pear, smoke, and a decade of patience',
     why: 'One half of the Cotat pair, and the standard example that Sancerre is not always lean, herbaceous or bone dry.',
     wines: [
-      { n: 'Les Monts Damnés', grape: 'Sauvignon Blanc', note: 'the steepest marl slope, the estate\'s most famous parcel' },
+      { n: 'Les Monts Damnés', grape: 'Sauvignon Blanc', note: 'the steepest marl slope, the estate\'s most widely known parcel' },
       { n: 'Le Cul de Beaujeu', grape: 'Sauvignon Blanc', note: 'a west-facing parcel, firmer and later to open' },
       { n: 'La Grande Côte', grape: 'Sauvignon Blanc', note: 'the highest of the three, the most tightly wound' }
     ],
@@ -3651,7 +3651,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small holding across Avize, Cramant and Oger, with Pinot Noir villages including Aÿ, Ambonnay and Mareuil-sur-Aÿ.',
     style: 'Low yields, barrel fermentation, long lees ageing and little or no dosage: oxidative, vinous, closer to Burgundy than to a grande marque.',
     t: 'Sherry-kissed, vinous, polarizing: the grower movement\'s prophet',
-    why: 'The name the Court reaches for when it asks who changed grower Champagne. Anselme Selosse trained in Burgundy and brought its handling of wine back to Avize.',
+    why: 'The name the Court reaches for when it asks who changed grower Champagne. The founder\'s son trained in Burgundy and brought its handling of wine back to Avize.',
     wines: [
       { n: 'Substance', grape: 'Chardonnay', note: 'a solera of Avize Chardonnay, so it carries no vintage at all' },
       { n: 'Initial', grape: 'Chardonnay', note: 'the grand cru blanc de blancs that introduces the house style' },
@@ -3669,7 +3669,7 @@ var WINE_PRODUCERS = [
     country: 'France, Champagne, Loire and Alsace', r: 'Champagne', sub: 'Dizy (Vallée de la Marne)',
     founded: '1798',
     holdings: 'Estate vineyards at Dizy, Aÿ, Hautvillers, Avize and Oiry.',
-    style: 'Barrel fermented, low dosage, with the aim of the best possible blend each year rather than a repeated house taste.',
+    style: 'Barrel fermented, low dosage, with the blend remade each year from that year\'s wines rather than a repeated house taste.',
     t: 'A new number every year: barrel spice, apple skin, dosage barely there',
     why: 'The house that abandoned a repeatable non-vintage in favour of one numbered cuvee per base year: the standard exam example of the argument against house style.',
     wines: [
@@ -3803,7 +3803,7 @@ var WINE_PRODUCERS = [
     holdings: 'The largest vineyard holdings in Champagne, spread across most of the grand and premier cru villages.',
     style: 'Built for consistency at enormous volume: apple, pastry and a soft, approachable mousse.',
     t: 'The house taste of Champagne: apple, pastry, soft mousse, made by the million',
-    why: 'The volume benchmark and the owner of Dom Perignon. Examiners use it to separate a house brand from its prestige cuvee and to open the question of holdings and ownership.',
+    why: 'The largest house by volume and the owner of Dom Perignon. Examiners use it to separate a house brand from its prestige cuvee and to open the question of holdings and ownership.',
     wines: [
       { n: 'Dom Pérignon', grape: 'Chardonnay and Pinot Noir', note: 'the prestige cuvee, always vintage, released again later as P2 and P3' },
       { n: 'Moët Impérial', grape: 'Chardonnay, Pinot Noir, Meunier', note: 'the non-vintage that sets the world\'s reference for house style at scale' },
@@ -3881,7 +3881,7 @@ var WINE_PRODUCERS = [
     why: 'A reference grower for Bouzy and its Pinot Noir, a Special Club member, and the easiest way to teach how a rosé can take its colour from Coteaux Champenois red.',
     wines: [
       { n: 'Brut Rosé Grand Cru', grape: 'Pinot Noir and Chardonnay', note: 'about 80 per cent Pinot Noir, part of it Bouzy Rouge; sold in some markets as Grand Rosé' },
-      { n: 'Special Club Brut', grape: 'Pinot Noir and Chardonnay', note: 'the vintage prestige wine, made only in exceptional years under the club’s rules' },
+      { n: 'Special Club Brut', grape: 'Pinot Noir and Chardonnay', note: 'the vintage prestige wine, made only in declared years under the club’s rules' },
       { n: 'Special Club Rosé', grape: 'Pinot Noir and Chardonnay', note: 'the vintage rosé made under the same rules' }
     ],
     traps: [
@@ -3938,7 +3938,7 @@ var WINE_PRODUCERS = [
       { n: 'Les Parcelles', grape: 'Pinot Noir and Chardonnay', note: 'the Bouzy grand cru blend; the Roman numeral names its base harvest' }
     ],
     traps: [
-      'Pierre Paillard of Bouzy is not Bruno Paillard, a separate house in Reims',
+      'Pierre Paillard of Bouzy is not the Reims house of the same surname, a separate house',
       'The numeral on Les Parcelles marks the base harvest; the wine is not vintage dated',
       'Bouzy is on the Montagne de Reims, not in the Vallée de la Marne'
     ]
@@ -3950,10 +3950,10 @@ var WINE_PRODUCERS = [
     holdings: 'Chardonnay in the grand crus of the Côte des Blancs, including old vines in the Les Chetillons lieu-dit at Le Mesnil-sur-Oger.',
     style: 'Pure Chardonnay in stainless steel with no oak, fed by a perpetual reserve: chalk, citrus and salt.',
     t: 'Le Mesnil without oak: lime, oyster shell, and a perpetual reserve\'s depth',
-    why: 'A leading récoltant-manipulant in the most famous Chardonnay village, and a clean example of a perpetual reserve as an alternative to vintage declaration.',
+    why: 'A leading récoltant-manipulant in the grand cru Chardonnay village of Le Mesnil, and a clean example of a perpetual reserve as an alternative to vintage declaration.',
     wines: [
       { n: 'Cuvée de Réserve Blanc de Blancs', grape: 'Chardonnay', note: 'the grand cru non-vintage built on the perpetual reserve' },
-      { n: 'Cuvée Spéciale Les Chétillons', grape: 'Chardonnay', note: 'a single lieu-dit at Le Mesnil, vintage dated, the estate\'s benchmark' },
+      { n: 'Cuvée Spéciale Les Chétillons', grape: 'Chardonnay', note: 'a single lieu-dit at Le Mesnil, vintage dated, the estate\'s top wine' },
       { n: 'Réserve Oubliée', grape: 'Chardonnay', note: 'drawn from the older layers of the perpetual reserve' }
     ],
     traps: [
@@ -4045,7 +4045,7 @@ var WINE_PRODUCERS = [
     t: 'Gold leaves on the bottle, candied citrus and toasted almond inside',
     why: 'A prestige cuvée declared only in years of extremes, and the clearest case of a prestige wine leaving its parent house to stand alone.',
     wines: [
-      { n: 'Rare Millésime', grape: 'Chardonnay and Pinot Noir', note: 'the vintage Brut, Chardonnay-led, declared only in exceptional years' },
+      { n: 'Rare Millésime', grape: 'Chardonnay and Pinot Noir', note: 'the vintage Brut, Chardonnay-led, declared only in some years' },
       { n: 'Rare Rosé', grape: '', note: 'the vintage rosé' }
     ],
     traps: [
@@ -4147,7 +4147,7 @@ var WINE_PRODUCERS = [
     holdings: 'Owns Clos Ste Hune, a parcel of a little under two hectares inside the Rosacker grand cru at Hunawihr, and draws Cuvée Frédéric Emile from the Geisberg and Osterberg slopes above Ribeauvillé.',
     style: 'Bone dry, stainless steel, no new oak, released late: austerity as a house policy rather than a vintage accident.',
     t: 'Bone-dry, austere, stony: Alsace Riesling\'s cathedral',
-    why: 'The house that made dryness the Alsace standard, and that long declined to print grand cru on its greatest wines: the cleanest proof that a cru is a site, not a maker.',
+    why: 'The house that made dryness the Alsace standard, and that long declined to print grand cru on its top wines: the cleanest proof that a cru is a site, not a maker.',
     wines: [
       { n: 'Clos Ste Hune', grape: 'Riesling', note: 'the estate\'s own parcel inside a grand cru, sold without the grand cru name' },
       { n: 'Cuvée Frédéric Emile', grape: 'Riesling', note: 'grand cru fruit from two slopes above Ribeauvillé, labelled simply Alsace' },
@@ -4224,7 +4224,7 @@ var WINE_PRODUCERS = [
     holdings: 'Two small plots of ungrafted, pre-phylloxera Pinot Noir inside Aÿ, propagated by layering rather than by planting rootstock.',
     style: 'Blanc de noirs from ungrafted vines, barrel fermented and made in tiny quantity: dense, savoury and unlike anything else in the region.',
     t: 'Dense, savoury Pinot from vines that never met a rootstock',
-    why: 'The best known surviving ungrafted vineyard in Champagne, and the fastest way for an examiner to test whether a candidate understands phylloxera and layering.',
+    why: 'The most widely known surviving ungrafted vineyard in Champagne, and the fastest way for an examiner to test whether a candidate understands phylloxera and layering.',
     wines: [
       { n: 'Vieilles Vignes Françaises', grape: 'Pinot Noir', note: 'the surviving ungrafted plots are the point of the wine, not merely the vine age' }
     ],
@@ -4300,7 +4300,7 @@ var WINE_PRODUCERS = [
     holdings: 'A walled vineyard of under two hectares in the centre of Le Mesnil-sur-Oger, owned outright by Krug since 1971.',
     style: 'A single walled Chardonnay vineyard fermented in small oak and bottled alone, by a house otherwise devoted to blending.',
     t: 'Lime zest and crushed chalk under Krug\'s oak: one wall, one grape, one year',
-    why: 'The most famous walled vineyard in Champagne, and the wine that proves a blending house can still make a single-site wine without abandoning its method.',
+    why: 'The most widely known walled vineyard in Champagne, and the wine that proves a blending house can still make a single-site wine without abandoning its method.',
     wines: [
       { n: 'Clos du Mesnil', grape: 'Chardonnay', note: 'one wall, one grape, one vintage: the blending house\'s single wine of place' }
     ],
@@ -4519,7 +4519,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards on the hills of Gassin and Ramatuelle above the Gulf of Saint-Tropez; bought by Gabriel Farnet in 1936 and built up by his descendants, the Matton family.',
     style: 'Pale, dry, Grenache-based rosé, pressed gently and bottled young, rising from the Prestige to the estate cuvées.',
     t: 'Pale Grenache above Saint-Tropez: white peach, strawberry and a mineral edge',
-    why: 'One of the Crus Classés of 1955 and among the best-known names in Provence rosé, so it carries the question of a classification that ranks estates and has never been revised.',
+    why: 'One of the Crus Classés of 1955 and among the most widely known names in Provence rosé, so it carries the question of a classification that ranks estates and has never been revised.',
     wines: [
       { n: 'Minuty Prestige', grape: 'Grenache-led blend', note: 'the widely poured Côtes de Provence rosé' },
       { n: 'Minuty Rose et Or', grape: 'Grenache-led blend', note: 'a cuvée above the Prestige' },
@@ -4593,7 +4593,7 @@ var WINE_PRODUCERS = [
     id: 'p-chateau-grillet', p: 'Château-Grillet',
     country: 'France, Rhône and the Mediterranean South', r: 'Château-Grillet', sub: 'Vérin and Saint-Michel-sur-Rhône',
     founded: '',
-    holdings: 'A granite amphitheatre of roughly 3.5 ha planted to Viognier, holding its own appellation entirely surrounded by Condrieu; bought by François Pinault in 2011.',
+    holdings: 'A granite amphitheatre of roughly 3.5 ha planted to Viognier, holding its own appellation entirely surrounded by Condrieu; bought by the Pinault family\'s Artémis group in 2011.',
     style: 'Cooler, slower and more reserved than Condrieu, with a record of ageing the neighbours rarely claim.',
     t: 'A single terraced bowl of Viognier: peach stone, dust and quiet, made to wait',
     why: 'One of France\'s smallest appellations and a single-estate monopole, which is why it is the standard question on that category alongside Coulée de Serrant.',
@@ -4635,7 +4635,7 @@ var WINE_PRODUCERS = [
     why: 'The estate that refuses a special cuvée, which makes it the Court\'s example of blending the whole appellation rather than selecting from it.',
     wines: [
       { n: 'Châteauneuf-du-Pape Rouge', grape: 'Grenache with Mourvèdre and Syrah', note: 'a single red blended across the whole appellation' },
-      { n: 'Châteauneuf-du-Pape Blanc', grape: 'six varieties in roughly equal parts', note: 'a benchmark white, not an afterthought' },
+      { n: 'Châteauneuf-du-Pape Blanc', grape: 'six varieties in roughly equal parts', note: 'a white made with the same care as the red' },
       { n: 'Le Petit Vin d\'Avril', grape: 'mixed varieties', note: 'the family\'s Vin de France' }
     ],
     traps: [
@@ -4666,14 +4666,14 @@ var WINE_PRODUCERS = [
     id: 'p-tissot', p: 'Domaine André et Mireille Tissot',
     country: 'France, Rhône and the Mediterranean South', r: 'Jura', sub: 'Montigny-lès-Arsures',
     founded: '',
-    holdings: 'Stéphane Tissot farms biodynamically across Arbois, with single-vineyard Chardonnays including La Tour de Curon and Les Bruyères on marl and limestone.',
+    holdings: 'The Tissot family farms biodynamically across Arbois, with single-vineyard Chardonnays including La Tour de Curon and Les Bruyères on marl and limestone.',
     style: 'Both Jura idioms under one roof: topped-up single-vineyard whites alongside classic sous voile Vin Jaune, plus Vin de Paille and crémant.',
     t: 'One cellar, both Juras: taut single-vineyard Chardonnay beside a veiled Savagnin',
     why: 'The single best illustration of the Jura\'s two philosophies in one range, and the anchor for Arbois, the region\'s largest appellation.',
     wines: [
-      { n: 'Arbois Vin Jaune', grape: 'Savagnin', note: 'the oxidative benchmark from the region\'s largest appellation' },
+      { n: 'Arbois Vin Jaune', grape: 'Savagnin', note: 'the oxidative wine from the region\'s largest appellation' },
       { n: 'Arbois Chardonnay Les Bruyères', grape: 'Chardonnay', note: 'single vineyard, topped up' },
-      { n: 'Arbois La Tour de Curon', grape: 'Chardonnay', note: 'the estate\'s most prized parcel' },
+      { n: 'Arbois La Tour de Curon', grape: 'Chardonnay', note: 'the estate\'s top parcel' },
       { n: 'Arbois Vin de Paille', grape: 'Chardonnay, Savagnin, Poulsard', note: 'grapes dried on racks, not fortified' },
       { n: 'Crémant du Jura', grape: 'Chardonnay', note: 'traditional method, taken seriously here' }
     ],
@@ -4730,7 +4730,7 @@ var WINE_PRODUCERS = [
     holdings: 'Old terraces on the granite slopes above the village, chiefly Reynard, La Côte, Patou and Sabarotte, blended into a single Cornas.',
     style: 'Whole cluster, old foudres and no new oak: the traditional Cornas that starts black and savage and turns to smoke and olive.',
     t: 'Tar, black olive, smoked bacon and iron: the Cornas every other Cornas is measured by',
-    why: 'Clape is the benchmark answer for traditional Cornas and the frame for the appellation\'s argument with the destemming, new-oak school.',
+    why: 'Clape is the standard answer for traditional Cornas and the frame for the appellation\'s argument with the destemming, new-oak school.',
     wines: [
       { n: 'Cornas', grape: 'Syrah', note: 'the blended estate wine, the appellation\'s reference point' },
       { n: 'Cornas Renaissance', grape: 'Syrah', note: 'the younger-vine cuvée' },
@@ -4771,7 +4771,7 @@ var WINE_PRODUCERS = [
     why: 'Gripa is the usual answer for serious Saint-Péray, an appellation candidates forget makes white and sparkling wine only.',
     wines: [
       { n: 'Saint-Joseph Le Berceau', grape: 'Syrah', note: 'old vines on the hill the appellation was named for' },
-      { n: 'Saint-Péray Les Figuiers', grape: 'Marsanne', note: 'the benchmark still Saint-Péray' },
+      { n: 'Saint-Péray Les Figuiers', grape: 'Marsanne', note: 'the estate\'s still Saint-Péray' },
       { n: 'Saint-Joseph Blanc', grape: 'Marsanne with Roussanne', note: 'white from the same terraces' }
     ],
     traps: [
@@ -4817,7 +4817,7 @@ var WINE_PRODUCERS = [
     id: 'p-grange-des-peres', p: 'Domaine de la Grange des Pères',
     country: 'France, Rhône and the Mediterranean South', r: 'Languedoc', sub: 'Aniane',
     founded: '1992',
-    holdings: 'Laurent Vaillé planted stony ground at Aniane from 1992, a short distance from Daumas Gassac.',
+    holdings: 'The Vaillé family planted stony ground at Aniane from 1992, a short distance from Daumas Gassac.',
     style: 'Mourvèdre and Syrah with Cabernet Sauvignon in the red, Roussanne-led in the white, both raised long in barrel and both released as IGP.',
     t: 'Dense and savoury: the Languedoc red that trades like a First Growth',
     why: 'Paired with Daumas Gassac as the two Aniane estates that chose IGP, and the Court\'s example of scarcity built without any appellation behind it.',
@@ -4913,7 +4913,7 @@ var WINE_PRODUCERS = [
     why: 'Pégaü anchors the brettanomyces conversation in Châteauneuf, where a candidate is expected to discuss savoury character without simply calling it a fault.',
     wines: [
       { n: 'Cuvée Réservée', grape: 'Grenache-led blend', note: 'the traditional house red' },
-      { n: 'Cuvée da Capo', grape: 'Grenache-led blend', note: 'declared only in exceptional vintages' },
+      { n: 'Cuvée da Capo', grape: 'Grenache-led blend', note: 'declared only in some vintages' },
       { n: 'Cuvée Laurence', grape: 'Grenache-led blend', note: 'the same wine given longer wood ageing' },
       { n: 'Cuvée Inspiration', grape: 'Grenache', note: 'a very old-vine selection' }
     ],
@@ -4964,7 +4964,7 @@ var WINE_PRODUCERS = [
     id: 'p-gauby', p: 'Domaine Gauby',
     country: 'France, Rhône and the Mediterranean South', r: 'Roussillon', sub: 'Calce',
     founded: '',
-    holdings: 'Gérard and Lionel Gauby farm high parcels of old Carignan and Grenache on schist and limestone above Calce, leaving much of the estate uncultivated.',
+    holdings: 'The Gauby family farms high parcels of old Carignan and Grenache on schist and limestone above Calce, leaving much of the estate uncultivated.',
     style: 'Whole bunches, low sulphur and an increasingly light touch: Roussillon made cool rather than powerful.',
     t: 'Schist and scrub at altitude: Roussillon with the alcohol and the weight pulled back',
     why: 'Gauby reset expectations for dry Roussillon in a region the Court still associates first with fortified wine.',
@@ -4988,7 +4988,7 @@ var WINE_PRODUCERS = [
     t: 'Apricot skin, violet and white pepper on granite: Viognier that keeps its nerve',
     why: 'Georges Vernay held Condrieu together when the appellation had shrunk to a handful of hectares, which makes the name the answer to who saved Viognier.',
     wines: [
-      { n: 'Condrieu Coteau de Vernon', grape: 'Viognier', note: 'old vines, the benchmark ageworthy Condrieu' },
+      { n: 'Condrieu Coteau de Vernon', grape: 'Viognier', note: 'old vines, an ageworthy Condrieu' },
       { n: 'Condrieu Les Chaillées de l\'Enfer', grape: 'Viognier', note: 'steep south-facing terraces' },
       { n: 'Condrieu Les Terrasses de l\'Empire', grape: 'Viognier', note: 'the estate\'s approachable Condrieu' },
       { n: 'Côte-Rôtie Maison Rouge', grape: 'Syrah', note: 'the domaine\'s red flagship' }
@@ -5132,7 +5132,7 @@ var WINE_PRODUCERS = [
     id: 'p-pallieres', p: 'Domaine Les Pallières',
     country: 'France, Rhône and the Mediterranean South', r: 'Gigondas', sub: 'Gigondas',
     founded: '',
-    holdings: 'One of the oldest properties in Gigondas, held by the Roux family for generations and bought in 1998 by the importer Kermit Lynch with the Brunier brothers of Vieux Télégraphe.',
+    holdings: 'One of the oldest properties in Gigondas, held by the Roux family for generations and bought in 1998 by an American importer with the Brunier brothers of Vieux Télégraphe.',
     style: 'High, cool parcels and old Grenache raised in large old wood: savoury and restrained rather than jammy.',
     t: 'Wild thyme, red cherry and cool stone from the top of the Gigondas amphitheatre',
     why: 'The estate that illustrates Gigondas\'s altitude, and the Court\'s example of an American importer taking an ownership stake in a French cru.',
@@ -5166,12 +5166,12 @@ var WINE_PRODUCERS = [
     id: 'p-overnoy', p: 'Domaine Pierre Overnoy',
     country: 'France, Rhône and the Mediterranean South', r: 'Jura', sub: 'Pupillin',
     founded: '',
-    holdings: 'A few hectares at Pupillin, worked by Emmanuel Houillon since Pierre Overnoy handed over: Ploussard, Chardonnay and Savagnin.',
+    holdings: 'A few hectares at Pupillin, worked by the founder\'s adopted successor since Pierre Overnoy handed over: Ploussard, Chardonnay and Savagnin.',
     style: 'No added sulphur at any stage and long élevage, producing a pale translucent Ploussard that became the natural-wine movement\'s founding red.',
     t: 'Translucent Ploussard: cranberry, blood orange and dust, almost weightless',
     why: 'Overnoy is the origin story of French natural wine, and Pupillin is the named sub-appellation whose growers spell Poulsard differently.',
     wines: [
-      { n: 'Arbois-Pupillin Ploussard', grape: 'Poulsard, spelled Ploussard at Pupillin', note: 'the cult bottle of French natural wine' },
+      { n: 'Arbois-Pupillin Ploussard', grape: 'Poulsard, spelled Ploussard at Pupillin', note: 'the scarcest bottle of French natural wine' },
       { n: 'Arbois-Pupillin Chardonnay', grape: 'Chardonnay', note: 'topped up, not oxidative' },
       { n: 'Arbois-Pupillin Savagnin', grape: 'Savagnin', note: 'made in both idioms depending on the cuvée' }
     ],
@@ -5239,7 +5239,7 @@ var WINE_PRODUCERS = [
     holdings: 'Old Grenache on the slopes beneath the Dentelles de Montmirail, farmed biodynamically, with parcels in Châteauneuf and Rasteau as well.',
     style: 'Grenache-led and increasingly whole-cluster, aged in large wood: firm, herbal and built to keep.',
     t: 'Garrigue, black olive and stone: Gigondas with the Dentelles standing behind it',
-    why: 'A benchmark Gigondas grower, and a name that links the cru to Rasteau and Châteauneuf when an examiner works down the southern ladder.',
+    why: 'A Gigondas grower, and a name that links the cru to Rasteau and Châteauneuf when an examiner works down the southern ladder.',
     wines: [
       { n: 'Gigondas Aux Lieux-Dits', grape: 'Grenache with Mourvèdre', note: 'the estate\'s principal Gigondas' },
       { n: 'Gigondas Les Hautes Garrigues', grape: 'Grenache-led', note: 'the old-vine selection' },
@@ -5340,7 +5340,7 @@ var WINE_PRODUCERS = [
     t: 'Dried fig, game and old wood: Châteauneuf as the village made it before the critics',
     why: 'The collector\'s Châteauneuf and the standard example of an estate with no fixed release schedule and no hierarchy printed on the label.',
     wines: [
-      { n: 'Réserve des Célestins', grape: 'Grenache-led', note: 'the cult bottle, released years late and not in every vintage' },
+      { n: 'Réserve des Célestins', grape: 'Grenache-led', note: 'the scarce bottle, released years late and not in every vintage' },
       { n: 'Cuvée Marie Beurrier', grape: 'Grenache-led', note: 'the other domaine cuvee, a separate cask selection' },
       { n: 'Les Rouliers', grape: 'Grenache-led', note: 'declassified wine sold without the appellation' }
     ],
@@ -5416,7 +5416,7 @@ var WINE_PRODUCERS = [
     holdings: 'Aimé Guibert planted a cool valley of glacial powder soil near Aniane from 1971, on the advice of the geographer Henri Enjalbert.',
     style: 'Cabernet Sauvignon dominant in the red and a long list of varieties in the white, both released as IGP rather than under an appellation.',
     t: 'Cabernet in the garrigue: cassis, bay and cold stone from a glacial valley',
-    why: 'The Languedoc\'s best-known deliberate IGP, and the estate most often cited when the Court asks whether the region can make wine of classed-growth ambition.',
+    why: 'The Languedoc\'s most widely known deliberate IGP, and the estate most often cited when the Court asks whether the region can make wine of classed-growth ambition.',
     wines: [
       { n: 'Daumas Gassac Rouge', grape: 'Cabernet Sauvignon with many minor varieties', note: 'the wine that argued the Languedoc could make fine wine' },
       { n: 'Daumas Gassac Blanc', grape: 'Viognier, Chardonnay, Petit Manseng and others', note: 'a field blend of unusual breadth' }
@@ -5447,10 +5447,10 @@ var WINE_PRODUCERS = [
     id: 'p-mas-jullien', p: 'Mas Jullien',
     country: 'France, Rhône and the Mediterranean South', r: 'Terrasses du Larzac', sub: 'Jonquières',
     founded: '1985',
-    holdings: 'Olivier Jullien farms parcels at varying altitudes around Jonquières, chosen for freshness rather than ripeness.',
+    holdings: 'The Jullien family farms parcels at varying altitudes around Jonquières, chosen for freshness rather than ripeness.',
     style: 'Carignan and Cinsault given equal standing with Syrah and Mourvèdre, and whites from Carignan Blanc and Chenin.',
     t: 'Cool-hilled Languedoc: dried herb, red fruit and a saline finish',
-    why: 'Olivier Jullien led the argument that the Languedoc\'s future was altitude and old Carignan, which is the reasoning behind the Terrasses du Larzac appellation itself.',
+    why: 'The estate led the argument that the Languedoc\'s future was altitude and old Carignan, which is the reasoning behind the Terrasses du Larzac appellation itself.',
     wines: [
       { n: 'Terrasses du Larzac Autour de Jonquières', grape: 'Carignan, Cinsault, Syrah, Mourvèdre', note: 'the estate\'s principal red' },
       { n: 'Mas Jullien Blanc', grape: 'Carignan Blanc with Chenin and Grenache', note: 'a white built on unfashionable local grapes' }
@@ -5470,7 +5470,7 @@ var WINE_PRODUCERS = [
     why: 'La Chapelle is the single most quoted Hermitage, and its decline through the 1990s and recovery after the 2006 sale is the Court\'s example of an estate\'s fortunes turning.',
     wines: [
       { n: 'Hermitage La Chapelle', grape: 'Syrah', note: 'the most cited Hermitage of all, 1961 and 1978 the reference vintages' },
-      { n: 'Crozes-Hermitage Domaine de Thalabert', grape: 'Syrah', note: 'the benchmark estate Crozes' },
+      { n: 'Crozes-Hermitage Domaine de Thalabert', grape: 'Syrah', note: 'the estate\'s own Crozes' },
       { n: 'Hermitage Le Chevalier de Stérimberg', grape: 'Marsanne and Roussanne', note: 'the white, named for the hermit of the legend' },
       { n: 'Cornas Domaine de Saint Pierre', grape: 'Syrah', note: 'the house\'s Cornas holding' }
     ],
@@ -5539,7 +5539,7 @@ var WINE_PRODUCERS = [
     holdings: 'Old Grenache, much of it from the La Crau plateau, aged for years in ancient foudres in a cellar beneath the village before an unpredictable release.',
     style: 'Grenache at full ripeness given time rather than technique: dried fruit, game, iron and a faintly oxidative edge.',
     t: 'Dried fig, hide and iron: Grenache aged in wood until it stops arguing',
-    why: 'The cult bottle of Châteauneuf, and the clearest case of an estate releasing on its own judgement rather than on a schedule.',
+    why: 'The scarcest bottle of Châteauneuf, and the clearest case of an estate releasing on its own judgement rather than on a schedule.',
     wines: [
       { n: 'Réserve des Célestins', grape: 'Grenache-led', note: 'released when Bonneau decided it was ready, often long after the vintage' }
     ],
@@ -5788,7 +5788,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards in the Valpantena valley and in the Classico zone, with large ageing cellars.',
     style: 'The old Amarone style: long ageing in large Slavonian oak and release many years after the vintage.',
     t: 'Old-school Amarone: dried fig, leather, tobacco, and surprising freshness',
-    why: 'The benchmark for the pre-modern Amarone style, and the contrast to both Quintarelli\'s slowness and Dal Forno\'s density.',
+    why: 'The standard example of the pre-modern Amarone style, and the contrast to both Quintarelli\'s slowness and Dal Forno\'s density.',
     wines: [
       { n: 'Amarone della Valpolicella Classico', grape: 'Corvina and Rondinella', note: 'released after long cask ageing, the traditional reference' },
       { n: 'Secco-Bertani', grape: 'Corvina-led blend', note: 'the historic dry Veronese red under its own name' },
@@ -5843,7 +5843,7 @@ var WINE_PRODUCERS = [
     t: 'The red label: rose, tar, white truffle, tannin drawn in thread',
     why: 'Giacosa\'s red Riserva label is one of the most recognised marks in Italy, and his ability to make both Barolo and Barbaresco at the top is unusual.',
     wines: [
-      { n: 'Barbaresco Asili Riserva', grape: 'Nebbiolo', note: 'the red-label Riserva, declared only in the best years' },
+      { n: 'Barbaresco Asili Riserva', grape: 'Nebbiolo', note: 'the red-label Riserva, declared only in some years' },
       { n: 'Barolo Falletto Vigna Le Rocche Riserva', grape: 'Nebbiolo', note: 'the Serralunga estate wine, his Barolo summit' },
       { n: 'Barbaresco Santo Stefano', grape: 'Nebbiolo', note: 'from bought Neive fruit, the historic bottling that built the name' },
       { n: 'Roero Arneis', grape: 'Arneis', note: 'an early serious treatment of the Roero white' }
@@ -5885,7 +5885,7 @@ var WINE_PRODUCERS = [
       { n: 'Rarity', grape: 'Pinot Bianco', note: 'released around a decade after the vintage from the cellar\'s library' }
     ],
     traps: [
-      'In Alto Adige co-operatives make much of the best wine: they are not a lesser tier',
+      'In Alto Adige co-operatives make much of the top wine: they are not a lesser tier',
       'Terlaner is simply the German form of Terlano'
     ]
   },
@@ -6088,7 +6088,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards on the gravel plain of the Campo Rotaliano and on slopes at Fontanasanta, farmed biodynamically.',
     style: 'Amphora and cement, whole bunches, and a deliberate retreat from barrique: clear, savoury, unpolished.',
     t: 'Teroldego rethought: dark berry, iron, herbs, tannin left uncombed',
-    why: 'Elisabetta Foradori is the reference for Teroldego and for Italian amphora winemaking outside Friuli.',
+    why: 'Foradori is the reference for Teroldego and for Italian amphora winemaking outside Friuli.',
     wines: [
       { n: 'Granato', grape: 'Teroldego', note: 'the old-vine wine that showed Teroldego could be serious' },
       { n: 'Sgarzon', grape: 'Teroldego', note: 'amphora-aged and lighter-framed' },
@@ -6125,7 +6125,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards in Barbaresco including Sorì San Lorenzo, Sori Tildìn and Costa Russi, plus Sperss in Serralunga d\'Alba and Conteisa in La Morra; further estates in Montalcino and Bolgheri.',
     style: 'French oak, rigorous selection and low yields: dark-fruited, polished Nebbiolo with international reach.',
     t: 'Polished modern Nebbiolo: dark fruit, spice, French-oak sheen',
-    why: 'Angelo Gaja took Barbaresco from a lesser Barolo to a wine priced above it, and his single-vineyard and declassification decisions are standard exam material.',
+    why: 'The Gaja family took Barbaresco from a lesser Barolo to a wine priced above it, and his single-vineyard and declassification decisions are standard exam material.',
     wines: [
       { n: 'Barbaresco', grape: 'Nebbiolo', note: 'the multi-parcel Barbaresco, still the house\'s calling card' },
       { n: 'Sorì Tildìn', grape: 'Nebbiolo', note: 'the most structured of the three single vineyards' },
@@ -6234,7 +6234,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards in the Collio and Isonzo around Villanova di Farra.',
     style: 'Blended whites of texture and ripeness, labelled outside the DOC by choice.',
     t: 'Ripe pear, acacia, salted almond: Friuli\'s white blend at full volume',
-    why: 'Vintage Tunina showed that a Friulian blend could stand with Italy\'s best whites, and it is bottled as IGT rather than DOC.',
+    why: 'Vintage Tunina showed that a Friulian blend could be priced with Italy\'s top whites, and it is bottled as IGT rather than DOC.',
     wines: [
       { n: 'Vintage Tunina', grape: 'white blend', note: 'Chardonnay, Sauvignon, Ribolla Gialla, Malvasia and Picolit, first made in 1975' },
       { n: 'Where the Dreams Have No End', grape: 'Chardonnay', note: 'the oaked Chardonnay under a deliberately untranslatable name' },
@@ -6395,7 +6395,7 @@ var WINE_PRODUCERS = [
     t: 'Serralunga\'s iron spine: tar, dried cherry, tannin that waits a decade',
     why: 'Vigna Rionda is Serralunga\'s most examinable cru, and Massolino is the name attached to it today.',
     wines: [
-      { n: 'Barolo Vigna Rionda Riserva', grape: 'Nebbiolo', note: 'released around ten years after the vintage, the modern benchmark for the cru' },
+      { n: 'Barolo Vigna Rionda Riserva', grape: 'Nebbiolo', note: 'released around ten years after the vintage, the cru\'s modern reference' },
       { n: 'Barolo Margheria', grape: 'Nebbiolo', note: 'the more perfumed Serralunga parcel' },
       { n: 'Barolo Serralunga d\'Alba', grape: 'Nebbiolo', note: 'the commune blend, a clean lesson in Serralunga character' }
     ],
@@ -6411,7 +6411,7 @@ var WINE_PRODUCERS = [
     holdings: 'A handful of hectares of old vines around Buttrio, worked by Enzo Pontoni almost single-handed.',
     style: 'Punishing yields, old vines and barrique: whites of extraordinary concentration in tiny quantity.',
     t: 'Concentration without weight: white peach, almond, salt and oil',
-    why: 'The cult name of the Friulian hills and the counter-argument to the idea that Friulian whites are only about freshness.',
+    why: 'The scarcest name of the Friulian hills and the counter-argument to the idea that Friulian whites are only about freshness.',
     wines: [
       { n: 'Friulano', grape: 'Friulano', note: 'the estate\'s calling card and the grape\'s high-water mark' },
       { n: 'Ribolla Gialla', grape: 'Ribolla Gialla', note: 'made without skin contact, against the Oslavia fashion' },
@@ -6431,7 +6431,7 @@ var WINE_PRODUCERS = [
     t: 'Dried mountain Nebbiolo: fig, cherry liqueur, alpine bitterness underneath',
     why: 'Sforzato di Valtellina is the north\'s other appassimento red, and 5 Stelle is the bottling it is taught with.',
     wines: [
-      { n: 'Sfursat di Valtellina 5 Stelle', grape: 'Nebbiolo', note: 'the benchmark for Valtellina\'s dried-grape red' },
+      { n: 'Sfursat di Valtellina 5 Stelle', grape: 'Nebbiolo', note: 'the most widely known Valtellina dried-grape red' },
       { n: 'Valtellina Superiore Inferno', grape: 'Nebbiolo', note: 'the hottest and most concentrated subzone' },
       { n: 'Valtellina Superiore Grumello', grape: 'Nebbiolo', note: 'the lighter everyday bottling' }
     ],
@@ -6500,7 +6500,7 @@ var WINE_PRODUCERS = [
     t: 'Bussia\'s amphitheatre in three voices: rose, dried herb, patient tannin',
     why: 'Aldo left his brother\'s firm in 1969 and built the other half of the Conterno story; Granbussia is the cru-blend Riserva examiners set against Monfortino.',
     wines: [
-      { n: 'Barolo Riserva Granbussia', grape: 'Nebbiolo', note: 'a blend of Romirasco, Cicala and Colonnello declared only in the best years' },
+      { n: 'Barolo Riserva Granbussia', grape: 'Nebbiolo', note: 'a blend of Romirasco, Cicala and Colonnello declared only in some years' },
       { n: 'Barolo Cicala', grape: 'Nebbiolo', note: 'the softer, more perfumed of the named Bussia parcels' },
       { n: 'Barolo Colonnello', grape: 'Nebbiolo', note: 'the firmer parcel, usually the longer wait' }
     ],
@@ -6572,7 +6572,7 @@ var WINE_PRODUCERS = [
     why: 'Renato Ratti surveyed and drew the first detailed map of Barolo\'s vineyards in the 1970s, the ancestor of today\'s MGA system.',
     wines: [
       { n: 'Barolo Marcenasco', grape: 'Nebbiolo', note: 'the La Morra wine that carried the new approach' },
-      { n: 'Barolo Rocche dell\'Annunziata', grape: 'Nebbiolo', note: 'La Morra\'s most celebrated site' },
+      { n: 'Barolo Rocche dell\'Annunziata', grape: 'Nebbiolo', note: 'La Morra\'s most widely known site' },
       { n: 'Barolo Conca', grape: 'Nebbiolo', note: 'a small amphitheatre parcel in the same commune' }
     ],
     traps: [
@@ -6589,7 +6589,7 @@ var WINE_PRODUCERS = [
     why: 'A traditionalist maceration regime of unusual length, and an estate holding top crus in both Barbaresco and Barolo.',
     wines: [
       { n: 'Barbaresco Pajé', grape: 'Nebbiolo', note: 'the home cru and the estate\'s clearest statement' },
-      { n: 'Barbaresco Crichët Pajé', grape: 'Nebbiolo', note: 'an old-vine selection made only in exceptional years' },
+      { n: 'Barbaresco Crichët Pajé', grape: 'Nebbiolo', note: 'an old-vine selection made only in some years' },
       { n: 'Barolo Pira', grape: 'Nebbiolo', note: 'the Castiglione Falletto holding treated identically' }
     ],
     traps: [
@@ -6606,7 +6606,7 @@ var WINE_PRODUCERS = [
     t: 'Yields cut to the bone: black cherry, violet, density that fills the glass',
     why: 'The clearest example of yield reduction as a house philosophy and a fixed point on the modernist side of the Barolo argument.',
     wines: [
-      { n: 'Barolo Brunate', grape: 'Nebbiolo', note: 'the cru shared with several great estates, here at maximum density' },
+      { n: 'Barolo Brunate', grape: 'Nebbiolo', note: 'the cru shared with several estates, here at maximum density' },
       { n: 'Barolo Cerequio', grape: 'Nebbiolo', note: 'the La Morra site straddling the Barolo boundary' },
       { n: 'Barolo La Serra', grape: 'Nebbiolo', note: 'the highest and most aromatic of the three' }
     ],
@@ -6622,9 +6622,9 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards at Illasi, east of the Classico zone, centred on Monte Lodoletta and planted at very high density.',
     style: 'Modern: long drying, new French barriques, extreme concentration, very late release.',
     t: 'Inky, opulent, modern: Amarone at maximum density',
-    why: 'The modern pole of Amarone, set against Quintarelli in every comparison, and a reminder that the best Amarone need not be Classico.',
+    why: 'The modern pole of Amarone, set against Quintarelli in every comparison, and a reminder that top Amarone need not be Classico.',
     wines: [
-      { n: 'Amarone della Valpolicella Monte Lodoletta', grape: 'Corvina-led blend', note: 'the modern benchmark for density in the appellation' },
+      { n: 'Amarone della Valpolicella Monte Lodoletta', grape: 'Corvina-led blend', note: 'the densest modern wine in the appellation' },
       { n: 'Valpolicella Superiore Monte Lodoletta', grape: 'Corvina-led blend', note: 'as concentrated as many estates\' Amarone' },
       { n: 'Vigna Sere', grape: 'Corvina-led blend', note: 'a sweet wine released long after the vintage' }
     ],
@@ -6642,7 +6642,7 @@ var WINE_PRODUCERS = [
     t: 'Pear skin, white flowers, a cold clean line: the modern Italian white begins here',
     why: 'Mario Schiopetto brought temperature control and reductive handling to Italy in the 1960s, which is where modern Italian white winemaking starts.',
     wines: [
-      { n: 'Collio Friulano', grape: 'Friulano', note: 'the benchmark for the modern unoaked style' },
+      { n: 'Collio Friulano', grape: 'Friulano', note: 'the standard example of the modern unoaked style' },
       { n: 'Collio Pinot Bianco', grape: 'Pinot Bianco', note: 'precise and mineral, the house\'s quiet triumph' },
       { n: 'Blanc des Rosis', grape: 'white blend', note: 'the estate\'s field-style blend' }
     ],
@@ -6695,7 +6695,7 @@ var WINE_PRODUCERS = [
     holdings: 'Fruit from the estate\'s own hillside vineyards above Negrar in the Classico zone.',
     style: 'Drying well into the spring, years in Slavonian botti, and release a decade or more after harvest.',
     t: 'Fig, balsamic, dried rose and sweet spice: weight carried without effort',
-    why: 'The traditional benchmark for Amarone, and the estate that declassifies to Rosso del Bepi in years it will not declare.',
+    why: 'The traditional reference for Amarone, and the estate that declassifies to Rosso del Bepi in years it will not declare.',
     wines: [
       { n: 'Amarone della Valpolicella Classico', grape: 'Corvina-led blend', note: 'declared only in years the family judges worthy' }
     ],
@@ -6712,9 +6712,9 @@ var WINE_PRODUCERS = [
     holdings: 'A single high-density vineyard at Illasi, east of the Classico zone.',
     style: 'Long drying, years in new French barriques, extreme extract and alcohol, released late.',
     t: 'Prune, cocoa and black cherry liqueur: Amarone at its most concentrated',
-    why: 'The modern benchmark for Amarone, always set against Quintarelli, and evidence that the best Amarone need not be Classico.',
+    why: 'The modern reference for Amarone, always set against Quintarelli, and evidence that top Amarone need not be Classico.',
     wines: [
-      { n: 'Amarone della Valpolicella Monte Lodoletta', grape: 'Corvina-led blend', note: 'the modern benchmark for concentration in the appellation' }
+      { n: 'Amarone della Valpolicella Monte Lodoletta', grape: 'Corvina-led blend', note: 'the most concentrated modern wine in the appellation' }
     ],
     traps: [
       'Illasi is outside the Valpolicella Classico zone',
@@ -6727,9 +6727,9 @@ var WINE_PRODUCERS = [
     country: 'Italy, Piedmont and the North', r: 'Barbaresco', sub: 'Neive',
     founded: '',
     holdings: 'From the Santo Stefano site at Neive, bought in as fruit rather than owned; under the MGA system the land falls within Albesani.',
-    style: 'No new oak, long cask ageing, and release as a red-label Riserva only in the finest years.',
+    style: 'No new oak, long cask ageing, and release as a red-label Riserva only in some years.',
     t: 'Rose petal, tar and white truffle: Neive at its most perfumed',
-    why: 'The standing proof that purchased fruit can make Italy\'s greatest wine, and the reference for Neive within Barbaresco.',
+    why: 'The standing proof that purchased fruit can make a top Italian wine, and the reference for Neive within Barbaresco.',
     wines: [
       { n: 'Barbaresco Santo Stefano Riserva', grape: 'Nebbiolo', note: 'the bottling on which Bruno Giacosa\'s reputation was built' }
     ],
@@ -6816,7 +6816,7 @@ var WINE_PRODUCERS = [
     t: 'Green apple, almond paste and chalk after ten years on the lees',
     why: 'The wine that makes Trento DOC examinable alongside Franciacorta, and the country\'s reference for extended lees ageing.',
     wines: [
-      { n: 'Giulio Ferrari Riserva del Fondatore', grape: 'Chardonnay', note: 'Italy\'s benchmark long-aged traditional-method wine' }
+      { n: 'Giulio Ferrari Riserva del Fondatore', grape: 'Chardonnay', note: 'Italy\'s most widely known long-aged traditional-method wine' }
     ],
     traps: [
       'Trento DOC, not Franciacorta: a different region and a different appellation',
@@ -6831,7 +6831,7 @@ var WINE_PRODUCERS = [
     holdings: 'A parcel at the crown of the La Grola hill in the Valpolicella Classico zone.',
     style: 'Fresh grapes rather than dried, fermented dry and aged in French oak.',
     t: 'Sour cherry, pepper and iron: Corvina without the drying rack',
-    why: 'The proof that Corvina alone can carry a serious dry red, and a reminder that the Veneto\'s best reds are often IGT.',
+    why: 'The proof that Corvina alone can carry a serious dry red, and a reminder that many of the Veneto\'s top reds are IGT.',
     wines: [
       { n: 'La Poja', grape: 'Corvina', note: 'a varietal Corvina from a single site, bottled as IGT' }
     ],
@@ -6850,7 +6850,7 @@ var WINE_PRODUCERS = [
     t: 'Dark cherry, tar and sweet spice: Barbaresco with a Burgundian address',
     why: 'Gaja\'s single vineyards proved Barbaresco could be priced and aged like first-rank Barolo, and their appellation status changed twice.',
     wines: [
-      { n: 'Sorì Tildìn', grape: 'Nebbiolo', note: 'named for Angelo Gaja\'s grandmother Clotilde' }
+      { n: 'Sorì Tildìn', grape: 'Nebbiolo', note: 'named for a Gaja grandmother, Clotilde' }
     ],
     traps: [
       'Bottled as Langhe Nebbiolo DOC from the 1996 vintage, returning to Barbaresco DOCG with 2013',
@@ -6900,7 +6900,7 @@ var WINE_PRODUCERS = [
     t: 'Sun-dried herb, black cherry and myrtle over warm island tannin',
     why: 'Turriga is the Sardinian red a candidate is expected to name, and Argiolas shows Tachis working south after Sassicaia.',
     wines: [
-      { n: 'Turriga', grape: 'Cannonau with Carignano, Bovale Sardo and Malvasia Nera', note: 'Sardinia\'s best known red blend' },
+      { n: 'Turriga', grape: 'Cannonau with Carignano, Bovale Sardo and Malvasia Nera', note: 'Sardinia\'s most widely known red blend' },
       { n: 'Costamolino', grape: 'Vermentino', note: 'the widely poured Vermentino di Sardegna' },
       { n: 'Korem', grape: 'Bovale with Carignano and Cannonau', note: 'the second serious red blend' }
     ],
@@ -6916,7 +6916,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards around Vittoria farmed without chemicals, with old alberello Frappato and Nero d\'Avola.',
     style: 'Natural, unfiltered, large old oak and cement; pale reds with aromatic lift rather than extract.',
     t: 'Wild strawberry, blood orange and thyme, pale and almost weightless',
-    why: 'The name that carried Frappato into the natural wine canon, and a family link to COS through her uncle Giusto Occhipinti.',
+    why: 'The name that carried Frappato into the natural wine canon, and a family link to COS through her uncle, one of its founders.',
     wines: [
       { n: 'Il Frappato', grape: 'Frappato', note: 'the varietal wine that made Frappato a sommelier staple' },
       { n: 'SP68 Rosso', grape: 'Frappato with Nero d\'Avola', note: 'named after the road past the winery, the everyday bottling' },
@@ -7047,10 +7047,10 @@ var WINE_PRODUCERS = [
     holdings: 'A mixed farm in the hills of the Castelli di Jesi zone, with vineyards among cereal and olive plantings.',
     style: 'Verdicchio matured in large old Slavonian casks, made for age rather than for immediate aromatic charm.',
     t: 'Lemon, almond skin and beeswax, dry and long, with a bitter almond finish',
-    why: 'The reference producer for Verdicchio dei Castelli di Jesi and for the claim that Italy\'s best ageworthy whites are not all in the north.',
+    why: 'The reference producer for Verdicchio dei Castelli di Jesi and for the claim that Italy\'s ageworthy whites are not all in the north.',
     wines: [
       { n: 'Villa Bucci Riserva', grape: 'Verdicchio', note: 'Verdicchio dei Castelli di Jesi Classico Riserva, the case for Verdicchio as a long-lived white' },
-      { n: 'Bucci Verdicchio dei Castelli di Jesi Classico', grape: 'Verdicchio', note: 'the unoaked benchmark of the zone' }
+      { n: 'Bucci Verdicchio dei Castelli di Jesi Classico', grape: 'Verdicchio', note: 'the zone\'s unoaked reference' }
     ],
     traps: [
       'Verdicchio dei Castelli di Jesi Riserva is DOCG; the base wine is DOC',
@@ -7154,11 +7154,11 @@ var WINE_PRODUCERS = [
     holdings: 'High vineyards around the hamlet of Ama in Gaiole, with named parcels bottled separately and a contemporary art programme in the cellars.',
     style: 'Elegant and cool-toned Sangiovese from altitude, with a celebrated Merlot made in a single small plot.',
     t: 'Cool red cherry, mint and wet stone from Gaiole\'s altitude',
-    why: 'Ama led the argument for single-vineyard Chianti Classico long before Gran Selezione existed, and L\'Apparita is the Italian Merlot benchmark after Masseto.',
+    why: 'Ama led the argument for single-vineyard Chianti Classico long before Gran Selezione existed, and L\'Apparita is the Italian Merlot most often named after Masseto.',
     wines: [
       { n: 'L\'Apparita', grape: 'Merlot', note: 'pure Merlot from one small parcel, the wine that showed Merlot could be great in Chianti' },
       { n: 'Chianti Classico Gran Selezione San Lorenzo', grape: 'Sangiovese with a little Merlot', note: 'the estate\'s principal Gran Selezione' },
-      { n: 'Chianti Classico Gran Selezione Vigneto Bellavista', grape: 'Sangiovese with Malvasia Nera', note: 'single-vineyard bottling from one of the estate\'s best sites' }
+      { n: 'Chianti Classico Gran Selezione Vigneto Bellavista', grape: 'Sangiovese with Malvasia Nera', note: 'single-vineyard bottling from one of the estate\'s own sites' }
     ],
     traps: [
       'Gran Selezione is a tier above Riserva, introduced in 2014, not a vineyard classification',
@@ -7174,7 +7174,7 @@ var WINE_PRODUCERS = [
     t: 'Sour cherry, leather, tobacco leaf and a dusty savour that never turns sweet',
     why: 'Named when the examiner wants the small traditionalist end of Montalcino rather than the estates with volume.',
     wines: [
-      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'a cult traditional Brunello made in tiny quantity' },
+      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'a traditional Brunello made in tiny quantity' },
       { n: 'Cerbaiona Rosso', grape: 'Sangiovese', note: 'the estate\'s earlier-drinking red' }
     ],
     traps: [
@@ -7302,7 +7302,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Serpico', grape: 'Aglianico', note: 'from old ungrafted vines, the estate\'s Aglianico statement' },
       { n: 'Taurasi Piano di Montevergine Riserva', grape: 'Aglianico', note: 'the estate inside the DOCG' },
-      { n: 'Fiano di Avellino Pietracalda', grape: 'Fiano', note: 'widely poured benchmark Fiano' },
+      { n: 'Fiano di Avellino Pietracalda', grape: 'Fiano', note: 'widely poured Fiano' },
       { n: 'Greco di Tufo Cutizzi', grape: 'Greco', note: 'the counterpart in Greco' }
     ],
     traps: [
@@ -7321,7 +7321,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Flaccianello della Pieve', grape: 'Sangiovese', note: 'pure Sangiovese IGT, first made in 1981, the Super Tuscan made with no Bordeaux grapes at all' },
       { n: 'Chianti Classico Gran Selezione Vigna del Sorbo', grape: 'Sangiovese', note: 'the estate\'s top wine inside the denomination' },
-      { n: 'Chianti Classico', grape: 'Sangiovese', note: 'the Panzano benchmark at annata level' }
+      { n: 'Chianti Classico', grape: 'Sangiovese', note: 'the Panzano reference at annata level' }
     ],
     traps: [
       'Not every Super Tuscan contains international varieties',
@@ -7373,7 +7373,7 @@ var WINE_PRODUCERS = [
     t: 'Red cherry, dried rose and warm ash, weightless but tightly drawn',
     why: 'Sits with Terre Nere and Graci as the trio used to demonstrate contrada difference on a single slope in a single vintage.',
     wines: [
-      { n: 'San Lorenzo', grape: 'Nerello Mascalese', note: 'the estate\'s most celebrated contrada' },
+      { n: 'San Lorenzo', grape: 'Nerello Mascalese', note: 'the estate\'s most widely known contrada' },
       { n: 'A Rina', grape: 'Nerello Mascalese', note: 'the blended entry red, named for the volcanic sand' },
       { n: 'Feudo', grape: 'Nerello Mascalese', note: 'a contrasting contrada from lower ground' }
     ],
@@ -7422,13 +7422,13 @@ var WINE_PRODUCERS = [
     country: 'Italy, Tuscany and the South', r: 'Chianti Classico', sub: 'Barberino Tavarnelle',
     founded: '',
     holdings: 'Two adjoining historic properties, Isole and Olena, joined into one estate in the western hills of Chianti Classico.',
-    style: 'Restrained and aromatic; Paolo De Marchi built a style of clarity rather than weight, and kept Syrah and Chardonnay as small experiments.',
+    style: 'Restrained and aromatic; The De Marchi family built a style of clarity rather than weight, and kept Syrah and Chardonnay as small experiments.',
     t: 'Red cherry, dried herb and violet, drawn fine rather than broad',
     why: 'The other founding pure-Sangiovese IGT alongside Flaccianello and Pergole Torte, and the standard reference for serious Vin Santo.',
     wines: [
       { n: 'Cepparello', grape: 'Sangiovese', note: 'pure Sangiovese IGT, first made in 1980, one of the original varietal Sangiovese Super Tuscans' },
-      { n: 'Chianti Classico', grape: 'Sangiovese with Canaiolo', note: 'a benchmark annata, long a wine list staple' },
-      { n: 'Vin Santo del Chianti Classico', grape: 'Trebbiano and Malvasia', note: 'among the most respected Vin Santo in Tuscany' },
+      { n: 'Chianti Classico', grape: 'Sangiovese with Canaiolo', note: 'an annata, long a wine list staple' },
+      { n: 'Vin Santo del Chianti Classico', grape: 'Trebbiano and Malvasia', note: 'among the most widely known Vin Santo in Tuscany' },
       { n: 'Collezione De Marchi Syrah', grape: 'Syrah', note: 'the estate\'s long-running international experiment' }
     ],
     traps: [
@@ -7457,12 +7457,12 @@ var WINE_PRODUCERS = [
     id: 'p-le-macchiole', p: 'Le Macchiole',
     country: 'Italy, Tuscany and the South', r: 'Bolgheri', sub: 'Toscana IGT',
     founded: '1983',
-    holdings: 'A family estate at Bolgheri built by Eugenio Campolmi and continued by Cinzia Merli, planted to single varieties rather than a blend.',
+    holdings: 'A family estate at Bolgheri built by Eugenio Campolmi and continued by his widow, planted to single varieties rather than a blend.',
     style: 'Varietal purity: one grape per wine, ripe but firmly drawn, French oak used with restraint.',
     t: 'Bolgheri without the blend: graphite, bramble and sea-herb from single varieties',
     why: 'The estate that proves a Bolgheri producer may choose IGT over the DOC in order to bottle single varieties the appellation does not favour.',
     wines: [
-      { n: 'Paleo Rosso', grape: 'Cabernet Franc', note: 'pure Cabernet Franc since the early 2000s, Italy\'s benchmark for the variety' },
+      { n: 'Paleo Rosso', grape: 'Cabernet Franc', note: 'pure Cabernet Franc since the early 2000s, Italy\'s most widely known example of the variety' },
       { n: 'Messorio', grape: 'Merlot', note: 'one of the few Italian Merlots spoken of with Masseto' },
       { n: 'Scrio', grape: 'Syrah', note: 'shows Bolgheri is not only about Bordeaux varieties' }
     ],
@@ -7534,7 +7534,7 @@ var WINE_PRODUCERS = [
     holdings: 'The Samperi property in the Marsala countryside plus vineyards on Pantelleria for Zibibbo.',
     style: 'Oxidative and unfortified where possible, solera-aged, deliberately at odds with commercial Marsala.',
     t: 'Walnut, dried apricot and sea salt: Marsala restored to its dry origins',
-    why: 'De Bartoli is how the Court teaches Marsala\'s classification and its decline, and Vecchio Samperi is the example of a great wine that deliberately forfeits its appellation.',
+    why: 'De Bartoli is how the Court teaches Marsala\'s classification and its decline, and Vecchio Samperi is the example of a top wine that deliberately forfeits its appellation.',
     wines: [
       { n: 'Vecchio Samperi', grape: 'Grillo', note: 'unfortified and solera-aged in the Marsala manner, sold without the denomination' },
       { n: 'Marsala Superiore Riserva', grape: 'Grillo', note: 'the estate\'s argument that Marsala can be a serious fortified wine' },
@@ -7605,7 +7605,7 @@ var WINE_PRODUCERS = [
     id: 'p-montenidoli', p: 'Montenidoli',
     country: 'Italy, Tuscany and the South', r: 'San Gimignano', sub: 'Vernaccia di San Gimignano DOCG',
     founded: '1965',
-    holdings: 'A high estate in the hills above San Gimignano farmed without chemicals by Elisabetta Fagiuoli since the mid 1960s.',
+    holdings: 'A high estate in the hills above San Gimignano farmed without chemicals by the same owner since the mid 1960s.',
     style: 'Vernaccia made in several registers, from fresh to skin-contact and oxidative, with texture and bitterness rather than fruit.',
     t: 'Almond skin, lemon pith and salt: Vernaccia with grip rather than perfume',
     why: 'Vernaccia di San Gimignano was Italy\'s first DOC in 1966 and is Tuscany\'s only white DOCG, which makes it a standing question.',
@@ -7627,7 +7627,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small high estate above Radda, bought by the steel manufacturer Sergio Manetti and run by his son Martino.',
     style: 'Sangiovese with a little Canaiolo and Colorino, aged in large casks and used barriques; pale, perfumed, cool and firm.',
     t: 'Radda in a glass: sour cherry, rosehip, dried herb and cold stone',
-    why: 'Montevertine renounced the Chianti Classico DOCG and sells everything as Toscana IGT. It is the purest case of a great estate rejecting its own appellation.',
+    why: 'Montevertine renounced the Chianti Classico DOCG and sells everything as Toscana IGT. It is the purest case of a leading estate rejecting its own appellation.',
     wines: [
       { n: 'Le Pergole Torte', grape: 'Sangiovese', note: 'first made in 1977, the first of the pure-Sangiovese cru bottlings that left the DOCG' },
       { n: 'Montevertine', grape: 'Sangiovese with Canaiolo and Colorino', note: 'the estate wine, the traditional Radda blend without white grapes' },
@@ -7643,7 +7643,7 @@ var WINE_PRODUCERS = [
     id: 'p-montevetrano', p: 'Montevetrano',
     country: 'Italy, Tuscany and the South', r: 'Campania', sub: 'Colli di Salerno IGT',
     founded: '',
-    holdings: 'A small property near Salerno begun by the photographer Silvia Imparato, with the first vintage in 1991.',
+    holdings: 'A small property near Salerno begun by a photographer, with the first vintage in 1991.',
     style: 'Cabernet Sauvignon and Merlot lifted by a share of Aglianico; polished, dark, made with consultant precision.',
     t: 'Cassis and graphite with an Aglianico shadow of ash and sour cherry',
     why: 'The southern answer to the Super Tuscan idea: a garage-scale IGT that outranked the region\'s DOCGs in price and attention.',
@@ -7719,7 +7719,7 @@ var WINE_PRODUCERS = [
     t: 'Dried cherry, blood orange, wild herb and warm stone from the Amiata side',
     why: 'The reference for the south eastern sector of Montalcino and for the argument that Rosso di Montalcino can be a serious wine rather than a declassification.',
     wines: [
-      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'the modern benchmark for traditional southern Montalcino' },
+      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'the modern reference for traditional southern Montalcino' },
       { n: 'Brunello di Montalcino Riserva', grape: 'Sangiovese', note: 'made only in vintages the estate judges worth it' },
       { n: 'Rosso di Montalcino', grape: 'Sangiovese', note: 'held far longer than the denomination requires, which is the house signature' }
     ],
@@ -7757,7 +7757,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Camartina', grape: 'Cabernet Sauvignon with Sangiovese', note: 'the estate\'s long-standing Super Tuscan' },
       { n: 'Batàr', grape: 'Chardonnay with Pinot Bianco', note: 'a rare serious white in a red denomination' },
-      { n: 'Chianti Classico', grape: 'Sangiovese', note: 'widely used as the benchmark for biodynamic Chianti Classico' }
+      { n: 'Chianti Classico', grape: 'Sangiovese', note: 'widely used as the standard example of biodynamic Chianti Classico' }
     ],
     traps: [
       'Batar is IGT: Chianti Classico DOCG is red wine only',
@@ -7768,10 +7768,10 @@ var WINE_PRODUCERS = [
     id: 'p-quintodecimo', p: 'Quintodecimo',
     country: 'Italy, Tuscany and the South', r: 'Campania', sub: 'Irpinia',
     founded: '2001',
-    holdings: 'A small estate at Mirabella Eclano founded by the oenology professor Luigi Moio, with separately farmed parcels for each wine.',
+    holdings: 'A small estate at Mirabella Eclano founded by an oenology professor, with separately farmed parcels for each wine.',
     style: 'Technically exacting and oak-framed but built on Irpinia\'s acidity; whites as serious as the reds.',
     t: 'Polished Irpinia: smoke, dark cherry and volcanic ash under a cool acid line',
-    why: 'Luigi Moio is one of the most cited academic voices in Italian oenology, which makes the estate a convenient hook for Taurasi\'s modern quality tier.',
+    why: 'Its founder is one of the most cited academic voices in Italian oenology, which makes the estate a convenient hook for Taurasi\'s modern quality tier.',
     wines: [
       { n: 'Taurasi Vigna Grande Cerzito', grape: 'Aglianico', note: 'the estate\'s top Taurasi' },
       { n: 'Exultet', grape: 'Fiano', note: 'barrel-fermented Fiano di Avellino, the argument for Fiano\'s ageability' },
@@ -7823,7 +7823,7 @@ var WINE_PRODUCERS = [
     holdings: 'Case Basse, a small west-facing property Gianfranco Soldera planted from scratch after 1972, farmed with a botanical garden between the rows.',
     style: 'Extremely low yields, long cask ageing in large Slavonian oak, no temperature control and no new wood; pale colour hiding enormous aromatic reach.',
     t: 'Pale garnet, dried rose, orange peel, forest floor: Sangiovese at its most transparent',
-    why: 'Soldera is the standing example that a wine can be the most sought-after in its zone and carry no DOCG at all. The estate withdrew from the consorzio and now labels Toscana IGT.',
+    why: 'Soldera is the standing example that a wine can sell on allocation in its zone and carry no DOCG at all. The estate withdrew from the consorzio and now labels Toscana IGT.',
     wines: [
       { n: 'Case Basse Sangiovese', grape: 'Sangiovese', note: 'labelled Toscana IGT since the estate left the Brunello consorzio, not Brunello' },
       { n: 'Case Basse Riserva (older vintages)', grape: 'Sangiovese', note: 'the historic Brunello Riserva bottlings that made the name' }
@@ -7855,7 +7855,7 @@ var WINE_PRODUCERS = [
     id: 'p-ornellaia', p: 'Tenuta dell\'Ornellaia',
     country: 'Italy, Tuscany and the South', r: 'Bolgheri', sub: 'Bolgheri Superiore DOC',
     founded: '1981',
-    holdings: 'An estate founded by Lodovico Antinori on the Bolgheri plain and lower slopes, now owned by Frescobaldi; the Masseto clay hill was originally part of it.',
+    holdings: 'An estate founded by a member of the Antinori family on the Bolgheri plain and lower slopes, now owned by Frescobaldi; the Masseto clay hill was originally part of it.',
     style: 'Bordeaux blend led by Cabernet Sauvignon with Merlot, Cabernet Franc and Petit Verdot; ripe, polished, generous.',
     t: 'Ripe cassis, plum and sweet spice with Bolgheri\'s warm herbal edge',
     why: 'Ornellaia is the second pillar of Bolgheri after Sassicaia and the case study in how a founder\'s estate can pass to a rival family and keep its identity.',
@@ -7866,7 +7866,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Ornellaia is Bolgheri Superiore DOC, not IGT',
-      'Lodovico Antinori founded it; his brother Piero ran Marchesi Antinori',
+      'A younger Antinori brother founded it; his elder brother ran Marchesi Antinori',
       'Masseto is now run as a separate estate, not a bottling of Ornellaia'
     ]
   },
@@ -7934,7 +7934,7 @@ var WINE_PRODUCERS = [
     t: 'Sun-warmed plum and cherry over sweet tobacco: the southern face of Montalcino',
     why: 'The dependable answer for Sant\'Angelo in Colle and for how altitude and exposure change Brunello within a single small zone.',
     wines: [
-      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'the classic benchmark for the southern, warmer expression' },
+      { n: 'Brunello di Montalcino', grape: 'Sangiovese', note: 'the classic reference for the southern, warmer expression' },
       { n: 'Brunello di Montalcino Riserva Vigna Paganelli', grape: 'Sangiovese', note: 'from an old planting, the estate\'s Riserva' },
       { n: 'Rosso di Montalcino', grape: 'Sangiovese', note: 'widely used as the teaching example of Rosso as a real wine' }
     ],
@@ -7949,7 +7949,7 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'The Incisa della Rocchetta estate at Castiglioncello di Bolgheri, where Cabernet was planted in the 1940s on stony inland slopes above the coastal plain.',
     style: 'Cabernet Sauvignon with Cabernet Franc, restrained and mediterranean rather than opulent; cedar and herb over fruit.',
-    t: 'Cassis, cedar and Mediterranean scrub: Italy\'s first Cabernet icon',
+    t: 'Cassis, cedar and Mediterranean scrub: Italy\'s first Bordeaux-style Cabernet of note',
     why: 'Sassicaia is the whole Super Tuscan arc in one name: private experiment, then table wine, then IGT, then in 1994 its own denomination inside Bolgheri.',
     wines: [
       { n: 'Sassicaia', grape: 'Cabernet Sauvignon with Cabernet Franc', note: 'Italy\'s first great Cabernet and the only wine with its own single-estate DOC' },
@@ -8025,7 +8025,7 @@ var WINE_PRODUCERS = [
     holdings: 'Selected Sangiovese parcels at the Isole e Olena estate in the western hills of Chianti Classico.',
     style: 'Pure Sangiovese in French oak, made for clarity and perfume rather than weight.',
     t: 'Red cherry, violet and dried herb, drawn fine and long rather than broad',
-    why: 'The third of the founding pure-Sangiovese IGTs, and the one most often used to show Paolo De Marchi\'s influence on modern Chianti Classico.',
+    why: 'The third of the founding pure-Sangiovese IGTs, and the one most often used to show the De Marchi family\'s influence on modern Chianti Classico.',
     wines: [
       { n: 'Cepparello', grape: 'Sangiovese', note: 'first made in 1980, one of the earliest varietal Sangiovese bottlings outside the DOCG' }
     ],
@@ -8092,7 +8092,7 @@ var WINE_PRODUCERS = [
     by: 'p-ornellaia',
     country: 'Italy, Tuscany and the South', r: 'Bolgheri', sub: 'Bolgheri Superiore DOC',
     founded: '',
-    holdings: 'The Ornellaia estate vineyards on the Bolgheri plain and lower slopes, founded by Lodovico Antinori and now owned by Frescobaldi.',
+    holdings: 'The Ornellaia estate vineyards on the Bolgheri plain and lower slopes, founded by a member of the Antinori family and now owned by Frescobaldi.',
     style: 'A full Bordeaux blend, Cabernet Sauvignon led, with Merlot, Cabernet Franc and Petit Verdot; ripe, dense, polished.',
     t: 'Ripe cassis, plum and graphite with sweet spice and warm coastal herb',
     why: 'The wine that proved Bolgheri was a region and not one estate, and the standard comparison against Sassicaia for blend composition.',
@@ -8165,7 +8165,7 @@ var WINE_PRODUCERS = [
     holdings: 'Hillside vineyards at Loreto Aprutino, from which only a small selection of the crop is ever bottled under the family name.',
     style: 'Aged in old large wood, released late, with a texture and longevity no other Trebbiano approaches.',
     t: 'Smoke, yellow apple, hay and salted lemon, still alive after decades',
-    why: 'Used to make the point that a humble denomination can contain a great wine, and that variety reputation is not a reliable guide.',
+    why: 'Used to make the point that a humble denomination can contain a top wine, and that variety reputation is not a reliable guide.',
     wines: [
       { n: 'Trebbiano d\'Abruzzo', grape: 'Trebbiano', note: 'the one wine that forces examiners to take Trebbiano seriously' }
     ],
@@ -8186,7 +8186,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Quinta da Pellada Carrocel', grape: 'Touriga Nacional from old vines', note: 'the estate\'s old-vine flagship red' },
       { n: 'Quinta de Saes Encruzado', grape: 'Encruzado', note: 'Dão\'s noble white, the grape the exam expects you to place' },
-      { n: 'Pape', grape: 'Dão field blend', note: 'a collaboration with Dirk Niepoort' }
+      { n: 'Pape', grape: 'Dão field blend', note: 'a collaboration with Niepoort' }
     ],
     traps: [
       'Encruzado belongs to Dão, not to Bairrada',
@@ -8236,7 +8236,7 @@ var WINE_PRODUCERS = [
     id: 'p-artadi', p: 'Artadi',
     country: 'Spain and Portugal', r: 'Rioja Alavesa', sub: 'Laguardia',
     founded: '1985',
-    holdings: 'Old parcels around Laguardia bottled individually, El Pison the most celebrated, with sister estates in Navarra and Alicante.',
+    holdings: 'Old parcels around Laguardia bottled individually, El Pison the most widely known, with sister estates in Navarra and Alicante.',
     style: 'Single-parcel Tempranillo in French oak, picked for fruit and site rather than for an ageing category.',
     t: 'Black cherry, violet and fine grain: Rioja rebuilt parcel by parcel',
     why: 'The bodega that resigned from the Rioja DOCa in 2015 over ageing categories taking precedence over site. It opens the whole Vinedo Singular argument.',
@@ -8366,8 +8366,8 @@ var WINE_PRODUCERS = [
     founded: '1980',
     holdings: 'Vineyards at Tudela de Duero, a short distance outside the Ribera del Duero boundary, so the wines carry the wider Castilla y León designation.',
     style: 'Savoury and precise rather than heavy, with French oak and a little Syrah in the blend.',
-    t: 'Savoury dark fruit and iron: the great Duero wine the DO map leaves outside',
-    why: 'Mariano Garcia made Vega Sicilia for decades and then built Mauro beyond the Ribera boundary, which makes it Spain\'s cleanest boundary-wine example.',
+    t: 'Savoury dark fruit and iron: the Duero wine the DO map leaves outside',
+    why: 'Its founder made Vega Sicilia for decades and then built Mauro beyond the Ribera boundary, which makes it Spain\'s cleanest boundary-wine example.',
     wines: [
       { n: 'Mauro', grape: 'Tempranillo with a little Syrah', note: 'the estate wine, made just outside the DO line' },
       { n: 'Terreus', grape: 'Tempranillo', note: 'the single-vineyard bottling, not a reserve tier' },
@@ -8418,7 +8418,7 @@ var WINE_PRODUCERS = [
     id: 'p-broadbent', p: 'Broadbent',
     country: 'Spain and Portugal', r: 'Madeira', sub: '',
     founded: '',
-    holdings: 'A label rather than a lodge: Madeira selected and bottled under the name of the importer Bartholomew Broadbent.',
+    holdings: 'A label rather than a lodge: Madeira selected and bottled under the name of its importer, Broadbent Selections.',
     style: 'Madeira bottled under the importer\'s own name, its single-cask bottlings each drawn from one cask of one harvest.',
     t: 'Caramel, orange peel and cutting acidity: one cask, bottled alone',
     why: 'The Madeira label of a specialist importer into North America, and a clean example of single-cask Madeira across the grape-named sweetness ladder.',
@@ -8465,7 +8465,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Laurel is the second wine, not a separate estate',
-      'Daphne Glorian is Swiss, not Catalan'
+      'The estate\'s founder is Swiss, not Catalan'
     ]
   },
   {
@@ -8475,7 +8475,7 @@ var WINE_PRODUCERS = [
     holdings: 'Terraced llicorella at Gratallops farmed biodynamically, with the separate Manyetes parcel at Gratallops.',
     style: 'Garnacha and Cariñena with small amounts of Cabernet and Syrah: savoury and structured rather than sweet, with a serious barrel-aged white.',
     t: 'Dry herb, dark cherry and hot stone: the Priorat that stayed savoury',
-    why: 'René Barbier is the founder of the modern Priorat group, and Clos Mogador was the first wine granted Catalonia\'s Vi de Finca Qualificada.',
+    why: 'Clos Mogador\'s founder led the modern Priorat group, and Clos Mogador was the first wine granted Catalonia\'s Vi de Finca Qualificada.',
     wines: [
       { n: 'Clos Mogador', grape: 'Garnacha and Cariñena with Cabernet Sauvignon and Syrah', note: 'one of the original five Clos wines of 1989' },
       { n: 'Nelin', grape: 'Garnacha Blanca-led white blend', note: 'the reference for serious white Priorat' },
@@ -8514,7 +8514,7 @@ var WINE_PRODUCERS = [
     t: 'Rose petal, wild strawberry and granite dust: Garnacha mistaken for Pinot Noir',
     why: 'The producers who made Sierra de Gredos examinable and reset what Spanish Garnacha is expected to taste like.',
     wines: [
-      { n: 'Rumbo al Norte', grape: 'Garnacha', note: 'a very high old parcel, the most sought of the range' },
+      { n: 'Rumbo al Norte', grape: 'Garnacha', note: 'a very high old parcel, the scarcest of the range' },
       { n: 'Las Umbrías', grape: 'Garnacha', note: 'a north-facing site, the clearest expression of altitude' },
       { n: 'La Bruja de Rozas', grape: 'Garnacha', note: 'the regional wine, the usual introduction to Gredos' }
     ],
@@ -8602,10 +8602,10 @@ var WINE_PRODUCERS = [
     founded: '1995',
     holdings: 'Old bush-vine Tinto Fino parcels at La Horra, farmed biodynamically, with the winery downstream at Quintanilla de Onesimo.',
     style: 'Very low yields and gentle whole-berry handling: dense, dark, polished Tinto Fino.',
-    t: 'Old-vine Tinto Fino: opaque, plush, biodynamic cult density',
-    why: 'Peter Sisseck\'s arrival made La Horra\'s old bush vines the reference parcels of Ribera del Duero and created the market for Spanish cult wine.',
+    t: 'Old-vine Tinto Fino: opaque, plush, biodynamic density',
+    why: 'The estate\'s founding made La Horra\'s old bush vines the reference parcels of Ribera del Duero and created the market for scarce, allocated Spanish wine.',
     wines: [
-      { n: 'Pingus', grape: 'Tinto Fino', note: 'first made in 1995, Spain\'s modern cult wine' },
+      { n: 'Pingus', grape: 'Tinto Fino', note: 'first made in 1995, Spain\'s modern allocated wine' },
       { n: 'Flor de Pingus', grape: 'Tinto Fino', note: 'the second wine, from a wider set of La Horra parcels' },
       { n: 'PSI', grape: 'Tinto Fino', note: 'a grower project buying and reviving old bush-vine fruit' }
     ],
@@ -8662,7 +8662,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'La Bota de Manzanilla', grape: 'Palomino', note: 'numbered single-cask flor wines from Sanlúcar' },
       { n: 'La Bota de Palo Cortado', grape: 'Palomino', note: 'selections of the style that resists definition' },
-      { n: 'Navazos-Niepoort', grape: 'Palomino', note: 'an unfortified Palomino table wine made with Dirk Niepoort' }
+      { n: 'Navazos-Niepoort', grape: 'Palomino', note: 'an unfortified Palomino table wine made with Niepoort' }
     ],
     traps: [
       'Equipo Navazos owns no vineyard: it selects and bottles',
@@ -8863,7 +8863,7 @@ var WINE_PRODUCERS = [
     t: 'Coconut, dried strawberry and sandalwood: American oak handled with patience',
     why: '890 and 904 are pure recall: both are Gran Reservas, and the numbers refer to 1890 and 1904, the founding and a later merger.',
     wines: [
-      { n: 'Gran Reserva 890', grape: 'Tempranillo with Graciano and Mazuelo', note: 'the top Gran Reserva, declared only in exceptional years' },
+      { n: 'Gran Reserva 890', grape: 'Tempranillo with Graciano and Mazuelo', note: 'the top Gran Reserva, declared only in some years' },
       { n: 'Gran Reserva 904', grape: 'Tempranillo with Graciano', note: 'the more frequently made Gran Reserva of the pair' },
       { n: 'Viña Ardanza Reserva', grape: 'Tempranillo with Garnacha', note: 'the house Reserva, a tier below the numbered wines' }
     ],
@@ -8882,7 +8882,7 @@ var WINE_PRODUCERS = [
     t: 'Sour cherry, tar and a wall of tannin: Baga with nothing sanded off',
     why: 'The producer who argued for Baga as a fine grape, and a dense source of exam facts: pe franco, and the clay against sand distinction that sets Bairrada\'s style.',
     wines: [
-      { n: 'Quinta do Ribeirinho Pé Franco', grape: 'Baga on ungrafted vines', note: 'pe franco means own-rooted, and the wine is the region\'s benchmark' },
+      { n: 'Quinta do Ribeirinho Pé Franco', grape: 'Baga on ungrafted vines', note: 'pe franco means own-rooted, and the wine is the region\'s reference' },
       { n: 'Vinha Pan', grape: 'Baga', note: 'a clay-soil single vineyard, dense and tannic' },
       { n: 'Vinha Barrosa', grape: 'Baga', note: 'old bush vines, the traditional face of Bairrada' }
     ],
@@ -8935,8 +8935,8 @@ var WINE_PRODUCERS = [
     founded: '1842',
     holdings: 'Quinta de Nápoles in the Tedo valley with old co-planted field-blend parcels in the Cima Corgo, alongside the shipping business in Gaia.',
     style: 'Fresher and more transparent than the classic houses: schist minerality and moderate weight in both the Ports and the table wines.',
-    t: 'Dirk Niepoort\'s fresher Douro, schist minerality over polish',
-    why: 'A Port shipper that became a table-wine house. Dirk Niepoort is the name examiners attach to the dry Douro revival and to lighter Port.',
+    t: 'The family\'s fresher Douro, schist minerality over polish',
+    why: 'A Port shipper that became a table-wine house. Niepoort is the name examiners attach to the dry Douro revival and to lighter Port.',
     wines: [
       { n: 'Batuta', grape: 'old-vine Douro field blend', note: 'the dense end of the dry Douro range' },
       { n: 'Redoma', grape: 'Douro field blend, made red, white and rose', note: 'the wine that argued for Douro table wine as a category' },
@@ -9074,7 +9074,7 @@ var WINE_PRODUCERS = [
       { n: 'Vallado 40 Year Old Tawny', grape: 'Douro field blend', note: 'from old family cask stocks' }
     ],
     traps: [
-      'Baixo Corgo is the westernmost and coolest subregion, not the finest for Vintage',
+      'Baixo Corgo is the westernmost and coolest subregion, not the main source of Vintage',
       'Tawny age statements of 10, 20, 30 and 40 years are blend averages'
     ]
   },
@@ -9141,7 +9141,7 @@ var WINE_PRODUCERS = [
     holdings: '',
     style: 'A shipper of Port and sherry from its first years, bottling across the Port categories from Late Bottled Vintage to declared Vintage.',
     t: 'The Don in silhouette: Port and sherry under one cape and hat',
-    why: 'Founded in London in 1790 by George Sandeman, it owns the Don, drawn in 1928 and called the oldest wine logo still in use: a standard recall question.',
+    why: 'Founded in London in 1790 by the Sandeman family, it owns the Don, drawn in 1928 and called the oldest wine logo still in use: a standard recall question.',
     wines: [
       { n: 'Sandeman Vintage Port', grape: 'Douro field blend', note: 'a declared-year bottling, aged in bottle and decanted off its crust' },
       { n: 'Sandeman Late Bottled Vintage', grape: 'Douro field blend', note: 'a single year bottled four to six years after the harvest' }
@@ -9161,7 +9161,7 @@ var WINE_PRODUCERS = [
     t: 'Black fruit, violet and firm grip: Vintage Port that refuses to be drunk early',
     why: 'The reference for Vintage Port structure, and the owner of Vargellas, the standard example of a single-quinta Vintage in an undeclared year.',
     wines: [
-      { n: 'Taylor Vintage Port', grape: 'a Douro field blend led by Touriga Nacional and Touriga Franca', note: 'the structural benchmark for the category' },
+      { n: 'Taylor Vintage Port', grape: 'a Douro field blend led by Touriga Nacional and Touriga Franca', note: 'the firmest in structure of the category' },
       { n: 'Quinta de Vargellas', grape: 'Douro field blend', note: 'the single-quinta Vintage released in undeclared years' },
       { n: 'Quinta de Vargellas Vinha Velha', grape: 'old-vine Douro field blend', note: 'made only in rare years from the estate\'s oldest plots' }
     ],
@@ -9185,7 +9185,7 @@ var WINE_PRODUCERS = [
       { n: 'Cardenal Palo Cortado VORS', grape: 'Palomino', note: 'a thirty-year certified solera of the hardest style to explain' }
     ],
     traps: [
-      'Macharnudo is a pago, one of the great albariza sites, not a village appellation',
+      'Macharnudo is a pago, one of the albariza sites, not a village appellation',
       'Inocente is fermented in butt rather than stainless steel, now unusual',
       'Palo Cortado arises from reclassification in cask, not from a grape or a site'
     ]
@@ -9199,7 +9199,7 @@ var WINE_PRODUCERS = [
     t: 'Leather, tobacco, dried cherry and sweet spice: released when ready, not when due',
     why: 'The reason Ribera del Duero permits Cabernet Sauvignon, and the reference point for Spanish ageing. Reserva Especial is the detail candidates miss.',
     wines: [
-      { n: 'Único', grape: 'Tinto Fino with Cabernet Sauvignon', note: 'Spain\'s benchmark red, held around a decade before release' },
+      { n: 'Único', grape: 'Tinto Fino with Cabernet Sauvignon', note: 'Spain\'s most widely known red, held around a decade before release' },
       { n: 'Único Reserva Especial', grape: 'Tinto Fino with Cabernet Sauvignon', note: 'a blend of several vintages, sold without a vintage year' },
       { n: 'Valbuena 5o', grape: 'Tinto Fino with Merlot', note: 'released in its fifth year from the same estate' }
     ],
@@ -9233,7 +9233,7 @@ var WINE_PRODUCERS = [
     founded: '1820',
     holdings: 'Quinta dos Malvedos above the Tua with Vale de Malhadas, held within the Symington family estates.',
     style: 'Rounder and sweeter at the finish than its stablemates, with a deep aged-tawny range.',
-    t: 'Blackcurrant, chocolate and warm spice: the sweetest hand among the great houses',
+    t: 'Blackcurrant, chocolate and warm spice: the sweetest hand among the large shippers',
     why: 'The principal Symington vintage house, and the standard contrast with Dow\'s drier finish. That pairing proves house style is measurable.',
     wines: [
       { n: 'Graham\'s Vintage Port', grape: 'Douro field blend', note: 'the sweeter pole of the classic vintage styles' },
@@ -9326,12 +9326,12 @@ var WINE_PRODUCERS = [
     by: 'p-la-rioja-alta',
     country: 'Spain and Portugal', r: 'Rioja', sub: 'Haro, Rioja Alta',
     founded: '1890',
-    holdings: 'Selected old Rioja Alta parcels held for the top wine and declared only in exceptional years.',
+    holdings: 'Selected old Rioja Alta parcels held for the top wine and declared only in some years.',
     style: 'American oak with repeated hand racking over many years: pale, sweetly spiced, dried-strawberry Rioja of great finesse.',
     t: 'Coconut, dried strawberry and sandalwood: the long way round to Rioja',
     why: 'The two numbered Gran Reservas are pure recall, and the numbers catch candidates who read them as vintages or as ages.',
     wines: [
-      { n: 'Gran Reserva 890', grape: 'Tempranillo with Graciano and Mazuelo', note: 'the house\'s top wine, made only in exceptional years' },
+      { n: 'Gran Reserva 890', grape: 'Tempranillo with Graciano and Mazuelo', note: 'the house\'s top wine, made only in some years' },
       { n: 'Gran Reserva 904', grape: 'Tempranillo with Graciano', note: 'the more frequently declared of the pair' }
     ],
     traps: [
@@ -9402,15 +9402,15 @@ var WINE_PRODUCERS = [
     holdings: 'Two old bush-vine Tinto Fino parcels at La Horra, farmed biodynamically, with the winery at Quintanilla de Onesimo.',
     style: 'Very low yields, gentle whole-berry work and French oak: opaque, dense and polished without being sweet.',
     t: 'Opaque black fruit, graphite and velvet: old bush vines pushed to the limit',
-    why: 'The wine that created the Spanish cult market and made La Horra a name. Examiners pair it against Unico to contrast modern and classical Ribera.',
+    why: 'The wine that created the Spanish market for scarce, allocated wine and made La Horra a name. Examiners pair it against Unico to contrast modern and classical Ribera.',
     wines: [
-      { n: 'Pingus', grape: 'Tinto Fino', note: 'first vintage 1995, Spain\'s first modern cult wine' },
+      { n: 'Pingus', grape: 'Tinto Fino', note: 'first vintage 1995, Spain\'s first modern allocated wine' },
       { n: 'Flor de Pingus', grape: 'Tinto Fino', note: 'the second wine, from a wider set of La Horra parcels' }
     ],
     traps: [
       'Tinto Fino is Tempranillo under its Ribera name',
       'PSI is a separate grower project, not a Pingus declassification',
-      'Peter Sisseck is Danish'
+      'The founder is Danish'
     ]
   },
   {
@@ -9421,7 +9421,7 @@ var WINE_PRODUCERS = [
     holdings: 'A plot of a couple of hectares inside the Noval amphitheatre above Pinhao, planted on its own ungrafted roots.',
     style: 'Vintage Port from ungrafted vines: darker, more concentrated and slower to open than the estate\'s main declaration.',
     t: 'From ungrafted vines: violet, black fruit, mythic concentration',
-    why: 'The most famous single plot in the Douro, and the standard question on ungrafted vines. It is declared separately from the main Noval Vintage.',
+    why: 'The most widely known single plot in the Douro, and the standard question on ungrafted vines. It is declared separately from the main Noval Vintage.',
     wines: [
       { n: 'Nacional Vintage Port', grape: 'Douro field blend on ungrafted vines', note: 'declared rarely and made in a few hundred cases at most' }
     ],
@@ -9439,7 +9439,7 @@ var WINE_PRODUCERS = [
     holdings: 'A single estate on the Duero at Valbuena de Duero, with Cabernet Sauvignon planted there since the nineteenth century.',
     style: 'Tinto Fino with Cabernet Sauvignon, moved through casks of many sizes and ages for years, then held in bottle until the house judges it ready.',
     t: 'Tempranillo and Cabernet held a decade before release: leather, tobacco, eternal',
-    why: 'Spain\'s benchmark red and the reason Cabernet Sauvignon is permitted in Ribera del Duero. Candidates must separate Unico from Reserva Especial and Valbuena.',
+    why: 'Spain\'s most widely known red and the reason Cabernet Sauvignon is permitted in Ribera del Duero. Candidates must separate Unico from Reserva Especial and Valbuena.',
     wines: [
       { n: 'Único', grape: 'Tinto Fino with Cabernet Sauvignon', note: 'released around a decade after the vintage, and only in accepted years' },
       { n: 'Único Reserva Especial', grape: 'Tinto Fino with Cabernet Sauvignon', note: 'a blend of several vintages, sold with no vintage on the label' }
@@ -9515,8 +9515,8 @@ var WINE_PRODUCERS = [
     t: 'Heiligenstein Riesling and Lamm Grüner: spice, stone fruit, Kamptal polish',
     why: 'The Kamptal\'s leading estate and a major holder of Heiligenstein, the vineyard that anchors any question about Austrian Riesling outside the Wachau',
     wines: [
-      { n: 'Riesling Ried Zöbinger Heiligenstein Alte Reben', grape: 'Riesling', note: 'Austria\'s most famous Riesling vineyard, from old vines' },
-      { n: 'Grüner Veltliner Ried Lamm', grape: 'Grüner Veltliner', note: 'The benchmark loess Grüner of the Kamptal' },
+      { n: 'Riesling Ried Zöbinger Heiligenstein Alte Reben', grape: 'Riesling', note: 'Austria\'s most widely known Riesling vineyard, from old vines' },
+      { n: 'Grüner Veltliner Ried Lamm', grape: 'Grüner Veltliner', note: 'The loess Grüner of the Kamptal' },
       { n: 'Brut Reserve', grape: 'Pinot Noir, Chardonnay and Grüner Veltliner', note: 'Traditional method Austrian sparkling, the reference under Sekt Austria' },
       { n: 'Riesling Heiligenstein Lyra', grape: 'Riesling', note: 'Named for the Lyre trellis used in the parcel, a viticulture question in a bottle' }
     ],
@@ -9549,7 +9549,7 @@ var WINE_PRODUCERS = [
     holdings: 'Based at Tenterden in Kent, where the first vines on the site were planted in 1977; its Kit\'s Coty vineyard faces south on the chalk of the North Downs.',
     style: 'Mainly traditional-method sparkling wine, with still wines beside it; the Rosé is a non-vintage blend led by Chardonnay and Pinot Noir.',
     t: 'Crisp red fruit and bright acidity: Kent traditional-method rosé',
-    why: 'One of the best known English sparkling houses, and the readiest proof that England makes sparkling wine by the traditional method from the Champagne grapes, still wine beside it.',
+    why: 'One of the largest English sparkling houses, and the readiest proof that England makes sparkling wine by the traditional method from the Champagne grapes, still wine beside it.',
     wines: [
       { n: 'Rosé Brut', grape: 'Chardonnay, Pinot Noir and Meunier, with a little Pinot Blanc and Early Pinot Noir', note: 'the non-vintage traditional-method rosé' },
       { n: 'Kit\'s Coty Chardonnay', grape: 'Chardonnay', note: 'a still wine from the North Downs chalk, wild-fermented in old French oak' },
@@ -9607,7 +9607,7 @@ var WINE_PRODUCERS = [
     why: 'The clearest example of the foreign capital that reopened Tokaj after 1989, and a useful cross-reference: the same owner holds Château Pichon Baron in Pauillac.',
     wines: [
       { n: 'Tokaji Aszú 6 Puttonyos', grape: 'Furmint, Hárslevelű and Sárga Muskotály', note: 'The estate\'s flagship sweet wine' },
-      { n: 'Kapi Vineyard Aszú', grape: 'Furmint and Harslevelu', note: 'A single-vineyard Aszu from the estate\'s best parcel' },
+      { n: 'Kapi Vineyard Aszú', grape: 'Furmint and Harslevelu', note: 'A single-vineyard Aszu from the estate\'s top parcel' },
       { n: 'Dry Furmint', grape: 'Furmint', note: 'Part of the modern dry Furmint movement the region now depends on' },
       { n: 'Late Harvest', grape: 'Furmint and Harslevelu', note: 'A lighter sweet style below Aszu, made without the puttonyos process' }
     ],
@@ -9646,9 +9646,9 @@ var WINE_PRODUCERS = [
     t: 'Terrace fruit at scale: grapefruit, white pepper, clean Wachau typicity',
     why: 'The co-operative that farms a large part of the Wachau and therefore shapes what the region tastes like in export markets. It is the standard example of a high quality co-operative outside Italy and Burgundy.',
     wines: [
-      { n: 'Riesling Ried Achleiten Smaragd', grape: 'Riesling', note: 'Co-operative access to one of the Wachau\'s finest terraces' },
+      { n: 'Riesling Ried Achleiten Smaragd', grape: 'Riesling', note: 'Co-operative access to a single Wachau terrace' },
       { n: 'Grüner Veltliner Terrassen Federspiel', grape: 'Grüner Veltliner', note: 'The volume wine that defines Federspiel for most drinkers' },
-      { n: 'Grüner Veltliner Ried Kellerberg Smaragd', grape: 'Grüner Veltliner', note: 'The top tier from the co-operative\'s best contracted parcels' }
+      { n: 'Grüner Veltliner Ried Kellerberg Smaragd', grape: 'Grüner Veltliner', note: 'The top tier from the co-operative\'s top contracted parcels' }
     ],
     traps: [
       'It was formerly named Freie Weingartner Wachau, so older lists and older bottles carry a different name',
@@ -9663,10 +9663,10 @@ var WINE_PRODUCERS = [
     holdings: 'Parcels in Niederhauser Hermannshöhle, Schlossbockelheimer Felsenberg and Kupfergrube, Norheimer Dellchen and Kirschheck, with the Oberhauser Brucke held as a monopole.',
     style: 'Crystalline and precise, sitting between the weightlessness of the Mosel and the breadth of the Rheingau, with the Nahe\'s mixed volcanic and slate soils showing as stone rather than fruit.',
     t: 'Crystalline Riesling, stone fruit over volcanic-slate precision',
-    why: 'The estate that made the Nahe examinable in its own right rather than as a bridge between Mosel and Rheinhessen, and the owner of the region\'s benchmark vineyard and its best known monopole.',
+    why: 'The estate that made the Nahe examinable in its own right rather than as a bridge between Mosel and Rheinhessen, and the owner of the Hermannshöhle and of a monopole.',
     wines: [
-      { n: 'Niederhäuser Hermannshöhle Riesling GG', grape: 'Riesling', note: 'The Nahe\'s most celebrated vineyard, dry at the top of the VDP pyramid' },
-      { n: 'Oberhäuser Brücke Riesling Spätlese', grape: 'Riesling', note: 'A monopole, the source of the estate\'s finest sweet wines and Eiswein' },
+      { n: 'Niederhäuser Hermannshöhle Riesling GG', grape: 'Riesling', note: 'The Nahe\'s most widely known vineyard, dry at the top of the VDP pyramid' },
+      { n: 'Oberhäuser Brücke Riesling Spätlese', grape: 'Riesling', note: 'A monopole, the source of the estate\'s top sweet wines and Eiswein' },
       { n: 'Schlossböckelheimer Kupfergrube Riesling GG', grape: 'Riesling', note: 'Volcanic soil from a former copper mine, the firmest of the sites' },
       { n: 'Norheimer Dellchen Riesling GG', grape: 'Riesling', note: 'Steep volcanic and slate terraces, spicier and broader' }
     ],
@@ -9719,8 +9719,8 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'Ungrafted old-vine parcels in Erdener Pralat, Erdener Treppchen, Urziger Wurzgarten, Wehlener Sonnenuhr, Graacher Himmelreich and Bernkasteler Lay.',
     style: 'Ripe, generous and spicy, with the volcanic red sandstone of Urzig set deliberately against the blue slate of Wehlen; long ageing in traditional Fuder.',
-    t: 'Ungrafted old vines across the great Mosel sites: spice, slate, ripe drive',
-    why: 'Ernst Loosen is the most visible international advocate for Mosel Riesling and the estate is the usual example of one grower holding parcels in several of the region\'s top vineyards at once.',
+    t: 'Ungrafted old vines across the Mosel\'s steep sites: spice, slate, ripe drive',
+    why: 'The estate is the most visible international advocate for Mosel Riesling and the estate is the usual example of one grower holding parcels in several of the region\'s top vineyards at once.',
     wines: [
       { n: 'Erdener Prälat Riesling Auslese', grape: 'Riesling', note: 'The warm red-slate amphitheatre, the estate\'s most concentrated site' },
       { n: 'Ürziger Würzgarten Riesling Spätlese', grape: 'Riesling', note: 'Red volcanic sandstone giving the spice that names the vineyard' },
@@ -9806,7 +9806,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Ausbruch is legally tied to Rust: once a rung between Beerenauslese and Trockenbeerenauslese, it is now Ruster Ausbruch DAC, at Trockenbeerenauslese must weight from the 2020 vintage',
       'Blaufränkisch is the same grape as Kékfrankos in Hungary and Lemberger in Germany',
-      'Several Triebaumer families make wine in Rust, including Paul Triebaumer and Gunter Triebaumer'
+      'Several Triebaumer families make wine in Rust, including two other Triebaumer houses'
     ]
   },
   {
@@ -9819,7 +9819,7 @@ var WINE_PRODUCERS = [
     why: 'The estate that carries Santorini\'s oldest vine material, which makes it the reference for the island\'s own-rooted, never-replanted viticulture and for Vinsanto held in cask far longer than any commercial logic requires.',
     wines: [
       { n: 'Santorini Assyrtiko', grape: 'Assyrtiko', note: 'From the island\'s oldest vine material' },
-      { n: 'Vinsanto 20 Years Barrel Aged', grape: 'Assyrtiko and Aidani', note: 'Sun-dried and cask-aged for two decades, the island\'s sweet benchmark' },
+      { n: 'Vinsanto 20 Years Barrel Aged', grape: 'Assyrtiko and Aidani', note: 'Sun-dried and cask-aged for two decades, the island\'s sweet reference' },
       { n: 'Estate Argyros Cuvée Monsignori', grape: 'Assyrtiko', note: 'A single-vineyard wine from ungrafted pre-phylloxera vines' }
     ],
     traps: [
@@ -9834,10 +9834,10 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'Terraced parcels on primary rock at Loibenberg, Kellerberg, Steinertal and Durnsteiner Liebenberg, with loess sites for Grüner Veltliner lower down.',
     style: 'The powerful end of the Wachau: high alcohol Smaragd wines of exotic stone fruit and extract, built to age rather than to refresh.',
-    t: 'Baroque power: exotic stone fruit on gneiss, Austria\'s benchmark',
+    t: 'Baroque power: exotic stone fruit on gneiss, from the Wachau',
     why: 'The estate that defined the ripe Smaragd style and the first name in any Wachau question. It is also the clearest illustration of how much alcohol and extract the Smaragd category permits.',
     wines: [
-      { n: 'Riesling Ried Kellerberg Smaragd', grape: 'Riesling', note: 'The estate\'s most quoted wine and the Wachau\'s benchmark gneiss site' },
+      { n: 'Riesling Ried Kellerberg Smaragd', grape: 'Riesling', note: 'The estate\'s most quoted wine and the Wachau\'s gneiss site' },
       { n: 'Riesling Ried Loibenberg Smaragd', grape: 'Riesling', note: 'Warmer and broader, the direct Kellerberg comparison' },
       { n: 'Grüner Veltliner Ried Kellerberg Smaragd', grape: 'Grüner Veltliner', note: 'Grüner at full Smaragd weight, the test of whether a taster still finds the pepper' },
       { n: 'Unendlich', grape: 'Riesling', note: 'A selection made only in vintages the estate judges suitable' }
@@ -9877,7 +9877,7 @@ var WINE_PRODUCERS = [
     why: 'The Saar estate after Egon Müller that candidates are expected to name, and a dependable example of Eiswein production in a region cold enough to make it more than an accident.',
     wines: [
       { n: 'Saarburger Rausch Riesling Auslese', grape: 'Riesling', note: 'The home vineyard, with gold capsule and long gold capsule selections above it' },
-      { n: 'Ockfener Bockstein Riesling Kabinett', grape: 'Riesling', note: 'The Saar\'s best known Einzellage after Scharzhofberg' },
+      { n: 'Ockfener Bockstein Riesling Kabinett', grape: 'Riesling', note: 'The Saar\'s most widely known Einzellage after Scharzhofberg' },
       { n: 'Saarburger Rausch Riesling Eiswein', grape: 'Riesling', note: 'The Saar\'s cold autumns make this estate a regular Eiswein source' }
     ],
     traps: [
@@ -9889,12 +9889,12 @@ var WINE_PRODUCERS = [
     id: 'p-franz-hirtzberger', p: 'Franz Hirtzberger',
     country: 'Germany, Austria and Central Europe', r: 'Wachau', sub: 'Spitz',
     founded: '',
-    holdings: 'Terraced vineyards in the western Wachau, including the Singerriedel at Spitz for Riesling, with Honivogl its most famous Grüner Veltliner site.',
+    holdings: 'Terraced vineyards in the western Wachau, including the Singerriedel at Spitz for Riesling, with Honivogl its most widely known Grüner Veltliner site.',
     style: 'Ripe and full at Smaragd level yet dry: Grüner Veltliner of pear, quince and white pepper over stone, and Riesling from the Singerriedel.',
     t: 'Spitz Smaragd: ripe pear, quince, white pepper, rich yet dry',
     why: 'One of the estates that define the Wachau and the name a candidate attaches to the Singerriedel, in the upriver, western part of the valley; a clean way into what Smaragd means in the glass.',
     wines: [
-      { n: 'Grüner Veltliner Honivogl Smaragd', grape: 'Grüner Veltliner', note: 'The estate\'s most famous Grüner, ripe, powerful and dry' },
+      { n: 'Grüner Veltliner Honivogl Smaragd', grape: 'Grüner Veltliner', note: 'The estate\'s most widely known Grüner, ripe, powerful and dry' },
       { n: 'Riesling Singerriedel Smaragd', grape: 'Riesling', note: 'The Riesling site named with the estate among the Wachau\'s leading rieds' }
     ],
     traps: [
@@ -9912,7 +9912,7 @@ var WINE_PRODUCERS = [
     t: 'Brauneberg silk: peach blossom, wet stone, sweetness that weighs nothing',
     why: 'The reference estate for Brauneberg, the middle Mosel village renamed from Dusemond in 1925, whose vineyards face the village across the river',
     wines: [
-      { n: 'Brauneberger Juffer-Sonnenuhr Riesling Auslese', grape: 'Riesling', note: 'The estate\'s finest parcel, with gold capsule selections above it' },
+      { n: 'Brauneberger Juffer-Sonnenuhr Riesling Auslese', grape: 'Riesling', note: 'The estate\'s top parcel, with gold capsule selections above it' },
       { n: 'Brauneberger Juffer Riesling Spätlese', grape: 'Riesling', note: 'The larger surrounding site, the standard comparison bottling' }
     ],
     traps: [
@@ -9930,7 +9930,7 @@ var WINE_PRODUCERS = [
     t: 'Thalassitis Assyrtiko and Nemea Agiorgitiko from one restless house',
     why: 'The producer that lets one name cover both of Greece\'s key answers: Assyrtiko on Santorini and Agiorgitiko at Nemea. Useful when an examiner asks a candidate to link the islands to the mainland.',
     wines: [
-      { n: 'Thalassitis', grape: 'Assyrtiko', note: 'The estate\'s dry Santorini and one of the category\'s best known names' },
+      { n: 'Thalassitis', grape: 'Assyrtiko', note: 'The estate\'s dry Santorini and one of the category\'s most widely known names' },
       { n: 'Assyrtiko Wild Ferment', grape: 'Assyrtiko', note: 'Barrel and acacia fermented, the argument for oak on Assyrtiko' },
       { n: 'Gaia Estate', grape: 'Agiorgitiko', note: 'Nemea at its most structured and ageworthy' },
       { n: 'Thalassitis Submerged', grape: 'Assyrtiko', note: 'Aged in the sea off Santorini, a deliberate provocation' }
@@ -9986,7 +9986,7 @@ var WINE_PRODUCERS = [
     t: 'Escherndorfer Lump: Silvaner of pear and earth, sweet wines of rare clarity',
     why: 'The Franken estate a candidate should be able to name, and the standard answer for serious dry Silvaner, the variety that defines the region.',
     wines: [
-      { n: 'Escherndorfer Lump Silvaner GG', grape: 'Silvaner', note: 'The benchmark for dry Franken Silvaner' },
+      { n: 'Escherndorfer Lump Silvaner GG', grape: 'Silvaner', note: 'The standard example of dry Franken Silvaner' },
       { n: 'Escherndorfer Lump Riesling Trockenbeerenauslese', grape: 'Riesling', note: 'Botrytis wines that regularly outscore the region\'s expectations' },
       { n: 'Escherndorfer Lump Silvaner Beerenauslese', grape: 'Silvaner', note: 'Sweet Silvaner, a variety candidates rarely place in a sweet context' }
     ],
@@ -10003,7 +10003,7 @@ var WINE_PRODUCERS = [
     holdings: 'Holdings in Wehlener Sonnenuhr, Graacher Himmelreich, Graacher Domprobst, Zeltinger Sonnenuhr and Bernkasteler Badstube, all on blue Devonian slate.',
     style: 'Reductive and faintly spritzy in youth, often unapproachable for years, then turning to honey, smoke and slate over several decades.',
     t: 'Feather-light, spritzy youth ageing into honeyed slate for decades',
-    why: 'The benchmark producer for classical fruity-styled Mosel Riesling and the name attached to the Wehlener Sonnenuhr. The house is also the standard illustration of capsule colour marking selections within one Prädikat.',
+    why: 'The standard example of classical fruity-styled Mosel Riesling and the name attached to the Wehlener Sonnenuhr. The house is also the standard illustration of capsule colour marking selections within one Prädikat.',
     wines: [
       { n: 'Wehlener Sonnenuhr Riesling Spätlese', grape: 'Riesling', note: 'The single most quoted Mosel Spätlese on any wine list' },
       { n: 'Wehlener Sonnenuhr Riesling Auslese', grape: 'Riesling', note: 'Gold capsule and long gold capsule mark the finer selections of the same Prädikat' },
@@ -10041,7 +10041,7 @@ var WINE_PRODUCERS = [
     holdings: 'A single estate vineyard on sandy soils at Epanomi, on a peninsula south of Thessaloniki, planted to Malagousia, Assyrtiko and international varieties.',
     style: 'Polished and aromatic, with Malagousia\'s peach and jasmine as the house signature and clean barrel work on the whites.',
     t: 'Malagousia rescued from extinction: peach, jasmine, Epanomi freshness',
-    why: 'Vangelis Gerovassiliou is the standard answer to a question about saving a Greek variety. Malagousia went from a handful of surviving vines to a national white, and this estate did it.',
+    why: 'Ktima Gerovassiliou is the standard answer to a question about saving a Greek variety. Malagousia went from a handful of surviving vines to a national white, and this estate did it.',
     wines: [
       { n: 'Malagousia', grape: 'Malagousia', note: 'The variety this estate rescued from near extinction' },
       { n: 'Ktima Gerovassiliou White', grape: 'Malagousia and Assyrtiko', note: 'The blend that pairs aromatics with acid' },
@@ -10079,7 +10079,7 @@ var WINE_PRODUCERS = [
     t: 'Valais biodynamics: Petite Arvine of rhubarb and salt, sweet wines of cut',
     why: 'Switzerland exports almost nothing, so the Court tests whether a candidate can name a Valais grower at all. Petite Arvine is the Valais variety, and Grain Noble ConfidenCiel is the charter for Swiss botrytis wine.',
     wines: [
-      { n: 'Petite Arvine Grain Noble ConfidenCiel', grape: 'Petite Arvine', note: 'Botrytised sweet Valais wine, the estate\'s most celebrated bottling' },
+      { n: 'Petite Arvine Grain Noble ConfidenCiel', grape: 'Petite Arvine', note: 'Botrytised sweet Valais wine, the estate\'s most widely known bottling' },
       { n: 'Petite Arvine', grape: 'Petite Arvine', note: 'The dry version, the Valais variety a candidate must be able to describe' },
       { n: 'Marsanne Blanche Grain Noble', grape: 'Marsanne', note: 'Known locally as Ermitage, a standing synonym question' }
     ],
@@ -10096,7 +10096,7 @@ var WINE_PRODUCERS = [
     holdings: 'One of the larger private Mosel holdings, spread across the middle Mosel and the Saar, including Zeltinger Sonnenuhr, Wehlener Sonnenuhr, Urziger Wurzgarten and Saarburger Rausch.',
     style: 'Wide-ranging and technically exact, made in every sweetness level from bone dry to Trockenbeerenauslese, with capsule colour rather than wording declaring the style.',
     t: 'Slate, herb and beeswax across every sweetness the capsule colour declares',
-    why: 'The clearest working example of a German estate solving the sweetness problem with a private code: white capsule for dry, green for off-dry, gold for sweet, with a star system marking the finest lots.',
+    why: 'The clearest working example of a German estate solving the sweetness problem with a private code: white capsule for dry, green for off-dry, gold for sweet, with a star system marking the top lots.',
     wines: [
       { n: 'Zeltinger Sonnenuhr Riesling Auslese', grape: 'Riesling', note: 'The estate\'s home site, released simultaneously in dry, off-dry and sweet versions' },
       { n: 'Wehlener Sonnenuhr Riesling Spätlese', grape: 'Riesling', note: 'The same famous vineyard read through a different house style than Prüm\'s' },
@@ -10133,7 +10133,7 @@ var WINE_PRODUCERS = [
     holdings: 'Old-vine Blaufränkisch parcels contracted and farmed at Neckenmarkt and Lutzmannsburg in the Mittelburgenland, with the cellar at Grosshoflein.',
     style: 'Deliberately Burgundian: whole-cluster fractions, large neutral casks, pale colour, low extraction, savoury pepper and red fruit over structure.',
     t: 'Old-vine Blaufränkisch read as Burgundy: pale, peppery, savoury, unforced',
-    why: 'Roland Velich reversed the direction of Austrian red wine, replacing new barrique and extraction with old vines and restraint. Moric is the name the Court expects for modern Blaufränkisch.',
+    why: 'Moric reversed the direction of Austrian red wine, replacing new barrique and extraction with old vines and restraint. Moric is the name the Court expects for modern Blaufränkisch.',
     wines: [
       { n: 'Blaufränkisch Alte Reben Neckenmarkt', grape: 'Blaufränkisch', note: 'Old vines on slate and schist, the estate\'s most structured red' },
       { n: 'Blaufränkisch Alte Reben Lutzmannsburg', grape: 'Blaufränkisch', note: 'Heavier clay soils, rounder and darker in fruit' },
@@ -10142,7 +10142,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Mittelburgenland DAC is the Blaufränkisch appellation; Leithaberg DAC covers both reds and whites',
       'Zweigelt is a twentieth-century crossing of Blaufränkisch and Saint Laurent, not a synonym for Blaufränkisch',
-      'Roland Velich\'s brother Heinz makes the Chardonnay at Weingut Velich, a separate estate'
+      'The founder\'s brother makes the Chardonnay at Weingut Velich, a separate estate'
     ]
   },
   {
@@ -10169,7 +10169,7 @@ var WINE_PRODUCERS = [
     country: 'Germany, Austria and Central Europe', r: 'Pfalz', sub: 'Haardt (Neustadt)',
     founded: '1744',
     holdings: 'Sites around Haardt, Gimmeldingen and Mussbach, including Haardter Burgergarten, Breumel in den Mauern and Mussbacher Eselshaut.',
-    style: 'Exceptionally aromatic and high in extract, and the reference house for Pfalz varieties beyond Riesling, particularly Rieslaner and Scheurebe.',
+    style: 'Very aromatic and high in extract, and the reference house for Pfalz varieties beyond Riesling, particularly Rieslaner and Scheurebe.',
     t: 'Pfalz aromatics at full volume: Rieslaner, Scheurebe, Muskateller, explosive',
     why: 'The name to reach for when a question moves past Riesling into German crossings. Rieslaner and Scheurebe questions almost always route through this estate.',
     wines: [
@@ -10337,7 +10337,7 @@ var WINE_PRODUCERS = [
     holdings: 'Parcels across the classified sites of Mad and its neighbours, including Szent Tamás, Urban, Betsek and Nyulaszo, farmed at very low yields.',
     style: 'Dry Furmint of extreme concentration and acid, barrel fermented and site specific, alongside Aszu made only when the year permits.',
     t: 'The dry Furmint standard: smoke, lime, chalk and formidable acid',
-    why: 'István Szepsy is the name attached to the dry Furmint movement, the development that changed Tokaj from a sweet wine museum into a working white wine region. His family name also runs back to the early history of Aszu.',
+    why: 'Szepsy is the name attached to the dry Furmint movement, the development that changed Tokaj from a sweet wine museum into a working white wine region. His family name also runs back to the early history of Aszu.',
     wines: [
       { n: 'Szent Tamás Furmint', grape: 'Furmint', note: 'Dry single-vineyard Furmint, the model for the modern category' },
       { n: 'Urban Furmint', grape: 'Furmint', note: 'A second classified site, stonier and tighter' },
@@ -10360,7 +10360,7 @@ var WINE_PRODUCERS = [
     wines: [
       { n: 'Mézes Mály Aszú 6 Puttonyos', grape: 'Furmint and Harslevelu', note: 'Historically ranked among the very highest vineyards in Tokaj' },
       { n: 'Szent Tamás Aszú 6 Puttonyos', grape: 'Furmint and Harslevelu', note: 'A first growth site, firmer and stonier than Mézes Mály' },
-      { n: 'Aszú 5 Puttonyos Red Label', grape: 'Furmint and Harslevelu', note: 'The widely distributed benchmark for the category' },
+      { n: 'Aszú 5 Puttonyos Red Label', grape: 'Furmint and Harslevelu', note: 'The most widely distributed example of the category' },
       { n: 'Essencia', grape: 'Furmint', note: 'Free-run nectar, produced only in suitable vintages' }
     ],
     traps: [
@@ -10376,7 +10376,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards on sandy and clay soils at Trilofos in the eastern part of Naoussa, farmed organically, with plantings also at Rapsani.',
     style: 'Xinomavro made approachable young: whole-bunch lift, gentle extraction, bright red cherry and tomato skin without punishing tannin.',
     t: 'Naoussa made drinkable young: red cherry, tomato skin, sappy Xinomavro',
-    why: 'Apostolos Thymiopoulos is the modern face of Naoussa and the counterweight to the traditional tannic house style. His Rapsani also carries the three-variety blend the exam expects for that PDO.',
+    why: 'Thymiopoulos Vineyards is the modern face of Naoussa and the counterweight to the traditional tannic house style. His Rapsani also carries the three-variety blend the exam expects for that PDO.',
     wines: [
       { n: 'Earth and Sky', grape: 'Xinomavro', note: 'The estate\'s top Naoussa bottling, from old vines' },
       { n: 'Young Vines Xinomavro', grape: 'Xinomavro', note: 'The wine that showed Xinomavro could be drunk early' },
@@ -10415,7 +10415,7 @@ var WINE_PRODUCERS = [
     t: 'Low-alcohol dry Saar Riesling from old vines, Fuder-aged and quietly savoury',
     why: 'The estate that made the case for dry Saar Riesling at a time when the Saar meant sweetness, and the usual example of vineyard restoration on abandoned slate terraces.',
     wines: [
-      { n: 'Scharzhofberger Riesling', grape: 'Riesling', note: 'Dry Riesling from the Saar\'s most famous site, the direct contrast to Egon Müller' },
+      { n: 'Scharzhofberger Riesling', grape: 'Riesling', note: 'Dry Riesling from the Saar\'s most widely known site, the direct contrast to Egon Müller' },
       { n: 'Wiltinger Gottesfuss Alte Reben', grape: 'Riesling', note: 'Ungrafted old vines, the estate\'s most concentrated bottling' },
       { n: 'Kanzemer Altenberg', grape: 'Riesling', note: 'Steep terraced slate, restored from abandonment' }
     ],
@@ -10428,12 +10428,12 @@ var WINE_PRODUCERS = [
     id: 'p-hexamer', p: 'Weingut Hexamer',
     country: 'Germany, Austria and Central Europe', r: 'Nahe', sub: 'Meddersheim',
     founded: '',
-    holdings: 'Vineyards at Meddersheim, including the Meddersheimer Rheingrafenberg, its best known site, and the Meddersheimer Altenberg.',
+    holdings: 'Vineyards at Meddersheim, including the Meddersheimer Rheingrafenberg, its most widely known site, and the Meddersheimer Altenberg.',
     style: 'Nahe Riesling made both dry and sweet, from Trocken to Kabinett and Spätlese.',
     t: 'Meddersheim Riesling: dry Trocken to sweet Spätlese, Nahe acidity',
     why: 'A Nahe family estate beyond the region\'s most quoted villages, and a neat reminder that one grower may bottle the same vineyard dry as Trocken and sweet as Spätlese.',
     wines: [
-      { n: 'Meddersheimer Rheingrafenberg Riesling Spätlese', grape: 'Riesling', note: 'The sweet late-harvest reading of the estate\'s best known vineyard' },
+      { n: 'Meddersheimer Rheingrafenberg Riesling Spätlese', grape: 'Riesling', note: 'The sweet late-harvest reading of the estate\'s most widely known vineyard' },
       { n: 'Meddersheimer Rheingrafenberg Riesling Trocken', grape: 'Riesling', note: 'The same vineyard made dry' },
       { n: 'Meddersheimer Altenberg Riesling Kabinett', grape: 'Riesling', note: 'The lightest Prädikat, from a second Meddersheim vineyard' }
     ],
@@ -10450,7 +10450,7 @@ var WINE_PRODUCERS = [
     holdings: 'Grosse Lage parcels at Westhofen, including Morstein, Kirchspiel, Abtserde within Brunnenhauschen, and the Dalsheimer Hubacker, with later acquisitions on the Roter Hang at Nierstein.',
     style: 'Dry Riesling of extreme tension built on limestone and clay, low in alcohol for its concentration, with long lees ageing and no obvious oak.',
     t: 'Rheinhessen limestone under extreme tension: lime oil, salt, no fat',
-    why: 'The estate that turned Rheinhessen from Liebfraumilch shorthand into the source of Germany\'s most sought-after dry Riesling, and the owner of G-Max, the most expensive dry Riesling in the country.',
+    why: 'The estate that turned Rheinhessen from Liebfraumilch shorthand into a source of allocated dry Riesling, and the owner of G-Max, the most expensive dry Riesling in the country.',
     wines: [
       { n: 'G-Max', grape: 'Riesling', note: 'Germany\'s most expensive dry Riesling, from a site the estate does not declare' },
       { n: 'Westhofener Morstein Riesling GG', grape: 'Riesling', note: 'Deep limestone clay, the estate\'s most structured named site' },
@@ -10617,7 +10617,7 @@ var WINE_PRODUCERS = [
     country: 'Germany, Austria and Central Europe', r: 'Rheinhessen', sub: 'Westhofen and Dalsheim',
     founded: '',
     holdings: 'Made from old Riesling vines on limestone and clay in Rheinhessen; the estate does not declare the vineyard on the label.',
-    style: 'Dry Riesling of exceptional tension: lime oil, smoke and salt on a very long, very narrow frame, with no oak signature and no obvious weight.',
+    style: 'Dry Riesling of high acidity and tension: lime oil, smoke and salt on a very long, very narrow frame, with no oak signature and no obvious weight.',
     t: 'Limestone Riesling of extreme scarcity: lime oil, smoke, seamless tension',
     why: 'The reference point for what dry German Riesling now commands, and the clearest example of a great German wine sold without a vineyard designation at all.',
     wines: [
@@ -10625,7 +10625,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'G-Max carries no Grosse Lage or GG designation because no site is declared',
-      'The name honours Klaus Peter Keller\'s grandfather Georg and son Maximilian, not a vineyard',
+      'The name honours two Kellers, a grandfather Georg and a son Maximilian, not a vineyard',
       'Rheinhessen\'s reputation for bulk sweet wine is historical; this is the region\'s current summit'
     ]
   },
@@ -10656,7 +10656,7 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'A steep site above the Nahe at Niederhausen on mixed slate and volcanic rock, with Dönnhoff holding the leading share.',
     style: 'The Nahe\'s middle position made explicit: the weight of the Rheingau with the transparency of the Mosel, peach and wet stone over a cool herbal length.',
-    t: 'The Nahe\'s benchmark site: peach, wet stone, cool herbal length',
+    t: 'The Nahe\'s most widely known site: peach, wet stone, cool herbal length',
     why: 'The vineyard that establishes the Nahe as a region in its own right rather than a compromise between its neighbours. Naming it correctly, with village and site, is a standard Advanced question.',
     wines: [
       { n: 'Niederhäuser Hermannshöhle Riesling GG', grape: 'Riesling', note: 'The dry summit of the Nahe' },
@@ -10696,9 +10696,9 @@ var WINE_PRODUCERS = [
     holdings: 'A steep terraced hill of Permian desert sandstone with volcanic material near Zobing, worked by Brundlmayer, Schloss Gobelsburg, Hirsch and others.',
     style: 'Riesling of exotic stone fruit and dusty spice over a dry, faintly warm mineral base, quite unlike the cooler gneiss Rieslings of the Wachau.',
     t: 'Desert sandstone Riesling: exotic stone fruit over a dry, dusty spine',
-    why: 'Austria\'s most celebrated Riesling vineyard outside the Wachau, and the answer to any question about Kamptal geology. Its Permian sandstone is the outlier soil in a country of gneiss and loess.',
+    why: 'Austria\'s most widely known Riesling vineyard outside the Wachau, and the answer to any question about Kamptal geology. Its Permian sandstone is the outlier soil in a country of gneiss and loess.',
     wines: [
-      { n: 'Riesling Ried Zöbinger Heiligenstein Alte Reben', grape: 'Riesling', note: 'Old-vine bottling from the hill\'s best terraces' },
+      { n: 'Riesling Ried Zöbinger Heiligenstein Alte Reben', grape: 'Riesling', note: 'Old-vine bottling from selected terraces of the hill' },
       { n: 'Riesling Ried Heiligenstein Lyra', grape: 'Riesling', note: 'Named for the trellis system used in the parcel' }
     ],
     traps: [
@@ -10715,7 +10715,7 @@ var WINE_PRODUCERS = [
     holdings: 'A single steep slate Einzellage above the Scharzhof at Wiltingen, of which Egon Müller holds the largest share; Van Volxem, von Hovel and others hold parcels',
     style: 'Very low alcohol, very high acid, and a fruit that reads as apricot and lime blossom rather than as sweetness, with the sugar suspended rather than resting.',
     t: 'Saar slate at its absolute: apricot, lime blossom, acid that never lands',
-    why: 'The most famous single vineyard in German wine and the standard example of an Einzellage printed on the label without its village name. Any question about the world\'s costliest white ends here.',
+    why: 'The most widely known single vineyard in German wine and the standard example of an Einzellage printed on the label without its village name. Any question about the world\'s costliest white ends here.',
     wines: [
       { n: 'Scharzhofberger Riesling Trockenbeerenauslese', grape: 'Riesling', note: 'The most expensive white wine produced anywhere' },
       { n: 'Scharzhofberger Riesling Auslese Goldkapsel', grape: 'Riesling', note: 'Capsule colour marks selection within a single Prädikat' },
@@ -10760,7 +10760,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Sonnenuhr means sundial and appears at Zeltingen and Brauneberg as well, so the village prefix carries the answer',
-      'The vineyard is shared by many growers; J.J. Prüm is the most famous but not the only one',
+      'The vineyard is shared by many growers; J.J. Prüm is the most widely known but not the only one',
       'Michelsberg at Piesport is a Grosslage, not a comparable single vineyard, and is the classic Mosel labelling trap'
     ]
   },
@@ -10807,7 +10807,7 @@ var WINE_PRODUCERS = [
     country: 'The United States and Canada', r: 'Napa Valley', sub: 'Rutherford',
     founded: '1900',
     holdings: 'Estate vineyards on the Rutherford bench, with the blocks known as BV No. 1 and No. 2 feeding the Private Reserve.',
-    style: 'The pre-cult Napa template: cedar, dried herb and firm dusty tannin rather than sweetness or extract.',
+    style: 'The Napa template before the allocated wines: cedar, dried herb and firm dusty tannin rather than sweetness or extract.',
     t: 'Rutherford dust: cedar, cassis and dried herb from Tchelistcheff\'s house style',
     why: 'André Tchelistcheff worked here from 1938 and trained most of the generation that built modern Napa. Georges de Latour Private Reserve is the name candidates are expected to attach to Rutherford and to the phrase Rutherford dust.',
     wines: [
@@ -10827,7 +10827,7 @@ var WINE_PRODUCERS = [
     holdings: 'The Beaux Freres vineyard and The Upper Terrace on Ribbon Ridge, farmed biodynamically.',
     style: 'Riper and denser than the Willamette norm: black cherry, earth and sweet spice, with the fruit given room.',
     t: 'Ribbon Ridge ripeness with biodynamic lift: black cherry, earth, sweet spice',
-    why: 'Founded by Michael Etzel with his brother-in-law Robert Parker, which is what the name means. Ribbon Ridge is the smallest Willamette sub-AVA and sits entirely inside the Chehalem Mountains, a nesting relationship examiners like.',
+    why: 'Founded by two brothers-in-law, which is what the name means. Ribbon Ridge is the smallest Willamette sub-AVA and sits entirely inside the Chehalem Mountains, a nesting relationship examiners like.',
     wines: [
       { n: 'The Beaux Frères Vineyard', grape: 'Pinot Noir', note: 'The home vineyard on Ribbon Ridge' },
       { n: 'The Upper Terrace', grape: 'Pinot Noir', note: 'The higher block, planted at tighter spacing' },
@@ -10864,7 +10864,7 @@ var WINE_PRODUCERS = [
     holdings: 'Hand-dug tunnels in the hillside behind the Rhine House, plus vineyards across Napa including Chabot and St. Helena Home Ranch.',
     style: 'Polished, sweetly oaked Napa Cabernet with blackcurrant fruit and a rounded, commercially confident frame.',
     t: 'Cave-aged Private Reserve: blackcurrant, sweet oak, polished Napa power',
-    why: 'Founded by the brothers Jacob and Frederick Beringer and worked right through Prohibition on sacramental and medicinal wine, which is the basis of its claim to the valley\'s longest unbroken run. Ed Sbragia\'s Private Reserve is the benchmark of the 1980s and 1990s reserve style.',
+    why: 'Founded by the brothers Jacob and Frederick Beringer and worked right through Prohibition on sacramental and medicinal wine, which is the basis of its claim to the valley\'s longest unbroken run. Ed Sbragia\'s Private Reserve is the standard example of the 1980s and 1990s reserve style.',
     wines: [
       { n: 'Private Reserve Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The flagship, long the standard-bearer for the ripe Napa reserve style' },
       { n: 'Napa Valley Chardonnay Private Reserve', grape: 'Chardonnay', note: 'The white counterpart in the same register' }
@@ -10882,7 +10882,7 @@ var WINE_PRODUCERS = [
     holdings: 'Fruit contracted from Central Coast sites after the original Santa Cruz Mountains estate was given up.',
     style: 'Rhône blends made with an argumentative streak: herbs, kirsch, moderate alcohol and full ingredient disclosure.',
     t: 'Rhône blends with a sense of humour: Le Cigare Volant\'s herbs and kirsch',
-    why: 'Randall Grahm was the loudest of the Rhône Rangers, an early and public convert to screwcap closures, and an advocate of listing ingredients on the label. Le Cigare Volant is the wine name candidates are expected to explain.',
+    why: 'Bonny Doon was the loudest of the Rhône Rangers, an early and public convert to screwcap closures, and an advocate of listing ingredients on the label. Le Cigare Volant is the wine name candidates are expected to explain.',
     wines: [
       { n: 'Le Cigare Volant', grape: 'Grenache led Rhône blend', note: 'The Châteauneuf homage named for the 1954 ordinance against flying saucers' },
       { n: 'Vin Gris de Cigare', grape: 'Rhône blend rose', note: 'The pink version of the same idea' },
@@ -10954,9 +10954,9 @@ var WINE_PRODUCERS = [
     holdings: 'Biodynamic vineyards on basalt cobblestones laid by the Walla Walla River, including Cailloux, En Cerise, En Chamberlin and Armada.',
     style: 'Unmistakable savoury reduction: blood, olive brine, smoke and cured meat over dark fruit.',
     t: 'Basalt cobbles of the Rocks: blood, olive brine, smoke, unmistakable funk',
-    why: 'Christophe Baron, from a Champagne family, recognised the Châteauneuf-like cobblestones at Milton-Freewater. The Rocks District is the geographic joke examiners love: the vineyards are in Oregon, the winery and the trade are in Walla Walla, Washington.',
+    why: 'Its founder, from a Champagne family, recognised the Châteauneuf-like cobblestones at Milton-Freewater. The Rocks District is the geographic joke examiners love: the vineyards are in Oregon, the winery and the trade are in Walla Walla, Washington.',
     wines: [
-      { n: 'Bionic Frog Syrah', grape: 'Syrah', note: 'The most sought bottling of the house' },
+      { n: 'Bionic Frog Syrah', grape: 'Syrah', note: 'The scarcest bottling of the house' },
       { n: 'Cailloux Vineyard Syrah', grape: 'Syrah', note: 'The cobblestone site whose French name means pebbles' },
       { n: 'En Chamberlin Vineyard Syrah', grape: 'Syrah', note: 'A second named cobble site' }
     ],
@@ -11005,9 +11005,9 @@ var WINE_PRODUCERS = [
     country: 'The United States and Canada', r: 'Napa Valley', sub: 'Pritchard Hill',
     founded: '1967',
     holdings: 'Steep hillside vineyards on Pritchard Hill, the first winery built on that slope.',
-    style: 'Rocky and unpolished by cult standards: dried herb, red currant and a gritty tannin that stays firm.',
+    style: 'Rocky and unpolished beside its allocated neighbours: dried herb, red currant and a gritty tannin that stays firm.',
     t: 'Pritchard Hill\'s grip: dried herb, red currant, rocky tannin, low-key power',
-    why: 'Donn and Molly Chappellet arrived on Pritchard Hill in 1967, a year after Robert Mondavi broke ground at Oakville, and their estate is why the hill has a name at all. The dry Chenin Blanc is a standing curiosity question.',
+    why: 'The Chappellet family arrived on Pritchard Hill in 1967, a year after Robert Mondavi broke ground at Oakville, and their estate is why the hill has a name at all. The dry Chenin Blanc is a standing curiosity question.',
     wines: [
       { n: 'Pritchard Hill Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The estate flagship from the original hillside blocks' },
       { n: 'Signature Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The long-running house Cabernet' },
@@ -11015,7 +11015,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Pritchard Hill is a place name in common use, not an appellation',
-      'Chappellet predates the cult producers now associated with the same slope',
+      'Chappellet predates the allocated producers now associated with the same slope',
       'Napa Chenin Blanc is nearly extinct, so the grape is easy to miss on a blind label question'
     ]
   },
@@ -11064,7 +11064,7 @@ var WINE_PRODUCERS = [
     t: 'Riesling at industrial scale that still tastes of lime and slate',
     why: 'Long the largest Riesling producer in the United States and the commercial spine of the Washington industry, with roots in a licence granted in 1934. Its partnerships with Loosen and Antinori are the standard examples of European names entering Washington.',
     wines: [
-      { n: 'Eroica Riesling', grape: 'Riesling', note: 'A joint project with Ernst Loosen of the Mosel' },
+      { n: 'Eroica Riesling', grape: 'Riesling', note: 'A joint project with Dr. Loosen of the Mosel' },
       { n: 'Col Solare', grape: 'Cabernet Sauvignon led blend', note: 'A Red Mountain partnership with Antinori' },
       { n: 'Cold Creek Vineyard Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'One of the oldest Columbia Valley plantings' }
     ],
@@ -11099,7 +11099,7 @@ var WINE_PRODUCERS = [
     holdings: 'The IX Estate on Pritchard Hill above Lake Hennessey, plus the Tychson Hill site at St. Helena and fruit from Cariad.',
     style: 'Modern Napa polish at high ripeness: blueberry, violet and cocoa carried on seamless, glossy tannin.',
     t: 'Pritchard Hill polish: blueberry, violet, cocoa, seamless modern Napa',
-    why: 'Ann Colgin\'s house is one of the two or three names used to define the cult tier, and it sits on Pritchard Hill, which is a recognised name with no legal standing as an appellation. LVMH took a majority stake in 2017.',
+    why: 'Ann Colgin\'s house is one of the two or three names used to define the allocated tier, and it sits on Pritchard Hill, which is a recognised name with no legal standing as an appellation. LVMH took a majority stake in 2017.',
     wines: [
       { n: 'IX Estate', grape: 'Bordeaux blend', note: 'The Pritchard Hill estate wine' },
       { n: 'Tychson Hill', grape: 'Cabernet Sauvignon', note: 'A small St. Helena site with its own historic name' },
@@ -11136,7 +11136,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards in the Eola-Amity Hills, where the Van Duzer Corridor funnels cold Pacific air across the slopes.',
     style: 'Whole-cluster fermentation with native yeast: stem spice and dark cherry over a wind-driven acid line.',
     t: 'Whole-cluster Eola-Amity Pinot: stem spice, dark cherry, wind-driven acid',
-    why: 'Steve Doerner came from Calera and brought whole-cluster fermentation into the Oregon mainstream. Cristom is the producer to name for the Eola-Amity Hills and the cooling effect of the Van Duzer Corridor.',
+    why: 'Its winemaker came from Calera and brought whole-cluster fermentation into the Oregon mainstream. Cristom is the producer to name for the Eola-Amity Hills and the cooling effect of the Van Duzer Corridor.',
     wines: [
       { n: 'Marjorie Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The oldest estate block' },
       { n: 'Jessie Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The most structured of the single vineyards' },
@@ -11176,7 +11176,7 @@ var WINE_PRODUCERS = [
     t: 'Sierra Foothills Syrah: black olive, wild herb, granite bite at altitude',
     why: 'Bill Easton\'s two labels are the clearest single answer for the Sierra Foothills, the Gold Rush region that holds some of the oldest Zinfandel plantings in America. Amador and El Dorado are the two counties a candidate must name.',
     wines: [
-      { n: 'Ascent Syrah', grape: 'Syrah', note: 'The house\'s most serious foothill Syrah' },
+      { n: 'Ascent Syrah', grape: 'Syrah', note: 'The house\'s top foothill Syrah' },
       { n: 'Sentinel Oak Vineyard Syrah', grape: 'Syrah', note: 'A named Shenandoah Valley site' },
       { n: 'Easton Zinfandel', grape: 'Zinfandel', note: 'The Zinfandel and Barbera bottlings run under the Easton label' }
     ],
@@ -11190,10 +11190,10 @@ var WINE_PRODUCERS = [
     id: 'p-domaine-drouhin-oregon', p: 'Domaine Drouhin Oregon',
     country: 'The United States and Canada', r: 'Willamette Valley', sub: 'Dundee Hills',
     founded: '1987',
-    holdings: 'Estate vineyards in the Dundee Hills bought by Robert Drouhin in 1987, plus the Roserock property in the Eola-Amity Hills.',
+    holdings: 'Estate vineyards in the Dundee Hills bought by the Drouhin family in 1987, plus the Roserock property in the Eola-Amity Hills.',
     style: 'Burgundian restraint on Jory soil: red cherry and iron in a tight frame, whole-cluster used with discipline.',
     t: 'Burgundy\'s own reading of Dundee Hills: red cherry, iron, restrained frame',
-    why: 'Robert Drouhin bought land in Oregon in 1987 after the 1980 rematch with Eyrie, and installed his daughter Veronique as winemaker. It is the clearest case of Burgundian capital validating a New World Pinot region.',
+    why: 'The Drouhin family bought land in Oregon in 1987 after the 1980 rematch with Eyrie, and installed his daughter Veronique as winemaker. It is the clearest case of Burgundian capital validating a New World Pinot region.',
     wines: [
       { n: 'Laurène', grape: 'Pinot Noir', note: 'The barrel selection that is the house flagship' },
       { n: 'Louise', grape: 'Pinot Noir', note: 'A further selection made only in some years' },
@@ -11211,8 +11211,8 @@ var WINE_PRODUCERS = [
     founded: '1983',
     holdings: 'The Napanook vineyard at Yountville, a gravelly bench site planted in the nineteenth century.',
     style: 'Bordeaux restraint transplanted: savoury, dusty, with firm dry tannin and no sweetness on the finish.',
-    t: 'Christian Moueix\'s Napa: Bordeaux restraint, dusty tannin, savoury depth',
-    why: 'Christian Moueix of Pomerol brought a Right Bank name into Napa in 1983, and the wine is the standing example of a European hand in California. The single vineyard, Napanook, is the fact examiners want.',
+    t: 'The Moueix family\'s Napa: Bordeaux restraint, dusty tannin, savoury depth',
+    why: 'The Moueix family of Pomerol brought a Right Bank name into Napa in 1983, and the wine is the standing example of a European hand in California. The single vineyard, Napanook, is the fact examiners want.',
     wines: [
       { n: 'Dominus', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'The grand vin from Napanook' },
       { n: 'Napanook', grape: 'Bordeaux blend', note: 'The second wine from the same vineyard' }
@@ -11378,7 +11378,7 @@ var WINE_PRODUCERS = [
     holdings: 'Hillside vineyards in the western hills above Oakville, deliberately planted off the valley floor.',
     style: 'Dense hillside fruit worked into espresso, graphite and tobacco, with tannin structured for decades rather than for early charm.',
     t: 'Hillside density: dark fruit, espresso, tobacco, \'First Growth\' ambition',
-    why: 'Bill Harlan set out to build a Napa estate on the First Growth model, and the family also stands behind BOND, Promontory and the Napa Valley Reserve. It is the name to use when asked about estate-building ambition rather than cult scarcity.',
+    why: 'The Harlan family set out to build a Napa estate on the First Growth model, and the family also stands behind BOND, Promontory and the Napa Valley Reserve. It is the name to use when asked about estate-building ambition rather than scarcity.',
     wines: [
       { n: 'Harlan Estate', grape: 'Bordeaux blend', note: 'The proprietary red, first commercial vintage 1990' },
       { n: 'The Maiden', grape: 'Bordeaux blend', note: 'The second wine of the estate' }
@@ -11425,7 +11425,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Seneca and Cayuga are separate Finger Lakes AVAs within the larger Finger Lakes AVA',
       'Wiemer is a Riesling specialist first, though the house also makes Cabernet Franc and sparkling',
-      'The founder has handed over; the house continues under Fred Merwarth and Oskar Bynke'
+      'The founder has handed over; the house continues under its winemaker and a partner'
     ]
   },
   {
@@ -11435,7 +11435,7 @@ var WINE_PRODUCERS = [
     holdings: 'A contiguous Rutherford estate reassembled by Francis Ford Coppola from the original Niebaum property.',
     style: 'Cool-toned Rutherford Cabernet: red currant and tobacco leaf, structure ahead of flesh.',
     t: 'Old Rutherford bones: red currant, tobacco leaf, restraint over weight',
-    why: 'Founded by Gustave Niebaum, Inglenook is the pre-Prohibition benchmark whose reputation Napa spent decades trying to recover. Coppola bought the house and vineyard first and the Inglenook name itself only in 2011, which is the fact examiners want.',
+    why: 'Founded by Gustave Niebaum, Inglenook is the pre-Prohibition estate whose reputation Napa spent decades trying to recover. Coppola bought the house and vineyard first and the Inglenook name itself only in 2011, which is the fact examiners want.',
     wines: [
       { n: 'Rubicon', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'The estate flagship, first made in 1978' },
       { n: 'Cask Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'A nod to the pre-Prohibition cask bottlings of the original house' }
@@ -11453,7 +11453,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards on the Niagara Peninsula, with blocks netted and left hanging into winter for Icewine.',
     style: 'Icewine of mango, honey and apricot carried on searing acid, with the sugar held in check by the cold.',
     t: 'Frozen Vidal pressed at minus eight: mango, honey, apricot on searing acid',
-    why: 'Donald Ziraldo and Karl Kaiser received the first Ontario winery licence granted since Prohibition in 1975, and their 1989 Vidal Icewine at Vinexpo made Canadian Icewine an international category. VQA Icewine law is the examinable detail.',
+    why: 'Its two founders received the first Ontario winery licence granted since Prohibition in 1975, and their 1989 Vidal Icewine at Vinexpo made Canadian Icewine an international category. VQA Icewine law is the examinable detail.',
     wines: [
       { n: 'Vidal Icewine', grape: 'Vidal', note: 'The 1989 that won the Grand Prix d\'Honneur at Vinexpo in 1991' },
       { n: 'Riesling Icewine', grape: 'Riesling', note: 'The finer, more acid-driven version' },
@@ -11469,12 +11469,12 @@ var WINE_PRODUCERS = [
     id: 'p-rochioli', p: 'J. Rochioli Vineyards',
     country: 'The United States and Canada', r: 'Sonoma County', sub: 'Russian River Valley',
     founded: '',
-    holdings: 'Family vineyards on Westside Road, where Joe Rochioli Jr. planted Pinot Noir in 1968, among the first in the valley.',
+    holdings: 'Family vineyards on Westside Road, where the Rochioli family planted Pinot Noir in 1968, among the first in the valley.',
     style: 'Wild strawberry, rose and sous-bois; block-by-block bottlings that show small differences within one farm.',
     t: 'Westside Road Pinot: wild strawberry, rose, sous-bois from 1968 plantings',
     why: 'The Rochioli family were growers before they were producers, and their 1968 Pinot Noir planting is one of the founding acts of Russian River Valley Pinot. Their fruit also made Williams Selyem\'s name.',
     wines: [
-      { n: 'West Block Pinot Noir', grape: 'Pinot Noir', note: 'The most sought of the single-block bottlings' },
+      { n: 'West Block Pinot Noir', grape: 'Pinot Noir', note: 'The scarcest of the single-block bottlings' },
       { n: 'Little Hill Pinot Noir', grape: 'Pinot Noir', note: 'Another named block from the same estate' },
       { n: 'Sauvignon Blanc', grape: 'Sauvignon Blanc', note: 'A long-running Russian River white from old plantings' }
     ],
@@ -11529,7 +11529,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate and contracted single vineyards across Sonoma, including Vine Hill, Dutton Ranch, McCrea and Durell.',
     style: 'Barrel-fermented with full malolactic and long lees contact: broad, hazelnut-rich Chardonnay held together by Sonoma acid.',
     t: 'Lees, oak and malolactic: broad hazelnut Chardonnay cut by Sonoma acid',
-    why: 'Steve Kistler made single-vineyard California Chardonnay a collectible category and defined the rich Burgundian-technique style of the 1990s. It is the usual foil to Stony Hill when a question contrasts two California Chardonnay traditions.',
+    why: 'Kistler made single-vineyard California Chardonnay a collectible category and defined the rich Burgundian-technique style of the 1990s. It is the usual foil to Stony Hill when a question contrasts two California Chardonnay traditions.',
     wines: [
       { n: 'Vine Hill Vineyard Chardonnay', grape: 'Chardonnay', note: 'The estate site at the centre of the range' },
       { n: 'Les Noisetiers', grape: 'Chardonnay', note: 'The blended Sonoma Coast bottling' },
@@ -11547,8 +11547,8 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: '',
     style: 'Rich, layered Chardonnay built to age in bottle like great white Burgundy, beside a dark, peppery Syrah and a firm Cabernet.',
-    t: 'Cult Napa Chardonnay: lemon curd, hazelnut, smoke and a long life',
-    why: 'Its Chardonnays are among the most sought after in California, made in small amounts, and The Judge is the house\'s rare top bottling. The reds are serious enough to be a second question.',
+    t: 'Allocated Napa Chardonnay: lemon curd, hazelnut, smoke and a long life',
+    why: 'Its Chardonnays are among the scarcest in California, made in small amounts, and The Judge is the house\'s rare top bottling. The reds are serious enough to be a second question.',
     wines: [
       { n: 'Kongsgaard Chardonnay', grape: 'Chardonnay', note: 'The Napa Valley Chardonnay, rich and long-lived' },
       { n: 'The Judge', grape: 'Chardonnay', note: 'The rare top Chardonnay' },
@@ -11566,7 +11566,7 @@ var WINE_PRODUCERS = [
     holdings: 'Pinot Noir drawn from the Sonoma Coast and the Russian River Valley, including Gap\'s Crown, a single vineyard in the Petaluma Gap.',
     style: 'Ripe, plush and polished Pinot Noir: black cherry, cola and baking spice, silky, with French oak.',
     t: 'Tip-jar beginnings, plush Sonoma Pinot: black cherry, cola, spice',
-    why: 'Dan Kosta and Michael Browne, restaurant workers, began it with saved tip money and built one of California\'s most sought-after Pinot Noir houses. It is the name to give for the ripe, polished pole of California Pinot.',
+    why: 'Two restaurant workers began it with saved tip money and built one of California\'s mailing-list Pinot Noir houses. It is the name to give for the ripe, polished pole of California Pinot.',
     wines: [
       { n: 'Kosta Browne Sonoma Coast Pinot Noir', grape: 'Pinot Noir', note: 'The core bottling, ripe and silky' },
       { n: 'Kosta Browne Russian River Valley Pinot Noir', grape: 'Pinot Noir', note: 'From the foggy valley that made Sonoma Pinot famous' },
@@ -11589,7 +11589,7 @@ var WINE_PRODUCERS = [
       { n: 'Ferguson', grape: 'Bordeaux blend', note: 'The estate wine from basalt at elevation' },
       { n: 'Perigee', grape: 'Bordeaux blend', note: 'From the Seven Hills vineyard' },
       { n: 'Chenin Blanc', grape: 'Chenin Blanc', note: 'A rare serious American Chenin outside the Loire-influenced niche' },
-      { n: 'Sémillon', grape: 'Sémillon', note: 'Washington\'s best case for the grape as a dry white' }
+      { n: 'Sémillon', grape: 'Sémillon', note: 'Washington\'s case for the grape as a dry white' }
     ],
     traps: [
       'The name refers to a school district number, not to a vineyard or a vintage',
@@ -11604,7 +11604,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards in the Walla Walla Valley, including sites in the foothills of the Blue Mountains.',
     style: 'Plush and sweetly spiced from generous new oak, with soft tannin and dark fruit to match.',
     t: 'Walla Walla\'s first winery (1977): plush, spiced, collector staple',
-    why: 'Gary Figgins bonded the first winery in the Walla Walla Valley in 1977, and the appellation\'s whole reputation follows from it. The date and the primacy are the examinable points.',
+    why: 'The Figgins family bonded the first winery in the Walla Walla Valley in 1977, and the appellation\'s whole reputation follows from it. The date and the primacy are the examinable points.',
     wines: [
       { n: 'Walla Walla Valley Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The bottling that made Walla Walla a name' },
       { n: 'Merlot', grape: 'Merlot', note: 'An early argument for Washington Merlot' },
@@ -11642,13 +11642,13 @@ var WINE_PRODUCERS = [
     holdings: 'The Marcassin vineyard on a high ridge near the Sonoma coast, with fruit also drawn from a small number of named sites.',
     style: 'Ripeness taken to its limit: tropical, oily Chardonnay and dense, sweetly fruited Pinot Noir, both in new oak.',
     t: 'Ripeness as a doctrine: tropical Chardonnay, dense Pinot, tiny releases',
-    why: 'Helen Turley and John Wetlaufer\'s house is the standard-bearer of the maximalist California style, and Turley\'s consulting shaped several of the cult Napa reds. Marcassin is the name a question uses when it wants the opposite pole from In Pursuit of Balance.',
+    why: 'The house is the standard-bearer of the maximalist California style, and Turley\'s consulting shaped several of the allocated Napa reds. Marcassin is the name a question uses when it wants the opposite pole from In Pursuit of Balance.',
     wines: [
       { n: 'Marcassin Vineyard Chardonnay', grape: 'Chardonnay', note: 'The estate white that defined extreme coastal ripeness' },
       { n: 'Marcassin Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The red counterpart, equally scarce' }
     ],
     traps: [
-      'Helen Turley is not connected to Turley Wine Cellars, which is her brother Larry\'s',
+      'Marcassin is not connected to Turley Wine Cellars, which is her brother Larry\'s',
       'Sonoma Coast is a very large AVA; the true coastal ridges are a small part of it',
       'Marcassin is mailing list only, so it rarely appears on a list'
     ]
@@ -11680,7 +11680,7 @@ var WINE_PRODUCERS = [
     t: 'Okanagan desert-lake Bordeaux blend: cassis, sage, firm mountain tannin',
     why: 'Anthony von Mandl\'s estate put British Columbia on the map when its 1992 Chardonnay took a trophy at the International Wine and Spirit Competition. The Okanagan is the answer when a question moves Canada west of Ontario.',
     wines: [
-      { n: 'Oculus', grape: 'Bordeaux blend', note: 'The estate flagship and British Columbia\'s best-known red' },
+      { n: 'Oculus', grape: 'Bordeaux blend', note: 'The estate flagship and British Columbia\'s most widely known red' },
       { n: 'Perpetua', grape: 'Chardonnay', note: 'The estate Chardonnay' },
       { n: 'Riesling', grape: 'Riesling', note: 'From the cooler northern end of the valley' }
     ],
@@ -11754,7 +11754,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small Syrah label made in Lompoc, with fruit from the grower-owned Bien Nacido vineyard of the Santa María Valley and from Rim Rock in the Arroyo Grande Valley.',
     style: 'Northern Rhône in register: black cherry, black pepper, smoked meat and olive, medium-bodied, with fine tannin and lively acid.',
     t: 'Cool Central Coast Syrah: pepper, smoked meat, olive on lively acid',
-    why: 'Sashi Moorman and Melissa Sorongon\'s label makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to Moorman\'s Chardonnay at Sandhi.',
+    why: 'A husband and wife label, it makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to Moorman\'s Chardonnay at Sandhi.',
     wines: [
       { n: 'Bien Nacido Vineyard Syrah', grape: 'Syrah', note: 'From the Santa María Valley grower\'s vineyard that Qupé made a name for cool-climate Syrah' },
       { n: 'Rim Rock Syrah', grape: 'Syrah', note: 'From the Arroyo Grande Valley' }
@@ -11772,7 +11772,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate and contracted Cabernet from Horse Heaven Hills and Red Mountain, including long-standing blocks at Champoux.',
     style: 'Pure black fruit and seamless power: Washington Cabernet with no green edge and an unusually polished tannin.',
     t: 'Washington\'s 100-point Cab: pure black fruit, seamless power',
-    why: 'Founded by Alex Golitzin, nephew of André Tchelistcheff, which links Washington\'s benchmark Cabernet directly to the man who built Napa. It is the reference producer when a question asks what Washington Cabernet should taste like.',
+    why: 'Founded by a nephew of André Tchelistcheff, which links Washington\'s most widely known Cabernet directly to the man who built Napa. It is the reference producer when a question asks what Washington Cabernet should taste like.',
     wines: [
       { n: 'Cabernet Sauvignon Columbia Valley', grape: 'Cabernet Sauvignon', note: 'The flagship blend of the top sites' },
       { n: 'Galitzine Vineyard', grape: 'Cabernet Sauvignon', note: 'Red Mountain fruit under the family name' },
@@ -11790,7 +11790,7 @@ var WINE_PRODUCERS = [
     holdings: 'Long-term blocks in Bien Nacido, including the hillside X Block planted to Syrah.',
     style: 'Cool-climate Syrah with white pepper, olive and cured meat over firm acid, and serious Marsanne and Roussanne.',
     t: 'Cool-climate Syrah: white pepper, olive, bacon fat over Santa María acid',
-    why: 'Bob Lindquist was a founding figure of the Rhône Rangers and proved California Syrah could be northern Rhône in register rather than Australian. Qupe is the name for cool-climate Syrah in a Central Coast question.',
+    why: 'Qupé was a founding house of the Rhône Rangers and proved California Syrah could be northern Rhône in register rather than Australian. Qupe is the name for cool-climate Syrah in a Central Coast question.',
     wines: [
       { n: 'Bien Nacido X Block Syrah', grape: 'Syrah', note: 'The hillside block that defines cool California Syrah' },
       { n: 'Marsanne', grape: 'Marsanne', note: 'One of the longest-running Rhône white programmes in California' },
@@ -11828,7 +11828,7 @@ var WINE_PRODUCERS = [
     holdings: 'The Monte Bello vineyard on a limestone-bearing ridge above the San Andreas fault, where Osea Perrone built a winery in the 1880s, plus Lytton Springs in Dry Creek Valley and Geyserville in Alexander Valley.',
     style: 'American oak, field-blend Zinfandel, minimal intervention and full ingredient labelling; reds of iron and cassis that unfold over decades.',
     t: 'Mountain Cabernet: American oak, iron, decades-long curve; Paris-tasting royalty',
-    why: 'Paul Draper\'s house is simultaneously the reference for cool-climate California Cabernet and for serious old-vine Zinfandel. Ridge also pioneered listing every ingredient on the back label, which is an examinable point of principle.',
+    why: 'Ridge is simultaneously the reference for cool-climate California Cabernet and for serious old-vine Zinfandel. Ridge also pioneered listing every ingredient on the back label, which is an examinable point of principle.',
     wines: [
       { n: 'Monte Bello', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'Fifth at the 1976 Paris tasting and first when that flight was re-tasted in 2006' },
       { n: 'Geyserville', grape: 'Zinfandel led field blend', note: 'An old Alexander Valley field blend with Carignane and Petite Sirah' },
@@ -11866,7 +11866,7 @@ var WINE_PRODUCERS = [
     holdings: 'Chardonnay from named Sta. Rita Hills vineyards, among them Sanford and Benedict and La Rinconada, with a Central Coast bottling beneath them.',
     style: 'Lean, mineral and restrained: lemon, white peach and a little hazelnut on bright acid, Burgundian in register rather than ripe and oaky.',
     t: 'Restrained Sta. Rita Hills Chardonnay: lemon, white peach, a mineral line',
-    why: 'Founded by the sommelier Rajat Parr with the winemaker Sashi Moorman, it is a name for California Chardonnay’s turn towards freshness and restraint, and a way into the vineyards that began the Sta. Rita Hills.',
+    why: 'Founded by a sommelier with a winemaker, it is a name for California Chardonnay’s turn towards freshness and restraint, and a way into the vineyards that began the Sta. Rita Hills.',
     wines: [
       { n: 'Sanford & Benedict Chardonnay', grape: 'Chardonnay', note: 'From the vineyard planted in 1971 that began the Sta. Rita Hills' },
       { n: 'La Rinconada Chardonnay', grape: 'Chardonnay', note: 'From the site beside Sanford and Benedict' },
@@ -11875,7 +11875,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Sandhi and Au Bon Climat both bottle Sanford and Benedict Chardonnay, so the vineyard does not name the producer',
-      'Sashi Moorman also makes Piedrasassi Syrah, a separate label',
+      'Sandhi\'s winemaker also makes Piedrasassi Syrah, a separate label',
       'Sanford and Benedict is a vineyard; Sanford Winery is a separate producer'
     ]
   },
@@ -11942,10 +11942,10 @@ var WINE_PRODUCERS = [
     founded: '1986',
     holdings: 'A small Oakville property on the eastern side of the valley floor, with production measured in hundreds of cases.',
     style: 'Deep cassis liqueur over velvet tannin, made in quantities too small to establish any pattern beyond scarcity.',
-    t: 'The cult of cults: cassis liqueur, velvet, waiting-list mythology',
-    why: 'The defining name of the 1990s Napa cult era, founded by Jean Phillips with Heidi Barrett making the early wines. It is the standard example of price driven by scarcity and score rather than by classification.',
+    t: 'The most allocated of the mailing-list wines: cassis liqueur, velvet, waiting-list mythology',
+    why: 'The defining name of the 1990s Napa mailing-list era, founded by Jean Phillips, with a consulting winemaker making the early wines. It is the standard example of price driven by scarcity and score rather than by classification.',
     wines: [
-      { n: 'Screaming Eagle Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'First vintage 1992, the defining cult allocation' },
+      { n: 'Screaming Eagle Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'First vintage 1992, the defining mailing-list allocation' },
       { n: 'Sauvignon Blanc', grape: 'Sauvignon Blanc', note: 'A tiny release, among the most scarce whites in America' }
     ],
     traps: [
@@ -11964,7 +11964,7 @@ var WINE_PRODUCERS = [
     holdings: 'Terraced hillside blocks in the Stags Leap District, plus Red Shoulder Ranch in Carneros for Chardonnay.',
     style: 'Warm, plush Stags Leap fruit given cocoa and vanilla from new oak, but framed by the district\'s fine tannin.',
     t: 'Stags Leap warmth: cocoa, black cherry, plush but firmly framed',
-    why: 'The commercial benchmark for opulent Stags Leap District Cabernet and the counterweight to Stag\'s Leap Wine Cellars in the same AVA. Hillside Select is one of the few Napa names a candidate should be able to place by vineyard type without hesitation.',
+    why: 'The commercial reference for opulent Stags Leap District Cabernet and the counterweight to Stag\'s Leap Wine Cellars in the same AVA. Hillside Select is one of the few Napa names a candidate should be able to place by vineyard type without hesitation.',
     wines: [
       { n: 'Hillside Select', grape: 'Cabernet Sauvignon', note: 'The estate flagship from the terraced hillside blocks' },
       { n: 'One Point Five', grape: 'Cabernet Sauvignon', note: 'The district bottling, named for the generation and a half of the family' },
@@ -12001,7 +12001,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards in Santa Barbara County including Eleven Confessions in the Sta. Rita Hills, plus long-standing contracts.',
     style: 'Syrah and Grenache at the outer edge of ripeness: violet, bacon, glycerine and new oak, every release relabelled and renamed.',
     t: 'Extreme Syrah and Grenache: violet, bacon, glycerine, a new name each release',
-    why: 'Manfred Krankl\'s house is the most extreme expression of the California cult model and the only one where the wine names change with every bottling, which is itself the examinable quirk. The Kracher collaboration links it to Austrian botrytis wine.',
+    why: 'Manfred Krankl\'s house is the most extreme expression of the California mailing-list model and the only one where the wine names change with every bottling, which is itself the examinable quirk. The Kracher collaboration links it to Austrian botrytis wine.',
     wines: [
       { n: 'Syrah bottlings', grape: 'Syrah', note: 'Named anew each release, so the vintage and label identify the wine' },
       { n: 'Grenache bottlings', grape: 'Grenache', note: 'The other half of the house' },
@@ -12022,7 +12022,7 @@ var WINE_PRODUCERS = [
     t: 'Organic St. Helena grace: cassis, violet, fine-grained tannin, no excess',
     why: 'One of the earliest certified organic estates in Napa and the usual counterexample when a candidate assumes Napa Cabernet means scale. The Novak family bought the property in 1972 and the first estate Cabernet followed a decade later.',
     wines: [
-      { n: 'Estate Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The St. Helena benchmark for restraint within ripeness' },
+      { n: 'Estate Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The St. Helena reference for restraint within ripeness' },
       { n: 'Sauvignon Blanc', grape: 'Sauvignon Blanc', note: 'A serious Napa white in a valley that mostly abandoned the grape' }
     ],
     traps: [
@@ -12113,7 +12113,7 @@ var WINE_PRODUCERS = [
     holdings: 'Original own-rooted plantings in the Dundee Hills on volcanic Jory soil, set by David Lett in 1965.',
     style: 'Pale, red-fruited and earthy at low alcohol: the deliberately un-Californian Willamette blueprint.',
     t: 'David Lett\'s 1965 pioneer: pale, earthy, red-fruited Willamette blueprint',
-    why: 'David Lett planted Pinot Noir in the Dundee Hills in 1965 against the advice of everyone at Davis. His 1975 South Block placed in the 1979 Gault-Millau tasting in Paris, and the 1980 rematch organised by Robert Drouhin put it second, which brought Drouhin to Oregon.',
+    why: 'David Lett planted Pinot Noir in the Dundee Hills in 1965 against the advice of everyone at Davis. His 1975 South Block placed in the 1979 Gault-Millau tasting in Paris, and the 1980 rematch organised by the Drouhin family put it second, which brought Drouhin to Oregon.',
     wines: [
       { n: 'South Block Reserve Pinot Noir', grape: 'Pinot Noir', note: 'From the original 1965 planting' },
       { n: 'Estate Pinot Gris', grape: 'Pinot Gris', note: 'The first Pinot Gris planted in America' },
@@ -12134,12 +12134,12 @@ var WINE_PRODUCERS = [
     t: 'Old-vine Zinfandel and Petite Sirah: briar fruit and vineyard-by-vineyard grip',
     why: 'Larry Turley, who co-founded Frog\'s Leap, built the largest working archive of California\'s surviving old vines. Turley is the name to give when asked who preserved the pre-Prohibition vineyards, and the estate ties together Amador, Lodi, Paso Robles and Napa in one answer.',
     wines: [
-      { n: 'Hayne Vineyard Zinfandel', grape: 'Zinfandel', note: 'An old St. Helena planting, the most sought of the range' },
+      { n: 'Hayne Vineyard Zinfandel', grape: 'Zinfandel', note: 'An old St. Helena planting, the scarcest of the range' },
       { n: 'Hayne Vineyard Petite Syrah', grape: 'Petite Sirah', note: 'The other half of the Hayne story' },
       { n: 'Dusi Vineyard Zinfandel', grape: 'Zinfandel', note: 'Paso Robles old vines' }
     ],
     traps: [
-      'Larry Turley and Helen Turley of Marcassin are siblings but separate producers',
+      'Turley and Marcassin are run by siblings but are separate producers',
       'Petite Sirah is Durif, not a small-berried Syrah clone',
       'Zinfandel\'s old vines survived largely because White Zinfandel kept them profitable'
     ]
@@ -12151,7 +12151,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards in the Russian River Valley plus long contracts on named sites including Rochioli Riverblock and Allen Vineyard.',
     style: 'Sappy red fruit, forest floor and a soft whole-cluster perfume; Pinot made for immediacy as much as for age.',
     t: 'Russian River Pinot with sappy red fruit, forest floor and mailing-list lore',
-    why: 'Burt Williams and Ed Selyem began in a Forestville garage in the early 1980s and made Russian River Pinot Noir collectible. They effectively invented the California mailing-list allocation model that the Napa cults later adopted.',
+    why: 'Its two founders began in a Forestville garage in the early 1980s and made Russian River Pinot Noir collectible. They effectively invented the California mailing-list allocation model that the Napa cults later adopted.',
     wines: [
       { n: 'Rochioli Riverblock Pinot Noir', grape: 'Pinot Noir', note: 'The contracted block that built the reputation' },
       { n: 'Allen Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The neighbouring Westside Road site' },
@@ -12159,7 +12159,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'Williams Selyem buys the Rochioli fruit; the Rochioli family bottle under their own name too',
-      'The house was sold to John Dyson in 1998, so the founders are no longer involved',
+      'The house was sold to the Dyson family in 1998, so the founders are no longer involved',
       'Russian River Valley is cooled by fog through the Petaluma Gap, not by altitude'
     ]
   },
@@ -12170,7 +12170,7 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards in the Walla Walla Valley plus long contracts on older Columbia Valley blocks.',
     style: 'Dark and savoury Cabernet in an older Washington register: dried herb, cedar and firm structure over sweetness.',
     t: 'Walla Walla\'s second winery: dark, savoury Cabernet with old-school grip',
-    why: 'Rick Small founded the second winery in the Walla Walla Valley in 1981, four years after Leonetti. The pair together are the standard answer to how the appellation began.',
+    why: 'The Small family founded the second winery in the Walla Walla Valley in 1981, four years after Leonetti. The pair together are the standard answer to how the appellation began.',
     wines: [
       { n: 'Old Vines Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'From some of the oldest Cabernet blocks in the state' },
       { n: 'Artist Series Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The long-running Columbia Valley bottling' },
@@ -12188,7 +12188,7 @@ var WINE_PRODUCERS = [
     country: 'The United States and Canada', r: 'Napa Valley', sub: 'Stags Leap District',
     founded: '1974',
     holdings: 'A selection drawn from the S.L.V. and Fay vineyards, the two estate sites of Stag\'s Leap Wine Cellars.',
-    style: 'The Stags Leap signature at its most complete: violet perfume, black cherry and a fine tannin that never grips hard.',
+    style: 'The Stags Leap signature at its fullest: violet perfume, black cherry and a fine tannin that never grips hard.',
     t: 'A blend of Fay and S.L.V.: violet, black cherry, Stags Leap silk',
     why: 'The flagship of the house whose 1973 won the Paris red flight. Candidates are expected to know that the Paris wine was S.L.V. fruit and that Cask 23 came later as a barrel selection.',
     wines: [
@@ -12210,7 +12210,7 @@ var WINE_PRODUCERS = [
     t: 'Napanook gravel: savoury, dusty, Bordeaux-shaped Napa with no sweetness',
     why: 'The clearest case of a Bordeaux proprietor working in Napa on his own terms, and a single-vineyard wine in a valley of blends. Napanook is the vineyard name a candidate must supply.',
     wines: [
-      { n: 'Dominus', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'Christian Moueix\'s Napa grand vin from a single vineyard' }
+      { n: 'Dominus', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'The Moueix family\'s Napa grand vin from a single vineyard' }
     ],
     traps: [
       'Moueix is a Pomerol name but Dominus is Cabernet-led',
@@ -12225,7 +12225,7 @@ var WINE_PRODUCERS = [
     founded: '',
     holdings: 'A gravelly alluvial vineyard at the northern end of the valley near Calistoga, farmed biodynamically.',
     style: 'Scale without heaviness: cassis and sage over graphite, with an iron-fine tannin that holds its line for decades.',
-    t: 'Calistoga\'s great vineyard: sage, cassis, graphite, iron-fine tannin',
+    t: 'The Calistoga vineyard: sage, cassis, graphite, iron-fine tannin',
     why: 'One of the few Napa sites whose name is more famous than any producer\'s. Ridge and Conn Creek made early vineyard-designates, Joseph Phelps bottled it through the 1970s and 1980s, the Araujos owned it from 1990, and the Pinault family\'s Artémis Domaines restored the vineyard name to the label.',
     wines: [
       { n: 'Eisele Vineyard Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'A vineyard name that has outlasted every owner and every label it has appeared under' }
@@ -12244,7 +12244,7 @@ var WINE_PRODUCERS = [
     holdings: 'Selected Rutherford bench blocks of the Beaulieu estate.',
     style: 'The old Napa register: cedar, cassis and dried herb with a dusty, drying tannin and considerable length.',
     t: 'Rutherford dust made doctrine: cedar, cassis, dried herb, old-school length',
-    why: 'The longest-running reserve Cabernet in Napa and the wine through which André Tchelistcheff taught the valley what Rutherford could do. It is the historical anchor of any question about Napa before the cult era.',
+    why: 'The longest-running reserve Cabernet in Napa and the wine through which André Tchelistcheff taught the valley what Rutherford could do. It is the historical anchor of any question about Napa before the mailing-list era.',
     wines: [
       { n: 'Georges de Latour Private Reserve', grape: 'Cabernet Sauvignon', note: 'First made in 1936 and shaped for decades by André Tchelistcheff' }
     ],
@@ -12262,7 +12262,7 @@ var WINE_PRODUCERS = [
     holdings: 'Terraced hillside blocks on the Shafer estate in the Stags Leap District.',
     style: 'Warm and opulent within a district known for finesse: cocoa, black cherry and velvet tannin from new oak.',
     t: 'Stags Leap hillside opulence: cocoa, black cherry, velvet tannin',
-    why: 'The commercial benchmark for the plush side of the Stags Leap District, and the usual contrast with Stag\'s Leap Wine Cellars in the same appellation. It is a selection of hillside blocks, not a single named vineyard.',
+    why: 'The commercial reference for the plush side of the Stags Leap District, and the usual contrast with Stag\'s Leap Wine Cellars in the same appellation. It is a selection of hillside blocks, not a single named vineyard.',
     wines: [
       { n: 'Hillside Select', grape: 'Cabernet Sauvignon', note: 'The estate\'s top selection, made only from the terraced hillside blocks' }
     ],
@@ -12295,7 +12295,7 @@ var WINE_PRODUCERS = [
     by: 'p-heitz-cellar',
     country: 'The United States and Canada', r: 'Napa Valley', sub: 'Oakville',
     founded: '1966',
-    holdings: 'An Oakville vineyard owned by Tom and Martha May and bottled under its own name by Heitz Cellar.',
+    holdings: 'An Oakville vineyard owned by the May family and bottled under its own name by Heitz Cellar.',
     style: 'A marked mint and eucalyptus lift over Oakville cassis, released only after several years in the cellar.',
     t: 'Eucalyptus and mint over Oakville cassis, released with years already on it',
     why: 'The wine that established vineyard designation as meaningful in California, and one of the six California reds at the 1976 Paris tasting. The minty marker is a classic blind tasting cue.',
@@ -12316,7 +12316,7 @@ var WINE_PRODUCERS = [
     holdings: 'A high ridge vineyard above the San Andreas fault on limestone-bearing soils, where Osea Perrone built a winery in the 1880s.',
     style: 'Cabernet-led Bordeaux blend raised in American oak: iron, cassis and dried herb on a curve that runs for decades.',
     t: 'Limestone ridge Cabernet in American oak: iron, cassis, a thirty-year curve',
-    why: 'The counterargument to Napa: cool, high, slow-ripening California Cabernet with the longest proven ageing record in the state. Paul Draper\'s decision to use American oak and to publish every ingredient makes it examinable on technique as well as on place.',
+    why: 'The counterargument to Napa: cool, high, slow-ripening California Cabernet with the longest proven ageing record in the state. Ridge\'s decision to use American oak and to publish every ingredient makes it examinable on technique as well as on place.',
     wines: [
       { n: 'Monte Bello', grape: 'Cabernet Sauvignon led Bordeaux blend', note: 'Fifth at the 1976 Paris tasting and first when that flight was re-tasted in 2006' }
     ],
@@ -12348,7 +12348,7 @@ var WINE_PRODUCERS = [
     id: 'p-achaval-ferrer', p: 'Achaval-Ferrer',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Mendoza', sub: 'Luján de Cuyo and Uco Valley',
     founded: '1998',
-    holdings: 'Founded with Italian oenologist Roberto Cipresso; built its reputation on three named old-vine parcels: Finca Altamira in Paraje Altamira, Finca Bella Vista in Luján de Cuyo, and Finca Mirador in Medrano.',
+    holdings: 'Founded with an Italian oenologist; built its reputation on three named old-vine parcels: Finca Altamira in Paraje Altamira, Finca Bella Vista in Luján de Cuyo, and Finca Mirador in Medrano.',
     style: 'Very low yields and full ripeness, but with the three fincas bottled separately to show that Mendoza has sites rather than one Malbec flavour.',
     t: 'Single-vineyard Malbec by finca: Altamira\'s chalk, Bella Vista\'s old-vine depth',
     why: 'The estate that introduced single-vineyard Malbec as a category, which paved the way for Argentina\'s soil-mapped GIs such as Paraje Altamira, drawn by alluvial fan and soil survey.',
@@ -12385,12 +12385,12 @@ var WINE_PRODUCERS = [
     id: 'p-ata-rangi', p: 'Ata Rangi',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Martinborough', sub: 'Wairarapa',
     founded: '1980',
-    holdings: 'Founded by Clive Paton on the Martinborough terrace, a free-draining gravel plateau; closely associated with the Abel clone of Pinot Noir, sometimes called the gumboot clone.',
+    holdings: 'Founded by the Paton family on the Martinborough terrace, a free-draining gravel plateau; closely associated with the Abel clone of Pinot Noir, sometimes called the gumboot clone.',
     style: 'Savoury, structured Pinot of dark cherry and dried herb, wind-stressed with small berries and firm tannin.',
-    t: 'NZ Pinot benchmark: dark cherry, dried herb, fine-boned structure',
+    t: 'Martinborough Pinot: dark cherry, dried herb, fine-boned structure',
     why: 'Martinborough is small but the first New Zealand district to prove Pinot Noir, and Ata Rangi is its reference estate. The Abel clone story is a standing viticulture question.',
     wines: [
-      { n: 'Ata Rangi Pinot Noir', grape: 'Pinot Noir', note: 'The New Zealand Pinot benchmark, built around the Abel clone' },
+      { n: 'Ata Rangi Pinot Noir', grape: 'Pinot Noir', note: 'The estate\'s Pinot, built around the Abel clone' },
       { n: 'Craighall Chardonnay', grape: 'Chardonnay', note: 'Single-vineyard Martinborough Chardonnay of some age' },
       { n: 'Celebre', grape: 'Syrah, Cabernet Sauvignon, Merlot', note: 'An unusual Martinborough red blend from the estate\'s early plantings' }
     ],
@@ -12421,7 +12421,7 @@ var WINE_PRODUCERS = [
     id: 'p-bodega-chacra', p: 'Bodega Chacra',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Río Negro', sub: 'Mainque, Patagonia',
     founded: '2004',
-    holdings: 'Founded by Piero Incisa della Rocchetta in the Río Negro valley of northern Patagonia, built around abandoned own-rooted Pinot Noir planted in 1932 and 1955; farmed biodynamically.',
+    holdings: 'Founded by a grandson of Sassicaia\'s creator in the Río Negro valley of northern Patagonia, built around abandoned own-rooted Pinot Noir planted in 1932 and 1955; farmed biodynamically.',
     style: 'Pale, high-toned Patagonian Pinot with rosehip and spice, low alcohol and cool desert acidity, deliberately unoaked in feel.',
     t: 'Incisa della Rocchetta\'s desert Pinot: rosehip, spice, crystalline',
     why: 'The proof that Argentina is not only Mendoza and Malbec: Patagonia\'s Río Negro and Neuquén are cold, windy and far south, and the wines are correspondingly light-framed.',
@@ -12452,7 +12452,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Torrontés is three distinct varieties: Torrontés Riojano, Torrontés Sanjuanino and Torrontés Mendocino, and Riojano makes the fine wine',
       'Torrontés smells sweet because of Muscat parentage but finishes dry, a standard blind-tasting feint',
-      'Cafayate is the best-known Calchaqui town, but the highest vineyards lie further north up the valley, above Molinos towards Cachi',
+      'Cafayate is the most widely known Calchaqui town, but the highest vineyards lie further north up the valley, above Molinos towards Cachi',
       'La Rioja in Argentina is a province and has nothing to do with Spanish Rioja'
     ]
   },
@@ -12460,7 +12460,7 @@ var WINE_PRODUCERS = [
     id: 'p-bodega-garzon', p: 'Bodega Garzón',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Maldonado', sub: 'Garzón, Uruguay',
     founded: '',
-    holdings: 'Large Uruguayan estate near Punta del Este in Maldonado, planted on decomposed granite hillsides within reach of the Atlantic, with Alberto Antonini consulting.',
+    holdings: 'Large Uruguayan estate near Punta del Este in Maldonado, planted on decomposed granite hillsides within reach of the Atlantic, with an Italian consultant.',
     style: 'Atlantic-cooled Uruguay: Tannat with firm but ripe tannin rather than rustic grip, and saline, citric Albariño.',
     t: 'Atlantic Uruguay on granite ballast: firm Tannat, salt-edged Albariño',
     why: 'Uruguay\'s Tannat is a set question, and Maldonado is the coastal district that separates the modern Atlantic style from the older inland Canelones one.',
@@ -12479,7 +12479,7 @@ var WINE_PRODUCERS = [
     id: 'p-boekenhoutskloof', p: 'Boekenhoutskloof',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Franschhoek', sub: '',
     founded: '1993',
-    holdings: 'The farm dates to 1776 and the modern winery was re-established in 1993 with Marc Kent; the Syrah is drawn from cooler sites outside Franschhoek and the Cabernet largely from Stellenbosch. The label shows seven chairs.',
+    holdings: 'The farm dates to 1776 and the modern winery was re-established in 1993; the Syrah is drawn from cooler sites outside Franschhoek and the Cabernet largely from Stellenbosch. The label shows seven chairs.',
     style: 'Two clear poles: perfumed, peppery cool-grown Syrah and firm, cedary Stellenbosch Cabernet, both with polished tannin.',
     t: 'Seven chairs, two poles: perfumed cool Syrah and firm Stellenbosch Cabernet',
     why: 'A working illustration that in the Cape the winery\'s address and the fruit\'s origin are often different places, which is exactly what the Wine of Origin label is designed to disclose.',
@@ -12497,7 +12497,7 @@ var WINE_PRODUCERS = [
     id: 'p-casa-marin', p: 'Casa Marín',
     country: 'Australia, New Zealand, South Africa and South America', r: 'San Antonio Valley', sub: 'Lo Abarca',
     founded: '2000',
-    holdings: 'Founded by Maria Luz Marin at Lo Abarca, roughly four kilometres from the Pacific, one of Chile\'s closest vineyards to the ocean; Lo Abarca was later recognised as its own denomination of origin.',
+    holdings: 'Founded by the Marín family at Lo Abarca, roughly four kilometres from the Pacific, one of Chile\'s closest vineyards to the ocean; Lo Abarca was later recognised as its own denomination of origin.',
     style: 'Cold, saline and high acid: sharply herbal Sauvignon Blanc and a peppery, cool-grown Syrah with real structure.',
     t: 'Four kilometres from the Pacific: saline, herbal Sauvignon and peppery Syrah',
     why: 'Establishes Chile\'s coastal axis: the Humboldt Current and the morning fog make San Antonio, Leyda and Casablanca cool white and Pinot country within a country better known for warm reds.',
@@ -12593,10 +12593,10 @@ var WINE_PRODUCERS = [
     founded: '1883',
     holdings: 'Founded by Melchor Concha y Toro at Pirque; the Puente Alto vineyard in the Alto Maipo, on stony alluvial soils at the foot of the Andes, supplies Don Melchor. Also a partner in Almaviva.',
     style: 'Alto Maipo Cabernet of cassis, Andean herb and fine gravelly tannin, built on cool nights and stony drainage rather than warmth.',
-    t: 'Chile\'s first icon Cabernet: cassis, Andean herbs, fine gravel tannin',
-    why: 'The house that began Chile\'s fine wine era, and the address, Puente Alto, that examiners expect for Chile\'s best Cabernet.',
+    t: 'Chile\'s first top-priced Cabernet: cassis, Andean herbs, fine gravel tannin',
+    why: 'The house that began Chile\'s fine wine era, and the address, Puente Alto, that examiners expect for Chile\'s top Cabernet.',
     wines: [
-      { n: 'Don Melchor', grape: 'Cabernet Sauvignon', note: 'Chile\'s first icon Cabernet, from Puente Alto, first made in 1987' },
+      { n: 'Don Melchor', grape: 'Cabernet Sauvignon', note: 'Chile\'s first top-priced Cabernet, from Puente Alto, first made in 1987' },
       { n: 'Carmín de Peumo', grape: 'Carmenere', note: 'The house\'s serious argument for Carmenere, from Peumo in Cachapoal' },
       { n: 'Amelia', grape: 'Chardonnay', note: 'Cool-climate Chardonnay, the house\'s premium white' },
       { n: 'Casillero del Diablo', grape: 'Various', note: 'The global commercial brand, worth knowing for scale questions' }
@@ -12611,7 +12611,7 @@ var WINE_PRODUCERS = [
     id: 'p-craggy-range', p: 'Craggy Range',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Hawke\'s Bay', sub: 'Gimblett Gravels',
     founded: '1998',
-    holdings: 'Founded by Terry Peabody with Steve Smith MW; holds Gimblett Gravels vineyards in Hawke\'s Bay and Te Muna Road vineyards in Martinborough. Gimblett Gravels is bounded by the old course of the Ngaruroro River, exposed by an 1867 flood.',
+    holdings: 'Founded by the Peabody family with a Master of Wine; holds Gimblett Gravels vineyards in Hawke\'s Bay and Te Muna Road vineyards in Martinborough. Gimblett Gravels is bounded by the old course of the Ngaruroro River, exposed by an 1867 flood.',
     style: 'Single-vineyard reds with ripe but structured tannin, the Syrah peppered and the Bordeaux blends gravelly and firm.',
     t: 'Gimblett Gravels in two keys: Le Sol\'s peppered Syrah, Sophia\'s Merlot depth',
     why: 'Gimblett Gravels is examinable because it is a soil-defined appellation created by growers and bounded by a former riverbed, not by political borders.',
@@ -12630,12 +12630,12 @@ var WINE_PRODUCERS = [
     id: 'p-cullen-wines', p: 'Cullen Wines',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Margaret River', sub: 'Wilyabrup',
     founded: '1971',
-    holdings: 'Planted by Kevin and Diana Cullen in Wilyabrup, one of the founding Margaret River estates; farmed biodynamically under Vanya Cullen.',
+    holdings: 'Planted by Kevin and Diana Cullen in Wilyabrup, one of the founding Margaret River estates; farmed biodynamically under the Cullen family.',
     style: 'Cool maritime Cabernet Merlot of graphite and fine tannin, and barrel-fermented Chardonnay with pronounced acid drive.',
     t: 'Biodynamic Wilyabrup: Diana Madeline\'s graphite Cabernet, Kevin John\'s chalk',
     why: 'One of the founding Margaret River estates and the region\'s biodynamic reference, useful when an examiner asks why Margaret River reads closer to Bordeaux than to the Barossa.',
     wines: [
-      { n: 'Diana Madeline', grape: 'Cabernet Sauvignon and Merlot', note: 'The estate\'s Bordeaux blend and a Margaret River benchmark' },
+      { n: 'Diana Madeline', grape: 'Cabernet Sauvignon and Merlot', note: 'The estate\'s Bordeaux blend and a Margaret River reference' },
       { n: 'Kevin John', grape: 'Chardonnay', note: 'Wild-fermented Wilyabrup Chardonnay, taut and long' }
     ],
     traps: [
@@ -12647,7 +12647,7 @@ var WINE_PRODUCERS = [
     id: 'p-darenberg', p: 'd\'Arenberg',
     country: 'Australia, New Zealand, South Africa and South America', r: 'McLaren Vale', sub: '',
     founded: '1912',
-    holdings: 'Founded by Joseph Osborn in McLaren Vale and run by Chester Osborn; substantial estate holdings worked with basket presses and open fermenters.',
+    holdings: 'Founded by Joseph Osborn in McLaren Vale and run by his descendants; substantial estate holdings worked with basket presses and open fermenters.',
     style: 'Warm-climate McLaren Vale reds of dark chocolate, sage and firm grip, made by deliberately old methods.',
     t: 'McLaren Vale in basket press and open fermenter: dark chocolate, sage, grip',
     why: 'The house most often named for McLaren Vale, which sits between the Barossa\'s opulence and the maritime coolness of the Fleurieu coast.',
@@ -12667,7 +12667,7 @@ var WINE_PRODUCERS = [
     founded: '1934',
     holdings: 'Founded by Pietro De Martino Pascual at Isla de Maipo; now works old dry-farmed parcels in Itata, Maule and Elqui as well as Maipo, including tinajas, traditional clay amphorae.',
     style: 'Lower alcohol, no new oak on the heritage wines, fermentation in clay: pale, dusty and savoury, the opposite of Chile\'s polished export style.',
-    t: 'Amphora-aged Cinsault and País: dusty red fruit, Chile before the icons',
+    t: 'Amphora-aged Cinsault and País: dusty red fruit, Chile before the top-priced blends',
     why: 'The reference for Chile\'s heritage revival: old dry-farmed País and Cinsault in the Secano Interior of Itata and Maule, and clay-vessel ageing. De Martino is credited with the first Chilean wine labelled as Carmenère, in 1996.',
     wines: [
       { n: 'Viejas Tinajas Cinsault', grape: 'Cinsault', note: 'Itata old-vine Cinsault fermented and aged in clay tinajas' },
@@ -12684,7 +12684,7 @@ var WINE_PRODUCERS = [
     id: 'p-dry-river', p: 'Dry River',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Martinborough', sub: 'Wairarapa',
     founded: '1979',
-    holdings: 'Very small Martinborough estate founded by Neil McCallum on the gravel terrace, including the Craighall vineyard; sold by allocation.',
+    holdings: 'Very small Martinborough estate founded by the McCallum family on the gravel terrace, including the Craighall vineyard; sold by allocation.',
     style: 'Low yields, late picking and long ageing potential across an unusually wide range, from dense Pinot to dry Pinot Gris and Riesling.',
     t: 'Martinborough in miniature: dense Pinot, dry Pinot Gris, decades of stamina',
     why: 'The estate cited when an examiner wants proof that New Zealand Pinot Gris and Riesling can be serious rather than commercial aromatics.',
@@ -12702,7 +12702,7 @@ var WINE_PRODUCERS = [
     id: 'p-zuccardi', p: 'Familia Zuccardi',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Mendoza', sub: 'Paraje Altamira, Uco Valley',
     founded: '1963',
-    holdings: 'Started by Alberto Zuccardi in 1963, originally to demonstrate an irrigation system; now centred on Sebastian Zuccardi\'s Piedra Infinita winery in Paraje Altamira, with parcels in Gualtallary, Los Chacayes and San Pablo.',
+    holdings: 'Started by the Zuccardi family in 1963, originally to demonstrate an irrigation system; now centred on the family\'s Piedra Infinita winery in Paraje Altamira, with parcels in Gualtallary, Los Chacayes and San Pablo.',
     style: 'Concrete vessels and no new oak on the top wines, moderate alcohol and high acid: chalky, herbal, tensile Malbec that reads as site rather than ripeness.',
     t: 'Concrete, no new oak, Uco stone: taut Malbec of chalk, herb and tension',
     why: 'The clearest demonstration of Argentina\'s soil-mapped GI reform, and of the move away from new French oak that changed Malbec\'s international profile.',
@@ -12762,7 +12762,7 @@ var WINE_PRODUCERS = [
     t: 'Robertson limestone bubbles: green apple, almond, brisk Cap Classique',
     why: 'The reference house for Méthode Cap Classique, South Africa\'s traditional-method category, in which the second fermentation must take place in the bottle.',
     wines: [
-      { n: 'Brut', grape: 'Chardonnay and Pinot Noir', note: 'The non-vintage benchmark for Cap Classique' },
+      { n: 'Brut', grape: 'Chardonnay and Pinot Noir', note: 'The house\'s non-vintage Cap Classique' },
       { n: 'Blanc de Blancs', grape: 'Chardonnay', note: 'Vintage Chardonnay Cap Classique from Robertson limestone' },
       { n: 'Cuvée Clive', grape: 'Chardonnay and Pinot Noir', note: 'The prestige cuvee, made only in selected years' }
     ],
@@ -12776,7 +12776,7 @@ var WINE_PRODUCERS = [
     id: 'p-greywacke', p: 'Greywacke',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Marlborough', sub: '',
     founded: '2009',
-    holdings: 'Kevin Judd\'s own label after many years as Cloudy Bay\'s founding winemaker; works with established Marlborough growers. Named for the greywacke bedrock underlying much of New Zealand.',
+    holdings: 'The own label of Cloudy Bay\'s founding winemaker; works with established Marlborough growers. Named for the greywacke bedrock underlying much of New Zealand.',
     style: 'Textural Marlborough: wild ferments and barrel work over the region\'s thiol-driven aromatics, giving weight without losing the herbal cut.',
     t: 'Cloudy Bay\'s first winemaker on his own: wild-fermented, textural Sauvignon',
     why: 'Used to show that Marlborough Sauvignon has a second, worked style, which matters in blind tasting when the expected pungency is muted by barrel and lees.',
@@ -12794,7 +12794,7 @@ var WINE_PRODUCERS = [
     id: 'p-grosset', p: 'Grosset',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Clare Valley', sub: 'Auburn',
     founded: '1981',
-    holdings: 'Jeffrey Grosset\'s small estate working two contrasting Clare sites: Polish Hill on shallow slate and shale, and Springvale in Watervale on limestone.',
+    holdings: 'The Grosset family\'s small estate working two contrasting Clare sites: Polish Hill on shallow slate and shale, and Springvale in Watervale on limestone.',
     style: 'Austere, bone-dry Riesling of high acid and low alcohol, built to age for a decade or more; reds are restrained rather than rich.',
     t: 'Clare Riesling at two addresses: Polish Hill slate steel, Springvale lime',
     why: 'The touchstone for Australian dry Riesling and for the two-site Clare comparison. Grosset led the Clare producers\' move to screwcap for the 2000 vintage, the closure story the Court asks about.',
@@ -12812,12 +12812,12 @@ var WINE_PRODUCERS = [
     id: 'p-hamilton-russell', p: 'Hamilton Russell Vineyards',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Walker Bay', sub: 'Hemel-en-Aarde Valley',
     founded: '1975',
-    holdings: 'Founded by Tim Hamilton Russell and run by Anthony Hamilton Russell; clay-rich soils derived from Bokkeveld shale in the Hemel-en-Aarde, close to the cold Atlantic at Hermanus. Makes only Pinot Noir and Chardonnay.',
+    holdings: 'Founded by Tim Hamilton Russell and run by his son; clay-rich soils derived from Bokkeveld shale in the Hemel-en-Aarde, close to the cold Atlantic at Hermanus. Makes only Pinot Noir and Chardonnay.',
     style: 'Burgundian in ambition and restraint: dark-fruited, savoury Pinot with firm structure and a saline, tightly wound Chardonnay.',
     t: 'Clay-grown, Burgundian: dark cherry, forest, saline Chardonnay',
     why: 'Establishes the cool maritime Cape, the answer whenever a question asks where South Africa grows serious Pinot Noir and Chardonnay.',
     wines: [
-      { n: 'Pinot Noir', grape: 'Pinot Noir', note: 'South Africa\'s benchmark Pinot, grown on clay close to the sea' },
+      { n: 'Pinot Noir', grape: 'Pinot Noir', note: 'South Africa\'s most widely known Pinot, grown on clay close to the sea' },
       { n: 'Chardonnay', grape: 'Chardonnay', note: 'Restrained, mineral Cape Chardonnay, the counterpart to the Pinot' }
     ],
     traps: [
@@ -12850,7 +12850,7 @@ var WINE_PRODUCERS = [
     id: 'p-house-of-arras', p: 'House of Arras',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Tasmania', sub: '',
     founded: '',
-    holdings: 'Tasmanian traditional-method sparkling house built on cool-climate Chardonnay and Pinot Noir from across the island, long associated with winemaker Ed Carr.',
+    holdings: 'Tasmanian traditional-method sparkling house built on cool-climate Chardonnay and Pinot Noir from across the island, long associated with one winemaker.',
     style: 'Very long lees ageing before disgorgement, giving brioche and toast over Tasmania\'s high natural acidity.',
     t: 'Tasmanian sparkling on long lees: brioche, white peach, oyster-shell cut',
     why: 'Tasmania is the cool island that supplies Australia\'s serious sparkling base, and Arras is the house that shows what extended lees ageing does to it.',
@@ -12888,7 +12888,7 @@ var WINE_PRODUCERS = [
     holdings: 'Family estate in the Clare Valley; owns the Armagh vineyard and the historic Florita vineyard at Watervale, a Riesling site formerly in Leo Buring\'s hands.',
     style: 'Two separate identities: dense, high-extract Clare Shiraz and precise, lime-driven dry Watervale Riesling.',
     t: 'The Armagh\'s dense Clare Shiraz beside Florita\'s Watervale lime',
-    why: 'Demonstrates that the Clare Valley makes both benchmark dry Riesling and very concentrated Shiraz, a pairing candidates often split between two regions by mistake.',
+    why: 'Demonstrates that the Clare Valley makes both dry Riesling and very concentrated Shiraz, a pairing candidates often split between two regions by mistake.',
     wines: [
       { n: 'The Armagh', grape: 'Shiraz', note: 'Concentrated single-vineyard Clare Shiraz, one of the first Australian reds priced with Grange' },
       { n: 'The Florita', grape: 'Riesling', note: 'From a historic Watervale vineyard, the Clare Riesling most often cited for provenance' },
@@ -12946,7 +12946,7 @@ var WINE_PRODUCERS = [
     holdings: 'Brajkovich family property in Kumeu, west of Auckland, on clay soils; vineyards include Mate\'s Vineyard, Hunting Hill and Coddington. Michael Brajkovich was New Zealand\'s first Master of Wine.',
     style: 'Burgundian in method: whole-bunch pressed, wild fermented in barrel, full malolactic, giving struck-match reduction and nectarine over firm acid.',
     t: 'Auckland clay Chardonnay: struck match, nectarine, Burgundian sinew',
-    why: 'The answer to the question of where New Zealand\'s best Chardonnay comes from, and a useful correction to the assumption that all quality New Zealand wine is southern.',
+    why: 'The answer to the question of where New Zealand\'s most widely known Chardonnay comes from, and a useful correction to the assumption that all quality New Zealand wine is southern.',
     wines: [
       { n: 'Mate\'s Vineyard Chardonnay', grape: 'Chardonnay', note: 'The flagship single vineyard, named for Mate Brajkovich' },
       { n: 'Hunting Hill Chardonnay', grape: 'Chardonnay', note: 'The tighter, more mineral of the named sites' },
@@ -12962,12 +12962,12 @@ var WINE_PRODUCERS = [
     id: 'p-lapostolle', p: 'Lapostolle',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Colchagua Valley', sub: 'Apalta',
     founded: '1994',
-    holdings: 'Founded by Alexandra Marnier Lapostolle of the Grand Marnier family with Cyril de Bournet; holds old vineyards on the Apalta hillside, farmed biodynamically, with Michel Rolland consulting from the outset.',
+    holdings: 'Founded by the Marnier Lapostolle family of Grand Marnier; holds old vineyards on the Apalta hillside, farmed biodynamically, with a Bordeaux consultant from the outset.',
     style: 'Dense, polished and French-oaked Apalta reds built around Carmenere with Cabernet Sauvignon and Merlot.',
     t: 'Clos Apalta: Carmenere-led, hillside-grown, polished by French hands',
-    why: 'The clearest example of French capital and consultancy remaking a Chilean site, and the wine most often paired with Almaviva when Chile\'s icons are listed.',
+    why: 'The clearest example of French capital and consultancy remaking a Chilean site, and the wine most often paired with Almaviva when Chile\'s top-priced reds are listed.',
     wines: [
-      { n: 'Clos Apalta', grape: 'Carmenere led with Cabernet Sauvignon and Merlot', note: 'Chile\'s most cited Carmenere-led icon, from old Apalta vines' },
+      { n: 'Clos Apalta', grape: 'Carmenere led with Cabernet Sauvignon and Merlot', note: 'Chile\'s most cited Carmenere-led top red, from old Apalta vines' },
       { n: 'Cuvée Alexandre', grape: 'Cabernet Sauvignon, Carmenere or Chardonnay by bottling', note: 'The tier below, showing the same idiom at working scale' }
     ],
     traps: [
@@ -12979,10 +12979,10 @@ var WINE_PRODUCERS = [
     id: 'p-leeuwin-estate', p: 'Leeuwin Estate',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Margaret River', sub: '',
     founded: '1974',
-    holdings: 'Estate developed by Denis and Tricia Horgan after Robert Mondavi identified the site in the early 1970s; the Art Series labels carry commissioned Australian paintings.',
+    holdings: 'Estate developed by the Horgan family after Robert Mondavi identified the site in the early 1970s; the Art Series labels carry commissioned Australian paintings.',
     style: 'Ripe but tightly acid-framed Chardonnay with long barrel maturation, built for a decade or more in bottle.',
     t: 'Australia\'s white flagship: grapefruit, white peach, oatmeal length',
-    why: 'The default answer for Australia\'s benchmark Chardonnay, and the Margaret River pole of ripeness against Giaconda\'s reductive Beechworth style.',
+    why: 'The default answer for Australia\'s most widely known Chardonnay, and the Margaret River pole of ripeness against Giaconda\'s reductive Beechworth style.',
     wines: [
       { n: 'Art Series Chardonnay', grape: 'Chardonnay', note: 'The most cited Australian Chardonnay, released later than most and long-lived' },
       { n: 'Art Series Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'The estate\'s Bordeaux-framed red, often overshadowed by the white' },
@@ -13015,7 +13015,7 @@ var WINE_PRODUCERS = [
     id: 'p-moss-wood', p: 'Moss Wood',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Margaret River', sub: 'Wilyabrup',
     founded: '1969',
-    holdings: 'Planted in 1969 by Bill Pannell, among the first vineyards in Margaret River; run since the 1980s by Keith and Clare Mugford, with the neighbouring Ribbon Vale vineyard added later.',
+    holdings: 'Planted in 1969 by the Pannell family, among the first vineyards in Margaret River; run since the 1980s by the Mugford family, with the neighbouring Ribbon Vale vineyard added later.',
     style: 'Plush but firmly framed Cabernet of dark plum and bay leaf, less leafy than many Margaret River neighbours.',
     t: 'Wilyabrup Cabernet of dark plum and bay leaf, plush yet firmly framed',
     why: 'One of the first Margaret River plantings and a standing example that the region\'s Cabernet can be generous without losing structure.',
@@ -13036,7 +13036,7 @@ var WINE_PRODUCERS = [
     holdings: 'Small estate planted by Dr John Middleton in 1971 on the Yarra\'s Lilydale side, still family run and sold largely by allocation.',
     style: 'Restraint as house doctrine: moderate alcohol, gentle extraction, cedar and structure ahead of fruit weight.',
     t: 'Yarra restraint: Quintet\'s cedar and red fruit, Triolet\'s waxy white blend',
-    why: 'The Yarra\'s benchmark for cool-climate Australian Bordeaux blends, and a clean mnemonic: Quintet is five red varieties, Triolet is three white.',
+    why: 'The Yarra\'s reference for cool-climate Australian Bordeaux blends, and a clean mnemonic: Quintet is five red varieties, Triolet is three white.',
     wines: [
       { n: 'Quintet', grape: 'Cabernet Sauvignon, Cabernet Franc, Merlot, Malbec, Petit Verdot', note: 'The five Bordeaux varieties in one wine, hence the name' },
       { n: 'Triolet', grape: 'Sauvignon Blanc, Sémillon, Muscadelle', note: 'The white Bordeaux trio, an unusual blend in Australia' },
@@ -13069,7 +13069,7 @@ var WINE_PRODUCERS = [
     id: 'p-mullineux', p: 'Mullineux',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Swartland', sub: 'Riebeek Kasteel',
     founded: '2007',
-    holdings: 'Chris and Andrea Mullineux in the Swartland, working parcels separated by soil type, principally schist and granite, with iron-rich sites added later; since 2013 partnered with Analjit Singh as Mullineux and Leeu Family Wines.',
+    holdings: 'The Mullineux family in the Swartland, working parcels separated by soil type, principally schist and granite, with iron-rich sites added later; since 2013 partnered with an Indian investor as Mullineux and Leeu Family Wines.',
     style: 'Whole-bunch Syrah with restrained extraction and old wood, bottled by soil so the differences can be read side by side.',
     t: 'Swartland Syrah read soil by soil: schist iron, granite perfume, fynbos spice',
     why: 'The cleanest working demonstration of soil as a variable in the New World, and the Cape\'s leading argument that Syrah, not Pinotage, is the Swartland\'s red.',
@@ -13110,12 +13110,12 @@ var WINE_PRODUCERS = [
     id: 'p-rockford', p: 'Rockford',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Barossa Valley', sub: 'Krondorf',
     founded: '1984',
-    holdings: 'Robert O\'Callaghan\'s small winery working from old dry-grown Barossa grower vineyards, using restored nineteenth-century equipment including basket presses and open fermenters.',
+    holdings: 'The O\'Callaghan family\'s small winery working from old dry-grown Barossa grower vineyards, using restored nineteenth-century equipment including basket presses and open fermenters.',
     style: 'Deliberately old-fashioned Barossa: basket-pressed, large old oak, medium weight and earth rather than extraction.',
     t: 'Basket-pressed Barossa on antique gear: dark plum, earth, old-fashioned depth',
     why: 'Cited when an examiner wants the counter-argument to high-extraction Barossa, and the house most often named for sparkling Shiraz, a style with no European parallel.',
     wines: [
-      { n: 'Basket Press Shiraz', grape: 'Shiraz', note: 'The traditionalist benchmark for Barossa Shiraz, allocation only' },
+      { n: 'Basket Press Shiraz', grape: 'Shiraz', note: 'The traditionalist reference for Barossa Shiraz, allocation only' },
       { n: 'Black Shiraz', grape: 'Shiraz', note: 'Sparkling red made by the traditional method, the reference for a distinctly Australian style' },
       { n: 'Rod and Spur', grape: 'Cabernet Sauvignon and Shiraz', note: 'The classic Australian Cabernet Shiraz marriage' }
     ],
@@ -13128,10 +13128,10 @@ var WINE_PRODUCERS = [
     id: 'p-sadie-family', p: 'Sadie Family Wines',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Swartland', sub: 'Malmesbury',
     founded: '1999',
-    holdings: 'Eben Sadie\'s estate in the Swartland, with the Old Vine Series drawn from certified old parcels across the Western Cape including Chenin on the Olifants River and field blends in the Piekenierskloof and Stellenbosch.',
+    holdings: 'The Sadie family\'s estate in the Swartland, with the Old Vine Series drawn from certified old parcels across the Western Cape including Chenin on the Olifants River and field blends in the Piekenierskloof and Stellenbosch.',
     style: 'Dry-farmed old bush vines, whole-bunch and old wood, low extraction: dusty, herbal, saline wines with no oak gloss.',
     t: 'Old-vine Rhône-style blends: fynbos, stone, the new South Africa',
-    why: 'Eben Sadie is the figure behind the Swartland revolution and an early supporter of the Old Vine Project, whose certified heritage seal requires documented vines of thirty-five years or more with the planting date on the bottle.',
+    why: 'The Sadie Family is the house behind the Swartland revolution and an early supporter of the Old Vine Project, whose certified heritage seal requires documented vines of thirty-five years or more with the planting date on the bottle.',
     wines: [
       { n: 'Columella', grape: 'Syrah led with Mourvèdre and other Rhône varieties', note: 'The wine that launched the Swartland movement' },
       { n: 'Palladius', grape: 'White field blend of many varieties', note: 'The white counterpart, a many-variety Swartland blend' },
@@ -13189,7 +13189,7 @@ var WINE_PRODUCERS = [
     t: 'Hawke\'s Bay since 1896: Coleraine\'s cedar, cassis and quiet gravity',
     why: 'Anchors the two Hawke\'s Bay answers: Bordeaux blends and cool-climate Syrah, from the North Island\'s warmest serious region.',
     wines: [
-      { n: 'Coleraine', grape: 'Cabernet Sauvignon, Merlot, Cabernet Franc', note: 'New Zealand\'s most collected red, made only in the better years' },
+      { n: 'Coleraine', grape: 'Cabernet Sauvignon, Merlot, Cabernet Franc', note: 'New Zealand\'s most widely known red, made only in some years' },
       { n: 'Awatea', grape: 'Cabernet Sauvignon and Merlot', note: 'The second Bordeaux blend, often Merlot-weighted and earlier drinking' },
       { n: 'Bullnose Syrah', grape: 'Syrah', note: 'Cool-climate Hawke\'s Bay Syrah, peppery and closer to the northern Rhône' }
     ],
@@ -13279,10 +13279,10 @@ var WINE_PRODUCERS = [
     holdings: 'EMPTY (delete the ownership clause; keep Cullity and 1967)',
     style: 'Cool maritime Bordeaux blends with leafy lift and firm acid, and worked Chardonnay of grapefruit and struck flint.',
     t: 'Margaret River\'s first vineyard: leafy Cabernet, taut barrel-worked Chardonnay',
-    why: 'The date to know for Margaret River\'s founding, following Dr John Gladstones\' research identifying the region\'s suitability in the mid 1960s.',
+    why: 'The date to know for Margaret River\'s founding, following a scientist\'s research identifying the region\'s suitability in the mid 1960s.',
     wines: [
       { n: 'Tom Cullity', grape: 'Cabernet Sauvignon with Malbec', note: 'The flagship red, named for the founder and drawn from the original plantings' },
-      { n: 'Heytesbury', grape: 'Cabernet Sauvignon led blend', note: 'The long-standing Margaret River Cabernet blend benchmark' },
+      { n: 'Heytesbury', grape: 'Cabernet Sauvignon led blend', note: 'The long-standing Margaret River Cabernet blend' },
       { n: 'Heytesbury Chardonnay', grape: 'Chardonnay', note: 'Taut, barrel-worked Margaret River Chardonnay' }
     ],
     traps: [
@@ -13330,10 +13330,10 @@ var WINE_PRODUCERS = [
     id: 'p-errazuriz', p: 'Viña Errázuriz',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Aconcagua Valley', sub: 'Panquehue',
     founded: '1870',
-    holdings: 'Founded by Maximiano Errazuriz at Panquehue in the Aconcagua; now run by Eduardo Chadwick, with coastal Aconcagua Costa vineyards on schist and the Viñedo Chadwick vineyard in Puente Alto, Maipo.',
+    holdings: 'Founded by Maximiano Errazuriz at Panquehue in the Aconcagua; now run by the Chadwick family, with coastal Aconcagua Costa vineyards on schist and the Viñedo Chadwick vineyard in Puente Alto, Maipo.',
     style: 'Polished, structured mountain Cabernet blends, with a separate cool coastal range of Chardonnay and Pinot from schist soils.',
     t: 'The Berlin Tasting victor, polished mountain Cabernet blends',
-    why: 'Eduardo Chadwick\'s Berlin Tasting of January 2004 placed Viñedo Chadwick 2000 first and Seña 2001 second ahead of First Growths, the single most cited event in Chile\'s modern reputation.',
+    why: 'The Chadwick family\'s Berlin Tasting of January 2004 placed Viñedo Chadwick 2000 first and Seña 2001 second ahead of First Growths, the single most cited event in Chile\'s modern reputation.',
     wines: [
       { n: 'Don Maximiano Founder\'s Reserve', grape: 'Cabernet Sauvignon led blend', note: 'The historic Aconcagua flagship' },
       { n: 'Seña', grape: 'Cabernet Sauvignon led blend', note: 'Biodynamic Aconcagua blend, originally a joint venture with Robert Mondavi' },
@@ -13350,7 +13350,7 @@ var WINE_PRODUCERS = [
     id: 'p-montes', p: 'Viña Montes',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Colchagua Valley', sub: 'Apalta',
     founded: '1988',
-    holdings: 'Founded by Aurelio Montes and partners; holds steep hillside vineyards in the Apalta amphitheatre in Colchagua, farmed dry in places, alongside coastal Zapallar and Marchigue sites.',
+    holdings: 'Founded by the Montes family and partners; holds steep hillside vineyards in the Apalta amphitheatre in Colchagua, farmed dry in places, alongside coastal Zapallar and Marchigue sites.',
     style: 'Ripe but structured Colchagua reds with generous oak, and the spiced, dark-fruited style that made Carmenere commercially serious.',
     t: 'Apalta\'s steep slope: Purple Angel\'s spiced Carmenere, Folly\'s dense Syrah',
     why: 'Apalta in Colchagua is the address examiners want for serious Carmenere, and Montes is the house that demonstrates late picking as the answer to the variety\'s green character.',
@@ -13374,7 +13374,7 @@ var WINE_PRODUCERS = [
     t: 'Alto Jahuel classicism: Casa Real\'s cedar, cassis and old-school poise',
     why: 'One of the nineteenth-century Chilean houses that predate the modern era, and the counterweight to the view that Chilean quality began in the 1990s.',
     wines: [
-      { n: 'Casa Real Reserva Especial', grape: 'Cabernet Sauvignon', note: 'Single-vineyard Alto Jahuel Cabernet, the traditionalist Maipo benchmark' },
+      { n: 'Casa Real Reserva Especial', grape: 'Cabernet Sauvignon', note: 'Single-vineyard Alto Jahuel Cabernet, the traditionalist Maipo reference' },
       { n: 'Floresta', grape: 'Varies by site', note: 'The single-vineyard range across Chilean valleys' },
       { n: 'Medalla Real', grape: 'Cabernet Sauvignon', note: 'The consistent mid-tier Maipo Cabernet' }
     ],
@@ -13390,7 +13390,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small ironstone and clay property at Sevenhill in the Clare Valley with vine material dating to the 1890s; dry grown, sold almost entirely by mailing list.',
     style: 'Tannic, dense and unpolished Clare reds built on old vines and large old oak, with little concession to early drinking.',
     t: 'Ironstone Clare reds of ferocious tannin: dense, unfashionable, immortal',
-    why: 'The cult reference for old-vine Clare reds and a reminder that Australia\'s oldest vine material survives because South Australia was quarantined against phylloxera from 1899.',
+    why: 'The allocated reference for old-vine Clare reds and a reminder that Australia\'s oldest vine material survives because South Australia was quarantined against phylloxera from 1899.',
     wines: [
       { n: 'Shiraz', grape: 'Shiraz', note: 'The core wine, ferociously structured and very long-lived' },
       { n: 'Shiraz Malbec', grape: 'Shiraz and Malbec', note: 'An old Australian blend combination kept alive here' },
@@ -13410,7 +13410,7 @@ var WINE_PRODUCERS = [
     t: 'Terra rossa Cabernet: mint, blackcurrant leaf, cedar, tidy structure',
     why: 'The house that defines Coonawarra, and the shortest route to the terra rossa question: a narrow cigar-shaped strip of red soil over limestone in the cool far south of South Australia.',
     wines: [
-      { n: 'Black Label', grape: 'Cabernet Sauvignon', note: 'The volume benchmark against which Coonawarra Cabernet is judged' },
+      { n: 'Black Label', grape: 'Cabernet Sauvignon', note: 'The volume reference against which Coonawarra Cabernet is judged' },
       { n: 'John Riddoch', grape: 'Cabernet Sauvignon', note: 'The top selection, named for the man who planted the district' },
       { n: 'Michael', grape: 'Shiraz', note: 'The Shiraz flagship, a reminder that Coonawarra is not Cabernet alone' }
     ],
@@ -13425,11 +13425,11 @@ var WINE_PRODUCERS = [
     country: 'Australia, New Zealand, South Africa and South America', r: 'Barossa and Eden Valley', sub: 'Angaston',
     founded: '1849',
     holdings: 'Founded by Samuel Smith at Angaston and still family owned, with Eden Valley holdings including the Pewsey Vale vineyard; runs its own vine nursery and cooperage.',
-    style: 'Traditionalist breadth: Cabernet Shiraz blends and Shiraz in American oak octaves, alongside Australia\'s most serious Viognier and cool Eden Valley Riesling.',
+    style: 'Traditionalist breadth: Cabernet Shiraz blends and Shiraz in American oak octaves, alongside its Viognier and cool Eden Valley Riesling.',
     t: 'Barossa\'s oldest family house: Viognier apricot, Cabernet-Shiraz in oak octaves',
     why: 'The answer for Australia\'s oldest family-owned winery, for the Cabernet Shiraz blend as a national idiom, and for Viognier outside the Rhône.',
     wines: [
-      { n: 'The Signature', grape: 'Cabernet Sauvignon and Shiraz', note: 'The long-running Australian Cabernet Shiraz benchmark, each release dedicated to an employee' },
+      { n: 'The Signature', grape: 'Cabernet Sauvignon and Shiraz', note: 'The long-running Australian Cabernet Shiraz, each release dedicated to an employee' },
       { n: 'The Octavius', grape: 'Shiraz', note: 'Old-vine Barossa Shiraz aged in small American oak octaves made in the estate cooperage' },
       { n: 'The Virgilius', grape: 'Viognier', note: 'Eden Valley Viognier, the Australian reference for the variety' },
       { n: 'Pewsey Vale The Contours', grape: 'Riesling', note: 'Eden Valley Riesling released with bottle age, dry and lime-driven' }
@@ -13466,7 +13466,7 @@ var WINE_PRODUCERS = [
     t: 'Puente Alto Cabernet in Bordeaux dress: cassis, graphite, polished tannin',
     why: 'The French joint venture question groups Almaviva in Chile, Opus One in Napa and Cheval des Andes in Mendoza. Know the partner for each, and that Almaviva carries a Carmenere component which Opus One does not.',
     wines: [
-      { n: 'Almaviva', grape: 'Cabernet Sauvignon led with Carmenère, Cabernet Franc and Merlot', note: 'Chile\'s French joint-venture icon, from the same Puente Alto ground as Don Melchor' }
+      { n: 'Almaviva', grape: 'Cabernet Sauvignon led with Carmenère, Cabernet Franc and Merlot', note: 'Chile\'s French joint-venture top red, from the same Puente Alto ground as Don Melchor' }
     ],
     traps: [
       'Almaviva\'s French partner is Baron Philippe de Rothschild of Mouton, and the Chilean partner is Concha y Toro',
@@ -13590,7 +13590,7 @@ var WINE_PRODUCERS = [
     by: 'p-errazuriz',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Aconcagua Valley', sub: 'Ocoa',
     founded: '1995',
-    holdings: 'A hillside estate in the Aconcagua Valley farmed biodynamically; begun as a joint venture between Eduardo Chadwick of Errazuriz and Robert Mondavi, with the Chadwick family taking full ownership in 2004.',
+    holdings: 'A hillside estate in the Aconcagua Valley farmed biodynamically; begun as a joint venture between the Chadwick family of Errazuriz and Robert Mondavi, with the Chadwick family taking full ownership in 2004.',
     style: 'Cabernet Sauvignon led with Carmenère, Malbec and Petit Verdot: cassis, wild herb and a fine dusty structure rather than overt oak.',
     t: 'Aconcagua biodynamic blend: cassis, wild herb, fine dusty structure',
     why: 'Half of the Berlin Tasting result of January 2004, the event that changed Chile\'s international standing, and the wine most often confused with Almaviva.',
@@ -13611,9 +13611,9 @@ var WINE_PRODUCERS = [
     holdings: 'A selection from Te Mata\'s Hawke\'s Bay hillside and gravel vineyards, made only in the better vintages and released with bottle age.',
     style: 'Cabernet Sauvignon led with Merlot and Cabernet Franc at moderate alcohol: cedar, cassis and dried herb over a restrained, slowly unfolding structure.',
     t: 'Hawke\'s Bay Cabernet-Merlot: cedar, cassis, restraint that ages decades',
-    why: 'The answer when a question asks for New Zealand\'s benchmark red other than Pinot Noir, and evidence that Hawke\'s Bay ripens Bordeaux varieties reliably while the rest of the country does not.',
+    why: 'The answer when a question asks for New Zealand\'s most widely known red other than Pinot Noir, and evidence that Hawke\'s Bay ripens Bordeaux varieties reliably while the rest of the country does not.',
     wines: [
-      { n: 'Coleraine', grape: 'Cabernet Sauvignon, Merlot, Cabernet Franc', note: 'New Zealand\'s most collected red, first made in 1982' }
+      { n: 'Coleraine', grape: 'Cabernet Sauvignon, Merlot, Cabernet Franc', note: 'New Zealand\'s most widely known Bordeaux blend, first made in 1982' }
     ],
     traps: [
       'Coleraine is a Hawke\'s Bay Bordeaux blend, not a Pinot Noir',
