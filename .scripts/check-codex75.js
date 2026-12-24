@@ -73,11 +73,11 @@ async function run(over, parts, shots) {
     const index = read('index.html'), sw = read('sw.js'), src = read('js/codex75.js'), doc = read('CLAUDE.md') || '';
     const scripts = [...index.matchAll(/<script\b[^>]*\bsrc=["']js\/([^"'?#]+)(?:[?#][^"']*)?["']/g)].map((m) => m[1]);
     const at = (f) => scripts.indexOf(f);
-    check('index.html loads js/codex75.js once with ?v=, after codex74.js and before boot.js, and js/data-requests.js once before it',
-      index.split('js/codex75.js?v=').length === 2 && at('codex75.js') === at('codex74.js') + 1 && at('boot.js') > at('codex75.js')
-      && index.split('js/data-requests.js?v=').length === 2 && at('data-requests.js') >= 0 && at('data-requests.js') < at('codex75.js'));
+    check('index.html loads js/data-requests.js then js/codex75.js straight after codex74.js and before boot.js, each once with ?v=',
+      index.split('js/codex75.js?v=').length === 2 && index.split('js/data-requests.js?v=').length === 2 && at('data-requests.js') === at('codex74.js') + 1
+      && at('codex75.js') === at('data-requests.js') + 1 && at('boot.js') > at('codex75.js'));
     const cache = Number((sw.match(/const CACHE = '(?:oot-)?codex-v(\d+)';/) || [])[1] || 0);
-    check('sw.js is codex-v141 or later and lists ./js/codex75.js after ./js/codex74.js and ./js/data-requests.js, each once',
+    check('sw.js is codex-v141 or later and lists ./js/data-requests.js and ./js/codex75.js after ./js/codex74.js, each once',
       cache >= 141 && sw.split("'./js/codex75.js'").length === 2 && sw.indexOf("'./js/codex75.js'") > sw.indexOf("'./js/codex74.js'") && sw.split("'./js/data-requests.js'").length === 2, 'codex-v' + cache);
     const mine = ['js/codex75.js', '.scripts/check-codex75.js', 'js/data-requests.js'];
     const dashes = mine.map((f) => [f, D.voiceProblems(read(f) || '')]).filter((x) => x[1].length);
@@ -176,7 +176,7 @@ async function run(over, parts, shots) {
         const s = document.getElementById('v75-ladder'), h = document.getElementById('v28-h');
         if (!s) return { id, none: true };
         let near = false, e = h; for (let i = 0; i < 3 && e; i++) { e = e.nextElementSibling; if (e === s) near = true; }
-        return { id, near, house: s.getAttribute('data-house'), rungs: [...s.querySelectorAll('.v75-rung')].map((l) => l.textContent.trim()), names: [...s.querySelectorAll('.v75-rname')].map((l) => l.textContent), mark: [...s.querySelectorAll('.v75-rung')].findIndex((l) => l.classList.contains('v75-this')), vint: (document.getElementById('v75-vintage') || {}).textContent || '', text: s.textContent };
+        return { id, near, house: s.getAttribute('data-house'), rungs: [...s.querySelectorAll('.v75-rung')].map((l) => l.textContent.trim()), names: [...s.querySelectorAll('.v75-rname')].map((l) => l.textContent), mark: [...s.querySelectorAll('.v75-rung')].findIndex((l) => l.classList.contains('v75-this')), open: !!(s.querySelector('details.v75-fold') || {}).open, vint: (document.getElementById('v75-vintage') || {}).textContent || '', text: s.textContent };
       }, x.id));
       if (x.key === 'moet-chandon' && x.at >= 0 && shots && !fs.existsSync(path.join(shots, 'champagne-ladder.png'))) await shot(P, 'champagne-ladder', '#v28-h');
     }
@@ -187,12 +187,13 @@ async function run(over, parts, shots) {
       if (!d.near) ladBad.push(d.id + ' not under the name');
       if (JSON.stringify(d.names) !== JSON.stringify(ladderOf(r))) ladBad.push(d.id + ' order ' + d.names.join(' > '));
       if (d.mark !== x.at) ladBad.push(d.id + ' mark');
+      if (d.open !== (x.at >= 0)) ladBad.push(d.id + ' open ' + d.open);
       const rungText = d.rungs.join(' ');
       if (/[$\u00a3\u20ac]|\d/.test(rungText.replace(/\bP[23]\b/g, '').replace(/\b2\d{2}\b/g, ''))) ladBad.push(d.id + ' a figure on a rung: ' + rungText);
       const y = String(w.vintage || '');
       if (/^\d{4}$/.test(y) ? d.vint.indexOf(y) < 0 : !/non vintage/.test(d.vint)) ladBad.push(d.id + ' vintage ' + d.vint);
     });
-    check('the cuvee ladder: on 8 or more served cards (the house\'s cuvee cards among them), under the name, in the house\'s order, names only and no price, this bottle marked, the card\'s vintage under it',
+    check('the cuvee ladder: on 8 or more served cards (the house\'s cuvee cards among them), under the name, in the house\'s order, names only and no price, this bottle marked and open, folded on the house\'s other cards, the card\'s vintage under it',
       lad.length >= 8 && marked.length >= 6 && ladBad.length === 0, ok({ n: lad.length, marked: marked.length, ladBad: ladBad.slice(0, 6) }));
     /* never on a past wine: every past wine, and a ladder wine planted past */
     const past = await P.evaluate((id) => {
@@ -251,7 +252,7 @@ async function run(over, parts, shots) {
     check('the appellation lines on the region page: beside codex69\'s chapter, each ten in view and its twenty folded, as the reading gives them',
       want.length > 0 && rg.has && rg.beside && rg.folded && JSON.stringify(rg.tens) === JSON.stringify(want.map((w) => w.ten)) && JSON.stringify(rg.twenties) === JSON.stringify(want.map((w) => w.twenty)), ok({ want: want.length, rg: { has: rg.has, beside: rg.beside, n: rg.tens.length, folded: rg.folded } }));
     /* a grape page, for the walk */
-    if (shots) { await go(P, { view: 'grape', arg: 'albarino' }); await shot(P, 'grape-page'); }
+    if (shots) { await go(P, { view: 'grape', arg: 'albarino' }); await P.evaluate(() => { const t = document.querySelector('.v57-twenty'); if (t) { let d = t.closest('details'); while (d) { d.open = true; d = d.parentElement && d.parentElement.closest('details'); } } }); await shot(P, 'grape-page', '.v57-twenty', 200); }
     after0 = await level(P);
     await A.context.close();
     check('over the walk the stored level never moved', before0 && after0 && before0.stored === 'intro' && after0.lv === before0.lv && after0.stored === before0.stored, ok({ before0, after0 }));
@@ -266,8 +267,8 @@ const L = 'js/codex75.js';
 const GT_TEXT = fs.readFileSync(path.join(root, 'js', 'data-grapes-table.js'), 'utf8');
 const S20 = (GT_TEXT.match(/"s20":"((?:[^"\\]|\\.)*)"/) || [])[1] || 'no s20';
 const MUTATIONS = [
-  ['the tag left out of index.html', 'index.html', '<script src="js/codex75.js?v=1"></script>\n', '', 'index.html loads js/codex75.js', ['static']],
-  ['the data file left out of index.html', 'index.html', '<script src="js/data-requests.js?v=1"></script>\n', '', 'index.html loads js/codex75.js', ['static']],
+  ['the tag left out of index.html', 'index.html', '<script src="js/codex75.js?v=1"></script>\n', '', 'index.html loads js/data-requests.js then js/codex75.js', ['static']],
+  ['the data file left out of index.html', 'index.html', '<script src="js/data-requests.js?v=1"></script>\n', '', 'index.html loads js/data-requests.js then js/codex75.js', ['static']],
   ['the worker left at codex-v140', 'sw.js', "const CACHE = 'codex-v141';", "const CACHE = 'codex-v140';", 'sw.js is codex-v141 or later', ['static']],
   ['the data file left out of the worker', 'sw.js', "  './js/data-requests.js',\n", '', 'sw.js is codex-v141 or later', ['static']],
   ['a dash in the words', L, "  reqSay: 'Say it',", "  reqSay: 'Say " + String.fromCharCode(0x2014) + " it',", 'codex75.js, its data and its gate', ['static']],

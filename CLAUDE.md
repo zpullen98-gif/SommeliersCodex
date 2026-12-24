@@ -72,7 +72,7 @@ codex59 the Champagne houses of the house tab, codex60 the past wine list: their
 
 The review's wave 6b. `js/codex75.js`, loaded after codex74 and before boot (`?v=1`), with its data file
 `js/data-requests.js` (`var CODEX_REQUESTS`, built by `.scripts/requests/build-requests.cjs` from `requests.json`,
-loaded after `js/data-champagne.js`); the worker is `codex-v141` and lists both. It edits no earlier layer and no data
+loaded between codex74 and codex75); the worker is `codex-v141` and lists both. It edits no earlier layer and no data
 body; its wrappers (`v28CardHtml`, `render`) are typeof guarded and outermost; every shown string is in `V75_WORDS`;
 its CSS is in `v75-style`. It adds no storage key and no record. Its gate is `.scripts/check-codex75.js` (twenty
 checks, one mutation or more per check caught by name; `CODEX_SHOTS` for the walk).
@@ -86,7 +86,8 @@ checks, one mutation or more per check caught by name; `CODEX_SHOTS` for the wal
   the house's order: the record's `also` first where it stands before the cuvee, then the cuvee and its `forms` in the
   record's order, then an `also` that stands beside or after it. Names only, never a price; the rung that is this
   bottle is marked (the longest rung name its name holds, else the cuvee where the library files the wine under the
-  cuvee's own producer), and the card's own vintage is said under the ladder. Never on a past wine. 23 served cards
+  cuvee's own producer), and the card's own vintage is said under the ladder. Open on a card that is a rung, folded on
+  the house's other cards, so a glass's ten keeps its place on the first screen (check-floor). Never on a past wine. 23 served cards
   carry one, 6 of them a rung.
 - **The guest asks for a wine** (`#v75-requests`): the twenty request workshops, each the ask, the one question that
   splits it and two or three roads (a reason and the line to say), drawn after the dish workshops in the Cellar

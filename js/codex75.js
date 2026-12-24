@@ -17,7 +17,9 @@
       it stands before the cuvee, then the cuvee and its forms in the record's
       order, then a second cuvee that stands beside or after it. Names only,
       never a price; the rung that is this bottle is marked, and the card's
-      own vintage is said under the ladder. Never on a past wine.
+      own vintage is said under the ladder. Open on a card that is a rung,
+      folded on the house's other cards, so the card's ten keeps its place on
+      the first screen. Never on a past wine.
    2. THE GUEST ASKS FOR A WINE. The twenty request workshops of
       CODEX_REQUESTS (the ask, the one question that splits it, two or three
       roads, each with its reason and the line to say) drawn beside the dish
@@ -139,7 +141,7 @@ function v75LadderHtml(L) {
   if (!L) return '';
   var y = v75Str(L.w.vintage);
   return '<section class="v75-ladder" id="v75-ladder" aria-labelledby="v75-ladder-h" data-house="' + v75Esc(L.r.key) + '">'
-    + '<h3 class="secgroup" id="v75-ladder-h">' + v75Esc(v75W('ladderH')) + '</h3>'
+    + '<details class="v75-fold"' + (L.at >= 0 ? ' open' : '') + '><summary><span class="v75-sum" id="v75-ladder-h">' + v75Esc(v75W('ladderH')) + '</span></summary>'
     + '<p class="v75-soft">' + v75Esc(v75W('ladderLine', { house: v75Str(L.r.house) })) + '</p>'
     + '<ol class="v75-rungs">' + L.rungs.map(function (n, i) {
       var me = i === L.at;
@@ -147,7 +149,7 @@ function v75LadderHtml(L) {
         + (me ? ' <span class="v75-mark">' + v75Esc(v75W('ladderThis')) + '</span>' : '') + '</li>';
     }).join('') + '</ol>'
     + '<p class="v75-vintage" id="v75-vintage">' + v75Esc(/^\d{4}$/.test(y) ? v75W('ladderVintage', { y: y }) : v75W('ladderNV')) + '</p>'
-    + '</section>';
+    + '</details></section>';
 }
 function v75CardAdd(html, id) {
   if (typeof html !== 'string' || html.indexOf('id="v28-card"') < 0 || html.indexOf('id="v75-ladder"') >= 0) return html;
@@ -294,6 +296,8 @@ function v75Click(ev) {
   css.id = 'v75-style';
   css.textContent = [
     '.wrap .v75-ladder{margin:6px 0 12px}',
+    '.wrap .v75-fold summary{min-height:44px;display:flex;align-items:center;cursor:pointer}',
+    '.wrap .v75-sum{font-variant:small-caps;letter-spacing:.04em;font-weight:600}',
     '.wrap .v75-rungs{margin:4px 0;padding-left:22px}',
     '.wrap .v75-rung{margin:3px 0}',
     '.wrap .v75-this .v75-rname{font-weight:600}',
