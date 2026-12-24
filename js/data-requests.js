@@ -47,7 +47,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-5bdp9pur",
           "wine": "Auguste Clape Cornas 2016",
           "reason": "Syrah from steep granite, with smoke, pepper and firm tannin.",
-          "line": "When you want something dark and serious, I would bring the Cornas. Imagine a steep bowl of granite holding the heat. It is dry and firm, with blackberry, violet, and pepper. It is made for your steak. Would you like it opened early, to soften?"
+          "line": "When you want something dark and serious, I would bring the Cornas. Imagine a steep amphitheater of granite, all planted to red grapes. It is dry and firm, with blackberry, violet, and pepper. It is made for your steak. Would you like it opened early, to soften?"
         }
       ]
     },
@@ -61,14 +61,14 @@ var CODEX_REQUESTS = {
           "wineId": "w-5luyxb98",
           "wine": "C.H. Berres ‘Old Vines’ Riesling 2022",
           "reason": "Off dry Mosel Riesling, light bodied, by the glass.",
-          "line": "If you would like a little sweetness, the Berres Riesling is lovely. Think of a green apple with a drop of honey on it. It is off dry and light, with peach, slate, and racy acidity. It flatters the maple on your duck. May I bring you a taste?"
+          "line": "If you would like a little sweetness, the Berres Riesling is lovely. Think of a crisp green apple, just a little sweet. It is off dry and light, with peach, slate, and racy acidity. It flatters the maple on your duck. May I bring you a taste?"
         },
         {
           "title": "Gently sweet, with age",
           "wineId": "w-sepx0tir",
           "wine": "Domaine Huet ‘Clos du Bourg’ Vouvray Demi-Sec 2015",
           "reason": "Demi sec Chenin Blanc with a decade of age, held up by bright acidity.",
-          "line": "For something softer and sweeter, look at the Clos du Bourg from Vouvray. Picture baked apples in a walled garden. It is gently sweet and still bright, with honey, quince, and chamomile. It is kind to a rich first course. Would you like it for the table?"
+          "line": "For something softer and sweeter, look at the Clos du Bourg from Vouvray. Picture baked apples in a walled garden. It is gently sweet and still bright, with honey and quince. It is lovely with your cheese board. Would you like it for the table?"
         }
       ]
     },
@@ -79,17 +79,17 @@ var CODEX_REQUESTS = {
       "roads": [
         {
           "title": "The weight, in a white",
-          "wineId": "w-haxbm89b",
-          "wine": "Domaine du Vieux Lazaret Châteauneuf-du-Pape Blanc",
-          "reason": "Full bodied white Châteauneuf-du-Pape, mostly Grenache Blanc.",
-          "line": "Since you like the weight of a red, try the white Châteauneuf. It comes from the village famous for its big reds. It is dry and full, with white flowers and lemon. It holds its own beside your duck. Would you like it now, or with the main course?"
+          "wineId": "w-rorbor4s",
+          "wine": "Damien Laureau ‘L’Alliance’ Savennières 2022",
+          "reason": "Dry Chenin Blanc, full and waxy, with the body to stand beside soup.",
+          "line": "Since you like the weight of a red, try the Savennières. It is all Chenin Blanc, from the north bank of the Loire. It is dry, full, and waxy, with quince and toasted nuts. It suits your turtle soup. Would you like a bottle for the table?"
         },
         {
           "title": "Red grapes, served pink",
           "wineId": "w-y3ku8i1t",
           "wine": "Domaine Tempier Bandol Rosé 2024",
           "reason": "Mourvèdre led rosé with more body than most, dry and savoury.",
-          "line": "If it is red grapes you love, the Bandol rosé may win you over. Picture a pale salmon color from a serious red grape. It is dry with real body, strawberry, blood orange, and herbs. It works with your Gulf fish. Shall we try it, or the white Châteauneuf?"
+          "line": "If it is red grapes you love, the Bandol rosé may win you over. Picture a pale salmon color from a serious red grape. It is dry with real body, strawberry, blood orange, and herbs. It works with your Gulf fish. Shall we try it, or the Savennières?"
         }
       ]
     },
@@ -103,7 +103,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-zisvd8al",
           "wine": "Domaine Coudert ‘Clos de la Roilette’ Fleurie 2023",
           "reason": "Gamay, light in body, soft tannin, takes a light chill.",
-          "line": "For something juicy and light, I would pour the Fleurie from Coudert. Think of fresh raspberries with violets beside them. It is dry and light, with soft tannin and bright cherry. It takes a slight chill and suits your duck. Would you like it cool?"
+          "line": "For something juicy and light, I would pour the Fleurie from Coudert. Think of fresh raspberries with violets beside them. It is dry and light, with soft tannin and bright cherry. It takes a slight chill and suits your shrimp and grits. Would you like it cool?"
         },
         {
           "title": "Cherry and earth, by the glass",
@@ -124,7 +124,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-rygz99uh",
           "wine": "Pierre Sparr Brut Rosé Crémant d’Alsace NV",
           "reason": "Dry traditional method rosé from Alsace, by the glass.",
-          "line": "For bubbles with some color, the Sparr rosé is a happy choice. It is made the same way as Champagne, in Alsace. It is dry and creamy, with strawberry and red currant. It is pretty with your first course. May I bring you a glass?"
+          "line": "For bubbles with some color, the Sparr rosé is a happy choice. It is made the same way as Champagne, in Alsace. It is dry and creamy, with strawberry and red currant. It suits your steak tartare. May I bring you a glass?"
         },
         {
           "title": "Pale and crisp",
@@ -138,7 +138,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-kspquur7",
           "wine": "Domaine Huet Pétillant Vouvray 2019",
           "reason": "Lightly sparkling Chenin Blanc with a gentle, creamy fizz.",
-          "line": "When a full sparkle is too much, try the Huet Pétillant from Vouvray. Its bubbles are softer than Champagne, like a light foam. It is creamy and bright, with quince, apple, and honeysuckle. It sits well beside your first course. Would you like a bottle for the table?"
+          "line": "When a full sparkle is too much, try the Huet Pétillant from Vouvray. Its bubbles are softer than Champagne, like a light foam. It is dry or very nearly so, with quince, apple, and honeysuckle. It sits well beside your fried pickles. Would you like a bottle for the table?"
         }
       ]
     },
@@ -180,7 +180,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-pwiuqnhi",
           "wine": "Cakebread Cellars Chardonnay Napa Valley 2023",
           "reason": "Napa Chardonnay with a touch of vanilla from oak, round and polished.",
-          "line": "For that touch of vanilla, the Cakebread is the classic Napa answer. Think of ripe pears warmed with a little spice. It is dry, round, and polished, with pear, apple, and vanilla. It goes nicely with your redfish. Would you like the bottle for the table?"
+          "line": "For that touch of vanilla, the Cakebread is the classic Napa answer. Think of ripe pears in the afternoon sun. It is dry, round, and polished, with pear, apple, and vanilla. It goes nicely with your redfish. Would you like the bottle for the table?"
         }
       ]
     },
@@ -215,14 +215,14 @@ var CODEX_REQUESTS = {
           "wineId": "w-ht606i8l",
           "wine": "Elena Walch Pinot Grigio Alto Adige 2025",
           "reason": "Dry mountain Pinot Grigio kept on its fine lees.",
-          "line": "If you enjoy Pinot Grigio, the Elena Walch gives you more of it. The vines sit high on steep slopes in Alto Adige. It is dry and fresh, with ripe pear, white pepper, and sage. It is easy with your salad. May I bring a bottle?"
+          "line": "If you enjoy Pinot Grigio, the Elena Walch gives you more of it. The vines sit high on steep slopes in Alto Adige. It is dry and fresh, with ripe pear, white pepper, and sage. It is easy with your crab. May I bring a bottle?"
         },
         {
           "title": "Sea air",
           "wineId": "w-naty4r19",
           "wine": "Pazo das Brujas Albariño 2025",
           "reason": "Unoaked coastal white, saline and crisp, by the glass.",
-          "line": "For something with a breeze in it, try the Pazo das Brujas Albariño. Picture sea spray on the Galician coast. It is dry, crisp, and unoaked, with lemon and white peach. It is lovely with your crudo. Would you like a taste first?"
+          "line": "For something with a breeze in it, try the Pazo das Brujas Albariño. Picture sea spray on the Galician coast. It is dry, crisp, and unoaked, with lemon and white peach. It is lovely with your oysters. Would you like a taste first?"
         }
       ]
     },
@@ -257,7 +257,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-r1nhi2j3",
           "wine": "López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
           "reason": "Traditional Rioja Crianza, savoury, light tannin.",
-          "line": "For something savory and easy, I would choose the Viña Cubillo from López de Heredia. It rests for years in old American oak. It is dry and mellow, with dried cherry, leather, and gentle spice. It is happy with your duck. Would you like it now, or with the duck?"
+          "line": "For something savory and easy, I would choose the Viña Cubillo from López de Heredia. It rests for years in old American oak. It is dry and mellow, with dried cherry, leather, and gentle spice. It is happy with your lamb. Would you like it now, or with the lamb?"
         },
         {
           "title": "Firm, with grip",
@@ -299,7 +299,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-fesbm1v5",
           "wine": "Minuty ‘Prestige’ Côtes de Provence Rosé 2024",
           "reason": "Dry Provence rosé by the glass.",
-          "line": "For something pale and bright, the Minuty from Provence is an easy yes. Picture a terrace by the sea at lunch. It is dry and light, with white peach, wild strawberry, and citrus. It is lovely with your salad. May I bring you a glass?"
+          "line": "For something pale and bright, the Minuty from Provence is an easy yes. Picture a terrace by the sea at lunch. It is dry and light, with white peach, wild strawberry, and citrus. It is lovely with your shrimp. May I bring you a glass?"
         },
         {
           "title": "Bandol",
@@ -327,7 +327,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-naty4r19",
           "wine": "Pazo das Brujas Albariño 2025",
           "reason": "Dry unoaked white that keeps things fresh.",
-          "line": "If you would rather stay dry, the Pazo das Brujas Albariño keeps things fresh. Think of a squeeze of lemon over the plate. It is dry, crisp, and unoaked, with lemon and white peach. It is bright with your crudo. Would you like this, or the Riesling?"
+          "line": "If you would rather stay dry, the Pazo das Brujas Albariño keeps things fresh. Think of a squeeze of lemon over the plate. It is dry, crisp, and unoaked, with lemon and white peach. It is bright with your spicy oysters. Would you like this, or the Riesling?"
         }
       ]
     },
@@ -341,14 +341,14 @@ var CODEX_REQUESTS = {
           "wineId": "w-bgxsfruk",
           "wine": "Produttori del Barbaresco Barbaresco 2020",
           "reason": "The same grape from Barbaresco, firm and perfumed.",
-          "line": "Since you love Barolo, try the Barbaresco from the Produttori. It is the same Nebbiolo, grown around Barbaresco. It is dry and firm, with red cherry, rose, and dried herbs. It is at home with your lamb. Shall we open it now, to breathe?"
+          "line": "Since you love Barolo, try the Barbaresco from the Produttori. It is the same Nebbiolo, grown around Barbaresco. It is dry and firm, with red cherry, rose, and dried herbs. It is at home with your steak. Shall we open it now, to breathe?"
         },
         {
           "title": "Savoury and softer",
           "wineId": "w-r1nhi2j3",
           "wine": "López de Heredia ‘Viña Cubillo’ Rioja Crianza 2016",
           "reason": "Traditional Rioja with light tannin.",
-          "line": "For that old fashioned savor with less grip, look at the Viña Cubillo. It comes from old vines around Haro in Rioja. It is dry and mellow, with dried cherry, strawberry, and leather. It suits your duck. Would you like this, or the Barbaresco?"
+          "line": "For that old fashioned savor with less grip, look at the Viña Cubillo. It comes from old vines around Haro in Rioja. It is dry and mellow, with dried cherry, strawberry, and leather. It suits your lamb. Would you like this, or the Barbaresco?"
         }
       ]
     },
@@ -425,7 +425,7 @@ var CODEX_REQUESTS = {
           "wineId": "w-7d8ok78c",
           "wine": "Domaine Daulny Sancerre 2024",
           "reason": "Crisp Sauvignon Blanc fermented in stainless steel.",
-          "line": "For crisp and very dry, the Daulny Sancerre is right on it. Picture flint and limestone under a row of vines. It is dry and light, with lime, green apple, and white blossom. It is bright with your oysters. Would you like it now?"
+          "line": "For crisp and very dry, the Daulny Sancerre is right on it. Picture flint and limestone under a row of vines. It is dry and light, with lime, green apple, and white blossom. It is bright with your artichokes. Would you like it now?"
         },
         {
           "title": "Muscadet",
