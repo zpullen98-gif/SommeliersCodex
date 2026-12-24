@@ -353,7 +353,7 @@ async function run(over, onlyStatic, shots) {
       const e3 = mergeStats(v4);
       return { v: f.v, size: text.length, missing, houseRows, e1, back, same: s1 === s2, e2, e3 };
     });
-    check('the backup is version 5 and carries every study slot', bk.v === 5 && bk.missing.length === 0, JSON.stringify(bk));
+    check('the backup is version 5 and carries every study slot', bk.v >= 5 && bk.missing.length === 0, JSON.stringify(bk));
     check('the backup carries none of the restaurant\'s rows', bk.houseRows === 0 && bk.size < 200000, JSON.stringify({ houseRows: bk.houseRows, size: bk.size }));
     check('a version 5 file restores every slot on a second device, and a repeat import changes nothing', !bk.e1 && bk.back.length === 0 && bk.same, JSON.stringify(bk));
     check('a version 4 file still imports', !bk.e3, JSON.stringify(bk.e3));
@@ -492,7 +492,7 @@ const MUTATIONS = [
   ['a run lighting no tab', L63, "      if (typeof S !== 'undefined' && S && v63RunView(S.view)) return (w === 'more' && V63_TAB.from) ? V63_TAB.from : w;", "", 'a run screen lights the tab', false],
   ['the registry drawing nothing', L63, "        var out = spec.draw(arg);", "        var out = '<div></div>';", 'a view registered through v63Route', false],
   ['the tag left out of index.html', 'index.html', '<script src="js/codex63.js?v=1"></script>\n', '', 'index.html loads js/codex63.js once', true],
-  ['the worker left at codex-v127', 'sw.js', "const CACHE = 'codex-v139';", "const CACHE = 'codex-v127';", 'sw.js is codex-v128 or later', true],
+  ['the worker left at codex-v127', 'sw.js', "const CACHE = 'codex-v140';", "const CACHE = 'codex-v127';", 'sw.js is codex-v128 or later', true],
   ['the worker not listing codex63.js', 'sw.js', "  './js/codex63.js',\n", '', 'sw.js is codex-v128 or later', true],
   ['a gate list going from codex62.js to boot.js', '.scripts/check-nav.js', "const layers = require(path.join(__dirname, 'lib', 'chain.cjs')).after(JS, [", "const layers = ['codex62.js', '" + "boot.js'] || require(path.join(__dirname, 'lib', 'chain.cjs')).after(JS, [", 'the chain rule', true],
   ['a dash in the words', L63, "  whole: 'The whole list',", "  whole: 'The whole list " + String.fromCharCode(0x2014) + " all',", 'codex63.js: no dash of any spelling', true],

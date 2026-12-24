@@ -107,6 +107,7 @@ var V74_WORDS = {
   cardSays: 'The card says',
   cardSilent: 'The card says nothing on this.',
   vintageFact: 'The {y} vintage: {n} years from its vintage tonight.',
+  vintageFactOne: 'The {y} vintage: a year from its vintage tonight.',
   vintageYoung: 'The {y} vintage, this year\'s.',
   keyFact: 'The card\'s key: {word}.',
   yoursSaid: 'Yours, {day}:',
@@ -148,7 +149,7 @@ function v74Dishes(h) { return v74List(h && h.dishes).filter(function (d) { retu
 function v74Wine(id) { var h = v74House(), hit = null; v74List(h && h.wines).some(function (w) { if (w && w.id === id) { hit = w; return true; } return false; }); return hit; }
 function v74Day() { return v74Try(function () { return (typeof v63Today === 'function') ? v63Today() : today(); }, ''); }
 var V74_MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-function v74DayName(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || '')); return m ? (Number(m[3]) + ' ' + V74_MONTHS[Number(m[2]) - 1] + ' ' + m[1]) : String(iso || ''); }
+function v74DayName(iso) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(iso || '')); return m ? (Number(m[3]) + ' ' + V74_MONTHS[Number(m[2])-1] + ' ' + m[1]) : String(iso || ''); }
 function v74Fold(s) { var x = String(s || '').toLowerCase(); try { x = x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { } return x.replace(/[\u2018\u2019]/g, '\'').replace(/[^a-z0-9' ]+/g, ' ').replace(/\s+/g, ' ').trim(); }
 var V74 = { gix: null, gw: '' };
 
@@ -232,7 +233,7 @@ function v74QueryKeys(q) {
   for (var i = 0; i < t.length; i++) {
     var hit = null;
     V74_WORDMAP.some(function (m) { var ok = m[0].every(function (w, j) { return t[i + j] === w; }); if (ok) hit = m; return ok; });
-    if (hit) { want.push({ key: hit[1], vals: hit[2] }); words.push(hit[0].join(' ')); i += hit[0].length - 1; } else rest.push(t[i]);
+    if (hit) { want.push({ key: hit[1], vals: hit[2] }); words.push(hit[0].join(' ')); i += hit[0].length-1; } else rest.push(t[i]);
   }
   return { want: want, rest: rest, words: words };
 }
@@ -241,14 +242,12 @@ function v74KeyHits(q) {
   if (!r.want.length) return null;
   var h = v74House();
   if (!h) return null;
-  var rows = v74Try(function () { return v28Rows(); }, []), byId = {};
-  rows.forEach(function (x) { if (x && x.id) byId[x.id] = x; });
   var hits = v74Wines(h).filter(function (w) {
     var k = v74Keys(w);
     if (!r.want.every(function (x) { return v74Own(k, x.key) && x.vals.indexOf(k[x.key]) >= 0; })) return false;
     if (!r.rest.length) return true;
-    var hay = v74Try(function () { return byId[w.id] ? v28Hay(byId[w.id]) : v74Fold(w.name); }, v74Fold(w.name));
-    return r.rest.every(function (t) { return hay.indexOf(t) >= 0; });
+    var hay = ' ' + v74Fold([w.name, w.producer, w.wine, w.region, v74List(w.grapes).join(' '), v74Text(w, 'style')].join(' ')) + ' ';
+    return r.rest.every(function (t) { return hay.indexOf(' ' + t) >= 0; });
   });
   return { words: r.words, hits: hits, filter: (r.want.length === 1 && !r.rest.length) ? v74FilterFor(r.want[0]) : '' };
 }
@@ -353,7 +352,7 @@ function v74GuestIndex() {
   v74Dishes(h).forEach(function (x) { add('d', x); });
   var order = function (part, list) {
     var fixed = list.map(function (g) { return (part === parts.w ? 'g_' : 'd_') + g[0]; });
-    var likes = part.order.filter(function (k) { return k.indexOf('like:') === 0; }).sort(function (a, b) { return part.by[b].rows.length - part.by[a].rows.length || (a < b ? -1 : 1); });
+    var likes = part.order.filter(function (k) { return k.indexOf('like:') === 0; }).sort(function (a, b) { return part.by[b].rows.length-part.by[a].rows.length || (a < b ? -1 : 1); });
     var out = [];
     fixed.forEach(function (k) { if (k === 'g_like') likes.forEach(function (l) { out.push(part.by[l]); }); else if (part.by[k]) out.push(part.by[k]); });
     return out;
@@ -444,7 +443,7 @@ function v74FindGuestHtml(q) {
     if (name || n || starts(v74Fold(g.word))) rows.push({ g: g, n: n || g.rows.length });
   });
   if (!rows.length) return '';
-  rows.sort(function (a, b) { return b.n - a.n; });
+  rows.sort(function (a, b) { return b.n-a.n; });
   return '<section class="v74-findguest" id="v74-findguest"><h3 class="secgroup">' + v74Esc(v74W('findGuest')) + '</h3><ul class="v32hits">' + rows.slice(0, 6).map(function (r) {
     return '<li><button type="button" class="secbtn" data-v74="guestsays" data-g="' + v74Esc(r.g.key) + '"><span>' + v74Esc(v74W('findGuestRow', { group: r.g.word })) + '</span><span class="n">' + v74Esc(v74W('findGuestLine', { n: r.n })) + '</span></button></li>';
   }).join('') + '</ul></section>';
@@ -492,7 +491,7 @@ function v74Store() {
 function v74Peek() { return (typeof ST !== 'undefined' && ST && v74Obj(ST[V74_SLOT])) ? ST[V74_SLOT] : null; }
 function v74Entry(text) { return { t: String(text), d: v74Day(), ts: Date.now() }; }
 function v74Entries(list) { return v74List(list).filter(function (e) { return e && typeof e.t === 'string' && typeof e.d === 'string'; }); }
-function v74Newest(list) { var a = v74Entries(list).slice().sort(function (x, y) { return (Number(x.ts) || 0) - (Number(y.ts) || 0); }); return a; }
+function v74Newest(list) { var a = v74Entries(list).slice().sort(function (x, y) { return (Number(x.ts) || 0)-(Number(y.ts) || 0); }); return a; }
 function v74Yours(id, ask) { var p = v74Peek(), y = p && v74Obj(p.yours) ? v74Obj(p.yours[id]) : null; return v74Newest(y ? y[ask] : null); }
 function v74Notes(id) { var p = v74Peek(); return v74Newest(p && v74Obj(p.notes) ? p.notes[id] : null); }
 /* A save adds his words exactly as typed; nothing of his is rewritten. */
@@ -522,7 +521,7 @@ function v74Earlier(id) { var t = v74Day(); return v74Notes(id).filter(function 
 /* =========== 3. yours to answer, on the card =========== */
 
 var V74_ASK_RE = {
-  ready: /\b(ready|drink(s|ing)? (well|now)|past its best|still fresh|age|aged|ageing|aging|cellar|keep|young|mature|years?)\b/i,
+  ready: /\b(ready|drink(s|ing)? (well|now)|past its best|still fresh|age|aged|ageing|aging|young|youthful|mature|maturity)\b/i,
   decant: /\b(decant\w*|breathe|air|aerat\w*|sediment)\b/i,
   sweet: /\b(sweet(?!\s+spice)\w*|dry|drier|off dry|off-dry|sugar|residual|dosage|brut|demi)\b/i,
   oak: /\b(oak\w*|barrels?|barriques?|casks?|foudres?|steel|tank)\b/i
@@ -534,7 +533,7 @@ function v74Facts(w, ask) {
   var k = v74Keys(w);
   if (ask === 'ready') {
     var y = /^(\d{4})$/.exec(v74Str(String(w.vintage || '')));
-    if (y) { var n = Number(v74Day().slice(0, 4)) - Number(y[1]); push(n > 0 ? v74W('vintageFact', { y: y[1], n: n }) : v74W('vintageYoung', { y: y[1] })); }
+    if (y) { var n = Number(v74Day().slice(0, 4))-Number(y[1]); push(n > 1 ? v74W('vintageFact', { y: y[1], n: n }) : n === 1 ? v74W('vintageFactOne', { y: y[1] }) : v74W('vintageYoung', { y: y[1] })); }
   }
   if (ask === 'sweet' && k.sweet) push(v74W('keyFact', { word: v74KeyWord('sweet', k.sweet) }));
   if (ask === 'oak' && k.oak) push(v74W('keyFact', { word: v74KeyWord('oak', k.oak) }));
@@ -561,7 +560,7 @@ function v74YoursHtml(w) {
   var asks = v74AsksFor(w);
   var html = '<section class="v28-block v74-yours" id="v74-yours" data-id="' + v74Esc(w.id) + '"><h3 class="secgroup">' + v74Esc(v74W('yoursH')) + '</h3><p class="v74-soft">' + v74Esc(v74W('yoursLead')) + '</p>';
   asks.forEach(function (a) {
-    var facts = v74Facts(w, a), his = v74Yours(w.id, a), last = his[his.length - 1];
+    var facts = v74Facts(w, a), his = v74Yours(w.id, a), last = his[his.length-1];
     html += '<div class="v74-ask-row" id="v74-y-' + a + '" data-ask="' + a + '"><h4 class="v74-q">' + v74Esc(v74W('a_' + a)) + '</h4>'
       + '<p class="v74-label">' + v74Esc(v74W('cardSays')) + '</p>'
       + (facts.length ? '<ul class="v74-facts">' + facts.map(function (f) { return '<li>' + v74Esc(f) + '</li>'; }).join('') + '</ul>' : '<p class="v74-soft">' + v74Esc(v74W('cardSilent')) + '</p>')
@@ -574,7 +573,7 @@ function v74YoursHtml(w) {
   return html + '</section>';
 }
 function v74NoteHtml(w) {
-  var tonight = v74Tonight(w.id), earlier = v74Earlier(w.id), last = tonight[tonight.length - 1];
+  var tonight = v74Tonight(w.id), earlier = v74Earlier(w.id), last = tonight[tonight.length-1];
   return '<section class="v28-block v74-note" id="v74-note" data-id="' + v74Esc(w.id) + '"><h3 class="secgroup">' + v74Esc(v74W('noteH')) + '</h3><p class="v74-soft">' + v74Esc(v74W('noteLead')) + '</p>'
     + (last ? '<div id="v74-tonight-card">' + tonight.slice().reverse().map(function (e) { return v74EntryHtml(e, 'noteToday'); }).join('') + '</div>' : '<p class="v74-soft" id="v74-tonight-card">' + v74Esc(v74W('noteNone')) + '</p>')
     + '<label class="v74-label" for="v74-nt">' + v74Esc(v74W('noteLabel')) + '</label><textarea class="sainput v74-text" id="v74-nt" rows="2" maxlength="2000"></textarea>'

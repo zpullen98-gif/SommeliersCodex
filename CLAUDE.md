@@ -68,6 +68,50 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## At the card (codex74, 24 December 2026)
+
+The review's wave 6, its small layer. `js/codex74.js`, loaded after codex73 and before boot (`?v=1`); the worker is
+`codex-v140`. It edits no earlier layer and no data body; its wrappers (`v28Shown`, `v32SearchResults`, `v28CardHtml`,
+`v65BeforeHtml`, `exportPayload`, `mergeStats`, `v27Export`, `render`) are typeof guarded and outermost; every shown
+string is in `V74_WORDS`; its CSS is in `v74-style`. Its gate is `.scripts/check-codex74.js` (twenty three checks, one
+mutation or more per check caught by name), driving devices through `.scripts/lib/device.cjs` and reading the truth of
+the keys and the asks from the pack in the shared folder; `CODEX_SHOTS` for the walk.
+
+- **The keys on the card** (`#v74-keys`, under the wine's name): the pack's `keys` of a served wine (sweet: dry, off
+  dry, sweet; body: light, medium, full; oak: none, some, marked; fizz: still, sparkling), only those it holds, none on
+  a past wine whatever it carries (`v74Keys`). The pack's first edition with keys is WorldTable ead6277 (Wave 6 edition
+  one).
+- **The filter row** (`#v74-filters`, under the List's search, and `.v74-findkeys` under Find's box on Home and in the
+  Library): Dry (sweet dry), Full (body full), Oaky (oak some or marked), Sparkling (fizz sparkling), each with its
+  count of served wines; on the List it narrows the rows (`v28State().v74f`, through `v28Shown`), in Find it types the
+  word. Find's search answers the key words (dry, off dry, sweet, light, medium, full, oaky, oaked, unoaked,
+  sparkling, bubbles, still) with the served wines the card calls so, any other word narrowing them
+  (`#v74-findhits`).
+- **The guest says** (`#/v/guestsays`, a view of its own under Dishes): the served wines' and dishes' kept "What do
+  guests ask?" pairs, grouped by what the guest says (for a wine: Something dry, Not too oaky, Nothing too heavy, Like
+  the wine the guest names, Is it ready?, Does it need air?, and on; for a dish: Is it spicy?, Can I have it without
+  something?, and on), each with the card's answer and a door to the card. A lineup check (stock, the vintage in
+  tonight, the house's policy: the wine director's, `v74Lineup`) or an ask that is a lineup question of the pack is
+  left out. Its doors: `#v74-guest-door` on the Dishes room, and Find's `#v74-findguest` rows.
+- **Yours to answer** (`#v74-yours`, on a served card before its foot): Is it ready to drink? (a wine with a vintage
+  year), Should it be decanted? (not a sparkling wine), How sweet is it?, How oaky is it?; under each the card's facts
+  (its vintage and the years from it, its key, the card's own answers and sentences on the subject) and a place for
+  his sentence. **Tonight's note** (`#v74-note`): his note on the bottle for tonight, on the card and under Before
+  service (`#v74-tonight` in `#v65-before`) on its day; after the day it is out of both and read under the card's
+  Earlier notes (`#v74-history`). Nothing is deleted.
+- **The store, `ST.v74own`** (`V74_SLOT`, one slot of the main record, codexStats): `{ v: 1, yours: { <wine id>:
+  { ready|decant|sweet|oak: [entry] } }, notes: { <wine id>: [entry] } }`, an entry `{ t, d, ts }`: his words exactly
+  as typed, the day and the moment. A save adds an entry and rewrites none; the newest is shown, the rest under it.
+  It is not in `ST_DEFAULTS`, so a reset of progress leaves his words. **The backup** is version 6 and carries the
+  slot inside stats; an import joins it entry by entry (a repeat adds nothing, a tampered entry is dropped, never
+  rewritten), and a file of version 5 or older restores as before. **House notes' export** (`v27Export`) writes his
+  words beside the pack as `codexOwn` (`{ from, store, v, exported, wines, yours, notes }`), the road back to the
+  pipeline; the engine's reader passes over the key, so the file still imports. Nothing in WorldTable reads
+  `codexOwn` yet.
+- **No stored level moved.**
+- **Pins moved**: check-codex61 to 73 and check-winelist (their worker mutations start from `codex-v140`);
+  check-codex63's backup check reads version 5 or later, since the backup is version 6.
+
 ## The chained session (codex73, 23 December 2026)
 
 The review's wave 5, the 5c row. `js/codex73.js`, loaded after codex72 and before boot (`?v=1`); the worker is
