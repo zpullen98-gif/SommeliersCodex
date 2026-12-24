@@ -265,7 +265,7 @@ BANK = [
     Q("Sancerre, Pouilly and the soils of the Centre",
       "A guest asks for a red Pouilly-Fume to set beside a red Sancerre. Why can the sommelier not oblige?",
       ["Pouilly-Fume is white only, while Sancerre covers all three colours",
-       "Pouilly-Fume's red is made in exceptional vintages and is rarely exported",
+       "Pouilly-Fume's red is made in some vintages and is rarely exported",
        "Pouilly-Fume's red has to be sold under the Pouilly-sur-Loire name",
        "Pouilly-Fume's red is Gamay and is bottled only for the local trade"], 0,
       "Pouilly-Fume is Sauvignon Blanc and nothing else, and no red or rose exists under the name. Sancerre by contrast takes white from Sauvignon and red and rose from Pinot Noir, which is the sharpest rulebook difference between two appellations facing each other across the water."),

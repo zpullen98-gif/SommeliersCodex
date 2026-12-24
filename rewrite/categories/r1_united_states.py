@@ -160,7 +160,7 @@ BANK = [
       "Gold Rush miners planted vines in the hills east of Sacramento, and some of those old Zinfandel plantings still stand. Which region is this?",
       ["The Sierra Foothills", "The Santa Cruz Mountains", "Livermore Valley",
        "The Napa Valley"], 0,
-      "Amador County and El Dorado are the best known parts, farming at elevation on granitic soils. The vineyards survived largely because the area was too remote to be worth redeveloping."),
+      "Amador County and El Dorado are the most widely known parts, farming at elevation on granitic soils. The vineyards survived largely because the area was too remote to be worth redeveloping."),
 
     # -------------------------------------- california grapes and history (6) -
     Q("California grapes and history",

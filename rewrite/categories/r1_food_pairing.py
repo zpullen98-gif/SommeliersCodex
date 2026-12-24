@@ -414,7 +414,7 @@ BANK = [
        "The fruit is far sweeter than the wine is",
        "The fruit is being served too warm to taste",
        "The fruit carries a tannin of its own"], 0,
-      "A sweet wine needs acidity of its own to stand beside sharp fruit, or it reads heavy and dull the moment the two meet. It is the same reason the great dessert wines are prized for their acid quite as much as for their sugar."),
+      "A sweet wine needs acidity of its own to stand beside sharp fruit, or it reads heavy and dull the moment the two meet. It is the same reason the long-lived dessert wines are valued for their acid quite as much as for their sugar."),
 
     # ----------------------------- from aperitif to the last course (4) --
     Q("From aperitif to the last course",

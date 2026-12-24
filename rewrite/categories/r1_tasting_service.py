@@ -149,7 +149,7 @@ BANK = [
        "Intensity cannot be measured",
        "Quality is decided on the palate alone, not on the nose",
        "Intensity always indicates age"], 0,
-      "Keeping the two apart is the discipline. Many great wines are quiet, particularly when young or served too cold, and the nose contributes to a quality judgement without intensity settling it."),
+      "Keeping the two apart is the discipline. Many top wines are quiet, particularly when young or served too cold, and the nose contributes to a quality judgement without intensity settling it."),
     Q("Nose",
       "Fruit described as fresh rather than cooked or dried suggests what about origin?",
       ["A cooler climate or a younger wine",

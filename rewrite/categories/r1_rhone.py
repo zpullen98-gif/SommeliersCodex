@@ -240,7 +240,7 @@ BANK = [
       "Whites are a small part of the village's output. Which description fits them?",
       ["Full-bodied and broad, with modest acidity", "Light and sharply acidic",
        "Sweet and fortified", "Aged oxidatively under a film of yeast"], 0,
-      "Grenache Blanc, Clairette and Roussanne give weight rather than tension, with Bourboulenc lending some freshness. They are usually drunk young, though the best go quiet for several years and then return."),
+      "Grenache Blanc, Clairette and Roussanne give weight rather than tension, with Bourboulenc lending some freshness. They are usually drunk young, though the top bottlings go quiet for several years and then return."),
 
     # ----------------------------- southern crus and sweet wines (8) ---------
     Q("Southern crus and sweet wines",
@@ -276,7 +276,7 @@ BANK = [
     Q("Southern crus and sweet wines",
       "Which variety is prized in southern rose for perfume and freshness rather than for power?",
       ["Cinsault", "Mourvedre", "Carignan", "Syrah"], 0,
-      "It gives pale colour, floral aroma and low tannin, so it dilutes weight in the best sense. In red blends it is the grape that keeps a hot vintage drinkable."),
+      "It gives pale colour, floral aroma and low tannin, so it lightens weight usefully. In red blends it is the grape that keeps a hot vintage drinkable."),
 
     # ------------------------ Cotes du Rhone and the regional tiers (4) ------
     Q("Cotes du Rhone and the regional tiers",

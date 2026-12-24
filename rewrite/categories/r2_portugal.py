@@ -149,7 +149,7 @@ BANK = [
        "Higher must weights, since Port fruit hangs later and comes in sweeter",
        "The cost of the fortifying spirit, which the grower is expected to supply with the grapes",
        "Hand harvesting, which the Port houses demand and the table-wine cellars do not"], 0,
-      "The beneficio rations fortification rights across the valley by each parcel's graded score, and the licence, not the grape, carries the premium. For most of a century table wine was simply what the licence left behind, which is the shadow the valley's dry reds grew up under; the best estates now route old-vine fruit to them by choice rather than by default."),
+      "The beneficio rations fortification rights across the valley by each parcel's graded score, and the licence, not the grape, carries the premium. For most of a century table wine was simply what the licence left behind, which is the shadow the valley's dry reds grew up under; many estates now route old-vine fruit to them by choice rather than by default."),
     Q("The Douro unfortified",
       "Persuaded by a hillside parcel of Syrah, a Douro estate bottles it varietally and finds the DOC closed to it. Under which designation does the wine sell?",
       ["Vinho Regional Duriense", "Vinho Regional Transmontano",
@@ -194,7 +194,7 @@ BANK = [
        "Pinhao sits where its own tributary meets the river, ringed by the densest concentration of top-graded quintas in the valley. Which Douro sub-region is this?",
        "Cima Corgo",
        ["cima corgo", "cima corgo subregion", "cima corgo sub region"],
-       "The Cima Corgo is the historic heart of the valley, and the amphitheatres around Pinhao hold more A-graded vineyard than anywhere else on the river. The same slopes that command the best fortification licences now yield many of the most serious dry reds, which is the valley's economics in one view."),
+       "The Cima Corgo is the historic heart of the valley, and the amphitheatres around Pinhao hold more A-graded vineyard than anywhere else on the river. The same slopes that command the highest fortification licences now yield many of the longest-lived dry reds, which is the valley's economics in one view."),
 
     # ------------------------------------------------- Dao and Bairrada (5) --
     Q("Dao and Bairrada",

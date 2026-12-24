@@ -85,7 +85,7 @@ BANK = [
        "It voids the appellation, because the wine no longer matches the rulebook",
        "It requires prior written permission from the appellation body",
        "It is permitted only for producers above a certain size"], 0,
-      "A rulebook fixes the widest yield and the lowest ripeness a name will tolerate, so a producer may be as strict with himself as he likes. A few rulebooks do cap alcohol or fix a window for bottling, but the general asymmetry is why the best estates in a region are usually far inside the limits and why the limits themselves tell you about the floor far more often than the ceiling."),
+      "A rulebook fixes the widest yield and the lowest ripeness a name will tolerate, so a producer may be as strict with himself as he likes. A few rulebooks do cap alcohol or fix a window for bottling, but the general asymmetry is why the top estates in a region are usually far inside the limits and why the limits themselves tell you about the floor far more often than the ceiling."),
 
     # ------------------------- indication, brand and the right to a name (5) --
     Q("Indication, brand and the right to a name",
@@ -302,12 +302,12 @@ BANK = [
        "The resemblance is coincidental, since each was built in isolation"], 0,
       "France wrote the modern pattern first, a delimited place bound to a production rulebook, and its neighbours adopted it over the following decades, each in a national law of its own before the European categories applied to it. The later European layer then tidied the categories without disturbing the shape underneath, which is why a student who learns one of the four can read the others quickly."),
     Q("Ladders, rungs and national variations",
-      "An estate makes one of its country's most admired and expensive reds and sells it under the humblest geographical tier available. What does that reveal about the tiers?",
+      "An estate makes one of its country's most expensive reds and sells it under the humblest geographical tier available. What does that reveal about the tiers?",
       ["A tier records only compliance with a rulebook",
        "The estate has been demoted for a breach of the rules",
        "The wine must in fact be of modest quality",
        "The tiers rank producers by reputation, so a famous estate sits at the top of them"], 0,
-      "A producer who wants a grape or a technique the local rulebook forbids has to accept the lower name, and buyers who follow producers rather than appellations do not care. Several of the most sought-after wines in Europe are sold exactly this way, which is the strongest practical argument against reading a tier as a quality score."),
+      "A producer who wants a grape or a technique the local rulebook forbids has to accept the lower name, and buyers who follow producers rather than appellations do not care. Several of the highest-priced wines in Europe are sold exactly this way, which is the strongest practical argument against reading a tier as a quality score."),
     Q("Ladders, rungs and national variations",
       "A celebrated property asks to have its own wines raised to the national top tier while its neighbours stay where they are. Why does that request normally fail?",
       ["The tier is granted to a delimited area and not to a company",

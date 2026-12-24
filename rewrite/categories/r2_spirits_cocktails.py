@@ -135,7 +135,7 @@ BANK = [
         "a maximum of 700 litres", "700 litre maximum", "not exceeding 700 litres",
         "no more than 700 litres", "up to 700 litres", "maximum 700 litres",
         "700", "seven hundred", "700 l"],
-       "Anything larger falls outside the definition, which rules out the great vats used elsewhere for solera-style ageing. Inside the limit the range is wide, from the 200 litre ex-bourbon barrel through the 250 litre hogshead to the 500 litre sherry butt.",
+       "Anything larger falls outside the definition, which rules out the large vats used elsewhere for solera-style ageing. Inside the limit the range is wide, from the 200 litre ex-bourbon barrel through the 250 litre hogshead to the 500 litre sherry butt.",
        ex=True),
     SA("Scotch whisky",
        "Colour is the one adjustment a Scotch producer may still make in the vat, and a single additive is permitted for it. Name that additive.",

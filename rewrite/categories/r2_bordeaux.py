@@ -220,7 +220,7 @@ BANK = [
 
     # ------------------------------------------- Soil, gravel and drainage (6)
     Q("Soil, gravel and drainage",
-      "Rounded stones the size of a fist lie metres deep across the best Medoc vineyards. How did they get there?",
+      "Rounded stones the size of a fist lie metres deep across the classed Medoc vineyards. How did they get there?",
       ["Rivers carried them down from the Pyrenees and the Massif Central",
        "They weathered in place out of the limestone bedrock under the vineyards",
        "They were dredged from the estuary and spread on the fields by growers",
@@ -237,7 +237,7 @@ BANK = [
        "Under the Pomerol plateau runs a pan of iron-cemented sand, usually called crasse de fer. Growers also give it a blacksmith's name. What is that second term?",
        "Machefer",
        ["machefer", "machefer clinker", "machefer or clinker"],
-       "Machefer is the word for forge clinker, which is what the stuff looks like when a trench cuts through it. The pan slows drainage, so the vine still has water in a dry August, and growers have long credited it with the iron, truffled note of the best of the plateau."),
+       "Machefer is the word for forge clinker, which is what the stuff looks like when a trench cuts through it. The pan slows drainage, so the vine still has water in a dry August, and growers have long credited it with the iron, truffled note of the highest of the plateau."),
     SA("Soil, gravel and drainage",
        "Saint-Emilion's plateau is quarried for building stone as well as planted with vines, and its limestone carries a name taken from the fossils in it. Name that limestone.",
        "Calcaire a asteries",

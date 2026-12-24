@@ -292,7 +292,7 @@ BANK = [
     Q("Draught, glassware and temperature",
       "Neglected draught lines grow a film of yeast, bacteria and beer stone that turns everything poured through them cloudy and sour. How often should a working system be cleaned?",
       ["Every one to two weeks", "Once a quarter", "Once a year", "Only when a guest complains"], 0,
-      "A fortnight is the usual industry benchmark, and busy lines carrying unfiltered or heavily hopped beer need attention sooner. No amount of care in the cellar rescues beer that has been dragged through a dirty line."),
+      "A fortnight is the usual industry standard, and busy lines carrying unfiltered or heavily hopped beer need attention sooner. No amount of care in the cellar rescues beer that has been dragged through a dirty line."),
     Q("Draught, glassware and temperature",
       "A long run from a cold room to a bar tower at the far end of the building needs more push than carbon dioxide alone can supply without over-carbonating the beer. What is blended in?",
       ["Nitrogen", "Oxygen", "Compressed air", "Helium"], 0,

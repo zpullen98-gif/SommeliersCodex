@@ -49,7 +49,7 @@ BANK = [
     Q("The Portuguese wine map",
       "Some Portuguese demarcated areas spent years in a probationary rank abbreviated IPR before promotion. Where did that rank sit?",
       ["Between Vinho Regional and DOC, for candidate appellations",
-       "Above DOC, as a superior classification for the finest estates",
+       "Above DOC, as a superior classification for the leading estates",
        "Below plain Vinho, for wine that had failed inspection",
        "Alongside DOC, covering fortified wine only"], 0,
       "Indicacao de Proveniencia Regulamentada marked an area whose rules were already fixed but whose track record was not yet long enough for DOC. Most were eventually promoted or folded into a regional name, and the tier has all but vanished under EU labelling."),
@@ -155,7 +155,7 @@ BANK = [
        "Alvarinho, Loureiro, Trajadura and Avesso",
        "Sercial, Verdelho, Boal and Malvasia",
        "Antao Vaz, Roupeiro, Perrum and Diagalves"], 0,
-      "Rabigato brings the acidity, Viosinho the body and Gouveio the citrus, the last being the grape Galicia calls Godello. Altitude does most of the work, since the best white parcels sit six hundred metres up or on north-facing schist where the fruit never bakes."),
+      "Rabigato brings the acidity, Viosinho the body and Gouveio the citrus, the last being the grape Galicia calls Godello. Altitude does most of the work, since the top white parcels sit six hundred metres up or on north-facing schist where the fruit never bakes."),
 
     # ------------------------------------------------- Dao and Bairrada (8) --
     Q("Dao and Bairrada",
@@ -169,7 +169,7 @@ BANK = [
     Q("Dao and Bairrada",
       "For decades Dao growers were obliged by law to sell their fruit to the local cooperative, and private houses could buy only finished wine. What did that produce?",
       ["Dull, uniform wine and a damaged reputation",
-       "Exceptionally consistent quality across every producer",
+       "Unusually consistent quality across every producer",
        "A ban on estate bottling that remains in force today",
        "A rapid rise in single-vineyard bottlings"], 0,
       "Everyone's fruit went into the same vats and the wine was then held far too long in old wood, which is why the reds of that era taste dried out and tannic rather than thin. The monopoly held from the Salazar era until the late 1980s, when Portugal's entry into the European Community swept it away, and estate bottling followed."),
@@ -211,7 +211,7 @@ BANK = [
     Q("Alentejo and the south",
       "A red-fleshed French crossing found its most convincing home on the Alentejo plains, where it gives colour, structure and dark fruit. Which variety?",
       ["Alicante Bouschet", "Trincadeira", "Moreto", "Tinta Caiada"], 0,
-      "Almost every red grape has clear juice, but this one stains from the pulp as well as the skin, which made it valuable to blenders everywhere. In the Alentejo it long outgrew that role and is now bottled on its own by the region's best estates."),
+      "Almost every red grape has clear juice, but this one stains from the pulp as well as the skin, which made it valuable to blenders everywhere. In the Alentejo it long outgrew that role and is now bottled on its own by many of the region's estates."),
     Q("Alentejo and the south",
       "Drought-tolerant and reliably even in ripening, one white grape anchors Alentejo blends and is usually paired with Arinto to keep the wine fresh. Which?",
       ["Antao Vaz", "Roupeiro", "Perrum", "Fernao Pires"], 0,
@@ -292,7 +292,7 @@ BANK = [
 
     # ---------------------------------------------------- native grapes (5) --
     Q("Native grapes",
-      "Tiny berries, thick skins, a stingy crop and a scent of violets and bergamot describe Portugal's most admired black grape. Which?",
+      "Tiny berries, thick skins, a stingy crop and a scent of violets and bergamot describe Portugal's most widely known black grape. Which?",
       ["Touriga Nacional", "Touriga Franca", "Trincadeira", "Alfrocheiro"], 0,
       "Low yields nearly saw it abandoned before selection work in the Dao and the Douro rescued it. Colour, tannin and perfume all arrive in unusual concentration, which is why a little of it goes a long way in a blend."),
     Q("Native grapes",

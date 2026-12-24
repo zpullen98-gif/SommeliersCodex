@@ -342,7 +342,7 @@ BANK = [
        "The Jerez form is a silver cup on a whalebone or cane rod, long enough to reach the bottom of a butt through the bunghole; Sanlucar uses a lighter one cut from a single piece of cane. The person wielding it is the venenciador, and pours from arm's height into a glass held at the waist, which aerates the wine and is a good deal harder than it looks.",
        ex=True),
     SA("Jerez: the solera and the flor",
-       "One outstanding harvest is set aside and aged in its own casks, never refreshed from a younger scale. What is a Sherry made that way called?",
+       "One single harvest is set aside and aged in its own casks, never refreshed from a younger scale. What is a Sherry made that way called?",
        "Anada",
        ["anada", "vino de anada", "anada sherry", "an anada wine",
         "vintage sherry", "anada wines", "anadas"],

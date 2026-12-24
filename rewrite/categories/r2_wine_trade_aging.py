@@ -205,7 +205,7 @@ BANK = [
         "~for fakes", "~for counterfeits", "~for counterfeiting",
         "~for faking", "~for making fakes", "~for making counterfeits",
         "~refill and resell", "~refill them"],
-       "A convincing fake starts from a genuine bottle, and an intact empty of a great name, its label and capsule undamaged, is worth real money to the wrong buyer. Defacing the shell costs the restaurant nothing and removes the raw material, which is why some cellars log and destroy their empties as carefully as they logged the full bottles in."),
+       "A convincing fake starts from a genuine bottle, and an intact empty of a top-priced name, its label and capsule undamaged, is worth real money to the wrong buyer. Defacing the shell costs the restaurant nothing and removes the raw material, which is why some cellars log and destroy their empties as carefully as they logged the full bottles in."),
     SA("Counterfeits and the authentication toolkit",
        "Before a large cellar is catalogued, a specialist walks it bottle by bottle, noting fills, labels, capsules and cases. Name the document that comes out of that visit.",
        "A condition report",
@@ -347,7 +347,7 @@ BANK = [
        ["bottle variation", "bottle variance", "~bottle to bottle variation",
         "~bottle by bottle variation", "~variation between bottles",
         "~variation from bottle to bottle"],
-       "Corks are natural and individual, so every bottle has been running its own experiment down the years, and the differences compound with age. It is why the saying goes that there are no great old wines, only great old bottles, and why a serious tasting of an old vintage opens several and judges the wine on the best of them."),
+       "Corks are natural and individual, so every bottle has been running its own experiment down the years, and the differences compound with age. It is why the saying goes that there are no great old wines, only great old bottles, and why a serious tasting of an old vintage opens several and judges the wine on the soundest of them."),
 
     # --------------------------------- Windows, peaks and what improves (4) --
     Q("Windows, peaks and what improves",
@@ -380,7 +380,7 @@ BANK = [
         "~wine is closed", "~bottle is closed",
         "it has shut down", "closed down", "awkward phase",
         "adolescent phase", "the sulk", "sulking"],
-       "Primary fruit recedes before the rewards of age arrive to replace it, and in that trough the wine can taste of remarkably little without anything being wrong. Opening a great vintage during the sulk is the classic way to conclude, wrongly, that it was overrated, which is why the windows on serious wines often start a surprising number of years out."),
+       "Primary fruit recedes before the rewards of age arrive to replace it, and in that trough the wine can taste of remarkably little without anything being wrong. Opening a top vintage during the sulk is the classic way to conclude, wrongly, that it was overrated, which is why the windows on serious wines often start a surprising number of years out."),
     SA("Windows, peaks and what improves",
        "Built to repay keeping rather than to charm on release, such a wine goes under a three-word French term every buyer of fine lists knows. Give the term.",
        "Vin de garde",
@@ -392,7 +392,7 @@ BANK = [
       "Opened together at twenty years, the half bottles of a vintage are fading while the magnums are barely ready. What explains the spread?",
       ["Cork and headspace hardly change with bottle size, so the smaller volume feels their influence sooner",
        "Half bottles spend more of their lives standing upright on shelves and in fridges, and standing up wears a wine out early",
-       "Magnums are traditionally filled from the best barrels in the cellar, a custom the leading estates keep to this day",
+       "Magnums are traditionally filled from the top barrels in the cellar, a custom the leading estates keep to this day",
        "Thicker magnum glass shuts out light and temperature swings entirely"], 0,
       "Every size is stoppered with much the same cork over much the same gap of air, so the ration of air per litre shrinks as the format grows, and the wine in a magnum has more of itself to share the work across. That is why large formats are the collector's choice for the long haul, and why halves are opened early to find out what a vintage has in it."),
     SA("Formats, lists and futures beyond Bordeaux",
@@ -410,7 +410,7 @@ BANK = [
        # tilde buys over an enumeration - the qualifier is free and the swap is
        # still fatal.
        ["~mailing list", "~mailing lists", "~allocation list"],
-       "The list is the whole route to market for the American cult wine: no merchant, no shelf, just an offer sent to each name and a file of hopefuls waiting for a name to drop off. Skipping a release forfeits the place, which is how weak vintages sell out as quickly as great ones, and a spot on the best lists has itself become something collectors boast of.",
+       "The list is the whole route to market for the American allocated wine: no merchant, no shelf, just an offer sent to each name and a file of hopefuls waiting for a name to drop off. Skipping a release forfeits the place, which is how weak vintages sell out as quickly as strong ones, and a spot on the top lists has itself become something collectors boast of.",
        ex=True),
     SA("Formats, lists and futures beyond Bordeaux",
        "Money handed over long before the bottles exist can be lost without the price ever moving. Which failure does a futures buyer actually need to fear?",

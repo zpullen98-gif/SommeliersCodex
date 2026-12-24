@@ -441,6 +441,6 @@ BANK = [
        "What is the term for flavours combining to an effect greater than either alone, for better or worse?",
        "Synergy",
        ["synergy", "synergism", "synergistic effect", "synergistic"],
-       "Worth naming because it runs both ways: the best pairings and the worst are both synergies rather than simple sums.",
+       "Worth naming because it runs both ways: the pairings that work and the worst are both synergies rather than simple sums.",
        ex=True),
 ]

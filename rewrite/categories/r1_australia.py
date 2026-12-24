@@ -128,7 +128,7 @@ BANK = [
       "Dense, dark and soft-edged at fifteen percent alcohol, chocolate and ripe plum with a warm sweet finish, grown on a warm valley floor an hour north-east of Adelaide. Which region and grape?",
       ["Barossa Valley Shiraz", "Eden Valley Riesling",
        "Coonawarra Cabernet Sauvignon", "Yarra Valley Pinot Noir"], 0,
-      "The Barossa floor is warm, dry and low-lying, so sugar accumulates fast and acidity falls away, giving weight and sweetness of fruit rather than tension. It is the style that made Australian red wine famous abroad and it remains the country's benchmark for the grape."),
+      "The Barossa floor is warm, dry and low-lying, so sugar accumulates fast and acidity falls away, giving weight and sweetness of fruit rather than tension. It is the style that made Australian red wine famous abroad and it remains the country's reference for the grape."),
     Q("Barossa and Eden Valley",
       "Climb east out of the Barossa floor into hills a few hundred metres higher, and the calling card changes from a broad red to a dry white of lime and chalky grip. Which region have you reached?",
       ["Eden Valley", "Clare Valley", "Adelaide Hills", "McLaren Vale"], 0,
@@ -193,7 +193,7 @@ BANK = [
 
     # ------------------------- Coonawarra and the Limestone Coast (5) --------
     Q("Coonawarra and the Limestone Coast",
-      "A narrow cigar-shaped strip of red-brown topsoil lies over soft white limestone with the water table close beneath, and it grows Australia's most celebrated Cabernet. What is that topsoil called?",
+      "A narrow cigar-shaped strip of red-brown topsoil lies over soft white limestone with the water table close beneath, and it grows Australia's most widely known Cabernet. What is that topsoil called?",
       ["Terra rossa", "Kimmeridgian marl", "Galestro", "Crasse de fer"], 0,
       "Terra rossa is a thin iron-rich clay left behind as the limestone below it weathered, and the strip carrying it is only a couple of kilometres wide. Roots pass through it into the limestone, which drains freely yet keeps water within reach, so the vine is neither drowned nor starved."),
     Q("Coonawarra and the Limestone Coast",
@@ -268,7 +268,7 @@ BANK = [
     Q("New South Wales",
       "A hot, flat, irrigated district in inland New South Wales is famous for one wine that has nothing to do with volume: a sweet golden botrytis-affected Semillon. Which district?",
       ["Riverina", "Mudgee", "Hilltops", "Cowra"], 0,
-      "Fog rising off the irrigation channels around Griffith brings botrytis to fruit that would stay clean in so dry a climate, and the sweet wines that result are among Australia's finest. The same district supplies vast quantities of everyday wine, which is why its reputation lags its best bottles."),
+      "Fog rising off the irrigation channels around Griffith brings botrytis to fruit that would stay clean in so dry a climate, and the sweet wines that result are among Australia's longest lived. The same district supplies vast quantities of everyday wine, which is why its reputation lags its top bottles."),
 
     # --------------------------------------------- Western Australia (5) -----
     Q("Western Australia",
@@ -298,7 +298,7 @@ BANK = [
 
     # ------------------------------------------------------ Tasmania (4) ----
     Q("Tasmania",
-      "An island lying between forty-one and forty-three degrees south grows much of the fruit behind Australia's finest traditional-method sparkling wine. Which state?",
+      "An island lying between forty-one and forty-three degrees south grows much of the fruit behind Australia's top-priced traditional-method sparkling wine. Which state?",
       ["Tasmania", "South Australia", "Victoria", "Western Australia"], 0,
       "Tasmania is cold enough that Chardonnay and Pinot Noir reach flavour ripeness at low sugar and very high acidity, which is precisely what a sparkling base needs. The conditions that make still wine a gamble there make the bubbles dependable."),
     Q("Tasmania",

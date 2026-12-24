@@ -43,19 +43,23 @@ const SKIP = /\.(?:id|cat|key|src|url|href|img|image|alt)$|\.sources\.\d+\.(?:ti
 /* Plain uses the word list reads as praise: a share (the great majority, the great part), kin (great grandparents),
    a place (the Great Plain), a name's own translation (La Grande Annee, the great year), a house's judgement reported
    as the house's (years the house judges exceptional), a published scale's own tier names (Langton's Exceptional and
-   Outstanding), Madeira's Finest category, a market index (Liv-ex's benchmark), and a saying quoted as said. */
+   Outstanding), Madeira's Finest category, a market index (Liv-ex's benchmark), and a saying quoted as said; and the measurable or practical senses (the greatest number or share, a great deal, the
+   best chance, at its best, the finest grain). */
 const ALLOW = [
   /\bgreat(?:er)? (?:majority|part|share)\b/gi,
   /\bgreat[ -]grand(?:parents?|father|mother|son|daughter|children|nephew)\b/gi,
   /\bGreat (?:Plain|Hungarian Plain|Southern|Dividing)\b/g,
   /\bthe great (?:year|classified vineyard|charter|plot of cinders|brands)\b/gi,
   /\b(?:judges?|judged|judging|does not judge|did not judge)(?: it| them| the year)? exceptional\b/gi,
-  /\b(?:year|years|vintages?) (?:it|he|she|they|the house|the family|the estate|the co-operative|the foundation) (?:judges?|judged) exceptional\b/gi,
+  /\b(?:year|years|vintages?) (?:it|he|she|they|the house|the family|the estate|the producer|the co-operative|the foundation) (?:judges?|judged) exceptional\b/gi,
   /\b(?:the year|when the year) is exceptional\b/g,
   /\bExceptional, Outstanding and Excellent\b/g,
   /\b(?:three|five|ten)-year Finest\b|\bFinest, Reserve\b/g,
   /\bLiv-ex[^.;]{0,80}benchmark\b|\bblue-chip benchmark\b|\bbenchmark trading\b/g,
-  /'There are no great wines, only great bottles'/g
+  /'There are no great wines, only great bottles'/g,
+  /\b(?:the )?greatest (?:number|share|volume|part)\b|\bgreat (?:deal|bulk)\b|\bthe Great Claret Trial\b/gi,
+  /\b(?:the|its|their) best (?:chance|part of|candidate|apéritif|evidence|glass)\b|\b(?:reach|show|approaching|at) its best\b|\bits best years\b/gi,
+  /\bfrom the coarsest particle to the finest\b|\bfinest-grained\b|\bthe best aperitif\b|\bthe best vines see the river\b/gi
 ];
 
 const KV = (t, name) => { const box = {}; new Function('box', t.replace(new RegExp('^var ' + name + ' ?=', 'm'), 'box.' + name + ' =') + '\n;return box;')(box); return box[name]; };

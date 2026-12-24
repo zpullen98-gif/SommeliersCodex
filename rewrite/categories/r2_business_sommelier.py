@@ -252,7 +252,7 @@ BANK = [
         "second cheapest bottle on the page",
         "second cheapest wine on the page", "2nd cheapest",
         "2nd cheapest bottle", "2nd cheapest wine"],
-       "Nobody wants to read as the table's economist, so the finger settles one line up from the bottom. Buyers know it, which is why that slot so often carries the list's friendliest margin rather than its finest wine.",
+       "Nobody wants to read as the table's economist, so the finger settles one line up from the bottom. Buyers know it, which is why that slot so often carries the list's friendliest margin rather than its top wine.",
        ex=True),
     SA("Engineering the list",
        "High on the first page sits a bottle priced beyond what almost anyone will pay, and the buyer never expected it to sell. What is it there to do?",
@@ -328,7 +328,7 @@ BANK = [
 
     # -------------------------------- Allocations, training and the ledger (4) --
     SA("Allocations, training and the ledger",
-       "Six bottles a year of a cult Pinot arrive only because the distributor chooses the venue, and the buyer knows the price of staying chosen. What is the venue expected to do in return?",
+       "Six bottles a year of an allocated Pinot arrive only because the distributor chooses the venue, and the buyer knows the price of staying chosen. What is the venue expected to do in return?",
        "Buy the rest of the book",
        ["buy the rest of the book", "the book", "the portfolio", "the range",
         # The noun cores a correct answer is built on. Under '~' each of these
@@ -377,7 +377,7 @@ BANK = [
         "~stock the portfolio", "~stocks the portfolio",
         "~stocking the portfolio",
         "~across the book", "~across the portfolio", "~across the range"],
-       "Scarce wine is currency, and the distributor spends it on accounts that carry the everyday bottles as well. Let those go and the cult ones quietly stop arriving; another venue is always happy to take the whole book.",
+       "Scarce wine is currency, and the distributor spends it on accounts that carry the everyday bottles as well. Let those go and the allocated ones quietly stop arriving; another venue is always happy to take the whole book.",
        ex=True),
     SA("Allocations, training and the ledger",
        "One line of beverage spend costs a few open bottles a week and pays for itself in what the floor can say at the table. Which spend is it?",

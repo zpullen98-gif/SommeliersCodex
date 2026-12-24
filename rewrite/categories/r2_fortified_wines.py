@@ -150,7 +150,7 @@ BANK = [
 
     # ---------------------------- Vintage, late bottled and crusted (3) ------
     Q("Vintage, late bottled and crusted",
-      "Casks from an outstanding harvest are tasted through the following winter, and a house that means to declare must give notice to the authorities inside a fixed window. When does that window fall?",
+      "Casks from a promising harvest are tasted through the following winter, and a house that means to declare must give notice to the authorities inside a fixed window. When does that window fall?",
       ["In the second year after the harvest",
        "In the harvest year itself, before the ferment has even been muted",
        "In the fourth year, once the wine has passed three winters in wood",

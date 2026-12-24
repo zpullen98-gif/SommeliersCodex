@@ -112,6 +112,206 @@ PINNED_IDS = {
     ("Dessert & Sweet Wines",
      "High acidity and a readiness to rot nobly make one variety the mainstay of the Tokaj vineyard. Which?"):
         "i-2zibe7e9",
+    # Rows 30 and 31 of the Wave 6 review (codex77, 24 December 2026): stems reworded to say the fact rather
+    # than a judging superlative, or a living person as the estate, keep the ids they ship under.
+    ("Champagne",
+     "Even in a year it declares a house may not turn its whole crop into vintage wine. How much of the harvest has to be held back?"):
+        "c-pw3yylcr",
+    ("Fortified Wines",
+     "Casks from a promising harvest are tasted through the following winter, and a house that means to declare must give notice to the authorities inside a fixed window. When does that window fall?"):
+        "c-1npxknbt",
+    ("Spain",
+     "One single harvest is set aside and aged in its own casks, never refreshed from a younger scale. What is a Sherry made that way called?"):
+        "c-c79bpmjy",
+    ("Australia",
+     "A narrow cigar-shaped strip of red-brown topsoil lies over soft white limestone with the water table close beneath, and it grows Australia's most widely known Cabernet. What is that topsoil called?"):
+        "i-0az3vy7w",
+    ("Australia",
+     "An island lying between forty-one and forty-three degrees south grows much of the fruit behind Australia's top-priced traditional-method sparkling wine. Which state?"):
+        "i-ndlr56z5",
+    ("Austria",
+     "An outcrop of ancient desert sandstone above the village of Zobing carries some of the most widely known Riesling in the country. Name the site and its region."):
+        "i-tbljuej9",
+    ("Austria",
+     "Spa towns and hot springs south of Vienna gave a wine region its name, and Gumpoldskirchen is its most widely known village. Which region?"):
+        "i-7n8y0oxm",
+    ("Burgundy",
+     "Many Cote d'Or villages appended the name of their most widely known vineyard in the nineteenth century. Which is an example?"):
+        "i-kui14xow",
+    ("Burgundy",
+     "Which soil type underlies the Grand Cru and Premier Cru vineyards of Chablis?"):
+        "i-v4vmczqa",
+    ("Burgundy",
+     "On the Cote d'Or, the Grands Crus are generally found where on the slope?"):
+        "i-s6m87ift",
+    ("Champagne",
+     "Not every prestige cuvee carries a year. Which is the most widely known example that does not?"):
+        "i-tbj4w2o3",
+    ("Dessert & Sweet Wines",
+     "A Cape wine made from Muscat raisined on the vine was among the highest-priced bottles in Europe two centuries ago. Which wine?"):
+        "i-usb1vs12",
+    ("Geography & Maps",
+     "A grower in Chile and a grower in Germany each point out the sunny side of the hill as their top ground. Which way does each of those slopes face?"):
+        "i-d6u6con9",
+    ("Germany",
+     "The Mosel's most widely known individual site clings to the slate directly above one town and carries a physician's name from a legend about a cured archbishop. Which vineyard?"):
+        "i-3srs0enr",
+    ("Germany",
+     "One Nahe vineyard was terraced early in the twentieth century on the spoil of a worked-out copper mine and is now among the region's most widely known. Which?"):
+        "i-ih7d5p3w",
+    ("Germany",
+     "Shell limestone laid down in a shallow tropical sea underlies the top vineyards around Wurzburg. What is that rock called?"):
+        "i-75afa7m3",
+    ("History & Figures",
+     "Records of which parcels ripened first and which gave the top wine accumulated in monastic hands over centuries and almost nowhere else. Which feature of those houses accounts for it?"):
+        "i-t2k5p6mw",
+    ("History & Figures",
+     "Vineyards belonging to the French church were seized in the 1790s and auctioned to whoever could pay, which is how a great deal of the country's top land first reached private hands. Which upheaval put it on the market?"):
+        "i-cslbhdmv",
+    ("History & Figures",
+     "Channels cut through the marshes north of Bordeaux in the seventeenth century drained the ground and uncovered the gravel banks that now carry its classed vineyards. Which people supplied the engineers?"):
+        "i-t0zr7pwb",
+    ("History & Figures",
+     "A tiny French crop, cut back by a hard spring frost and then ripened through a hot dry summer, was picked in the year the war in Europe ended. Which vintage is still spoken of as one of the century's top years?"):
+        "i-57q7957w",
+    ("Loire",
+     "Two small rivers south-east of Nantes lend their names to the largest of the Muscadet appellations. Which is it?"):
+        "i-c8vk3cog",
+    ("Loire",
+     "A red grown on the limestone plateau immediately east of Saumur is the most widely known Cabernet Franc of Anjou-Saumur. Which appellation?"):
+        "i-s2h630ou",
+    ("Portugal",
+     "Tiny berries, thick skins, a stingy crop and a scent of violets and bergamot describe Portugal's most widely known black grape. Which?"):
+        "i-t43sg1kf",
+    ("Producers & Icons",
+     "Growers who bottle their own wine may use a distinctive heavyweight bottle for their top cuvee only after their peers have tasted it blind and approved it. Which association runs that scheme?"):
+        "i-6uip179f",
+    ("Producers & Icons",
+     "A red label meant a Riserva and a white label the standard bottling, and the red appeared only in years the producer judged exceptional. Whose labels worked that way?"):
+        "i-dk6wo6ia",
+    ("Producers & Icons",
+     "At Il Greppo outside Montalcino a Riserva is declared only in the years the estate judges exceptional, and old bottles are called back to the cellar to be topped up and recorked. Which estate?"):
+        "i-2mf2g2jx",
+    ("Producers & Icons",
+     "Scharzhofberg, the most widely known vineyard of the Saar, is most closely associated with which family estate?"):
+        "i-dd1frcxb",
+    ("Producers & Icons",
+     "A sundial cut into the slate above the village of Wehlen names one of the Mosel's most widely known sites, and one estate is inseparable from it. Which estate?"):
+        "i-inuwbu1y",
+    ("Sake & Spirits",
+     "Which named rice variety is treated by brewers as the reference, grown chiefly in Hyogo prefecture?"):
+        "i-kjzc2ctx",
+    ("Soil & Terroir",
+     "A grower calls his top parcel poor ground and plainly means it as praise. What is he saying about the soil?"):
+        "i-ia113hci",
+    ("South Africa",
+     "Semi-desert country beyond the mountain passes grows Touriga Nacional and Tinta Barocca for the Cape's top fortified reds. Which town sits at the centre of that trade?"):
+        "i-57yq46ja",
+    ("South America",
+     "Chalky, limestone-rich pockets and tense, high-acid Malbec have made one district of Tupungato the most widely known address in the Uco Valley. Which?"):
+        "i-homrlvhm",
+    ("South America",
+     "Gravel terraces on the upper reaches of a river immediately south of Santiago produce Chile's most widely known Cabernet Sauvignon. Which valley?"):
+        "i-6wjys84h",
+    ("Sparkling/Fortified/Sweet",
+     "Lombardy's most widely known bottle-fermented sparkler, built largely on Chardonnay and Pinot Noir, is sold as what?"):
+        "i-s218awga",
+    ("Sparkling/Fortified/Sweet",
+     "Of the Douro's red varieties, which is generally rated the top grape for Port?"):
+        "i-766pmk9l",
+    ("Sparkling/Fortified/Sweet",
+     "Bottled after about two years in wood and then left to mature for decades in glass, this style is declared only in some years. Which is it?"):
+        "i-z2kwbmwl",
+    ("Sparkling/Fortified/Sweet",
+     "A brilliant white soil that crusts over and holds winter rain through a rainless summer underpins the top Sherry vineyards. What is it called?"):
+        "i-rw5381bx",
+    ("Sparkling/Fortified/Sweet",
+     "Between the two ways of warming Madeira, which is reserved for the top wines?"):
+        "i-xpsvja8t",
+    ("Viticulture & Winemaking",
+     "Which soil property generally counts first for quality viticulture?"):
+        "i-mdq1umc7",
+    ("Wine Law",
+     "An estate makes one of its country's most expensive reds and sells it under the humblest geographical tier available. What does that reveal about the tiers?"):
+        "i-4b21qofu",
+    ("Austria",
+     "One harvest rule binds every tier of the Wachau DAC, from regional wine up to the single Ried. What is it?"):
+        "c-j8kyqbip",
+    ("Austria",
+     "Long the most widely known holdout, the Wachau eventually took a DAC of its own. Which vintage was the first entitled to the letters?"):
+        "c-1158i8x4",
+    ("Austria",
+     "Decades before the state moved, growers along the Danube banded together to map, rank and defend their top Rieden. Name their association."):
+        "c-8pzj5ruq",
+    ("Bordeaux",
+     "Rounded stones the size of a fist lie metres deep across the classed Medoc vineyards. How did they get there?"):
+        "c-oon0affp",
+    ("Burgundy",
+     "Gevrey-Chambertin's highest-priced premier cru sits above the village on ground that turns to face east, and its promotion is argued for every few years. Name it."):
+        "c-z8pyzcbs",
+    ("Burgundy",
+     "Directly above the most widely known monopole in Vosne lies a grand cru of well under a hectare, the smallest appellation in France. Name it."):
+        "c-wi2gx68b",
+    ("Burgundy",
+     "Morgon's longest-lived bottlings come off a dome of crumbling schist at the centre of the cru. Name that site."):
+        "c-941y2sx9",
+    ("Business of the Sommelier",
+     "Six bottles a year of an allocated Pinot arrive only because the distributor chooses the venue, and the buyer knows the price of staying chosen. What is the venue expected to do in return?"):
+        "c-8stjtgtn",
+    ("California",
+     "Andre Tchelistcheff arrived at Beaulieu in 1938 and spent decades insisting that one stretch of valley floor grew Napa's top Cabernet. Which appellation did he champion?"):
+        "c-ab1o3lmf",
+    ("California",
+     "Terraces cut into east-facing benches of the Santa Lucia range sit above the worst of the Salinas Valley wind and have become Monterey's most widely known Pinot Noir ground. Name that appellation."):
+        "c-xq6wo1b0",
+    ("California",
+     "Amador County's most widely known Zinfandel appellation had to qualify its name because a far better-known valley on the other side of the country carries the same one. What is the Californian one called?"):
+        "c-naibhkw2",
+    ("Classifications & Labels",
+     "A grower resigns from the association whose pyramid ranked his top parcel, and from the next vintage that ranking may not appear on his label. Which kind of classification behaves that way?"):
+        "c-cp46sj3y",
+    ("Classifications & Labels",
+     "Officials of the Prussian state ranked every vineyard along the Mosel in 1868, from the highest-taxed slopes down to the poorest, and no wine merchant had asked them to. What was that survey drawn up to do?"):
+        "c-9dyi5iiy",
+    ("Classifications & Labels",
+     "Somewhere with no delimited wine-growing area at all decides to rank its sites. What has to be settled before any ranking can mean anything?"):
+        "c-lk9rs1ha",
+    ("Germany",
+     "A member estate wants to bottle Sauvignon Blanc off its top classified parcel and is told the top tier is closed to it. What rule stops the wine?"):
+        "c-28idtqjw",
+    ("Germany",
+     "Above a single farmstead outside Wiltingen rises the slope most often named first among the Saar's vineyards. Name the vineyard."):
+        "c-r4jj3ip7",
+    ("Italy Central & South",
+     "Flaky, friable marl that splits into plates underlies many of the top sites between Florence and Siena. What is that soil called locally?"):
+        "c-rdllcoig",
+    ("Italy Central & South",
+     "Umbria's most widely known white grows on tufa beneath a cathedral town and was historically made off-dry. Name the wine."):
+        "c-payb4fpw",
+    ("Italy North",
+     "Dark rock laid down by undersea eruptions underlies Soave's Classico hills and is credited for the wine's saline tension. Name that rock."):
+        "c-bhrkwrus",
+    ("Italy North",
+     "Within Valdobbiadene a single steep hill of about a hundred hectares is the highest-priced site of the whole denomination. Name it."):
+        "c-wgii29u8",
+    ("Producers & Icons",
+     "One Champagne prestige cuvee is assembled from several declared vintages rather than from a single one, on the argument that a blend of good years beats any one of them alone, and it therefore carries no date. Name that cuvee."):
+        "c-3d2sajyy",
+    ("Producers & Icons",
+     "A Saint-Emilion estate known for its Cabernet Franc and a Mendoza estate share a Malbec-led red grown on stony Andean ground at around a thousand metres. Name that wine."):
+        "c-ud8xt1sq",
+    ("South America",
+     "Thin soils over granite near Punta del Este, cooled by the open South Atlantic, have drawn ambitious new wineries and Uruguay's most widely known Albarino. Which department is this?"):
+        "c-5imntaa0",
+    ("Sweet Wines",
+     "Rounded Pyrenean pebbles cemented into a hard conglomerate underlie Jurancon's top slopes, and the rock's French name is borrowed from an English dessert. Give the name."):
+        "c-89zr2592",
+    ("Sweet Wines",
+     "Across the Bergerac sweet belt the highest-priced rows look north over the Dordogne, an aspect planted away from almost everywhere else in France. What does it deliver here?"):
+        "c-z5nzy843",
+    ("Terroir: Climate & Soil",
+     "A Burgundian points at a bed of roughly equal parts limestone and clay and calls it the top ground he has. Which rock has he named?"):
+        "c-gbagfwra",
 }
 
 

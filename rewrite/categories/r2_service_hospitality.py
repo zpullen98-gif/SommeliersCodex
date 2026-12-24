@@ -430,7 +430,7 @@ BANK = [
        "The cheap end loses money and the expensive end subsidises it",
        "Regional balance across the list collapses",
        "Margins by the glass fall below margins by the bottle"], 0,
-      "Most lists slide the multiple downward as cost rises, so a fine bottle carries a larger cash margin at a smaller percentage. A flat multiple prices the best wines off the list, while the cheap end keeps its percentage and earns thin cash rather than a loss, and the expensive end, held to that same percentage, subsidises nothing below it."),
+      "Most lists slide the multiple downward as cost rises, so a fine bottle carries a larger cash margin at a smaller percentage. A flat multiple prices the top wines off the list, while the cheap end keeps its percentage and earns thin cash rather than a loss, and the expensive end, held to that same percentage, subsidises nothing below it."),
     SA("The wine list and selling",
        "Bringing their own bottle, a guest is charged for the glassware, the service and the lost sale. Name that charge.",
        "Corkage",

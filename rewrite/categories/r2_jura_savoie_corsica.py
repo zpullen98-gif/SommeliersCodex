@@ -198,7 +198,7 @@ BANK = [
        "Around the capital, Ajaccio, growers champion a pale, white-peppered red as the most Corsican grape of all. Name it.",
        "Sciaccarello",
        ["sciaccarello", "sciaccarellu", "sciacarello", "sciacarellu"],
-       "Sciaccarello, the name usually glossed as crunchy, makes reds of modest colour with red fruit and white pepper, and some of the island's best rose. France grows it nowhere but Corsica, and Corsica grows it best on its western side, which is why Ajaccio has made it the house grape."),
+       "Sciaccarello, the name usually glossed as crunchy, makes reds of modest colour with red fruit and white pepper, and some of the island's most widely known rosé. France grows it nowhere but Corsica, and Corsica grows it best on its western side, which is why Ajaccio has made it the house grape."),
     Q("Corsica",
       "Beneath its maquis, Corsica splits into two great blocks of rock, and the island's growers farm both. How does the split run?",
       ["Granite through the west and south, with schist across the northeast",

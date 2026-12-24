@@ -124,7 +124,7 @@ BANK = [
     Q("Northwest and Alpine Italy",
       "Lombardy's traditional-method sparkling DOCG takes its name from a zone near Brescia. Which is it?",
       ["Franciacorta", "Oltrepo Pavese", "Lugana", "Valtellina"], 0,
-      "Franciacorta uses Chardonnay, Pinot Nero and Pinot Bianco with the second fermentation in bottle. It is the Italian benchmark for that style and is priced accordingly."),
+      "Franciacorta uses Chardonnay, Pinot Nero and Pinot Bianco with the second fermentation in bottle. It is the Italian reference for that style and is priced accordingly."),
     Q("Northwest and Alpine Italy",
       "Steep terraces above the Adda valley in Lombardy grow Nebbiolo under a local name. What is it called there?",
       ["Chiavennasca", "Spanna", "Picotendro", "Pignolo"], 0,
@@ -169,7 +169,7 @@ BANK = [
       "The senior Prosecco denomination covers hills between two towns north of Treviso. Which pair names it?",
       ["Conegliano and Valdobbiadene", "Bassano and Asolo", "Verona and Soave",
        "Castelfranco and Montebelluna"], 0,
-      "Conegliano Valdobbiadene Prosecco Superiore is DOCG, and its most prized hill, Cartizze, carries a designation of its own."),
+      "Conegliano Valdobbiadene Prosecco Superiore is DOCG, and its highest-priced hill, Cartizze, carries a designation of its own."),
 
     # ----------------------------------- Friuli and Trentino-Alto Adige (4) --
     Q("Friuli and Trentino-Alto Adige",
@@ -239,7 +239,7 @@ BANK = [
     Q("Central Italy",
       "One of Italy's most tannic red grapes is grown around Montefalco. Which is it?",
       ["Sagrantino", "Sangiovese", "Aglianico", "Nero d'Avola"], 0,
-      "Sagrantino carries exceptional tannin even by Italian standards and needs long ageing to soften. Montefalco also makes a sweet passito version from the same fruit."),
+      "Sagrantino carries very high tannin even by Italian standards and needs long ageing to soften. Montefalco also makes a sweet passito version from the same fruit."),
     Q("Central Italy",
       "Which city has Frascati grown in the volcanic hills immediately outside it?",
       ["Rome", "Naples", "Florence", "Bologna"], 0,

@@ -295,7 +295,7 @@ BANK = [
        "Planted on Colbert's orders to grow ship timber for the navy, one forest in the Allier now sells the slowest-grown, finest-grained oak a cooper can buy. Name it.",
        "Troncais",
        ["troncais", "foret de troncais", "troncais forest", "troncais oak"],
-       "The plantation outlived the age of sail and became cooperage's benchmark: sessile oak crowded tight on poor soil grows slowly, and slow growth lays down the narrow rings that release aroma and tannin gently over an elevage. Bought stave by stave, the name on the invoice is as much a price as a place."),
+       "The plantation outlived the age of sail and became cooperage's reference: sessile oak crowded tight on poor soil grows slowly, and slow growth lays down the narrow rings that release aroma and tannin gently over an elevage. Bought stave by stave, the name on the invoice is as much a price as a place."),
     SA("Oak and the elevage",
        "Fast-grown pedunculate oak from one region of western France is so wide-ringed and tannin-rich that fine-wine coopers pass it over, and the brandy houses take nearly the whole harvest. Name the region.",
        "Limousin",

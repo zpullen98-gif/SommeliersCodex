@@ -161,7 +161,7 @@ BANK = [
     Q("The grapes of Tokaj",
       "Tokaj's aromatic permitted variety is the grape Italy bottles as Moscato Bianco and Greece as Moschato Aspro. Which Hungarian name does it carry?",
       ["Sarga Muskotaly", "Koverszolo", "Budai Zold", "Kabar"], 0,
-      "Sarga means yellow, which is how Hungary marks out the small-berried, finest member of the Muscat family from its coarser relatives. It is permitted in a blend and on its own account, and a dry varietal bottling is light and scented of orange blossom, which surprises anyone expecting the region to taste only of sweet wine."),
+      "Sarga means yellow, which is how Hungary marks out the small-berried, most aromatic member of the Muscat family from its coarser relatives. It is permitted in a blend and on its own account, and a dry varietal bottling is light and scented of orange blossom, which surprises anyone expecting the region to taste only of sweet wine."),
     SA("The grapes of Tokaj",
        "Bred from Furmint and Bouvier, one permitted Tokaj variety rots early and readily, which is exactly why growers keep a little of it. Name that crossing.",
        "Zeta",
@@ -261,7 +261,7 @@ BANK = [
         "topikos oinos greek regional wine", "topikos oinos local wine",
         "topikos oinos or regional wine", "topikos oinos or local wine",
         "topikos oinos regional wine pgi"],
-       "It corresponds to the European protected geographical indication, and the freedom is the point: a designation works from a short list of varieties, while this tier works from a long one that admits international grapes, so a producer wanting Syrah beside Assyrtiko bottles it here. A good many of the country's most admired wines sit at this level by choice rather than by failure.",
+       "It corresponds to the European protected geographical indication, and the freedom is the point: a designation works from a short list of varieties, while this tier works from a long one that admits international grapes, so a producer wanting Syrah beside Assyrtiko bottles it here. A good many of the country's most widely known wines sit at this level by choice rather than by failure.",
        ex=True),
 
     # -------------------------------------------- Santorini and the Aegean (5)
@@ -322,7 +322,7 @@ BANK = [
        "One Macedonian designation tempers Xinomavro by blending in a softer, fleshier local red grown beside it. Name the designation.",
        "Goumenissa",
        ["goumenissa", "goumenisa", "goumenissa pdo"],
-       "Negoska is the blending partner and it fills out the middle of a wine that can be all edges on its own, so the style is rounder and readier to drink. The vineyards lie on the slopes of Mount Paiko north-west of Thessaloniki, on ground lower and gentler than the great Xinomavro sites."),
+       "Negoska is the blending partner and it fills out the middle of a wine that can be all edges on its own, so the style is rounder and readier to drink. The vineyards lie on the slopes of Mount Paiko north-west of Thessaloniki, on ground lower and gentler than the main Xinomavro sites."),
 
     # ---------------------------------- The Peloponnese and the Ionian (5) ----
     SA("The Peloponnese and the Ionian",

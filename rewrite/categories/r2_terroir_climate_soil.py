@@ -323,9 +323,9 @@ BANK = [
        "Strong alkalinity, which stops roots taking up excess water"], 0,
       "Chalk can hold a third of its volume as water in pores too fine to release it to gravity, while the joints and fissures running through it carry surplus water straight down. The vine therefore gets a slow reserve through a dry summer without ever sitting in standing water, which is the combination almost no other rock offers."),
     Q("Limestone, chalk and marl",
-      "A Burgundian points at a bed of roughly equal parts limestone and clay and calls it the best ground he has. Which rock has he named?",
+      "A Burgundian points at a bed of roughly equal parts limestone and clay and calls it the top ground he has. Which rock has he named?",
       ["Marl", "Flysch", "Loess", "Gypsum"], 0,
-      "Marl is a limestone and clay mixture, and it combines the water reserve and nutrient holding of clay with the drainage and structure of limestone. Pure clay would be too cold and too wet and pure limestone too thin, which is why the marl bands on a slope so often carry the best-regarded parcels."),
+      "Marl is a limestone and clay mixture, and it combines the water reserve and nutrient holding of clay with the drainage and structure of limestone. Pure clay would be too cold and too wet and pure limestone too thin, which is why the marl bands on a slope so often carry the top-ranked parcels."),
     SA("Limestone, chalk and marl",
        "Leaves yellow between veins that stay green, on a block where the active lime reads very high, and no fertiliser regime corrects it. Name the disorder.",
        "Iron chlorosis",
@@ -378,7 +378,7 @@ BANK = [
        "The Medoc's gravel was not laid down by the Gironde itself: ice-age rivers carried it from the Pyrenees and the Massif Central. What is the general term for a river-laid deposit of that kind?",
        "Alluvium",
        ["alluvium", "alluvial deposit", "alluvial gravel", "alluvial", "fluvial deposit"],
-       "Alluvium is anything a river drops when it loses the energy to carry it, and the coarsest material travels furthest only when the flow is strongest. Successive glacial melt pulses laid the Medoc terraces at different heights, which is why the oldest and highest gravel banks are also the poorest and the most highly rated."),
+       "Alluvium is anything a river drops when it loses the energy to carry it, and the coarsest material travels furthest only when the flow is strongest. Successive glacial melt pulses laid the Medoc terraces at different heights, which is why the oldest and highest gravel banks are also the poorest and the highest ranked."),
 
     # ---------------------------------- Schist, granite and volcanic ground (5) -
     Q("Schist, granite and volcanic ground",

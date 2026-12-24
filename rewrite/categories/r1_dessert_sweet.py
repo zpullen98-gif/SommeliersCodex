@@ -55,7 +55,7 @@ BANK = [
     Q("Routes to sweetness and the numbers",
       "Two dessert wines carry an identical 150 grams of residual sugar, yet one tastes fresh and the other cloying. Which component most often accounts for the difference?",
       ["Acidity", "Tannin", "Alcohol", "Colour"], 0,
-      "Sugar with nothing to cut it turns syrupy in the mouth and tiring after half a glass. It is why the great sweet wines come from cool sites and high-acid grapes such as Riesling, Chenin Blanc and Furmint."),
+      "Sugar with nothing to cut it turns syrupy in the mouth and tiring after half a glass. It is why the long-lived sweet wines come from cool sites and high-acid grapes such as Riesling, Chenin Blanc and Furmint."),
     Q("Routes to sweetness and the numbers",
       "Chateau d'Yquem is often said to make about a glass of wine from each vine. What lies behind a figure that low?",
       ["Shrivelled berries hold little juice, and pickers reject much of it",
@@ -66,7 +66,7 @@ BANK = [
     Q("Routes to sweetness and the numbers",
       "German producers may sweeten a finished dry wine by blending back unfermented juice held aside from the same harvest. What is that reserve called?",
       ["Sussreserve", "Dosage", "Liqueur de tirage", "Mistelle"], 0,
-      "Sussreserve is grape juice rather than sugar, so sweetness and wine come from the same fruit. It is legal at every German quality level, Pradikat wines included, so long as the juice is unchaptalised and of at least equal quality from the same region, though the finest sweet wines still get their sugar from a fermentation that stopped of its own accord."),
+      "Sussreserve is grape juice rather than sugar, so sweetness and wine come from the same fruit. It is legal at every German quality level, Pradikat wines included, so long as the juice is unchaptalised and of at least equal quality from the same region, though the top sweet wines still get their sugar from a fermentation that stopped of its own accord."),
 
     # ----------------------------- noble rot: conditions and effects (7) -----
     Q("Noble rot: conditions and effects",
@@ -188,7 +188,7 @@ BANK = [
        "A dry-tasting wine made from specially selected bunches",
        "Berries dried on straw mats after picking",
        "Grapes harvested during a spell of dry weather"], 0,
-      "Trocken here refers to the raisined state of the berry, not to the taste of the wine, which is among the sweetest made anywhere. Pickers work with tweezers, and a great vineyard may give a few hundred bottles."),
+      "Trocken here refers to the raisined state of the berry, not to the taste of the wine, which is among the sweetest made anywhere. Pickers work with tweezers, and a top vineyard may give a few hundred bottles."),
     Q("Germany and Austria",
       "A scandal in 1985 emptied export markets of Austrian sweet wine, after bulk lots sold as Spatlese and Auslese were found doctored to counterfeit the weight and sweetness of a Pradikat wine. What had been stirred into them?",
       ["Diethylene glycol", "Ethylene glycol", "Methanol", "Glycerol"], 0,
@@ -277,7 +277,7 @@ BANK = [
     Q("Dried-grape wines of Italy",
       "On a windy volcanic island between Sicily and Tunisia, Zibibbo grapes are dried in the sun for a deep amber sweet wine. Which grape is Zibibbo?",
       ["Muscat of Alexandria", "Muscat Blanc a Petits Grains", "Malvasia Bianca", "Grillo"], 0,
-      "Pantelleria trains its vines in hollows scooped out of the ground to shelter them from the wind, and the fruit is dried on open racks. Muscat of Alexandria is the coarser of the two great Muscats, but on this island it is magnificent."),
+      "Pantelleria trains its vines in hollows scooped out of the ground to shelter them from the wind, and the fruit is dried on open racks. Muscat of Alexandria is the coarser of the two main Muscats, but this island makes its most widely known wine."),
 
     # --------------------------------------------- drying beyond Italy (6) ---
     Q("Drying beyond Italy",
@@ -297,7 +297,7 @@ BANK = [
       ["Passerillage", "Pourriture noble", "Mutage", "Debourbage"], 0,
       "Passerillage concentrates sugar by plain loss of water through an intact skin, so the flavours stay purer and more apricot-like, without the honeyed, savoury layer the fungus adds. Pourriture noble is the French name for noble rot itself."),
     Q("Drying beyond Italy",
-      "A Cape wine made from Muscat raisined on the vine was among the most prized bottles in Europe two centuries ago. Which wine?",
+      "A Cape wine made from Muscat raisined on the vine was among the highest-priced bottles in Europe two centuries ago. Which wine?",
       ["Constantia", "Madeira Malmsey", "Tokaji Aszu", "Marsala"], 0,
       "Muscat Blanc a Petits Grains grown below the mountains behind Cape Town, unfortified, and revived in the 1980s after a century out of production. Jane Austen, Dickens and Napoleon's household all have a place in its story."),
     Q("Drying beyond Italy",

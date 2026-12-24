@@ -162,7 +162,7 @@ BANK = [
       "Ordering Rioja's red ageing classes by the total time each demands, which sequence is correct?",
       ["Joven, Crianza, Reserva, Gran Reserva", "Crianza, Joven, Reserva, Gran Reserva",
        "Joven, Reserva, Crianza, Gran Reserva", "Crianza, Reserva, Gran Reserva, Joven"], 0,
-      "Nothing required, then two years, then three, then five. The ladder measures elapsed time and nothing else, so a superb young wine from a great site still sits at the bottom of it."),
+      "Nothing required, then two years, then three, then five. The ladder measures elapsed time and nothing else, so a very good young wine from a top site still sits at the bottom of it."),
     Q("The ageing ladder",
       "Beyond its time in cask, a red Rioja Reserva must also rest in bottle before release. What is that minimum?",
       ["Six months", "Two years", "One month", "There is no bottle requirement"], 0,

@@ -202,7 +202,7 @@ BANK = [
        "Bottling reds from a thick-skinned variety"], 0,
       "Chile and Argentina both farm arid land in the lee of mountains and supply the water themselves, while Uruguay's Atlantic climate reads more like Bordeaux: real rain, real vintage variation and humidity to manage. Dry-farming is the norm there, and disease pressure rather than drought sets the farming calendar."),
     SA("Uruguay: Tannat on an Atlantic coast",
-       "Thin soils over granite near Punta del Este, cooled by the open South Atlantic, have drawn ambitious new wineries and Uruguay's best Albarino. Which department is this?",
+       "Thin soils over granite near Punta del Este, cooled by the open South Atlantic, have drawn ambitious new wineries and Uruguay's most widely known Albarino. Which department is this?",
        "Maldonado",
        ["maldonado", "maldonado department"],
        "Maldonado's rocky hills and sea wind give whites a salinity the clay of Canelones cannot match, and Albarino, at home on Atlantic granite in Galicia, has proved the shrewdest match for the place. Bodega Garzon put the department on the international map."),

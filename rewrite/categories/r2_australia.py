@@ -268,7 +268,7 @@ BANK = [
       ["Against a fixed score line: every wine that clears the mark takes a medal, whatever its class does",
        "By podium: the class is ranked and the top three take gold, silver and bronze, with ties shared",
        "By quota, with each judging panel issuing one gold for every ten entries that cross its bench",
-       "By price bracket, the best wine under each price point taking home the gold for it"], 0,
+       "By price bracket, the top-scoring wine under each price point taking home the gold for it"], 0,
       "The capital-city shows judge each class against a score standard, so a medal goes to every wine over the line no matter how many that leaves, and the trophies above them are judged competitively among the golds. Medal stickers move stock off retail shelves, which is why companies enter at industrial scale and why show results have steered Australian style for a century."),
     SA("Rutherglen, the river and the show bench",
        "One Melbourne trophy for the show's best young red is credited with selling more wine than any review in the country. Name it.",

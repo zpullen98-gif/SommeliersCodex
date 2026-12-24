@@ -101,7 +101,7 @@ BANK = [
        "Neither of them, since picking dates are set by ripeness rather than by the calendar"], 0,
       "Seasons invert across the equator, so a southern crop labelled with a given year came in during the first months of that year while the northern crop of the same year came in towards its end. Two bottles sharing a vintage number were therefore never grown in the same weather, which is why a good year in one hemisphere says nothing about the other."),
     Q("Hemispheres and the harvest calendar",
-      "A grower in Chile and a grower in Germany each point out the sunny side of the hill as their best ground. Which way does each of those slopes face?",
+      "A grower in Chile and a grower in Germany each point out the sunny side of the hill as their top ground. Which way does each of those slopes face?",
       ["The Chilean block faces north, the German block south",
        "Both face south, which is the sunny aspect the world over",
        "The Chilean faces south and the German north",

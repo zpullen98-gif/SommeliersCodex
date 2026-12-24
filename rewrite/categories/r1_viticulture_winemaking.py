@@ -141,7 +141,7 @@ BANK = [
 
     # ----------------------------------------------------- soil (5) ---------
     Q("Soil and site",
-      "Which soil property is generally most important for quality viticulture?",
+      "Which soil property generally counts first for quality viticulture?",
       ["High fertility", "Good drainage", "High clay content", "Dark colour"], 1,
       "Vines do well on poor, well-drained soil that forces roots down and limits vigour. Rich, wet soil tends to give abundant leafy growth and diluted fruit."),
     Q("Soil and site",

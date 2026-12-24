@@ -1,0 +1,41 @@
+{
+ "edition": "codex77",
+ "date": "2026-12-24",
+ "about": "Rows 30 and 31 of the Wave 6 review in the Codex bodies. Every reworded Rank I and II stem keeps its id through PINNED_IDS in rewrite/lib.py; the one move is the retired Introductory question, kept whole in INTRO_RETIRED in js/data-intro.js and replaced under a new id.",
+ "movedIds": {
+  "rows": [
+   {
+    "module": "r1_history_figures",
+    "old": "i-x6dl663k",
+    "new": "i-4qifh8dn",
+    "why": "retired: its answer names a living person"
+   }
+  ]
+ },
+ "retired": [
+  {
+   "bank": "INTRO_QUESTIONS",
+   "id": "i-x6dl663k",
+   "into": "INTRO_RETIRED",
+   "replacement": "i-4qifh8dn"
+  },
+  {
+   "bank": "MASTER_QUESTIONS",
+   "id": "m-aj8wnc3y",
+   "into": "MASTER_RETIRED",
+   "replacement": "m-9tqx65f5"
+  },
+  {
+   "bank": "MASTER_QUESTIONS",
+   "id": "m-bsg27up0",
+   "into": "MASTER_RETIRED",
+   "replacement": "m-jy0qkoyy"
+  },
+  {
+   "bank": "ADV_QUESTIONS",
+   "id": "a-zqn7pble",
+   "into": "ADV_RETIRED",
+   "replacement": "a-fje9ko9m"
+  }
+ ]
+}
