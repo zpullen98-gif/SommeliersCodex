@@ -286,7 +286,7 @@ async function run(over, parts, shots) {
 const L = 'js/codex73.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex73.js?v=1"></script>\n', '', 'index.html loads js/codex73.js', ['static']],
-  ['the worker left at codex-v138', 'sw.js', "const CACHE = 'codex-v144';", "const CACHE = 'codex-v138';", 'sw.js is codex-v139 or later', ['static']],
+  ['the worker left at codex-v138', 'sw.js', "const CACHE = 'codex-v145';", "const CACHE = 'codex-v138';", 'sw.js is codex-v139 or later', ['static']],
   ['a dash in the words', L, "  start: 'Start',", "  start: 'Start " + String.fromCharCode(0x2014) + " now',", 'codex73.js, its gates and its seed', ['static']],
   ['a let in the layer', L, "var V73_CAP = 30,", "let V73_CAP = 30,", 'codex73.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v73Render", "if (true) {\n  var _v73Render", 'codex73.js edits no earlier layer', ['static']],

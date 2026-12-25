@@ -294,7 +294,7 @@ async function run(over, parts, shots) {
 const L = 'js/codex71.js', G = 'js/data-grid.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex71.js?v=1"></script>\n', '', 'index.html loads js/codex71.js', ['static']],
-  ['the worker left at codex-v136', 'sw.js', "const CACHE = 'codex-v144';", "const CACHE = 'codex-v136';", 'sw.js is codex-v137 or later', ['static']],
+  ['the worker left at codex-v136', 'sw.js', "const CACHE = 'codex-v145';", "const CACHE = 'codex-v136';", 'sw.js is codex-v137 or later', ['static']],
   ['a dash in the words', L, "  hubH: 'The tasting hub',", "  hubH: 'The tasting hub " + String.fromCharCode(0x2014) + " five rounds',", 'codex71.js, its gate and the grid fragments: no dash', ['static']],
   ['a let in the layer', L, "var V71_TIER = {", "let V71_TIER = {", 'codex71.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v71Render", "if (true) {\n  var _v71Render", 'codex71.js edits no earlier layer', ['static']],

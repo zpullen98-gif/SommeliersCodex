@@ -3,7 +3,7 @@
  "functions": 256,
  "map": {
   "render": {
-   "depth": 49,
+   "depth": 50,
    "layers": [
     "codex2",
     "codex3",
@@ -53,7 +53,8 @@
     "codex73",
     "codex74",
     "codex75",
-    "codex76"
+    "codex76",
+    "codex78"
    ]
   },
   "v32ParentRoute": {
@@ -478,6 +479,16 @@
     "codex60"
    ]
   },
+  "v29DetailHtml": {
+   "depth": 5,
+   "layers": [
+    "codex38",
+    "codex52",
+    "codex64",
+    "codex76",
+    "codex78"
+   ]
+  },
   "v32CardHtml": {
    "depth": 5,
    "layers": [
@@ -486,6 +497,16 @@
     "codex57",
     "codex58",
     "codex59"
+   ]
+  },
+  "v32SearchResults": {
+   "depth": 5,
+   "layers": [
+    "codex44",
+    "codex53",
+    "codex63",
+    "codex74",
+    "codex78"
    ]
   },
   "v44Results": {
@@ -607,15 +628,6 @@
     "codex64"
    ]
   },
-  "v29DetailHtml": {
-   "depth": 4,
-   "layers": [
-    "codex38",
-    "codex52",
-    "codex64",
-    "codex76"
-   ]
-  },
   "v32LibraryHtml": {
    "depth": 4,
    "layers": [
@@ -632,15 +644,6 @@
     "codex55",
     "codex66",
     "codex67"
-   ]
-  },
-  "v32SearchResults": {
-   "depth": 4,
-   "layers": [
-    "codex44",
-    "codex53",
-    "codex63",
-    "codex74"
    ]
   },
   "v32TodayRows": {

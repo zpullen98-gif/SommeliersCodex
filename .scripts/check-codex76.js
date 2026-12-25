@@ -196,7 +196,8 @@ async function run(over, parts, shots) {
         const s = a[0];
         if (box.querySelector('[data-v29="card"], #v28-card, .v28-card') || /card/.test(s.className)) out.card.push(r.n);
         if (s.querySelector('.v76-verdict')) out.verdict.push(r.n);
-        if (v76VintageNote(r)) out.hook.push(r.n);
+        /* codex78 gives the hook its reading (moved in codex78): the hook says only what the vintage table holds, and never inside the assembled section */
+        if (typeof v78RowCell === 'function' ? v76VintageNote(r) !== v78Line(v78RowCell(r)) : !!v76VintageNote(r)) out.hook.push(r.n);
         out.lines[r.n] = (s.querySelector('.v76-asmline') || {}).textContent || '';
       });
       return out;
@@ -317,7 +318,7 @@ async function run(over, parts, shots) {
 const L = 'js/codex76.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex76.js?v=1"></script>\n', '', 'index.html loads js/codex76.js', ['static']],
-  ['the worker left at codex-v141', 'sw.js', "const CACHE = 'codex-v144';", "const CACHE = 'codex-v141';", 'sw.js is codex-v142 or later', ['static']],
+  ['the worker left at codex-v141', 'sw.js', "const CACHE = 'codex-v145';", "const CACHE = 'codex-v141';", 'sw.js is codex-v142 or later', ['static']],
   ['a dash in the words', L, "  guestH: 'Say it',", "  guestH: 'Say " + String.fromCharCode(0x2014) + " it',", 'codex76.js and its gate', ['static']],
   ['a let in the layer', L, "var V76 = { keys: null,", "let V76 = { keys: null,", 'codex76.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v76Render", "if (true) {\n  var _v76Render", 'codex76.js edits no earlier layer', ['static']],
@@ -332,7 +333,7 @@ const MUTATIONS = [
   ['the note shown as the guest\'s sentence', L, "  return '<p class=\"v76-guest\"><span class=\"v76-label\">' + v76Esc(v76W('guestH')) + '</span> ' + v76Esc(pl.guest) + '</p>'", "  return '<p class=\"v76-guest\"><span class=\"v76-label\">' + v76Esc(v76W('guestH')) + '</span> ' + v76Esc(pl.note) + '</p>'", 'the guest\'s sentence on the list', ['page']],
   ['the note open', L, "'<details class=\"v76-note\"><summary>'", "'<details open class=\"v76-note\"><summary>'", 'the guest\'s sentence on the list', ['page']],
   ['the assembled row drawn as a card', L, "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p></section>';", "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p><button type=\"button\" class=\"btn small gold\" data-v29=\"card\">Open the full card</button></section>';", 'the assembled line: on every row', ['page']],
-  ['the assembled row with a vintage verdict', L, "function v76VintageNote(r) { return ''; }", "function v76VintageNote(r) { return /^\\d{4}$/.test(String(r && r.vintage)) ? 'A fine year, drinking well now.' : ''; }", 'the assembled line: on every row', ['page']],
+  ['the assembled row with a vintage verdict', L, "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p></section>';", "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p>' + (a.year ? '<p class=\"v76-verdict\">A fine year, drinking well now.</p>' : '') + '</section>';", 'the assembled line: on every row', ['page']],
   ['the assembled line on a row with a card', L, "  if (!L || !r || v76HasCard(r) || r.group != null) return null;", "  if (!L || !r || r.group != null) return null;", 'the assembled line: on every row', ['page']],
   ['the assembled line on a past row', L, "  if (!L || !r || v76HasCard(r) || r.group != null) return null;", "  if (!L || !r || v76HasCard(r)) return null;", 'the assembled line is never drawn on a past row', ['page']],
   ['the card without its place', L, "  if (S.view === 'cellar') { try { v76CardPlace(root); } catch (e) { } }", '', 'the card: ', ['page']],
