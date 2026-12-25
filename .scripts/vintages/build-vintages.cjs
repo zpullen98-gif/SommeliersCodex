@@ -158,7 +158,7 @@ async function build(over) {
     if (V.seasons.some((x) => x.id === c.id) || V.burgundy.some((b) => m[1] === 'burgundy-red' && b.year === Number(c.year) && b.red)) { fault('judged', c.id, 'a cell written twice'); return; }
     V.seasons.push({ id: c.id, key: m[1], place: c.place, year: Number(c.year), weather: c.weather, style: c.style, judged: JUDGED, describes: c.describes, sources: c.sources.map(src) });
   }));
-  V.seasons.sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : a.year - b.year));
+  V.seasons.sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : a.year-b.year));
 
   V.meta.cells = GROUPS.concat(SEASONS).reduce((n, g) => n + R[g].cells.length, 0);
   V.meta.open = GROUPS.concat(SEASONS).reduce((n, g) => n + (R[g].open || []).length, 0);

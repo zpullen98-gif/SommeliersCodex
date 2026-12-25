@@ -194,6 +194,8 @@ async function run(over, parts, shots) {
     const wantR = {}; LIST.entries.forEach((e) => { const c = G.row(e); if (c) wantR[e[0]] = { c, e }; });
     const ent = {}; LIST.entries.forEach((e) => { ent[e[0]] = e; });
     const wrongYear = [], wrongPlace = [], missing = [], wordBad = [];
+    /* codex79's seasons (kind season) are read by check-codex79 against its own reading; this gate keeps its three groups */
+    Object.keys(drawn).forEach((n) => { if (drawn[n].kind === 'season') delete drawn[n]; });
     Object.keys(drawn).forEach((n) => {
       const d = drawn[n], e = ent[n];
       if (noteYear(d.id, d.line) !== String(e[4])) { wrongYear.push(n + ' ' + e[4] + ' ' + d.id); return; }
@@ -219,7 +221,7 @@ async function run(over, parts, shots) {
     check('Port: a year is called declared only for a house that declared it, every house against every year', pr.n >= 10 && pr.bad.length === 0, ok(pr.bad.slice(0, 4)));
     /* the cards */
     const wantW = {}; PACK.wines.forEach((w) => { const c = G.wine(w); if (c) wantW[w.id] = c; });
-    const cards = await P.evaluate(() => { const o = {}; v28House().wines.forEach((w) => { const c = v78WineCell(w); if (c) o[w.id] = { id: c.id, line: v78Line(c) }; }); return o; });
+    const cards = await P.evaluate(() => { const o = {}; v28House().wines.forEach((w) => { const c = v78WineCell(w); if (c && c.kind !== 'season') o[w.id] = { id: c.id, line: v78Line(c) }; }); return o; });
     const cardBad = Object.keys(wantW).concat(Object.keys(cards)).filter((id) => !wantW[id] || !cards[id] || wantW[id].id !== cards[id].id || wantW[id].line !== cards[id].line);
     const wid = Object.keys(wantW).find((id) => wantW[id].kind === 'burgundy');
     await go(P, { view: 'cellar', arg: wid });
@@ -274,7 +276,7 @@ const MUTATIONS = [
   ['the tags left out of index.html', 'index.html', '<script src="js/codex78.js?v=1"></script>\n', '', 'index.html loads js/data-vintages.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex78.js',\n", '', 'sw.js lists ./js/data-vintages.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-vintages.js',\n", '', 'sw.js lists ./js/data-vintages.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v145';", "const CACHE = 'codex-v144';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v146';", "const CACHE = 'codex-v144';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  sources: 'Sources',", "  sources: 'Sources " + String.fromCharCode(0x2014) + " read',", 'codex78.js, its gate and its build', ['static']],
   ['a let in the layer', L, "var V78 = { ix: null, ixFor: null };", "let V78 = { ix: null, ixFor: null };", 'codex78.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v78Render", "if (true) {\n  var _v78Render", 'codex78.js edits no earlier layer', ['static']],

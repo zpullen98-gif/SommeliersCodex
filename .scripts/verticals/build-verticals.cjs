@@ -55,8 +55,8 @@ function verticals() {
     groups.get(key).rows.push(row);
   }
   const out = [...groups.values()].filter((g) => new Set(g.rows.map((r) => r.vintage)).size >= 3).map((g) => {
-    g.rows.sort((a, b) => a.vintage.localeCompare(b.vintage) || a.size.localeCompare(b.size) || a.i - b.i);
-    const name = g.rows[g.rows.length - 1].name;
+    g.rows.sort((a, b) => a.vintage.localeCompare(b.vintage) || a.size.localeCompare(b.size) || a.i-b.i);
+    const name = g.rows[g.rows.length-1].name;
     g.rows.forEach((r) => delete r.name);
     return { id: 'vt-' + crypto.createHash('sha1').update(g.key).digest('hex').slice(0, 10), section: g.section, pk: g.pk, producer: producer(g.pk).name || '', name, fold: g.fold, rows: g.rows };
   });
@@ -79,7 +79,7 @@ function twelve(all) {
     under: new Set(v.rows.filter((r) => r.size === '750ml' && typeof r.price === 'number' && r.price < 250).map((r) => r.vintage)).size,
     years: new Set(v.rows.map((r) => r.vintage)).size
   })).filter((x) => x.under > 0)
-    .sort((a, b) => b.under - a.under || b.card - a.card || b.years - a.years || a.v.name.localeCompare(b.v.name, 'en') || a.v.id.localeCompare(b.v.id));
+    .sort((a, b) => b.under-a.under || b.card-a.card || b.years-a.years || a.v.name.localeCompare(b.v.name, 'en') || a.v.id.localeCompare(b.v.id));
   const picked = [], used = new Set();
   const take = (x, why) => { picked.push(Object.assign({ why }, x)); used.add(x.v.pk); };
   for (const region of REGIONS) {
@@ -87,7 +87,7 @@ function twelve(all) {
     for (const x of ranked) if (n < 2 && x.region === region && !used.has(x.v.pk)) { take(x, 'one of the two for ' + region); n++; }
   }
   for (const x of ranked) if (picked.length < 12 && !used.has(x.v.pk)) take(x, 'next by rank');
-  return picked.sort((a, b) => ranked.findIndex((r) => r.v === a.v) - ranked.findIndex((r) => r.v === b.v)).map((x) => ({
+  return picked.sort((a, b) => ranked.findIndex((r) => r.v === a.v)-ranked.findIndex((r) => r.v === b.v)).map((x) => ({
     id: x.v.id, name: x.v.name, region: x.region, under250: x.under, vintages: x.years, card: x.card,
     reason: x.under + ' of ' + x.years + ' vintages under $250 a 750 ml bottle; ' + (x.card ? 'a producer with a wine card' : 'no wine card') + '; ' + x.why
   }));
@@ -107,7 +107,7 @@ function matcher() {
   vm.createContext(box);
   for (const f of ['js/data-vintages.js', 'js/codex78.js']) vm.runInContext(fs.readFileSync(path.join(ROOT, f), 'utf8'), box, { filename: f });
   return (v, r) => {
-    const section = list.sections.filter((s) => v.section === s || v.section.startsWith(s + ' ~ ')).sort((a, b) => b.length - a.length)[0] || v.section;
+    const section = list.sections.filter((s) => v.section === s || v.section.startsWith(s + ' ~ ')).sort((a, b) => b.length-a.length)[0] || v.section;
     return box.v78RowCell({ vintage: r.vintage, pk: v.pk, place: v.section, section, name: v.name });
   };
 }
@@ -143,9 +143,9 @@ function years(all, top) {
       if (!w.verticals.some((x) => x.id === v.id)) w.verticals.push({ id: v.id, name: v.name });
     }
   }
-  const order = [...want.values()].sort((a, b) => b.rows - a.rows || b.verticals.length - a.verticals.length || b.year - a.year || a.place.localeCompare(b.place, 'en'));
+  const order = [...want.values()].sort((a, b) => b.rows-a.rows || b.verticals.length-a.verticals.length || b.year-a.year || a.place.localeCompare(b.place, 'en'));
   const cap = order.length > 45 ? 40 : order.length;
-  const byPlace = (a, b) => a.place.localeCompare(b.place, 'en') || a.year - b.year;
+  const byPlace = (a, b) => a.place.localeCompare(b.place, 'en') || a.year-b.year;
   return { list: list.readOn, years: order.slice(0, cap).sort(byPlace), later: order.slice(cap).sort(byPlace) };
 }
 
