@@ -89,7 +89,7 @@ from one particular piece of ground? Pinot Noir for red and Chardonnay for white
 are held constant, and the vineyard is the variable. The climate is continental
 and unforgiving, with cold winters, spring frost, hail and the threat of rain at
 harvest, so one year differs sharply from the next. The core of the region is a
-narrow limestone escarpment facing broadly east, the Côte d'Or, and the best
+narrow limestone escarpment facing broadly east, the Côte d'Or, and most
 sites sit mid-slope: above the frost that pools on the flat, below the crown of
 the hill where the topsoil has washed away.</p>
 
@@ -98,13 +98,13 @@ the hill where the topsoil has washed away.</p>
 ${INTRO_CHIP('Regional')}${INTRO_CHIP('Village')}${INTRO_CHIP('Premier Cru')}${INTRO_CHIP('Grand Cru')}
 On the Côte d'Or a Grand Cru such as Chambertin or Montrachet stands under its
 vineyard name alone; a Premier Cru names the village first and the vineyard
-after. Many villages long ago joined their own name to that of their most famous
+after. Many villages long ago joined their own name to that of a celebrity
 vineyard, so Gevrey-Chambertin on a label is a village wine and Chambertin the
 Grand Cru, which is worth a second look on any list. Grand Cru is a sliver of
 the whole and regional Bourgogne most of it. Inheritance law split holdings among heirs for
 generations, so one celebrated vineyard may carry dozens of owners, which is why
 the grower matters as much as the address. The Côte de Nuits to the north is
-almost entirely red; the Côte de Beaune makes the great whites around Meursault
+almost entirely red; the Côte de Beaune makes the whites around Meursault
 and the two Montrachet villages, plus the hill of Corton.</p>
 
 <p>Chablis lies well north of the Côte d'Or, growing Chardonnay on cold,
@@ -192,7 +192,7 @@ fortify sweet wine.</p>
 <p>Champagne sits near the northern limit at which grapes ripen at all, around
 forty-nine degrees. Fruit picked there is high in acid and low in sugar, which
 makes a thin, sharp still wine and an ideal base for a sparkling one. Beneath
-the best slopes lies deep chalk, which banks winter rain, drains a wet summer
+the classed slopes lies deep chalk, which banks winter rain, drains a wet summer
 and throws light back into the canopy; galleries quarried out of it under Reims
 and Épernay hold bottles at a steady ten degrees. Since any one harvest this far
 north can disappoint, the traditional unit of quality is the blend rather than
@@ -266,8 +266,8 @@ broad geographic tier beneath them.</p>
 name and cut off from the sea. That makes it continental and slow: long autumns,
 fog in the valleys, and a harvest that runs late. Nebbiolo's name is usually
 traced to that fog, nebbia.</p>
-<h4>Nebbiolo takes the best hills</h4>
-<p>Nebbiolo ripens last of anything grown here, so it claims the best-exposed
+<h4>Nebbiolo takes the south-facing hills</h4>
+<p>Nebbiolo ripens last of anything grown here, so it claims the well-exposed
 slopes and leaves the cooler aspects to everything else. Barolo and Barbaresco
 are both entirely Nebbiolo,
 which leaves site and time to separate them: Barbaresco ripens a shade earlier
@@ -294,7 +294,7 @@ wine.</p>
 its wines more reliably than anything else does.</p>
 <h4>Lombardy</h4>
 <p>Franciacorta, on glacial moraine near Brescia and Lake Iseo, is the Italian
-benchmark for bottle-fermented sparkling wine, and in 1995 the first of its kind
+reference for bottle-fermented sparkling wine, and in 1995 the first of its kind
 raised to DOCG: Chardonnay with Pinot Nero and Pinot Bianco, the second
 fermentation taken in the bottle of sale, and at least eighteen months on the
 lees, longer for a vintage wine. Its Saten style is all white grapes at lower
@@ -403,7 +403,7 @@ makes Taurasi, the first DOCG granted anywhere in the south. Basilicata gives
 the same grape ash and lava at altitude on the extinct Vulture. Puglia is the
 flat, dry heel, where Primitivo, proved by DNA to be Zinfandel, and Negroamaro
 behind Salice Salentino ripen warm and soft rather than structured. Across the
-toe, Calabria's best-known red, Ciro, comes from Gaglioppo.</p>
+toe, Calabria's red Ciro comes from Gaglioppo.</p>
  `},
  {g:"Italy", id:"islands", t:"Sicily & Sardinia", body:`
 <p>Long, hot, rainless summers govern both islands, and both answer the same two
@@ -575,7 +575,7 @@ hot, dry and continental within a few dozen kilometres.</p>
 
 <h4>The regions</h4>
 <p>Vinho Verde means young wine rather than green wine: light, sharp, often
-spritzy, and at its most serious as Alvarinho in the rain-shadowed
+spritzy, and at its fullest as Alvarinho in the rain-shadowed
 pocket of Monção e Melgaço. The Douro is schist, a rock that splits into
 near-vertical plates so roots follow the fissures down to water the surface
 lost months ago, which is what keeps those terraces alive. Its demarcation,
@@ -604,7 +604,7 @@ time it demands passes in bottle.</p>
 <p>Germany's whole problem is ripening a late grape at the northern edge of the
 wine world, roughly forty-seven to fifty-two degrees north. The sun stays low,
 so a beam of light smeared thin across flat ground is gathered up again the
-moment the ground tilts towards it: the finest vineyards are therefore the
+moment the ground tilts towards it: the top-rated vineyards are therefore the
 steepest, and nearly all stand over a river. Water warms and cools
 slowly, so it blunts frost, carries heat into the autumn and bounces light back
 up the slope. Dark Devonian slate on the Mosel presses the same advantage,
@@ -726,7 +726,7 @@ ripen in it.</p>
 <p>Napa is a narrow trench walled by the Mayacamas on the west and the Vaca range
 on the east, tapering northwards towards Calistoga. Its cold end is the south,
 where Los Carneros, which Napa shares with Sonoma, lies open to San Pablo Bay
-and grows Pinot Noir, Chardonnay and a good share of the state's best sparkling
+and grows Pinot Noir, Chardonnay and a good share of the state's sparkling
 base. Mid-valley, the gravelly alluvial fans of Oakville and Rutherford drain
 fast and hold heat, which is why Cabernet Sauvignon took the benchland; it now
 fills roughly half the county's vineyard, more than any other grape.
@@ -953,7 +953,7 @@ mountains, the fruit came from.</p>
 <h4>The valleys</h4>
 <p>The Central Valley runs Maipo, Rapel, Curicó and Maule from north to south,
 with Rapel covering Cachapoal and Colchagua. Cabernet Sauvignon on the Andean
-gravels of Alto Maipo is the country's benchmark red; warm clay at Peumo in
+gravels of Alto Maipo is the country's reference red; warm clay at Peumo in
 Cachapoal buys Carménère the long season it needs. Near the coast, Casablanca,
 San Antonio and its Leyda sub-valley, all inside the Aconcagua region, were
 planted for the cold sea air. Limarí in the far north pairs near-desert sun with
@@ -1056,7 +1056,7 @@ Cool sites come from the sea or from height instead: Constantia, Durbanville,
 Walker Bay and Elim near the water, Elgin high on its plateau above the sea.
 Beyond the mountains the Breede River Valley irrigates from its river; Robertson,
 inside it, grows Chardonnay on lime-rich soils rare at the Cape, and the
-semi-desert Klein Karoo around Calitzdorp makes the country's finest Port-style
+semi-desert Klein Karoo around Calitzdorp makes much of the country's Port-style
 wines from Portuguese grapes. Chenin Blanc, long known as Steen, is the
 signature white and the most planted grape of all. Pinotage is Perold's 1925
 crossing of Pinot Noir with Cinsaut, which the Cape then called Hermitage, hence
@@ -1137,7 +1137,7 @@ structured on Coonawarra's thin terra rossa over limestone, where a long slow
 season ripens tannin without losing acid, and Margaret River, on the far
 south-western coast, makes Cabernet blends and Chardonnay of real polish. The
 Yarra Valley, the Adelaide Hills and Tasmania give cool-climate Chardonnay and
-Pinot Noir, Tasmania much of the finest sparkling base. Hunter Sémillon is picked
+Pinot Noir, Tasmania much of the sparkling base. Hunter Sémillon is picked
 early, sees no oak and grows toasty in bottle, and Rutherglen fortifies raisined
 Muscat.</p>
  `},
@@ -1186,7 +1186,7 @@ through, or from a fermentation stopped while sugar remains. The first
 route takes water out of the grape, and there are three ways to manage that: rot
 it, freeze it, or dry it. Whichever is chosen, acidity is the counterweight,
 because sugar with nothing to cut it turns cloying within half a glass. That is
-why the great sweet whites lean on grapes that hold their acid: Riesling, Chenin
+why sweet whites lean on grapes that hold their acid: Riesling, Chenin
 Blanc, Furmint, and in Sauternes the Sauvignon Blanc that lifts a base of
 Sémillon. Many everyday off-dry wines take a humbler road than either route:
 sterile unfermented juice blended back in after fermentation, which German
@@ -1320,7 +1320,7 @@ nothing added. Water is roughly four fifths of the bottle,
 which is why breweries sit on a particular spring: hard water drives a firm, dry
 ferment, soft water a gentler and rounder one. Brewing rice differs from eating
 rice in carrying a chalky starch core the mould can penetrate, and Yamada
-Nishiki is the variety brewers treat as the benchmark.</p>
+Nishiki is the variety brewers treat as the standard.</p>
 
 <h4>Reading the label</h4>
 <p>Milling sets the ginjo grades. Seimaibuai names what remains of each grain rather

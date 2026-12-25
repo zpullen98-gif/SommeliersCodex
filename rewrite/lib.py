@@ -107,6 +107,16 @@ def b36(n, width):
 # refuses an id that two questions would share. Add a row only for a stem corrected in place, with the
 # id the old stem minted (the records edition of 11 November 2026 added the first).
 PINNED_IDS = {
+    # Wave 6d fix: stems that said "a great" wine keep the ids they ship under.
+    ("Austria",
+     "One high-acid Austrian white borrows Riesling's name without sharing any of its parentage, and appears both as a light Styrian carafe wine and as a botrytis wine of rank in Burgenland. Which?"):
+        "i-8ua35m3r",
+    ("Sparkling/Fortified/Sweet",
+     "One fungus can either destroy a crop or make a sweet wine of rank. What decides which?"):
+        "i-f6789ljn",
+    ("Australia",
+     "Well into the 1980s, bottles of the Hunter's signature dry white carried a varietal name that belonged to an entirely different grape. What did the labels say?"):
+        "c-yu0tfg7l",
     # Tokaji, the mainstay grape: the stem's thin skins went, the sources split on the skin
     # (.scripts/review/records/L3.json, L3-05).
     ("Dessert & Sweet Wines",

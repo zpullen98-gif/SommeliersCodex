@@ -261,7 +261,7 @@ BANK = [
       "A sweet red from the hills north of Verona comes from grapes dried until midwinter, with the fermentation halted while sugar remains. Which wine?",
       ["Recioto della Valpolicella", "Amarone della Valpolicella",
        "Valpolicella Ripasso", "Bardolino Superiore"], 0,
-      "Recioto is the older of the two great dried-grape wines of the zone, and Amarone began as a barrel of it that was allowed to ferment right out. Amaro means bitter, which is how the dry version struck those who first tasted it."),
+      "Recioto is the older of the two dried-grape wines of the zone, and Amarone began as a barrel of it that was allowed to ferment right out. Amaro means bitter, which is how the dry version struck those who first tasted it."),
     Q("Dried-grape wines of Italy",
       "Dried Garganega makes a sweet golden white in the hills east of Verona. Which wine is it?",
       ["Recioto di Soave", "Torcolato", "Soave Superiore", "Sciacchetra"], 0,

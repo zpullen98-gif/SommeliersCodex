@@ -17,7 +17,7 @@ facts:[
 ["Memorise by commune","Gevrey nine, Morey five, Chambolle two, Vougeot one, Vosne six (Flagey's Échezeaux pair counted separately), Aloxe-Corton's hill. Recite them as a list, not a map."],
 ["Monopoles worth naming","Romanée-Conti and La Tâche (DRC), La Romanée (Comte Liger-Belair), La Grande Rue (Lamarche), Clos de Tart (bought by Artémis in 2017), Clos des Lambrays (near-monopole, LVMH since 2014), Musigny's white (de Vogüé)."],
 ["Yields as law","Côte d'Or grand cru red ~35 hl/ha, white ~40; village 40 to 45. Chablis is a different scale: grand cru 54, premier cru 58, Chablis and Petit Chablis 60. Advanced expects the number, not the concept."],
-["Chablis","Seven grand cru climats on one slope (Les Clos the greatest), La Moutonne the honorary eighth held by Long-Depaquit. Kimmeridgian marl below, Portlandian above for Petit Chablis."],
+["Chablis","Seven grand cru climats on one slope (Les Clos the largest), La Moutonne the honorary eighth held by Long-Depaquit. Kimmeridgian marl below, Portlandian above for Petit Chablis."],
 ["Beaujolais' ten crus","Learn them by character, not alphabet: Moulin-à-Vent (structured, pink granite), Morgon's Côte du Py (decomposed schist, 'roche pourrie', iron and manganese), Fleurie (floral), Brouilly (largest), Côte de Brouilly (volcanic blue stone)."],
 ["The trade","Domaine bottles its own; maison/négociant buys. Micro-négoce (Leroux, Lucien Le Moine) now rivals domaines: the old quality assumption is dead."]],
 traps:[
@@ -190,7 +190,7 @@ traps:[
 lead:"Advanced Portugal goes past Port into the beneficio system, the Douro's terrace types, and the native-grape wealth that makes this the hardest country to bluff.",
 exam:"Beneficio and the A to F cadastro, Douro subzones and terraces, Vinho Verde subregions, Dão/Bairrada/Alentejo signatures, Madeira's methods and grape ladder.",
 facts:[
-["The Douro","Baixo Corgo, Cima Corgo (the great quintas) and Douro Superior, west to east. Beneficio grades parcels A to F, setting how much Port each may make; surplus becomes dry wine."],
+["The Douro","Baixo Corgo, Cima Corgo (the grand quintas) and Douro Superior, west to east. Beneficio grades parcels A to F, setting how much Port each may make; surplus becomes dry wine."],
 ["Terraces","Socalcos (ancient, narrow, stone-walled), patamares (bulldozed, mechanised, 1970s+), vinha ao alto (vertical rows)."],
 ["Grapes","Touriga Nacional (violets, bergamot), Touriga Franca, Tinta Roriz, Tinto Cão, Tinta Barroca. Barca Velha (1952) proved the dry case."],
 ["Regional signatures","Vinho Verde (Alvarinho in Monção e Melgaço), Dão (granite; Encruzado white), Bairrada (Baga on clay), Alentejo (talha amphorae, Alicante Bouschet)."],
@@ -252,13 +252,13 @@ traps:[
 
 {cat:"Producers & Icons",
 lead:"Advanced turns producer questions into short answers: not 'which house makes Grange' but 'name Penfolds' luxury tier beneath Grange'. Learn houses as clusters: region, flagship, style, one fact.",
-exam:"Producer to region to flagship, in both directions. Monopoles, cult wines, historical firsts, and the winemakers behind them.",
+exam:"Producer to region to flagship, in both directions. Monopoles, allocated wines, historical firsts, and the winemakers behind them.",
 facts:[
 ["France","DRC's nine grand cru holdings; Leroy and d'Auvenay; Coche-Dury and Roulot in Meursault; Guigal's La-Las; Chave; Beaucastel and Rayas; d'Yquem; Pétrus and Le Pin (Thienpont)."],
 ["Italy","Giacomo Conterno (Monfortino), Bartolo Mascarello, Gaja, Biondi-Santi (invented Brunello), Sassicaia (Incisa della Rocchetta, 1968), Quintarelli, Foradori, Gravner."],
 ["Iberia","Vega Sicilia Único, Pingus (Sisseck), López de Heredia, Álvaro Palacios L'Ermita, Artadi (left the DOCa), Niepoort, Taylor's."],
 ["Germanic","Egon Müller (Scharzhofberger TBA), JJ Prüm, Dönnhoff, Keller (G-Max), FX Pichler, Knoll, Moric."],
-["New World","Screaming Eagle (1992 debut), Harlan, Ridge Monte Bello, Penfolds Grange (Max Schubert, made in secret after 1957), Henschke Hill of Grace, Catena Zapata, Sadie Family, Felton Road, Cloudy Bay (1985, David Hohnen)."],
+["New World","Screaming Eagle (1992 debut), Harlan, Ridge Monte Bello, Penfolds Grange (Max Schubert, made in secret after 1957), Henschke Hill of Grace, Catena Zapata, Sadie Family, Felton Road, Cloudy Bay (1985)."],
 ["The natural canon","Overnoy (Jura), Lapierre/Foillard/Breton/Thévenet (the Gang of Four), Gravner and Radikon, with Jules Chauvet as theorist."]],
 traps:[
 "Grange is a multi-region blend; Hill of Grace is a single vineyard. The contrast is the question.",
@@ -267,7 +267,7 @@ traps:[
 "Sassicaia's first commercial vintage was 1968, not the 1940s experimental bottlings."]},
 
 {cat:"California",
-lead:"Advanced California means AVA fluency (bench versus mountain, which side of the valley, what the fog does) plus the labelling percentages and the history that made the market: 1976, the cult era, and the restraint backlash.",
+lead:"Advanced California means AVA fluency (bench versus mountain, which side of the valley, what the fog does) plus the labelling percentages and the history that made the market: 1976, the mailing-list era, and the restraint backlash.",
 exam:"AVA geography and conjunctive labelling, the 85/75/95 rules, To Kalon, the Judgment of Paris details, Zinfandel's identity, Central Coast cooling.",
 facts:[
 ["Labelling","AVA 85%, varietal 75%, vintage 95% (for AVA wines). Estate Bottled requires owned/controlled fruit in one AVA, crushed to bottled on site. Napa sub-AVAs must also say 'Napa Valley' (since 1990, California Business & Professions Code §25241)."],
@@ -275,7 +275,7 @@ facts:[
 ["Sonoma","Russian River (Goldridge sand, fog via the Petaluma Gap, itself a wind-defined AVA), Alexander Valley, Dry Creek (Zin), Fort Ross-Seaview and West Sonoma Coast."],
 ["1976 in detail","Chateau Montelena 1973 Chardonnay (Grgich) and Stag's Leap Wine Cellars 1973 Cabernet (Winiarski) won; Ridge Monte Bello placed and won the 2006 rematch."],
 ["Central Coast","Sta. Rita Hills and Santa Maria (transverse valleys funnelling fog), Paso Robles' Adelaida limestone, Santa Cruz Mountains."],
-["Movements","Rhône Rangers (Bonny Doon), the 1990s cult Cabernets, and In Pursuit of Balance (2011 to 2016) arguing restraint."]],
+["Movements","Rhône Rangers (Bonny Doon), the 1990s mailing-list Cabernets, and In Pursuit of Balance (2011 to 2016) arguing restraint."]],
 traps:[
 "An AVA regulates geography only: no grape, yield or method rules.",
 "Chateau Montelena won Paris with Chardonnay; the Cabernet winner was Stag's Leap Wine Cellars.",
@@ -288,7 +288,7 @@ exam:"Willamette soils and sub-AVAs, Oregon's 90% rule, Columbia Valley geograph
 facts:[
 ["Oregon","90% varietal minimum (about 18 named varieties excepted at 75%: the Bordeaux reds plus Syrah, Grenache, Mourvedre, Marsanne, Roussanne, Viognier, Sangiovese, Tempranillo, Tannat, Zinfandel, Petite Sirah; Pinot Noir, Pinot Gris and Chardonnay stay at 90%). Jory (volcanic) versus Willakenzie (marine sediment). 11 nested Willamette AVAs; Van Duzer Corridor names the cooling wind."],
 ["Washington","Nearly all vineyards east of the Cascades in irrigated shrub-steppe. Columbia Valley umbrella over Yakima, Red Mountain (hot, tannic), Walla Walla, Horse Heaven Hills, Rocks District (basalt cobbles, savoury Syrah). Own-rooted vines are common."],
-["The Missoula Floods","Ice-age megafloods laid the gravels and silts; loess blew in above. This is why a desert grows great wine."],
+["The Missoula Floods","Ice-age megafloods laid the gravels and silts; loess blew in above. This is why a desert grows wine of quality."],
 ["Finger Lakes","Dr. Konstantin Frank proved grafted vinifera could survive (1962). Seneca and Cayuga's depth moderates; Riesling leads."],
 ["Canada","VQA Icewine: minus 8°C or colder, pressed frozen, cryoextraction banned. Niagara Peninsula and BC's Okanagan (desert south, cool north)."],
 ["Producers","Eyrie (Lett, 1965), Domaine Drouhin (1987), Quilceda Creek, Cayuse, Leonetti, Hermann J. Wiemer, Inniskillin."]],
@@ -334,16 +334,16 @@ traps:[
 lead:"A young industry with a precise story: one region rewired a grape's global identity, and the far south grows Pinot at 45°. Advanced asks for subvalleys and compounds.",
 exam:"Marlborough's valleys and thiols, Central Otago's climate exception, Gimblett Gravels' definition, Martinborough's origin, screwcap history.",
 facts:[
-["Marlborough","Wairau (riper, tropical) and Awatere (cooler, herbal, saline), plus the Southern Valleys' clay for Pinot. Cloudy Bay (1985, David Hohnen of Cape Mentelle) lit the fuse."],
+["Marlborough","Wairau (riper, tropical) and Awatere (cooler, herbal, saline), plus the Southern Valleys' clay for Pinot. Cloudy Bay (1985, the Cape Mentelle founder) lit the fuse."],
 ["The chemistry","Volatile thiols (3MH, 3MHA) give passionfruit; methoxypyrazine gives capsicum. Machine harvest and skin contact amplify thiols."],
 ["Central Otago","Schist soils, semi-continental: the country's only such climate, and among the world's southernmost vineyards. Bannockburn, Gibbston, Bendigo, Alexandra."],
 ["Hawke's Bay","Gimblett Gravels is defined by the literal boundary of an 1867 river course, a soil-defined district, not a political one. Syrah and Bordeaux blends."],
-["Martinborough","Planted after Derek Milne's 1978 DSIR report matched the site to Burgundy. Ata Rangi, Dry River."],
+["Martinborough","Planted after a 1978 DSIR report matched the site to Burgundy. Ata Rangi, Dry River."],
 ["Closures and law","The 2001 Screwcap Initiative took the country to ~95%+; GIs were formalised under the Geographical Indications (Wine and Spirits) Registration Act 2006, in force from 2017."]],
 traps:[
 "Central Otago is semi-continental, the exception in a maritime country.",
 "NZ Syrah is cool-climate and peppery, closer to Crozes than Barossa.",
-"Kumeu River (Auckland) makes the country's most acclaimed Chardonnay, not Marlborough.",
+"Kumeu River (Auckland) makes a Chardonnay of national standing, not Marlborough.",
 "The 2008 oversupply crisis is part of the region's history: bulk exports damaged the brand."]},
 
 {cat:"South Africa",
@@ -403,7 +403,7 @@ facts:[
 ["Freezing","Eiswein minus 7°C (Germany/Austria), Icewine minus 8°C (Canada VQA); pressed frozen, no botrytis character, cryoextraction banned in Canada."],
 ["Arrested","Moscato d'Asti chilled and filtered to a halt at ~5.5%; fortified sweets stopped with spirit."],
 ["Numbers","BA ~110 to 128° Oe, TBA ~150+. Aszú 5 puttonyos at least 120 g/L, 6 at least 150. Eszencia 450+ g/L."],
-["Balance","Great sweet wine is defined by acidity carrying sugar: Mosel TBA at 7% alcohol, Furmint's spine, Sauternes' Sauvignon lift."]],
+["Balance","Balanced sweet wine is defined by acidity carrying sugar: Mosel TBA at 7% alcohol, Furmint's spine, Sauternes' Sauvignon lift."]],
 traps:[
 "Eiswein carries no botrytis character; if you smell saffron and marmalade, think BA/TBA.",
 "Vin Santo is deliberately oxidative, sealed in small barrels for years.",
@@ -424,7 +424,7 @@ traps:[
 "Burgundy is continental; Bordeaux maritime. This contrast is asked constantly.",
 "Terra rossa is red loam OVER limestone: the pairing is the point.",
 "Latitude alone misleads: currents and maritime exposure matter more.",
-"Most great vineyards sit on transported (azonal) soils: gravel, loess, alluvium."]},
+"Most classic vineyards sit on transported (azonal) soils: gravel, loess, alluvium."]},
 
 {cat:"Spirits & Cocktails",
 lead:"The service exam fires spirits questions while your hands are busy. Advanced expects base material, still type, ageing law and a word-perfect classic recipe on demand.",
@@ -562,7 +562,7 @@ facts:[
 ["Umami and heat","Umami amplifies tannin and bitterness while flattening fruit: salt is the antidote, bubbles and sake the escape. Capsaicin and ethanol both trigger TRPV1, so alcohol amplifies chilli heat; answer with low-alcohol, off-dry, cold."],
 ["The canon","Oysters and Muscadet/Chablis/Champagne; goat cheese and Sancerre; foie gras and Sauternes; duck and Pinot Noir; lamb and Bordeaux or Rioja; cassoulet and Madiran; choucroute and Alsace Riesling; Stilton and Port; Roquefort and Sauternes; chocolate and Banyuls."],
 ["Problem foods","Artichoke (cynarin falsely sweetens the next sip: answer with Fino or high-acid unoaked white), asparagus, raw vinegar, egg yolk (bubbles), very hot chilli."],
-["Cheese","White beats red across most of the board: acid versus fat with no tannin-umami fight; aged cheese's glutamate amplifies tannin's bitterness and astringency, while its salt actually softens tannin. Blue plus sweet is the great law; hard aged cheeses can carry reds."],
+["Cheese","White beats red across most of the board: acid versus fat with no tannin-umami fight; aged cheese's glutamate amplifies tannin's bitterness and astringency, while its salt actually softens tannin. Blue plus sweet is the rule; hard aged cheeses can carry reds."],
 ["Modern doctrine","Ferment meets ferment: Sherry, orange wine, sake and gueuze with kimchi, aged rinds and funk. The 'bridge ingredient' technique moves the plate towards the wine."]],
 traps:[
 "Big reds with delicate fish is the classic scored error: weight mismatch, and the metallic fishy aftertaste comes from the wine's ferrous iron oxidising the fish's polyunsaturated fats into fishy aldehydes, not from tannin, which is why a low-iron red pairs cleanly.",

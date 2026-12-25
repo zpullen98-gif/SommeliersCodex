@@ -2132,7 +2132,7 @@ var CMS = {
      "ans": "Grandes Marques",
      "exp": "Grandes Marques, the great brands, is the name for the large historic houses, taken from a syndicate of houses that existed until the 1990s; it has no legal standing today. The Court asks a Certified candidate to match the Grandes Marques to their prestige cuvées and to know three producers outside them and three growers.",
      "id": "e-sucmx7u2",
-     "q": "Which collective term does the Court use for Champagne's great historic houses, such as Krug, Roederer and Taittinger?",
+     "q": "Which collective term does the Court use for Champagne's long established houses, such as Krug, Roederer and Taittinger?",
      "row": "General Terms",
      "sa": 1
     },
@@ -6520,7 +6520,7 @@ var CMS = {
       "Furmint"
      ],
      "id": "e-77gmrg53",
-     "q": "What Hungarian word names the shrivelled, botrytis-affected berries gathered one by one for Tokaj's great sweet wine?",
+     "q": "What Hungarian word names the shrivelled, botrytis-affected berries gathered one by one for Tokaj's sweet wine?",
      "row": "Grape Growing",
      "sa": 1
     },
@@ -6808,7 +6808,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Nemea, in Corinthia in the north-eastern Peloponnese, is Agiorgitiko alone, a deep, plummy red with soft tannin. The exam likes to swap the two great Greek reds: Xinomavro belongs to Naoussa in Macedonia, Rapsani blends it with Krassato and Stavroto, and Amyndeon uses it for rosé and sparkling wine.",
+     "exp": "Nemea, in Corinthia in the north-eastern Peloponnese, is Agiorgitiko alone, a deep, plummy red with soft tannin. The exam likes to swap the two Greek reds: Xinomavro belongs to Naoussa in Macedonia, Rapsani blends it with Krassato and Stavroto, and Amyndeon uses it for rosé and sparkling wine.",
      "id": "e-e8ccg41z",
      "opts": [
       "Amyndeon",
@@ -9547,7 +9547,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Felton Road, planted at Bannockburn in Central Otago in the early 1990s with a first vintage in 1997, is farmed biodynamically and bottles its Block 3 and Block 5 Pinot Noirs apart: the region's reference. Cloudy Bay is the Marlborough house of the 1985 Sauvignon Blanc, Villa Maria a national house founded in Auckland in 1961, and Ata Rangi Martinborough's great Pinot Noir name.",
+     "exp": "Felton Road, planted at Bannockburn in Central Otago in the early 1990s with a first vintage in 1997, is farmed biodynamically and bottles its Block 3 and Block 5 Pinot Noirs apart: the region's reference. Cloudy Bay is the Marlborough house of the 1985 Sauvignon Blanc, Villa Maria a national house founded in Auckland in 1961, and Ata Rangi a Pinot Noir name of Martinborough.",
      "grapes": [
       "Pinot Noir"
      ],

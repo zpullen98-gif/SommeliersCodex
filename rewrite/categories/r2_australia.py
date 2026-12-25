@@ -128,7 +128,7 @@ BANK = [
        "Bunches still firm enough for the machine harvesters the contracts require"], 0,
       "Hunter Semillon is a bet that flavour can be grown in bottle instead of on the vine: picked at ten to eleven baume it goes to tank, never sees oak, and tastes of lemon and little else at release. The same wine at ten years is toast, honey and lanolin, and the early date is also insurance, since the region's subtropical rain arrives in earnest just as the rest of the country starts picking."),
     SA("Hunter Semillon and the Riesling valleys",
-       "Well into the 1980s, bottles of the Hunter's great dry white carried a varietal name that belonged to an entirely different grape. What did the labels say?",
+       "Well into the 1980s, bottles of the Hunter's signature dry white carried a varietal name that belonged to an entirely different grape. What did the labels say?",
        "Hunter River Riesling",
        # No bare 'riesling'. The question asks what the labels SAID, and the
        # labels said three words; 'Riesling' on its own is also the most

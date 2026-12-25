@@ -254,7 +254,7 @@ BANK = [
        "Water stress",
        ["water stress", "mild water stress", "moderate water stress",
         "hydric stress", "controlled water deficit", "water deficit"],
-       "A vine denied water at veraison stops making leaves and puts its effort into ripening the fruit, which concentrates the berry and thickens the skin. Push it further and the vine shuts down altogether, which is why the same gravel that makes a great dry vintage makes a hard one in drought."),
+       "A vine denied water at veraison stops making leaves and puts its effort into ripening the fruit, which concentrates the berry and thickens the skin. Push it further and the vine shuts down altogether, which is why the same gravel that makes a fine dry vintage makes a hard one in drought."),
 
     # --------------------------------------- Varieties and the permitted list (6)
     Q("Varieties and the permitted list",

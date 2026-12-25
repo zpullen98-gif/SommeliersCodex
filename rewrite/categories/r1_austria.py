@@ -210,7 +210,7 @@ BANK = [
        "They are one variety, picked early for one name and late for the other"], 0,
       "Gruner Veltliner turned out to be a seedling of Traminer and an obscure vine found at St Georgen in Burgenland. Roter Veltliner is a quite different old variety and is itself a parent of Neuburger and Rotgipfler."),
     Q("White grapes",
-      "One high-acid Austrian white borrows Riesling's name without sharing any of its parentage, and appears both as a light Styrian carafe wine and as a great botrytis wine in Burgenland. Which?",
+      "One high-acid Austrian white borrows Riesling's name without sharing any of its parentage, and appears both as a light Styrian carafe wine and as a botrytis wine of rank in Burgenland. Which?",
       ["Welschriesling", "Rotgipfler", "Muskateller", "Neuburger"], 0,
       "Welschriesling is grown right across central Europe under other names and has no relationship whatever to the Rhine grape. Its ferocious acidity is exactly what makes it useful when sugars climb, which is why so much Burgenland Beerenauslese is built on it."),
     Q("White grapes",

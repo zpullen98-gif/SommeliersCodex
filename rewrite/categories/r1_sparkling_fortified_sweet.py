@@ -261,7 +261,7 @@ BANK = [
 
     # ---------------------------------------- botrytis and late harvest (7) -
     Q("Botrytis and late harvest",
-      "One fungus can either destroy a crop or make a great sweet wine. What decides which?",
+      "One fungus can either destroy a crop or make a sweet wine of rank. What decides which?",
       ["Whether dry weather follows the damp",
        "Whether the grapes are red or white", "Whether the vines are irrigated",
        "Whether the vines are young or old"], 0,

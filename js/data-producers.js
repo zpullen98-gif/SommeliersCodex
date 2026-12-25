@@ -2049,7 +2049,7 @@ var WINE_PRODUCERS = [
     holdings: 'Around fifteen hectares spread over Richebourg, Echezeaux, Clos de Vougeot and a long list of Vosne and Nuits premiers crus including Les Beaux Monts, Les Suchots and Les Boudots.',
     style: 'Classical and firm, moderate new oak; the estate stepped away from the cold-maceration experiments of the late 1980s towards greater clarity.',
     t: 'Vosne with the bones showing: dark berry, wet stone, upright tannin',
-    why: 'Etienne Grivot\'s association with the consultant Guy Accad in the late 1980s is the standard case study in Burgundian winemaking fashion and its reversal.',
+    why: 'The Grivot domaine\'s association with a consultant in the late 1980s is the standard case study in Burgundian winemaking fashion and its reversal.',
     wines: [
       { n: 'Richebourg', grape: 'Pinot Noir', note: 'The estate\'s flagship grand cru' },
       { n: 'Vosne-Romanée Les Beaux Monts', grape: 'Pinot Noir', note: 'High premier cru of marked minerality' },
@@ -2569,7 +2569,7 @@ var WINE_PRODUCERS = [
     holdings: 'Vineyards around Milly-Lamartine, later extended to Uchizy, Chardonnay, Viré-Clessé, Saint-Véran and Pouilly-Fuissé, including the Milly parcel Clos du Four; farmed organically and biodynamically.',
     style: 'Native yeasts and large barrels on the Clos du Four; ripe, round Mâcon Chardonnay with a chalky freshness.',
     t: 'Pear, lemon and chalk: Meursault discipline on Mâcon limestone',
-    why: 'A standing example of a great Côte d\'Or family investing in the Mâconnais, and a label a candidate must keep apart from Domaine des Comtes Lafon in Meursault.',
+    why: 'A standing example of a Côte d\'Or family investing in the Mâconnais, and a label a candidate must keep apart from Domaine des Comtes Lafon in Meursault.',
     wines: [
       { n: 'Mâcon-Milly-Lamartine', grape: 'Chardonnay', note: 'The village wine from around the estate\'s home' },
       { n: 'Mâcon-Milly-Lamartine Clos du Four', grape: 'Chardonnay', note: 'An east-facing Milly parcel with more clay than most of the commune' }
@@ -8438,7 +8438,7 @@ var WINE_PRODUCERS = [
     founded: '1751',
     holdings: 'Historically the Ferreira estates of the Douro Superior, including Quinta da Leda; the house is now part of Sogrape.',
     style: 'The classical Douro table red: long ageing before release, savoury and cedar-framed rather than ripe.',
-    t: 'Portugal\'s first great table red (1952), released only in top years',
+    t: 'Portugal\'s first table red of its rank (1952), released only in top years',
     why: 'Barca Velha is the origin point of fine Douro table wine, and the Reserva Especial mechanism is a favourite examiner detail.',
     wines: [
       { n: 'Barca Velha', grape: 'Douro field blend led by Tinta Roriz and Touriga Franca', note: 'first made in 1952, released only in accepted years' },
@@ -9028,7 +9028,7 @@ var WINE_PRODUCERS = [
     holdings: 'A single terraced amphitheatre above Pinhao, containing the small ungrafted Nacional plot, with Douro table wine made from the same estate.',
     style: 'Estate-based rather than blended from purchases: floral and fine-boned vintage Port, and a serious tawny and colheita range.',
     t: 'From ungrafted vines: violet, black fruit, mythic concentration',
-    why: 'The only great Port house built on a single estate, and the owner of Nacional. Its Colheita range makes the tawny categories easy to demonstrate.',
+    why: 'The only Port house of its rank built on a single estate, and the owner of Nacional. Its Colheita range makes the tawny categories easy to demonstrate.',
     wines: [
       { n: 'Nacional Vintage Port', grape: 'Douro field blend on ungrafted vines', note: 'a plot of a couple of hectares, bottled in tiny quantity' },
       { n: 'Noval Vintage Port', grape: 'Douro field blend', note: 'the estate declaration, lighter-framed than Taylor or Dow' },
@@ -9290,7 +9290,7 @@ var WINE_PRODUCERS = [
     founded: '1952',
     holdings: 'Historically the Ferreira estates of the Douro Superior, principally Quinta do Vale Meao and, in later decades, Quinta da Leda.',
     style: 'A dry Douro field blend given long cask and bottle age before release: savoury, cedar-framed and restrained rather than ripe.',
-    t: 'Portugal\'s first great table red (1952), released only in top years',
+    t: 'Portugal\'s first table red of its rank (1952), released only in top years',
     why: 'The origin point of fine Douro table wine, and the standard proof that the Douro\'s Port grapes make serious dry reds. The declaration mechanism is examinable.',
     wines: [
       { n: 'Barca Velha', grape: 'Douro field blend led by Tinta Roriz and Touriga Franca', note: 'first made in 1952 and released in only a handful of years per decade' },
@@ -10246,7 +10246,7 @@ var WINE_PRODUCERS = [
     holdings: 'The largest holding in the Kiedricher Grafenberg, together with Kiedricher Turmberg and Kiedricher Klosterberg.',
     style: 'Meticulous and polished at both ends of the scale: clean dry Grosses Gewächs and a full range of botrytis Prädikat picked berry by berry.',
     t: 'Kiedrich polish: citrus blossom and botrytis honey at exam-clean precision',
-    why: 'The Rheingau estate that produces the full botrytis ladder every year rather than occasionally, and the usual counterweight to Egon Müller when a question asks for great German sweet wine outside the Mosel.',
+    why: 'The Rheingau estate that produces the full botrytis ladder every year rather than occasionally, and the usual counterweight to Egon Müller when a question asks for German sweet wine outside the Mosel.',
     wines: [
       { n: 'Kiedricher Gräfenberg Riesling Trockenbeerenauslese', grape: 'Riesling', note: 'Germany\'s most consistently produced great botrytis Riesling' },
       { n: 'Kiedricher Gräfenberg Riesling GG', grape: 'Riesling', note: 'The dry flagship from the estate\'s Grosse Lage' },
@@ -10619,7 +10619,7 @@ var WINE_PRODUCERS = [
     holdings: 'Made from old Riesling vines on limestone and clay in Rheinhessen; the estate does not declare the vineyard on the label.',
     style: 'Dry Riesling of high acidity and tension: lime oil, smoke and salt on a very long, very narrow frame, with no oak signature and no obvious weight.',
     t: 'Limestone Riesling of extreme scarcity: lime oil, smoke, seamless tension',
-    why: 'The reference point for what dry German Riesling now commands, and the clearest example of a great German wine sold without a vineyard designation at all.',
+    why: 'The reference point for what dry German Riesling now commands, and the clearest example of a German wine of rank sold without a vineyard designation at all.',
     wines: [
       { n: 'G-Max', grape: 'Riesling', note: 'Germany\'s most expensive dry Riesling, produced in tiny quantity' }
     ],
@@ -10901,7 +10901,7 @@ var WINE_PRODUCERS = [
     holdings: 'A winery in Rutherford, in the heart of the Napa Valley.',
     style: 'Classic Napa Chardonnay: ripe pear, apple and citrus, a touch of vanilla from oak, round and polished with a fresh finish.',
     t: 'Rutherford\'s restaurant Chardonnay: pear, apple and a touch of oak',
-    why: 'Founded by Jack and Dolores Cakebread in 1973, it is one of the Napa names a guest is most likely to ask for, and its Chardonnay is a reference for the classic, gently oaked Napa style.',
+    why: 'Founded by Jack Cakebread and his wife in 1973, it is one of the Napa names a guest is most likely to ask for, and its Chardonnay is a reference for the classic, gently oaked Napa style.',
     wines: [
       { n: 'Cakebread Napa Valley Chardonnay', grape: 'Chardonnay', note: 'The long-time restaurant favourite, gently oaked' }
     ],
@@ -11305,14 +11305,14 @@ var WINE_PRODUCERS = [
     holdings: 'Its own vineyards in Rutherford, farmed organically and dry farmed, without irrigation.',
     style: 'Balanced and lower in alcohol than much of Napa: red and black currant, dusty earth, dried herbs and fresh acidity.',
     t: 'Dry-farmed Rutherford: red currant, dust and freshness, no irrigation',
-    why: 'Founded by John Williams with Larry Turley, later of Turley Wine Cellars, it is the standing Napa answer for organic and dry farming, and it ties two California names into one question.',
+    why: 'Founded in part by the man later behind Turley Wine Cellars, it is the standing Napa answer for organic and dry farming, and it ties two California names into one question.',
     wines: [
       { n: 'Frog\'s Leap Estate Rutherford Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'From its own dry-farmed Rutherford vineyards' },
       { n: 'Frog\'s Leap Napa Valley Sauvignon Blanc', grape: 'Sauvignon Blanc', note: 'Fresh and balanced' }
     ],
     traps: [
       'Dry farming means no irrigation, not a dry climate',
-      'Larry Turley co-founded Frog\'s Leap; Turley Wine Cellars is his separate, later house',
+      'The founder of Turley Wine Cellars co-founded Frog\'s Leap; Turley is a separate, later house',
       'Rutherford dust describes a tannin texture, not the soil of the estate'
     ]
   },
@@ -11398,7 +11398,7 @@ var WINE_PRODUCERS = [
     founded: '1961',
     holdings: 'Winery in St. Helena drawing on contracted single vineyards, above all Martha\'s Vineyard in Oakville and Bella Oaks in Rutherford.',
     style: 'Vineyard-designated Cabernet held back for years before release, with a distinctive mint and eucalyptus lift over cassis.',
-    t: 'Martha\'s mint and eucalyptus over cassis: the first great Napa single vineyard',
+    t: 'Martha\'s mint and eucalyptus over cassis: an early Napa single vineyard of note',
     why: 'Joe Heitz established the idea that a Napa vineyard name could carry a wine. The Martha\'s Vineyard 1970 was in the red flight at the 1976 Paris tasting, and the mint or eucalyptus marker is a standard blind tasting cue.',
     wines: [
       { n: 'Martha\'s Vineyard Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'First made in 1966, among the first single-vineyard Cabernets in Napa' }
@@ -11622,8 +11622,8 @@ var WINE_PRODUCERS = [
     founded: '1993',
     holdings: 'The Gold Ridge estate near Sebastopol plus long-standing contracts in the Sonoma Coast and Anderson Valley; biodynamic farming.',
     style: 'Cool, savoury and transparent: moderate alcohol, stem and earth notes, the site legible through the winemaking.',
-    t: 'Ted Lemon\'s Burgundy grammar in California: cool, savoury, transparent',
-    why: 'Ted Lemon was the first American to run a Burgundy domaine, at Domaine Guy Roulot in Meursault, before founding Littorai. He is the intellectual centre of the cool-climate California argument and was a leading voice in In Pursuit of Balance.',
+    t: 'The founder\'s Burgundy grammar in California: cool, savoury, transparent',
+    why: 'Its founder was the first American to run a Burgundy domaine, at Domaine Guy Roulot in Meursault, before starting Littorai. He is the intellectual centre of the cool-climate California argument and was a leading voice in In Pursuit of Balance.',
     wines: [
       { n: 'Hirsch Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The far Sonoma Coast reference site' },
       { n: 'The Haven Pinot Noir', grape: 'Pinot Noir', note: 'An estate Pinot from Gold Ridge soils' },
@@ -11886,7 +11886,7 @@ var WINE_PRODUCERS = [
     holdings: 'The Sanford and Benedict vineyard, planted to Pinot Noir in 1971, the first in what is now the Sta. Rita Hills.',
     style: 'Cool maritime Pinot: cranberry, blood orange and a saline edge from the fog funnelling up the transverse valley.',
     t: 'Sta. Rita Hills from the first plantings: cranberry, blood orange, sea air',
-    why: 'Richard Sanford and Michael Benedict planted Pinot Noir here in 1971 on the reasoning that the east-west transverse valleys pull cold ocean air inland. The AVA that followed in 2001 exists because of that vineyard.',
+    why: 'Sanford & Benedict was planted with Pinot Noir here in 1971 on the reasoning that the east-west transverse valleys pull cold ocean air inland. The AVA that followed in 2001 exists because of that vineyard.',
     wines: [
       { n: 'Sanford and Benedict Vineyard Pinot Noir', grape: 'Pinot Noir', note: 'The founding vineyard of Sta. Rita Hills Pinot' },
       { n: 'La Rinconada Pinot Noir', grape: 'Pinot Noir', note: 'The adjoining estate site' },
@@ -11894,7 +11894,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'It is written Sta. Rita Hills, abbreviated to avoid conflict with Chile\'s Santa Rita',
-      'Richard Sanford later founded Alma Rosa, a separate producer',
+      'One of the two founders later founded Alma Rosa, a separate producer',
       'The transverse valley orientation is the reason for the cold, not altitude'
     ]
   },
@@ -11943,7 +11943,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small Oakville property on the eastern side of the valley floor, with production measured in hundreds of cases.',
     style: 'Deep cassis liqueur over velvet tannin, made in quantities too small to establish any pattern beyond scarcity.',
     t: 'The most allocated of the mailing-list wines: cassis liqueur, velvet, waiting-list mythology',
-    why: 'The defining name of the 1990s Napa mailing-list era, founded by Jean Phillips, with a consulting winemaker making the early wines. It is the standard example of price driven by scarcity and score rather than by classification.',
+    why: 'The defining name of the 1990s Napa mailing-list era, with a consulting winemaker making the early wines. It is the standard example of price driven by scarcity and score rather than by classification.',
     wines: [
       { n: 'Screaming Eagle Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'First vintage 1992, the defining mailing-list allocation' },
       { n: 'Sauvignon Blanc', grape: 'Sauvignon Blanc', note: 'A tiny release, among the most scarce whites in America' }
@@ -12132,7 +12132,7 @@ var WINE_PRODUCERS = [
     holdings: 'Around fifty old-vine parcels across California, many of them pre-Prohibition plantings of Zinfandel and Petite Sirah.',
     style: 'Vineyard by vineyard, at full ripeness: briar fruit, high alcohol, and tannin from genuinely old vines.',
     t: 'Old-vine Zinfandel and Petite Sirah: briar fruit and vineyard-by-vineyard grip',
-    why: 'Larry Turley, who co-founded Frog\'s Leap, built the largest working archive of California\'s surviving old vines. Turley is the name to give when asked who preserved the pre-Prohibition vineyards, and the estate ties together Amador, Lodi, Paso Robles and Napa in one answer.',
+    why: 'A co-founder of Frog\'s Leap built the largest working archive of California\'s surviving old vines. Turley is the name to give when asked who preserved the pre-Prohibition vineyards, and the estate ties together Amador, Lodi, Paso Robles and Napa in one answer.',
     wines: [
       { n: 'Hayne Vineyard Zinfandel', grape: 'Zinfandel', note: 'An old St. Helena planting, the scarcest of the range' },
       { n: 'Hayne Vineyard Petite Syrah', grape: 'Petite Sirah', note: 'The other half of the Hayne story' },
@@ -12943,7 +12943,7 @@ var WINE_PRODUCERS = [
     id: 'p-kumeu-river', p: 'Kumeu River',
     country: 'Australia, New Zealand, South Africa and South America', r: 'Auckland', sub: 'Kumeu',
     founded: '1944',
-    holdings: 'Brajkovich family property in Kumeu, west of Auckland, on clay soils; vineyards include Mate\'s Vineyard, Hunting Hill and Coddington. Michael Brajkovich was New Zealand\'s first Master of Wine.',
+    holdings: 'Brajkovich family property in Kumeu, west of Auckland, on clay soils; vineyards include Mate\'s Vineyard, Hunting Hill and Coddington. A son of the family was New Zealand\'s first Master of Wine.',
     style: 'Burgundian in method: whole-bunch pressed, wild fermented in barrel, full malolactic, giving struck-match reduction and nectarine over firm acid.',
     t: 'Auckland clay Chardonnay: struck match, nectarine, Burgundian sinew',
     why: 'The answer to the question of where New Zealand\'s most widely known Chardonnay comes from, and a useful correction to the assumption that all quality New Zealand wine is southern.',

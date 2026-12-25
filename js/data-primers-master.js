@@ -20,7 +20,7 @@ facts:[
 traps:[
 "Talking to fill silence. The examiner's pause is not an invitation.",
 "Answering a bigger question than the one asked.",
-"Correcting yourself three times. State the best answer and commit."]},
+"Correcting yourself three times. State one answer and commit."]},
 
 {cat:"Burgundy",
 lead:"Burgundy at Master level is recitation under pressure: grand cru rosters by commune, monopoles with owners, and the ability to place any climat on the slope without hesitating.",
@@ -63,7 +63,7 @@ traps:[
 
 {cat:"Loire",
 lead:"The Loire's breadth is the test. An examiner will walk you downstream and expect grape, style and sweetness at every stop.",
-exam:"Appellation-to-grape across the whole river, Chenin's dry-versus-sweet map, Sancerre's soils, Muscadet's crus, the great sweet vintages.",
+exam:"Appellation-to-grape across the whole river, Chenin's dry-versus-sweet map, Sancerre's soils, Muscadet's crus, the sweet vintages.",
 facts:[
 ["Walk the river","Muscadet (Melon), then Anjou-Saumur (Chenin, Cabernet Franc, Grolleau), then Touraine (Chenin, Cab Franc, Côt), then Centre (Sauvignon, Pinot Noir)."],
 ["Sweet Chenin's hierarchy","Coteaux du Layon, with Quarts de Chaume (the Loire's only Grand Cru, 2011) and Bonnezeaux inside it. 1947 is the mythical vintage."],
@@ -140,7 +140,7 @@ traps:[
 "Missing that Franciacorta Riserva requires 60 months."]},
 
 {cat:"Italy Central & South",
-lead:"Sangiovese's aliases, one legendary trap, and a south the examiners now take as seriously as Tuscany.",
+lead:"Sangiovese's aliases, one well-known trap, and a south the examiners now take as seriously as Tuscany.",
 exam:"Brunello's crisis and rules, Chianti Classico's tiers and UGAs, Super Tuscan legal history, Carmignano's Medici precedent, Etna's contrade.",
 facts:[
 ["Brunellopoli","2008 blending investigation, US import holds, and the consorzio's vote late in 2008 retaining 100% Sangiovese. Know the chronology."],
@@ -232,12 +232,12 @@ traps:[
 
 {cat:"California",
 lead:"Master California is AVA fluency plus market history. Expect questions about ownership, trademarks and movements as often as about soil.",
-exam:"AVA geography and conjunctive labelling, To Kalon's ownership, Pritchard Hill's status, the 1976 details, the cult era, In Pursuit of Balance.",
+exam:"AVA geography and conjunctive labelling, To Kalon's ownership, Pritchard Hill's status, the 1976 details, the mailing-list era, In Pursuit of Balance.",
 facts:[
 ["To Kalon","Planted 1868 by H.W. Crabb; since divided among several owners, the Robert Mondavi Winery and Beckstoffer among them, and the name has been litigated."],
 ["Not an AVA","Pritchard Hill is effectively a controlled name, not an appellation. Colgin and Bryant label Napa Valley."],
 ["Wind as terroir","The Petaluma Gap (2017) is defined primarily by wind, the first US AVA justified that way."],
-["Movements","Rhône Rangers; the 1990s cult Cabernets; In Pursuit of Balance (2011 to 2016) arguing restraint and disbanding claiming victory."]],
+["Movements","Rhône Rangers; the 1990s mailing-list Cabernets; In Pursuit of Balance (2011 to 2016) arguing restraint and disbanding claiming victory."]],
 traps:[
 "Swapping the two 1976 winners: Montelena for Chardonnay, Stag's Leap Wine Cellars for Cabernet.",
 "Forgetting Napa's conjunctive labelling requirement since 1990 (California Business & Professions Code §25241).",
@@ -358,7 +358,7 @@ facts:[
 traps:[
 "Claiming minerality is tasted directly from rock.",
 "Answering climate questions with latitude instead of mechanism.",
-"Forgetting that most great vineyards sit on transported, not in-situ, soils."]},
+"Forgetting that most classic vineyards sit on transported, not in-situ, soils."]},
 
 {cat:"Spirits & Cocktails",
 lead:"At Master level spirits arrive mid-service, while your hands are occupied. Recipes must be reflexive and legal definitions exact.",

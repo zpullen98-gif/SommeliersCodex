@@ -347,7 +347,7 @@ BANK = [
        ["bottle variation", "bottle variance", "~bottle to bottle variation",
         "~bottle by bottle variation", "~variation between bottles",
         "~variation from bottle to bottle"],
-       "Corks are natural and individual, so every bottle has been running its own experiment down the years, and the differences compound with age. It is why the saying goes that there are no great old wines, only great old bottles, and why a serious tasting of an old vintage opens several and judges the wine on the soundest of them."),
+       "Corks are natural and individual, so every bottle has been running its own experiment down the years, and the differences compound with age. It is why the saying goes that a wine does not stay great with age, only a bottle does, and why a serious tasting of an old vintage opens several and judges the wine on the soundest of them."),
 
     # --------------------------------- Windows, peaks and what improves (4) --
     Q("Windows, peaks and what improves",

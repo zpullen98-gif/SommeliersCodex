@@ -31,8 +31,20 @@ const BODIES = [
   ['grapes', 'js/data-grapes-table.js', 'GRAPE_TABLE'],
   ['champagne', 'js/data-champagne.js', 'CHAMPAGNE_HOUSES'],
   ['flagships', 'js/data-flagships.js', 'FLAGSHIPS'],
-  ['cms', 'js/data-cms.js', 'CMS']
+  ['cms', 'js/data-cms.js', 'CMS'],
+  ['primers', 'js/data-primers.js', 'PRIMERS'],
+  ['intro primers', 'js/data-primers-intro.js', 'INTRO_PRIMERS'],
+  ['advanced primers', 'js/data-primers-advanced.js', 'ADV_PRIMERS'],
+  ['master primers', 'js/data-primers-master.js', 'MASTER_PRIMERS']
 ];
+/* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
+   history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
+const PACKS = [
+  ['pack', 'brennans-new-orleans.v1.oothouse.json', 'houseStrings', (j) => j.house || j],
+  ['list', 'brennans-new-orleans.winelist.v1.json', 'listStrings', (j) => j]
+];
+const shared = path.resolve(process.env.OOT_SHARED || path.join(wt, 'static', 'shared'));
+const packRel = (file) => path.relative(root, path.join(shared, 'packs', file));
 const RETIRED = [['master', 'js/data-master.js', 'MASTER_QUESTIONS', 'MASTER_RETIRED'], ['advanced', 'js/data-advanced.js', 'ADV_QUESTIONS', 'ADV_RETIRED']];
 
 /* Not served prose: ids, category names, a source's title or address (a book is named as it was published), the
@@ -83,7 +95,9 @@ async function lists(over) {
   const dead = new Set((people.dead || []).map((p) => fold(p.name)));
   const living = [...all].filter((n) => !houseNamed.has(n) && !dead.has(n) && !houses.some((h) => new RegExp('(?<![\\p{L}])' + esc(n) + '(?![\\p{L}])', 'u').test(h)));
   const re = new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => (b.length > a.length ? 1 : b.length < a.length ? -1 : 0)).map(esc).join('|') + ')(?![\\p{L}])', 'gu');
-  return { praiseFaults: lint.praiseFaults, words: lint.PRAISE_WORDS, re, living, read };
+  const tool = (f) => import(url.pathToFileURL(path.join(wt, 'tools', 'house', f)).href);
+  const bodies = await tool('bodies.mjs'), gate = await tool('people-lint.mjs');
+  return { praiseFaults: lint.praiseFaults, words: lint.PRAISE_WORDS, re, living, read, bodies, gate, lint };
 }
 
 function findings(L, body, file, name) {
@@ -97,6 +111,14 @@ function findings(L, body, file, name) {
     for (const m of fold(t).matchAll(L.re)) people.push([p, m[0], t]);
   }
   return { praise, people, strings: strings.length };
+}
+
+function packFindings(L, file, reader, unwrap) {
+  const strings = L.bodies[reader](unwrap(JSON.parse(L.read(packRel(file)))));
+  const people = L.gate.peopleReport(strings).map((m) => [m, 'living', '']);
+  /* The names only the Codex carries, on the same strings. */
+  for (const s of strings) if (s.at !== 'videos.title') for (const m of fold(s.text.replace(/Ralph Brennan Restaurant Group|an ancestor, Antoine Paillard,|by Jean Trimbach|Jean Trimbach at/g, ' ')).matchAll(L.re)) people.push([s.who + ' (' + s.at + ')', m[0], s.text]);
+  return { praise: L.lint.praiseReport(strings).map((m) => [m, 'judging', '']), people, strings: strings.length };
 }
 
 async function run(over) {
@@ -114,6 +136,14 @@ async function run(over) {
     if (listBody === body) { f.praise.forEach((x) => console.log('P\t' + x[0] + '\t' + x[1] + '\t' + x[2])); f.people.forEach((x) => console.log('N\t' + x[0] + '\t' + x[1] + '\t' + x[2])); }
     check('the ' + body + ' name no living person', !f.people.length, f.people.slice(0, 6).map((x) => x[0] + ': ' + x[1]).join('; '));
     check('the ' + body + ' carry no judging superlative', !f.praise.length, f.praise.slice(0, 6).map((x) => x[0] + ': ' + x[1]).join('; '));
+  }
+  for (const [body, file, reader, unwrap] of PACKS) {
+    let f;
+    try { f = packFindings(L, file, reader, unwrap); } catch (e) { check('the ' + body + ': read', false, e.message); continue; }
+    counts[body] = { strings: f.strings, praise: f.praise.length, people: f.people.length };
+    if (listBody === body) { f.praise.forEach((x) => console.log('P\t' + x[0])); f.people.forEach((x) => console.log('N\t' + x[0] + '\t' + x[1] + '\t' + x[2])); }
+    check('the ' + body + ' strings name no living person', f.strings > 1000 && !f.people.length, f.people.slice(0, 6).map((x) => x[0] + ': ' + x[1]).join('; '));
+    check('the ' + body + ' strings carry no judging superlative', f.strings > 1000 && !f.praise.length, f.praise.slice(0, 6).map((x) => x[0]).join('; '));
   }
   for (const [body, file, bank, ret] of RETIRED) {
     const box = loadVars(L.read(file), [bank, ret]);
@@ -150,6 +180,19 @@ const MUTATIONS = [
   ['a retired Master question dealt again', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-web6mt5j","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"x"},', 'the retired master', ['data']],
   ['a retired Advanced question dropped its why', 'js/data-advanced.js', '"retired":"2026-12-24","why":"', '"retired":"2026-12-24","whyNot":"', 'the retired advanced', ['data']],
   ['a retired bank read by a layer', 'js/codex76.js', 'var V76_VINTAGE_HOOK = null;', 'var V76_VINTAGE_HOOK = null; var V76_R = typeof ADV_RETIRED;', 'the retired advanced', ['data']],
+  ['a living person in a producer history of the pack', packRel(PACKS[0][1]), '"history": "', '"history": "Christian Moueix made it. ', 'the pack strings name no living', ['data']],
+  ['a judging word in a producer history of the pack', packRel(PACKS[0][1]), '"history": "', '"history": "The finest estate. ', 'the pack strings carry no judging', ['data']],
+  ['a living person in the house history', packRel(PACKS[0][1]), '"history": {', '"history": {"note2": "Christian Moueix",', 'the pack strings name no living', ['data']],
+  ['a judging word in the list', packRel(PACKS[1][1]), '"tell":"', '"tell":"The finest estate. ', 'the list strings carry no judging', ['data']],
+  ['a living person in the list', packRel(PACKS[1][1]), '"tell":"', '"tell":"Christian Moueix made it. ', 'the list strings name no living', ['data']],
+  ['a judging word in a primer', 'js/data-primers.js', 'var PRIMERS=[', 'var PRIMERS=[{"zz":"the finest site"},', 'the primers carry no judging', ['data']],
+  ['a living person in a primer', 'js/data-primers.js', 'var PRIMERS=[', 'var PRIMERS=[{"zz":"Robert Parker"},', 'the primers name no living', ['data']],
+  ['a judging word in an Intro primer', 'js/data-primers-intro.js', 'var INTRO_PRIMERS = [', 'var INTRO_PRIMERS = [{"zz":"the finest site"},', 'the intro primers carry no judging', ['data']],
+  ['a living person in an Intro primer', 'js/data-primers-intro.js', 'var INTRO_PRIMERS = [', 'var INTRO_PRIMERS = [{"zz":"Robert Parker"},', 'the intro primers name no living', ['data']],
+  ['a judging word in an Advanced primer', 'js/data-primers-advanced.js', 'var ADV_PRIMERS=[', 'var ADV_PRIMERS=[{"zz":"the finest site"},', 'the advanced primers carry no judging', ['data']],
+  ['a living person in an Advanced primer', 'js/data-primers-advanced.js', 'var ADV_PRIMERS=[', 'var ADV_PRIMERS=[{"zz":"Robert Parker"},', 'the advanced primers name no living', ['data']],
+  ['a judging word in a Master primer', 'js/data-primers-master.js', 'var MASTER_PRIMERS=[', 'var MASTER_PRIMERS=[{"zz":"the finest site"},', 'the master primers carry no judging', ['data']],
+  ['a living person in a Master primer', 'js/data-primers-master.js', 'var MASTER_PRIMERS=[', 'var MASTER_PRIMERS=[{"zz":"Robert Parker"},', 'the master primers name no living', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 

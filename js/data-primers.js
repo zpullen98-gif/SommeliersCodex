@@ -33,21 +33,21 @@ facts:[
 ["The slope","The Côte d'Or is a narrow escarpment of Jurassic limestone and marl facing east and south-east. The Grands Crus sit mostly mid-slope, with village land on the flatter ground below. A climat is a named plot with its own character; a monopole is a vineyard owned whole by one estate, as Romanée-Conti and La Tâche are."],
 ["Côte de Nuits","Grand Cru red country, north to south: Gevrey-Chambertin (nine Grands Crus, Chambertin and Chambertin-Clos de Bèze at their head), Morey-Saint-Denis (Clos de la Roche, Clos de Tart), Chambolle-Musigny (Musigny, Bonnes-Mares), Vougeot (Clos de Vougeot), Flagey-Échezeaux (Échezeaux, Grands-Échezeaux), Vosne-Romanée (Romanée-Conti, La Tâche, Richebourg) and Nuits-Saint-Georges, which has none."],
 ["Côte de Beaune","Corton is its only red Grand Cru. The whites are the glory: Corton-Charlemagne on the same hill, and Montrachet, shared by Puligny and Chassagne, with its satellites Chevalier-, Bâtard-, Bienvenues-Bâtard- and Criots-Bâtard-Montrachet. Volnay and Pommard make great reds and Meursault great whites, all with Premier Cru as their ceiling."],
-["Chablis","Chardonnay alone on Kimmeridgian marl and limestone full of tiny fossil oysters: steely, saline, often unoaked. Four tiers: Petit Chablis (mostly on the younger Portlandian limestone), Chablis, Chablis Premier Cru and Chablis Grand Cru, whose seven climats share one south-west-facing slope across the Serein from the town: Blanchot, Bougros, Les Clos (the most famous), Grenouilles, Preuses, Valmur and Vaudésir."],
-["Beaujolais","Gamay, the best of it from the granite of the north, often made by carbonic or semi-carbonic maceration. Three tiers: Beaujolais, Beaujolais-Villages and the ten crus, whose labels lead with the cru's own name: Saint-Amour, Juliénas, Chénas, Moulin-à-Vent, Fleurie, Chiroubles, Morgon, Régnié, Brouilly and Côte de Brouilly. Beaujolais Nouveau is released on the third Thursday of November."],
+["Chablis","Chardonnay alone on Kimmeridgian marl and limestone full of tiny fossil oysters: steely, saline, often unoaked. Four tiers: Petit Chablis (mostly on the younger Portlandian limestone), Chablis, Chablis Premier Cru and Chablis Grand Cru, whose seven climats share one south-west-facing slope across the Serein from the town: Blanchot, Bougros, Les Clos (the widest known), Grenouilles, Preuses, Valmur and Vaudésir."],
+["Beaujolais","Gamay, with fuller wines from the granite of the north, often made by carbonic or semi-carbonic maceration. Three tiers: Beaujolais, Beaujolais-Villages and the ten crus, whose labels lead with the cru's own name: Saint-Amour, Juliénas, Chénas, Moulin-à-Vent, Fleurie, Chiroubles, Morgon, Régnié, Brouilly and Côte de Brouilly. Beaujolais Nouveau is released on the third Thursday of November."],
 ["Côte Chalonnaise","Burgundy's value shelf, with five village names: Bouzeron (Aligoté's own village appellation), Rully (white, red and much Crémant de Bourgogne), Mercurey and Givry (chiefly Pinot Noir) and Montagny (Chardonnay only)."],
 ["Mâconnais","Chardonnay country, warmer and rounder: Mâcon-Villages, Viré-Clessé, Saint-Véran and Pouilly-Fuissé, which gained Premier Cru climats from the 2020 vintage."],
-["Négociant and domaine","A domaine bottles wine from its own vineyards; a négociant (Jadot, Drouhin, Bouchard Père et Fils, Faiveley) buys grapes, must or wine, and the great houses own vineyards too. Both make benchmark Burgundy, and 'Domaine' or 'Maison' on the label is the clue to which you hold."]],
+["Négociant and domaine","A domaine bottles wine from its own vineyards; a négociant (Jadot, Drouhin, Bouchard Père et Fils, Faiveley) buys grapes, must or wine, and large houses own vineyards too. Both make Burgundy, and 'Domaine' or 'Maison' on the label is the clue to which you hold."]],
 traps:[
 "Pouilly-Fuissé is Mâconnais Chardonnay; Pouilly-Fumé is Loire Sauvignon Blanc.",
 "Nuits-Saint-Georges, Volnay, Pommard and Meursault have no Grand Cru: famous villages with a Premier Cru ceiling.",
-"Gevrey-Chambertin is a village wine and Chambertin the Grand Cru: villages added their most famous vineyard to their names, so the longer name is the lesser wine.",
+"Gevrey-Chambertin is a village wine and Chambertin the Grand Cru: villages added a celebrity vineyard to their names, so the longer name is the lesser wine.",
 "Musigny is the Côte de Nuits Grand Cru known for a white as well as its red; Corton is the Côte de Beaune's only red Grand Cru.",
 "Chablis Grand Cru is one slope of seven climats: 'Les Clos' is a climat, not a village."]},
 
 {cat:"Bordeaux",
 lead:"A maritime blending region cut by the Gironde and its two rivers: Cabernet Sauvignon leads on the gravel of the Left Bank, Merlot on the clay and limestone of the Right. The 1855 Classification fixed the Médoc's order; Saint-Émilion revises its own; Pomerol has never had one.",
-exam:"The 1855 First Growths and their communes, the Médoc communes' signatures, the Right Bank icons (Pétrus, Cheval Blanc, Ausone), Graves and Pessac-Léognan, Sauternes and noble rot, Entre-Deux-Mers, and the permitted grapes.",
+exam:"The 1855 First Growths and their communes, the Médoc communes' signatures, the Right Bank names (Pétrus, Cheval Blanc, Ausone), Graves and Pessac-Léognan, Sauternes and noble rot, Entre-Deux-Mers, and the permitted grapes.",
 facts:[
 ["1855 First Growths","Lafite Rothschild, Latour and Mouton Rothschild in Pauillac, Margaux in Margaux, and Haut-Brion in Pessac-Léognan, the one from Graves. Mouton was raised from Second Growth in 1973, the one promotion ever made. The red list holds 61 châteaux in five growths, ranked in 1855 by price. All five First Growths are Left Bank."],
 ["Médoc communes","Saint-Estèphe: sturdy, on cooler clay. Pauillac: three First Growths, cassis-and-cedar Cabernet. Saint-Julien: the balanced middle, with no First Growth. Margaux: the perfumed one, with the most classified estates. Listrac and Moulis, inland, hold no classified growths."],
@@ -65,11 +65,11 @@ traps:[
 "Saint-Émilion Grand Cru is an appellation; Grand Cru Classé and Premier Grand Cru Classé are the classification."]},
 
 {cat:"Champagne",
-lead:"The world's benchmark sparkling wine: Chardonnay, Pinot Noir and Meunier from chalk at France's cold northern edge, made by the traditional method (the méthode champenoise), with the second fermentation in the bottle it is sold in, then ageing on the lees, riddling, disgorgement and dosage.",
+lead:"The model for sparkling wine: Chardonnay, Pinot Noir and Meunier from chalk at France's cold northern edge, made by the traditional method (the méthode champenoise), with the second fermentation in the bottle it is sold in, then ageing on the lees, riddling, disgorgement and dosage.",
 exam:"The traditional method's steps in order, the sweetness levels, the styles (Blanc de Blancs, Blanc de Noirs, rosé), the subregions and their grapes, the ageing minimums, the label codes and the prestige cuvées.",
 facts:[
 ["The method, in order","Base wines blended (assemblage); the tirage, wine with sugar and yeast (liqueur de tirage), starts a second fermentation in bottle; ageing on the lees; riddling (remuage) gathers the sediment in the neck; disgorgement (dégorgement) removes it; dosage (liqueur d'expédition) sets the sweetness; then cork and wire cage (muselet)."],
-["Ageing minimums","Non-vintage: 15 months from tirage, 12 of them on the lees. Vintage: three years. The great houses go well beyond both."],
+["Ageing minimums","Non-vintage: 15 months from tirage, 12 of them on the lees. Vintage: three years. Large houses often go well beyond both."],
 ["Sweetness ladder","In grams of sugar a litre: Brut Nature (under 3, no dosage), Extra Brut (up to 6), Brut (under 12), Extra Dry (12 to 17), Sec (17 to 32), Demi-Sec (32 to 50), Doux (over 50). Extra Dry is sweeter than Brut."],
 ["Styles","Blanc de Blancs: white grapes only, almost always Chardonnay. Blanc de Noirs: white wine from black grapes. Rosé: by blending red and white wine (allowed here) or by saignée."],
 ["Subregions","Montagne de Reims: Pinot Noir. Vallée de la Marne: Meunier. Côte des Blancs: Chardonnay on the purest chalk. Côte des Bar, in the Aube: Pinot Noir on Kimmeridgian marl, nearer Chablis than Reims. Seventeen villages are rated Grand Cru and some forty Premier Cru."],
@@ -88,7 +88,7 @@ traps:[
 lead:"France's longest river carries a cool, white-led spine from Muscadet's Atlantic salt to Sancerre's flint: Melon de Bourgogne, Chenin Blanc, Sauvignon Blanc and Cabernet Franc, in every style from bone dry to botrytised to sparkling.",
 exam:"Which grape belongs to which appellation (Muscadet and Melon; Vouvray and Chenin; Sancerre, Pouilly-Fumé and Sauvignon Blanc; Chinon, Bourgueil, Saumur-Champigny and Cabernet Franc), sur lie, the sweet Chenin zones and the rosés.",
 facts:[
-["Pays Nantais","Muscadet, the best of it Muscadet Sèvre et Maine, from Melon de Bourgogne. 'Sur lie' wines rest on their lees through the winter until bottling, for texture and a faint prickle: the oyster wine. Crus communaux such as Clisson and Gorges age far longer on the lees."],
+["Pays Nantais","Muscadet, mostly Muscadet Sèvre et Maine, from Melon de Bourgogne. 'Sur lie' wines rest on their lees through the winter until bottling, for texture and a faint prickle: the oyster wine. Crus communaux such as Clisson and Gorges age far longer on the lees."],
 ["Anjou-Saumur","Chenin Blanc at its centre: dry Savennières, with Coulée de Serrant, a single-estate appellation within it; sweet, botrytised Coteaux du Layon, with Quarts de Chaume (the Loire's only Grand Cru) and Bonnezeaux within it. Saumur-Champigny is Cabernet Franc. Rosé d'Anjou is off-dry, mostly Grolleau; Cabernet d'Anjou is off-dry rosé from the Cabernets."],
 ["Touraine","Vouvray and Montlouis-sur-Loire: Chenin in every sweetness (sec, demi-sec, moelleux) and sparkling. Chinon, Bourgueil and Saint-Nicolas-de-Bourgueil: Cabernet Franc, with raspberry, pencil shavings and green pepper. Cour-Cheverny is Romorantin's own appellation."],
 ["Centre","Sancerre and Pouilly-Fumé: Sauvignon Blanc on limestone, marl and flint (silex), the flint lending smoke. Sancerre also makes red and rosé from Pinot Noir. Menetou-Salon, Quincy and Reuilly are the value ring; Pouilly-sur-Loire is the rare Chasselas."],
@@ -179,11 +179,11 @@ traps:[
 lead:"From Piedmont's autumn fog to the Veneto's drying lofts: Nebbiolo's tar-and-roses kingdom in Barolo and Barbaresco, Amarone's dried-grape concentration, Prosecco's tank-method ocean, and the alpine whites of Alto Adige and Friuli.",
 exam:"Barolo and Barbaresco ageing and character, Nebbiolo's other names, Amarone and Ripasso, Prosecco's grape, method and DOCGs, Soave and Gavi, and the traditional method of Franciacorta and Trento.",
 facts:[
-["Barolo and Barbaresco","All Nebbiolo. Barolo: 38 months' ageing with 18 in wood, Riserva 62. Barbaresco: 26 months with 9 in wood, Riserva 50. Both name their crus as MGAs (menzioni geografiche aggiuntive). Tar and roses, high acid and high tannin with a pale garnet colour: the great deceiver."],
+["Barolo and Barbaresco","All Nebbiolo. Barolo: 38 months' ageing with 18 in wood, Riserva 62. Barbaresco: 26 months with 9 in wood, Riserva 50. Both name their crus as MGAs (menzioni geografiche aggiuntive). Tar and roses, high acid and high tannin with a pale garnet colour: a deceiver."],
 ["Nebbiolo elsewhere","Spanna in Gattinara and Ghemme, Chiavennasca in Valtellina, and Roero and Langhe Nebbiolo nearer home: the same grape in other places."],
 ["Piedmont's everyday wines","Barbera (high acid, low tannin, the people's red), Dolcetto (soft, drunk young), Moscato d'Asti (gently sparkling, about 5 per cent alcohol), Gavi from Cortese, Arneis in Roero."],
 ["Amarone della Valpolicella","A Corvina-led blend with Rondinella; the grapes dry for months in lofts (appassimento) and then ferment dry to at least 14 per cent alcohol, often more. Recioto della Valpolicella is the sweet original; Ripasso is Valpolicella refermented on Amarone or Recioto skins."],
-["Prosecco","Glera, made by the tank (Charmat) method for freshness. Conegliano Valdobbiadene and Asolo are the DOCGs, with Cartizze the most prized hill; the DOC below spreads across Veneto and Friuli. Prosecco Rosé, Glera with 10 to 15 per cent Pinot Nero, joined the DOC in 2020."],
+["Prosecco","Glera, made by the tank (Charmat) method for freshness. Conegliano Valdobbiadene and Asolo are the DOCGs, with Cartizze the highest-priced hill; the DOC below spreads across Veneto and Friuli. Prosecco Rosé, Glera with 10 to 15 per cent Pinot Nero, joined the DOC in 2020."],
 ["Franciacorta","Lombardy's traditional-method sparkling: Chardonnay, Pinot Nero and Pinot Bianco, with at least 18 months on the lees for the non-vintage. Satèn is its softer style: white grapes only, Brut, at lower pressure."],
 ["Trentino-Alto Adige","Trento DOC is Italy's other great traditional-method sparkling. Alto Adige's reds are Lagrein and Schiava; Teroldego is Trentino's."],
 ["Soave and the northeast","Garganega on Soave Classico's volcanic hills. Friuli and Alto Adige make Italy's precision whites: Pinot Grigio with real character, Friulano, Ribolla Gialla."]],
@@ -223,7 +223,7 @@ facts:[
 ["Rioja","Three zones: Rioja Alta and Rioja Alavesa, cooled by the Atlantic, and the warmer Rioja Oriental (called Rioja Baja until 2018). Tempranillo leads, with Garnacha, Graciano and Mazuelo (Cariñena); Viura is the main white."],
 ["Rioja ageing (reds)","Crianza: two years, one in oak. Reserva: three years, one in oak. Gran Reserva: five years, two in oak and two in bottle. American oak's coconut and dill is the traditional signature."],
 ["Tempranillo's aliases","Tinto Fino or Tinta del País (Ribera del Duero), Tinta de Toro (Toro), Cencibel (La Mancha), Ull de Llebre (Catalonia), Tinta Roriz or Aragonez (Portugal)."],
-["Ribera del Duero","High-altitude Tempranillo, darker and more tannic than Rioja. Vega Sicilia 'Único' is the legend, Pingus the cult."],
+["Ribera del Duero","High-altitude Tempranillo, darker and more tannic than Rioja. Vega Sicilia 'Único' is the legend, Pingus the rarity."],
 ["Priorat","Garnacha and Cariñena on llicorella, crumbling slate: low yields, mineral power. Spain's second DOCa (DOQ), after Rioja. Montsant wraps around it."],
 ["Galicia","Rías Baixas: Albariño, saline, peachy and high in acid, from the Atlantic coast. Ribeira Sacra: Mencía on heroic river slopes. Valdeorras: Godello. Bierzo, next door in Castilla y León, is Mencía too."],
 ["Cava","Traditional method, mostly from Penedès in Catalonia, from Macabeo, Xarel·lo and Parellada. At least 9 months on the lees; Reserva 18, Gran Reserva 30, and the single-site Cava de Paraje Calificado 36."],
@@ -241,7 +241,7 @@ exam:"The Douro's dry-wine grapes (Touriga Nacional and company), Vinho Verde's 
 facts:[
 ["Douro","Three subregions upriver, Baixo Corgo, Cima Corgo and Douro Superior, on steep schist. Dry reds from the Port grapes, Touriga Nacional, Touriga Franca, Tinta Roriz (Tempranillo), Tinto Cão and Tinta Barroca; Barca Velha (Ferreira, first vintage 1952) proved what they could do."],
 ["Vinho Verde","'Green' means young, not the colour: light, low in alcohol, often with a faint prickle, and white, red or rosé. Alvarinho from Monção e Melgaço is the serious tier; Loureiro and Arinto are the other key whites."],
-["Dão","A granite plateau sheltered by mountains and pine forest: elegant reds from Touriga Nacional, Jaen (Spain's Mencía) and Alfrocheiro, and Encruzado, one of Portugal's finest whites."],
+["Dão","A granite plateau sheltered by mountains and pine forest: supple reds from Touriga Nacional, Jaen (Spain's Mencía) and Alfrocheiro, and Encruzado, a Portuguese white with ageing power."],
 ["Bairrada","Baga on clay: high-acid, high-tannin reds that age like an Atlantic cousin of Nebbiolo; also much traditional-method sparkling."],
 ["Alentejo","Warm southern plains: generous blends of Aragonez, Trincadeira and Alicante Bouschet, a red-fleshed grape that thrives here. Wine fermented in clay talhas is an old tradition revived, now recognised as Vinho de Talha."],
 ["Setúbal and the coast","Moscatel de Setúbal: fortified Muscat with decades of stamina. Colares grows ungrafted Ramisco in sand by the sea. Lisboa and Tejo are the value coast."],
@@ -296,7 +296,7 @@ exam:"Tokaji Aszú's process and sweetness rules, Furmint, Eszencia and Szamorod
 facts:[
 ["Tokaji Aszú","Botrytised (aszú) berries soaked in base wine or must. Sweetness was counted in puttonyos; today Aszú needs at least 120 g/L of sugar, the puttonyos number is optional, and only 5 and 6 survive. Szamorodni, 'as it comes', is made from whole bunches, dry or sweet."],
 ["Eszencia","The free-run juice of aszú berries: at least 450 g/L of sugar, so sweet it barely ferments, often to only a few per cent alcohol. Served by the spoon."],
-["Hungary's grapes","Furmint (fiery acid, now superb dry), Hárslevelű and Sárgamuskotály in Tokaj; Kékfrankos (Blaufränkisch) is the largest share of Egri Bikavér, Eger's 'Bull's Blood' blend."],
+["Hungary's grapes","Furmint (fiery acid, now also dry), Hárslevelű and Sárgamuskotály in Tokaj; Kékfrankos (Blaufränkisch) is the largest share of Egri Bikavér, Eger's 'Bull's Blood' blend."],
 ["Santorini","Assyrtiko on ash and pumice with almost no rain, the vines coiled into kouloura baskets against the wind and never grafted: saline, searing, ageable. Vinsanto, from sun-dried Assyrtiko and Aidani, is the island's sweet, amber-to-mahogany wine."],
 ["Naoussa","Xinomavro, 'acid-black': pale colour, a nose of tomato, olive and dried flowers, ferocious acid and tannin. Greece's answer to Nebbiolo."],
 ["Nemea","Agiorgitiko (St George): a plush, spicy red from the Peloponnese, and one of Greece's most planted reds."],
@@ -354,9 +354,9 @@ facts:[
 ["Willamette Valley","Cool and Burgundian, Pinot Noir first. Soils: volcanic Jory in the Dundee Hills, marine sediment in Yamhill-Carlton and Ribbon Ridge, wind-blown loess in the Chehalem Mountains; Eola-Amity Hills and McMinnville are among the other sub-AVAs. David Lett of The Eyrie Vineyards planted the valley's first Pinot Noir in 1965 and made his vineyard in the Dundee Hills."],
 ["Oregon law","Stricter than federal: a grape named needs 90 per cent of it, except a list of commonly blended varieties, Cabernet Sauvignon and Syrah among them, held at the federal 75; an AVA named needs 95 per cent of the fruit from it."],
 ["Washington","Nearly all vineyards lie EAST of the Cascades in irrigated shrub-steppe, on sandy soils left by the Ice Age Missoula Floods. The Columbia Valley spans Yakima Valley, Red Mountain (hot and tannic), the Walla Walla Valley and Horse Heaven Hills. Many vines grow on their own roots, since phylloxera finds the sand and the cold winters hard going."],
-["Washington's wines","Cabernet Sauvignon, Merlot and Syrah (the Rocks District's savoury funk), and Riesling made at scale, Chateau Ste. Michelle its best-known name."],
+["Washington's wines","Cabernet Sauvignon, Merlot and Syrah (the Rocks District's savoury funk), and Riesling made at scale, with Chateau Ste. Michelle."],
 ["New York","Finger Lakes: deep glacial lakes temper brutal winters for dry and off-dry Riesling of real class. Dr Konstantin Frank pioneered vinifera on Keuka Lake in 1962; Seneca and Cayuga are the other key lakes. Long Island's North Fork: maritime Merlot and Cabernet Franc."],
-["Canada","VQA Icewine: grapes frozen on the vine and picked at minus 8°C or colder, pressed while frozen; Vidal and Riesling, Inniskillin the icon. The Niagara Peninsula, between Lakes Ontario and Erie, leads Ontario. British Columbia's Okanagan Valley: desert-lake reds and aromatic whites."]],
+["Canada","VQA Icewine: grapes frozen on the vine and picked at minus 8°C or colder, pressed while frozen; Vidal and Riesling, Inniskillin the name to know. The Niagara Peninsula, between Lakes Ontario and Erie, leads Ontario. British Columbia's Okanagan Valley: desert-lake reds and aromatic whites."]],
 traps:[
 "Seattle's rain is a coastal story: the Columbia Valley is a desert that needs irrigation.",
 "Oregon's 90 per cent varietal rule beats the federal 75: a frequent 'which is stricter' question.",
@@ -390,7 +390,7 @@ facts:[
 ["Barossa Valley","Warm-climate Shiraz, opulent and chocolatey. South Australia has kept phylloxera out, so vines planted in the 1840s still stand on their own roots, and the Barossa Old Vine Charter grades them from Old Vine (35 years) to Ancestor (125 years and more). Eden Valley, in the hills alongside and part of the Barossa zone, is Riesling country."],
 ["McLaren Vale & GSM","Maritime and Mediterranean, south of Adelaide: old-vine Grenache and Shiraz. GSM (Grenache, Shiraz and Mourvèdre, the last often sold as Mataro) is the southern Rhône blend Australia made its own, here and in the Barossa."],
 ["Clare & Eden Riesling","Bone-dry, lime and slate, ageing to toast and kerosene over a decade. Clare's Riesling makers moved to screwcap together with the 2000 vintage and set off the closure revolution; Grosset Polish Hill is the touchstone."],
-["Coonawarra","A narrow strip of terra rossa (red loam over limestone) on the Limestone Coast, far south of Adelaide: cool for Australia, it gives structured Cabernet of cassis, eucalyptus and mint; Wynns is the benchmark."],
+["Coonawarra","A narrow strip of terra rossa (red loam over limestone) on the Limestone Coast, far south of Adelaide: cool for Australia, it gives structured Cabernet of cassis, eucalyptus and mint; Wynns is the reference."],
 ["Margaret River","Maritime Western Australia, planted from 1967: Cabernet and Cabernet-Merlot of near-Bordeaux poise, Chardonnay of world standing (Leeuwin's Art Series) and crisp Semillon-Sauvignon Blanc blends."],
 ["Hunter Valley Semillon","New South Wales, warm and humid: Semillon picked early at about 10 to 11% alcohol, neutral and lemony when young, then aged in bottle into toast, honey and lanolin with no oak at all, one of wine's strangest transformations."],
 ["Victoria & Tasmania","Yarra Valley (Pinot Noir, Chardonnay, restrained Shiraz), Mornington Peninsula, and Heathcote and Grampians for Shiraz; Tasmania, the coolest state, for sparkling base and Pinot Noir; Rutherglen bakes its Muscat (see Fortified Wines)."],
@@ -411,7 +411,7 @@ facts:[
 ["Hawke's Bay","Warm North Island country: the Gimblett Gravels' stony heat ripens peppery, Rhône-like Syrah and Merlot-Cabernet blends, with fine Chardonnay alongside."],
 ["Martinborough & Wairarapa","At the foot of the North Island: small, wind-pruned Pinot Noir of savoury depth; Ata Rangi is the name to know."],
 ["The rest of the map","Gisborne for Chardonnay; Auckland and Waiheke Island for boutique reds; Nelson for aromatics and Pinot Noir; North Canterbury, with the Waipara Valley, for Riesling and Pinot Noir."],
-["Whites beyond Sauvignon","Aromatic Pinot Gris and Riesling in the south; Chardonnay (Kumeu River) quietly world-class."],
+["Whites beyond Sauvignon","Aromatic Pinot Gris and Riesling in the south; Chardonnay (Kumeu River) quietly strong."],
 ["Screwcap & labels","The New Zealand Screwcap Wine Seal Initiative began in 2001, and screwcap now seals the great majority of the country's wine; New Zealand and Australia led the closure revolution. Labels follow an 85% rule for variety, vintage and region."]],
 traps:[
 "Central Otago is semi-continental: the exception in an otherwise maritime country.",
@@ -441,7 +441,7 @@ traps:[
 lead:"Every bubble has a method: traditional, a second fermentation in the very bottle you buy, for Champagne, Cava, Franciacorta, Crémant and the serious New World; the tank (Charmat) method for Prosecco's fresh fruit; the ancestral method's single unfinished fermentation for pét-nat; and plain carbonation for the cheapest bottles.",
 exam:"Method to wine, the lees minimums (Champagne 15 months, Cava 9, Franciacorta 18), the eight Crémants, Prosecco and Asti, the sweetness words, the pressure terms, English sparkling's chalk.",
 facts:[
-["Traditional method","Base wine plus liqueur de tirage referments in the bottle that is sold, then comes lees ageing, riddling, disgorging and dosage. Champagne, Cava, Franciacorta, the eight Crémants, Trento DOC (Ferrari), England, Cap Classique and most serious New World fizz."],
+["Traditional method","Base wine plus liqueur de tirage referments in the bottle that is sold, then comes lees ageing, riddling, disgorging and dosage. Champagne, Cava, Franciacorta, the eight Crémants, Trento DOC (Ferrari), England, Cap Classique and most bottle-fermented New World fizz."],
 ["Tank / Charmat","The second fermentation runs in a pressurised tank, and the wine is filtered and bottled young, keeping its primary fruit: Prosecco (from Glera), most Lambrusco, Sekt made in volume."],
 ["Prosecco's map","Prosecco DOC spans Veneto and Friuli; the hills hold the DOCGs, Conegliano Valdobbiadene Prosecco Superiore (with Cartizze and the Rive) and Asolo. Prosecco DOC Rosé, allowed since 2020, adds 10 to 15% Pinot Nero and must carry a vintage."],
 ["Ancestral / pét-nat","One fermentation, bottled before it finishes, so the last of the sugar makes the bubbles; often crown-capped and sometimes cloudy. The oldest method: Limoux claims 1531, and Blanquette de Limoux Méthode Ancestrale, Clairette de Die and Bugey Cerdon keep it in their rules."],
@@ -479,7 +479,7 @@ traps:[
 
 {cat:"Sweet Wines",
 lead:"Four honest routes to sweetness: noble rot's shrivelling (Sauternes, Tokaji, Beerenauslese and Trockenbeerenauslese), drying the grapes (passito, Vin Santo, straw wine), freezing them on the vine (Eiswein, Icewine), or stopping the fermentation. Each method leaves fingerprints the exam expects you to read.",
-exam:"Method to wine above all: botrytis wines against dried-grape wines against ice wines; the great names' grapes; the German Prädikat sweet tiers; Sauternes and Barsac; Tokaji's terms; the balance of sugar and acid.",
+exam:"Method to wine above all: botrytis wines against dried-grape wines against ice wines; the grapes behind the famous names; the German Prädikat sweet tiers; Sauternes and Barsac; Tokaji's terms; the balance of sugar and acid.",
 facts:[
 ["Noble rot (botrytis)","Botrytis cinerea needs misty mornings and dry afternoons: it pierces the skins, concentrates sugar and acid together, and adds saffron, honey and ginger. Sauternes (Sémillon with Sauvignon Blanc), Tokaji Aszú (Furmint), German and Austrian Beerenauslese and Trockenbeerenauslese, Quarts de Chaume and Bonnezeaux (Chenin), Alsace Sélection de Grains Nobles."],
 ["Sauternes & Barsac","Five communes, Sauternes, Barsac, Bommes, Fargues and Preignac, where the cool Ciron meets the warmer Garonne and breeds autumn mist; Barsac may label under either name. In 1855 Château d'Yquem alone was ranked Premier Cru Supérieur."],
@@ -488,7 +488,7 @@ facts:[
 ["Dried grapes","Appassimento or passito: Recioto di Soave and Recioto della Valpolicella, Vin Santo (Trebbiano and Malvasia, aged oxidatively in small sealed caratelli), Santorini's Vinsanto, the vin de paille of the Jura, and Jurançon's passerillage on the vine."],
 ["Frozen grapes","Eiswein and Icewine: healthy grapes frozen on the vine (about minus 7°C in Germany, minus 8°C under Canada's VQA) and pressed while frozen, for pure fruit and searing acid with no botrytis spice."],
 ["Stopped or fortified sweet","Moscato d'Asti (fermentation arrested by chilling) against VDNs and Port (arrested by spirit): light aromatic sweetness against powerful fortified sweetness."],
-["The balance law","Great sweet wine tastes vibrant, not cloying, because acidity carries the sugar: Mosel Trockenbeerenauslese at 7% alcohol, Tokaji's Furmint spine, Sauternes' Sauvignon lift."],
+["The balance law","Balanced sweet wine tastes vibrant, not cloying, because acidity carries the sugar: Mosel Trockenbeerenauslese at 7% alcohol, Tokaji's Furmint spine, Sauternes' Sauvignon lift."],
 ["Service","Well chilled, in small pours (2 to 3 oz, 60 to 90 ml), with or as dessert; the wine must be sweeter than the dish, or it turns thin and bitter by contrast."]],
 traps:[
 "Eiswein carries no botrytis character: saffron and marmalade point to Beerenauslese or Trockenbeerenauslese instead.",
@@ -542,7 +542,7 @@ lead:"The other fermentations a sommelier must pour with confidence: ale against
 exam:"Ale (top-fermenting, warm, quick) against lager (bottom-fermenting, cold, slow); the four ingredients; style to country; Trappist against abbey; lambic and gueuze; dry against sweet cider; proper service.",
 facts:[
 ["Four ingredients","Water, malted grain (sugar, colour and body), hops (bitterness, aroma and preservation; bitterness is measured in IBU) and yeast. Bavaria's Reinheitsgebot of 1516 allowed only water, barley and hops, before yeast was understood."],
-["The great divide","Ales: Saccharomyces cerevisiae, warm and quick, with fruity esters (IPA, stout, wheat beer, most Belgians). Lagers: S. pastorianus, cold and slow, with clean lines (Pilsner, Helles, bock, Vienna lager)."],
+["The dividing line","Ales: Saccharomyces cerevisiae, warm and quick, with fruity esters (IPA, stout, wheat beer, most Belgians). Lagers: S. pastorianus, cold and slow, with clean lines (Pilsner, Helles, bock, Vienna lager)."],
 ["Pilsner's birthplace","Plzeň, Bohemia, 1842 (Pilsner Urquell): soft water and Saaz hops, the template for the world's pale lager."],
 ["Britain & Ireland","Cask bitter and ESB, porter (London's original), dry Irish stout (Guinness, poured on a nitrogen mix for its creamy cascade), barley wine."],
 ["Belgium","Trappist beer is brewed within or beside a Trappist abbey under the monks' oversight, its profit going to the community or to charity: Chimay, Orval, Rochefort, Westmalle and Westvleteren in Belgium. Dubbel, tripel and quadrupel; saison's peppery farmhouse style; witbier with coriander and orange peel."],
@@ -630,7 +630,7 @@ traps:[
 "A 'corked' wine means TCA taint, never bits of cork floating in the glass."]},
 
 {cat:"Wine Trade & Aging",
-lead:"The commerce-and-cellar chapter: how wine reaches the list (America's three-tier system, négociants and La Place de Bordeaux, en primeur), what ages and why, the physics of a good cellar, the great closure debate, and the bottle sizes and auction words of the collector's market.",
+lead:"The commerce-and-cellar chapter: how wine reaches the list (America's three-tier system, négociants and La Place de Bordeaux, en primeur), what ages and why, the physics of a good cellar, the closure debate, and the bottle sizes and auction words of the collector's market.",
 exam:"Three-tier roles, how en primeur works, what makes a wine age-worthy, cellar conditions by number, cork against screwcap, bottle sizes, ullage and provenance vocabulary.",
 facts:[
 ["Three-tier (USA)","Producer or importer, then distributor, then retailer or restaurant: a legacy of Prohibition. The sommelier buys from distributors, and the markups stack accordingly."],
@@ -675,7 +675,7 @@ facts:[
 ["The canon","Oysters with Muscadet, Chablis or Champagne; goat's cheese with Sancerre; foie gras with Sauternes; duck with Pinot Noir; lamb with Bordeaux or Rioja; cassoulet with Madiran; choucroute with Alsace Riesling; Stilton with Port; Roquefort with Sauternes; chocolate with Banyuls."],
 ["Regional reflex","'What grows together goes together' is a safe exam answer: Sancerre and chèvre, Chianti and bistecca, Albariño and shellfish, Muscadet and oysters."],
 ["Problem foods","Artichoke (its cynarin makes wine taste falsely sweet), asparagus, raw vinegar, fierce chilli, egg yolk: answer with high-acid, unoaked, often off-dry whites, or with sparkling wine; sweetness cools capsaicin."],
-["Cheese truths","White wine beats red with most cheese (acid against fat, and no fight between tannin and salt); blue cheese with sweet wine is the great law; hard aged cheeses can carry reds."],
+["Cheese truths","White wine beats red with most cheese (acid against fat, and no fight between tannin and salt); blue cheese with sweet wine is the rule; hard aged cheeses can carry reds."],
 ["Umami & bubbles","Umami-rich food (mushrooms, soy, aged cheese) makes tannin taste harder: sparkling wine and sake are the fix, and Champagne with anything fried is the sommelier's cheat code."]],
 traps:[
 "A sweet wine must exceed the dessert's sweetness, or it tastes thin and sour.",
