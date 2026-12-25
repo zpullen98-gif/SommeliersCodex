@@ -202,6 +202,10 @@ const MUTATIONS = [
   ['a relative named after a first name in a Master question', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-x","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"Angelo\u2019s daughter Gaia led the return."},', 'the master name no living', ['data']],
   ['a living person in the Encyclopedia', 'js/reference.js', 'var PRODUCERS=[', 'var PRODUCERS=[{p:"x",t:"Dirk Niepoort made it"},', 'the encyclopedia producers name no living', ['data']],
   ['a judging word in the Encyclopedia', 'js/reference.js', 'var PRODUCERS=[', 'var PRODUCERS=[{p:"x",t:"the finest site"},', 'the encyclopedia producers carry no judging', ['data']],
+  ['a living person in the Encyclopedia terroir', 'js/reference.js', 'var TERROIR=[', 'var TERROIR=[{zz:"Dirk Niepoort made it"},', 'the encyclopedia terroir name no living', ['data']],
+  ['a judging word in the Encyclopedia terroir', 'js/reference.js', 'var TERROIR=[', 'var TERROIR=[{zz:"the finest site"},', 'the encyclopedia terroir carry no judging', ['data']],
+  ['a living person in the Encyclopedia grapes', 'js/reference.js', 'var GRAPES=[', 'var GRAPES=[{zz:"Dirk Niepoort made it"},', 'the encyclopedia grapes name no living', ['data']],
+  ['a judging word in the Encyclopedia grapes', 'js/reference.js', 'var GRAPES=[', 'var GRAPES=[{zz:"the finest site"},', 'the encyclopedia grapes carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
