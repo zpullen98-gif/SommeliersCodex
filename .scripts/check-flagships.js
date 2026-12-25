@@ -147,12 +147,14 @@ const WHOLE = {
    on 21 November 2026 for its publish. Wave one's line moved on 7 December 2026 (codex0c, row 2): the Muga label
    fl-wklvi5iv teaches Rioja's first DO as the dispute with Jerez it is. It moved again on 24 December 2026 (codex76,
    row 33): four say respellings follow the house's say dictionary (Bollinger, Egon Müller, Cheval des Andes, Pazo de
-   Señorans), their fragments and the build, the words and ids otherwise as published. */
+   Señorans), their fragments and the build, the words and ids otherwise as published. All four lines moved on 24
+   December 2026 (codex77, row 31): judging words in the flagship fragments reworded through the build (years the
+   houses declare, a strong vintage, a heritage vineyard), the keys and ids as published. */
 const PUBLISHED = {
-  one: { records: 'fa4cbeba4e48cf1bd1d05130156e68740851d327f831d4335e5a6f2ce4b3e7b9', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
-  A: { records: '9e892010e413a68abd4e33c3a2f9364d88ce479d5b494f9748b17de2aca19ee7', keys: '89174abdd5e6ec11fb017acbea50fd8af60eb8eb32c1da514091d37fb7b7bff6' },
-  B: { records: 'e638106f4b3b6266531ae27863ae0a79b6853449d7d01926de9c95c5e0693770', keys: 'c1438c1e3f2d88af99e4b16038884bc63d347b5733c38cb49d7670b4b190458d' },
-  C: { records: 'b613b509a4be3e85146b96673a21bb5b59fd8bf699e348d1b88ae14d1bd26e4a', keys: '4cb88684f7dcd5135f5a1474f22929e32aee1f1c84e9bbd411ed4c02ae4eeee3' }
+  one: { records: 'ba33997795176777ae1ee5110060628ea7209cd8843f43364709b714065ca0e7', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
+  A: { records: '47d1787a34d1937306a6cc20983c7c89a75e701b8b76ea48b43ad9ab412e77ba', keys: '89174abdd5e6ec11fb017acbea50fd8af60eb8eb32c1da514091d37fb7b7bff6' },
+  B: { records: '38716ba875dae4c6d84431ef358a4a2b1cd396d33e59218841d27f5500087748', keys: 'c1438c1e3f2d88af99e4b16038884bc63d347b5733c38cb49d7670b4b190458d' },
+  C: { records: '95f6816002104dbe2c0b207bae70964e3ad6892eaa1724c7c655a9fd8b909d82', keys: '4cb88684f7dcd5135f5a1474f22929e32aee1f1c84e9bbd411ed4c02ae4eeee3' }
 };
 const sha256 = (s) => require('crypto').createHash('sha256').update(String(s), 'utf8').digest('hex');
 /* a batch's two prints, from the data file's text and the keys as read; a line missing is named in the text hashed,

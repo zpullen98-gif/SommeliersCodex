@@ -102,7 +102,12 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   INTRO_QUESTIONS, which ship.py preserves). Each is replaced under a new minted id (`m-9tqx65f5`, `m-jy0qkoyy`,
   `a-fje9ko9m`, `i-4qifh8dn`), so the banks keep 576, 720 and 1778.
 - **Pins moved**: the worker mutations of check-codex61 to 76 and check-winelist start from `codex-v143`; the swapped
-  tags mutations of check-champagne and check-flagships name the moved `?v=`; check-cms reads the CMS pins.
+  tags mutations of check-champagne and check-flagships name the moved `?v=`; check-cms reads the CMS pins; the four
+  PUBLISHED record prints of check-flagships moved with the reworded fragments (the keys prints unchanged). The find
+  facets were rebuilt on the 6d list (its Champagne section renamed), `data-find-facets.js?v=2`.
+- **Left**: the rewrites say "top", "leading" or "most widely known" where the fact behind the praise is not in the
+  record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
+  want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
 ## The list and the rows (codex76, 24 December 2026)
 
