@@ -94,6 +94,8 @@
  * Exits non-zero on any failure. The last line is the verdict.
  */
 'use strict';
+/* A stem corrected in place keeps its id where .scripts/cms/pinned.json maps the id to the stem as it now reads (codex77). */
+const CMS_PINNED = (() => { try { return JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname, 'cms', 'pinned.json'), 'utf8')).pins || {}; } catch (e) { return {}; } })();
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -281,7 +283,7 @@ if (names) {
       if (!B.ID_RE.test(q.id)) idProblems.push(w + ': id ' + JSON.stringify(q.id) + ' is no e- id');
       else {
         const mint = B.mintId(s.id, q.q);
-        if (q.id !== mint) idProblems.push(w + ': ' + q.id + ' does not recompute from the stem (' + mint + ')');
+        if (q.id !== mint && CMS_PINNED[q.id] !== q.q) idProblems.push(w + ': ' + q.id + ' does not recompute from the stem (' + mint + ')');
         if (seen[q.id]) idProblems.push(w + ': ' + q.id + ' also at ' + seen[q.id]);
         seen[q.id] = w;
         if (other[q.id]) idProblems.push(w + ': ' + q.id + ' is also an id of ' + other[q.id]);

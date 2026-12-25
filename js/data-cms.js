@@ -469,11 +469,11 @@ var CMS = {
      "id": "e-ynpvoouj",
      "opts": [
       "Altitude",
-      "Coastal fog",
+      "Ocean current",
       "Lake effect",
-      "Ocean current"
+      "Coastal fog"
      ],
-     "q": "Mendoza lies in a hot, dry rain shadow at about 33 degrees south. Which moderator chiefly keeps its best vineyards cool enough to hold their acidity?",
+     "q": "Mendoza lies in a hot, dry rain shadow at about 33 degrees south. Which moderator chiefly keeps its vineyards cool enough to hold their acidity?",
      "row": "Factor 2: Climate - Moderators"
     },
     {
@@ -945,7 +945,7 @@ var CMS = {
       "st-julien aop"
      ],
      "ans": "Saint-Julien",
-     "exp": "The great Léoville estate was divided in the decades after the Revolution into Las Cases, Poyferré and Barton, and all three sit in Saint-Julien beside Ducru-Beaucaillou and Gruaud Larose, the commune's other Second Growths. The Court asks a Certified candidate to know the fourteen Second Growths with their communes.",
+     "exp": "The single Léoville estate was divided in the decades after the Revolution into Las Cases, Poyferré and Barton, and all three sit in Saint-Julien beside Ducru-Beaucaillou and Gruaud Larose, the commune's other Second Growths. The Court asks a Certified candidate to know the fourteen Second Growths with their communes.",
      "id": "e-62m6ok8k",
      "q": "All three Léoville estates, Las Cases, Poyferré and Barton, are Second Growths of 1855. Which commune holds them?",
      "row": "Wine Law / Classification",
@@ -1314,7 +1314,7 @@ var CMS = {
     },
     {
      "a": 2,
-     "exp": "Raveneau and Dauvissat are Chablis domaines, famed for premier and grand cru wines raised in old barrels, and the Court sets them beside the Côte d'Or's great domaines and the large négociants such as Louis Jadot, Louis Latour and Joseph Drouhin. A domaine grows its own grapes; a négociant buys grapes or wine and bottles them under its own name.",
+     "exp": "Raveneau and Dauvissat are Chablis domaines, known for premier and grand cru wines raised in old barrels, and the Court sets them beside the Côte d'Or's great domaines and the large négociants such as Louis Jadot, Louis Latour and Joseph Drouhin. A domaine grows its own grapes; a négociant buys grapes or wine and bottles them under its own name.",
      "grapes": [
       "Chardonnay"
      ],
@@ -1517,12 +1517,12 @@ var CMS = {
      ],
      "id": "e-oxn4dc8t",
      "opts": [
-      "Saumur",
       "Montlouis-sur-Loire",
+      "Savennières",
       "Vouvray",
-      "Savennières"
+      "Saumur"
      ],
-     "q": "Domaine Huet, one of the two Loire producers the Court names, is the benchmark estate of which Chenin Blanc appellation?",
+     "q": "Domaine Huet, one of the two Loire producers the Court names, is the reference estate of which Chenin Blanc appellation?",
      "row": "Producers/Proprietary Brand"
     },
     {
@@ -2111,7 +2111,7 @@ var CMS = {
      "exp": "The Comité Interprofessionnel du Vin de Champagne, now styled the Comité Champagne, brings the growers and the houses together to manage the appellation's shared business: harvest yields, the reserve, research, promotion and the defence of the name. The national appellation authority is the INAO; the Échelle des Crus, the other term in the Court's row, ranked the villages as Grand Cru or Premier Cru.",
      "id": "e-vpbag18i",
      "opts": [
-      "The club of the great houses",
+      "The club of the large houses",
       "The joint body of growers and houses",
       "A cooperative of grower producers",
       "The national appellation authority"
@@ -2324,15 +2324,15 @@ var CMS = {
    "questions": [
     {
      "a": 0,
-     "exp": "The Haut-Rhin is the southern department, higher on average and better sheltered by the Vosges, so it is drier and sunnier and holds many of the most highly regarded sites around Colmar, Riquewihr and Turckheim. The Bas-Rhin to the north lies lower, where the mountains lose height and give less protection.",
+     "exp": "The Haut-Rhin is the southern department, higher on average and better sheltered by the Vosges, so it is drier and sunnier and holds many of the grand cru sites around Colmar, Riquewihr and Turckheim. The Bas-Rhin to the north lies lower, where the mountains lose height and give less protection.",
      "id": "e-9wjbywsx",
      "opts": [
       "Haut-Rhin",
       "Bas-Rhin",
-      "Vosges",
-      "Moselle"
+      "Moselle",
+      "Vosges"
      ],
-     "q": "In which department, by the Court's account, do many of the most highly regarded Alsace vineyard sites lie?",
+     "q": "In which department, by the Court's account, do many of the grand cru Alsace vineyard sites lie?",
      "row": "Geography: Location"
     },
     {
@@ -3454,15 +3454,15 @@ var CMS = {
     },
     {
      "a": 0,
-     "exp": "Terlano, founded in 1893, is a growers' co-operative, and the Court notes that many Alto Adige producers are co-ops: a dozen or so of them take in most of the province's grapes from thousands of tiny holdings and make many of its finest wines.",
+     "exp": "Terlano, founded in 1893, is a growers' co-operative, and the Court notes that many Alto Adige producers are co-ops: a dozen or so of them take in most of the province's grapes from thousands of tiny holdings and make many of its leading wines.",
      "id": "e-kkq1pkna",
      "opts": [
       "A growers' co-operative",
       "A monastery cellar",
-      "A négociant house",
-      "A single family estate"
+      "A single family estate",
+      "A négociant house"
      ],
-     "q": "Cantina Terlano, one of the Court's two Alto Adige producers, is run on which model, shared by many of the province's best cellars?",
+     "q": "Cantina Terlano, one of the Court's two Alto Adige producers, is run on which model, shared by many of the province's leading cellars?",
      "row": "History & Lore"
     },
     {
@@ -3488,7 +3488,7 @@ var CMS = {
       "grigio"
      ],
      "ans": "Pinot Grigio",
-     "exp": "Delle Venezie DOC, with Trevenezie IGP beneath it, covers the whole of Veneto and Friuli and the Trentino half of Trentino-Alto Adige, as the Court says, and exists above all to control the great volume of Pinot Grigio grown on the plains.",
+     "exp": "Delle Venezie DOC, with Trevenezie IGP beneath it, covers the whole of Veneto and Friuli and the Trentino half of Trentino-Alto Adige, as the Court says, and exists above all to control the large volume of Pinot Grigio grown on the plains.",
      "grapes": [
       "Pinot Gris / Grigio"
      ],
@@ -4602,7 +4602,7 @@ var CMS = {
     },
     {
      "a": 2,
-     "exp": "The Court's three Rioja soils are calcareous clay, ferrous clay and alluvial. Pale calcareous clay covers Alavesa's terraces and the higher Alta and is the soil the finest Tempranillo prefers; reddish, iron-rich clay patches the Alta and the Oriental, and alluvial gravel lines the Ebro and its tributaries.",
+     "exp": "The Court's three Rioja soils are calcareous clay, ferrous clay and alluvial. Pale calcareous clay covers Alavesa's terraces and the higher Alta and is the soil the longest-lived Tempranillo prefers; reddish, iron-rich clay patches the Alta and the Oriental, and alluvial gravel lines the Ebro and its tributaries.",
      "grapes": [
       "Tempranillo"
      ],
@@ -5739,7 +5739,7 @@ var CMS = {
     },
     {
      "a": 3,
-     "exp": "The Court's Certified soil cell for the Douro and Porto DOPs is schist and granite. Schist splits into near-vertical plates that roots follow deep to water, and it carries the finest vineyards; granite outcrops at the region's edges and on higher ground, holds less water and is graded down in the vineyard register.",
+     "exp": "The Court's Certified soil cell for the Douro and Porto DOPs is schist and granite. Schist splits into near-vertical plates that roots follow deep to water, and it carries the leading vineyards; granite outcrops at the region's edges and on higher ground, holds less water and is graded down in the vineyard register.",
      "id": "e-34b4nxsj",
      "opts": [
       "Limestone",
@@ -6251,7 +6251,7 @@ var CMS = {
     },
     {
      "a": 2,
-     "exp": "Schloss Gobelsburg sits at the southern end of the Kamptal near Langenlois, with holdings in the Heiligenstein and the Lamm, and keeps a tradition line made in old wooden casks. Bründlmayer, also on the Court's list, is the Kamptal's other benchmark house, so two of the Court's six Austrian names belong to this one valley.",
+     "exp": "Schloss Gobelsburg sits at the southern end of the Kamptal near Langenlois, with holdings in the Heiligenstein and the Lamm, and keeps a tradition line made in old wooden casks. Bründlmayer, also on the Court's list, is the Kamptal's other reference house, so two of the Court's six Austrian names belong to this one valley.",
      "grapes": [
       "Grüner Veltliner",
       "Riesling"
@@ -6551,7 +6551,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Hungary was a communist state from 1949 to 1989, and the Court's line is that Tokaji was not made in those years. The fuller story is that the state farm went on making it for volume while the private, estate-made Aszú tradition was broken; after 1989 foreign and local capital rebuilt the great estates.",
+     "exp": "Hungary was a communist state from 1949 to 1989, and the Court's line is that Tokaji was not made in those years. The fuller story is that the state farm went on making it for volume while the private, estate-made Aszú tradition was broken; after 1989 foreign and local capital rebuilt the old estates.",
      "id": "e-ve10xkt7",
      "opts": [
       "1956 to 1991",
@@ -7053,7 +7053,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Reserve has no legal meaning in the United States, so it may mark a winery's best barrels or nothing more than a higher price; Old Vine, Barrel Select and Private Reserve are just as unregulated. Spain's Reserva and Italy's Riserva are the opposite case, with ageing minimums written into law.",
+     "exp": "Reserve has no legal meaning in the United States, so it may mark a winery's chosen barrels or nothing more than a higher price; Old Vine, Barrel Select and Private Reserve are just as unregulated. Spain's Reserva and Italy's Riserva are the opposite case, with ageing minimums written into law.",
      "id": "e-h2nhapjq",
      "opts": [
       "Two years in oak",
@@ -8738,7 +8738,7 @@ var CMS = {
     },
     {
      "a": 0,
-     "exp": "Casa Lapostolle was founded in 1994 by the Marnier-Lapostolle family of Grand Marnier, and its Clos Apalta, a Carménère-led blend from old hillside vines in the Apalta horseshoe of Colchagua, is the country's best-known Carménère icon. Errázuriz belongs to Aconcagua, while Santa Rita and Concha y Toro are nineteenth-century houses of the Maipo.",
+     "exp": "Casa Lapostolle was founded in 1994 by the Marnier-Lapostolle family of Grand Marnier, and its Clos Apalta, a Carménère-led blend from old hillside vines in the Apalta horseshoe of Colchagua, is the country's most widely known Carménère. Errázuriz belongs to Aconcagua, while Santa Rita and Concha y Toro are nineteenth-century houses of the Maipo.",
      "id": "e-3g9d1fmh",
      "opts": [
       "Casa Lapostolle",
@@ -8975,12 +8975,12 @@ var CMS = {
      ],
      "id": "e-kmab1f1f",
      "opts": [
-      "Cabernet Franc",
       "Petit Verdot",
+      "Carménère",
       "Cabernet Sauvignon",
-      "Carménère"
+      "Cabernet Franc"
      ],
-     "q": "Argentina's great house blends most often set Malbec beside which Bordeaux variety, the second red on the Court's Introductory list?",
+     "q": "Argentina's flagship house blends most often set Malbec beside which Bordeaux variety, the second red on the Court's Introductory list?",
      "row": "Wine: Red Grape Variety Names"
     },
     {
@@ -9237,7 +9237,7 @@ var CMS = {
    "questions": [
     {
      "a": 3,
-     "exp": "The Klein Karoo, the Little Karoo, is the semi-desert region the Court files for sweet fortified wines and brandy: Calitzdorp makes the country's finest Port-style wines from Touriga Nacional and Tinta Barocca, and Muscadel and the brandy still are long traditions there. The Coastal Region and the Cape South Coast are cooled by the sea and grow table wine.",
+     "exp": "The Klein Karoo, the Little Karoo, is the semi-desert region the Court files for sweet fortified wines and brandy: Calitzdorp makes the country's leading Port-style wines from Touriga Nacional and Tinta Barocca, and Muscadel and the brandy still are long traditions there. The Coastal Region and the Cape South Coast are cooled by the sea and grow table wine.",
      "id": "e-1chww2ok",
      "opts": [
       "Coastal Region",
@@ -9284,7 +9284,7 @@ var CMS = {
     },
     {
      "a": 0,
-     "exp": "The Old Vine Project sets out to preserve old vineyards and to promote sustainable viticulture that will create more old vines; since 2018 its Certified Heritage Vineyards seal carries the planting date of a vineyard of 35 years or more on the bottle. Old Chenin Blanc bush vines in the Swartland and beyond are its best-known cause.",
+     "exp": "The Old Vine Project sets out to preserve old vineyards and to promote sustainable viticulture that will create more old vines; since 2018 its Certified Heritage Vineyards seal carries the planting date of a vineyard of 35 years or more on the bottle. Old Chenin Blanc bush vines in the Swartland and beyond are its most widely known cause.",
      "id": "e-m4ar0rbh",
      "opts": [
       "To preserve old vines and grow more of them sustainably",
@@ -9320,7 +9320,7 @@ var CMS = {
      "ans": "Graham Beck",
      "exp": "Graham Beck, on the lime-rich soils of Robertson, is the Cap Classique specialist whose non-vintage Brut was poured at Nelson Mandela's inauguration in 1994. Cap Classique, the Court's Certified term, is South African sparkling wine made by the traditional method, with at least twelve months on the lees.",
      "id": "e-gp6i57jr",
-     "q": "Which Robertson house on the Court's producer list is the Cape's best-known specialist in Cap Classique?",
+     "q": "Which Robertson house on the Court's producer list is the Cape's most widely known specialist in Cap Classique?",
      "row": "Producer/Proprietary Brand",
      "sa": 1
     },
@@ -9341,18 +9341,18 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "The Court frames Cape wines, from sparkling to light and crisp to rich and intense, as world class recommendations from an undervalued area, and Swartland Chenin Blanc from old dry-farmed bush vines is the clearest case of that value. Elgin is cool apple country for Sauvignon Blanc and Chardonnay, Robertson's lime soils are known for Chardonnay and Cap Classique, and Cape Agulhas for saline Sauvignon Blanc.",
+     "exp": "The Court frames Cape wines, from sparkling to light and crisp to rich and intense, as strong recommendations from an undervalued area, and Swartland Chenin Blanc from old dry-farmed bush vines is the clearest case of that value. Elgin is cool apple country for Sauvignon Blanc and Chardonnay, Robertson's lime soils are known for Chardonnay and Cap Classique, and Cape Agulhas for saline Sauvignon Blanc.",
      "grapes": [
       "Chenin Blanc"
      ],
      "id": "e-y5wls8t8",
      "opts": [
-      "Elgin",
+      "Robertson",
       "Swartland",
-      "Cape Agulhas",
-      "Robertson"
+      "Elgin",
+      "Cape Agulhas"
      ],
-     "q": "A guest wants a world class Chenin Blanc of honeyed depth from old dry-farmed bush vines, at a fraction of a top Vouvray's price. Which Cape district do you steer them to?",
+     "q": "A guest wants a serious Chenin Blanc of honeyed depth from old dry-farmed bush vines, at a fraction of a top Vouvray's price. Which Cape district do you steer them to?",
      "row": "Food and Beverage Pairing"
     }
    ],
@@ -9547,7 +9547,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Felton Road, planted at Bannockburn in Central Otago in the early 1990s with a first vintage in 1997, is farmed biodynamically and bottles its Block 3 and Block 5 Pinot Noirs apart: the region's benchmark. Cloudy Bay is the Marlborough house of the 1985 Sauvignon Blanc, Villa Maria a national house founded in Auckland in 1961, and Ata Rangi Martinborough's great Pinot Noir name.",
+     "exp": "Felton Road, planted at Bannockburn in Central Otago in the early 1990s with a first vintage in 1997, is farmed biodynamically and bottles its Block 3 and Block 5 Pinot Noirs apart: the region's reference. Cloudy Bay is the Marlborough house of the 1985 Sauvignon Blanc, Villa Maria a national house founded in Auckland in 1961, and Ata Rangi Martinborough's great Pinot Noir name.",
      "grapes": [
       "Pinot Noir"
      ],
@@ -10384,7 +10384,7 @@ var CMS = {
       "cabernet-franc"
      ],
      "ans": "Cabernet Franc",
-     "exp": "Ontario's Icewine is mostly Vidal, a winter hardy hybrid, with Riesling for the finest whites, and Cabernet Franc gives a pink to pale red Icewine with strawberry and red berry notes. Under VQA the grapes must freeze naturally on the vine and be picked at minus 8°C or colder.",
+     "exp": "Ontario's Icewine is mostly Vidal, a winter hardy hybrid, with Riesling for the leading whites, and Cabernet Franc gives a pink to pale red Icewine with strawberry and red berry notes. Under VQA the grapes must freeze naturally on the vine and be picked at minus 8°C or colder.",
      "grapes": [
       "Cabernet Franc"
      ],
@@ -10698,7 +10698,7 @@ var CMS = {
       "arenas soil"
      ],
      "ans": "Arenas",
-     "exp": "The Court names three Sherry soils: albariza, the white chalky soil that holds winter rain and gives the finest Palomino; barros, a darker clay; and arenas, sand near the coast long planted with Moscatel. Albariza ranks highest, while barros and arenas give heavier, coarser wine.",
+     "exp": "The Court names three Sherry soils: albariza, the white chalky soil that holds winter rain and gives the leading Palomino; barros, a darker clay; and arenas, sand near the coast long planted with Moscatel. Albariza ranks highest, while barros and arenas give heavier, coarser wine.",
      "id": "e-l3x02p54",
      "q": "Besides albariza and barros, what is the sandy soil of the Sherry zone called?",
      "row": "Soil: Type and/or Name",
@@ -11053,7 +11053,7 @@ var CMS = {
     },
     {
      "a": 1,
-     "exp": "Guinness is the benchmark Irish Dry Stout, black from roasted barley yet light in body and alcohol, and poured on a nitrogen mix for its creamy head. The Court asks a candidate to name at least two producers for each of its ten styles, from European Pale Lager to Sour Beer.",
+     "exp": "Guinness is the reference Irish Dry Stout, black from roasted barley yet light in body and alcohol, and poured on a nitrogen mix for its creamy head. The Court asks a candidate to name at least two producers for each of its ten styles, from European Pale Lager to Sour Beer.",
      "id": "e-9lmyc0c4",
      "opts": [
       "American Pale Ale",
@@ -11527,7 +11527,7 @@ var CMS = {
       "the river charente"
      ],
      "ans": "The Charente",
-     "exp": "The town of Cognac stands on the Charente, which carried its casks down to the Atlantic, and the vineyards spread chiefly over the Charente and Charente-Maritime departments, with Grande Champagne the most prized of the six crus. The rest of the Court's brandy table is French as well (Armagnac, Calvados, the fruit eaux de vie and marc), with grappa the one Italian.",
+     "exp": "The town of Cognac stands on the Charente, which carried its casks down to the Atlantic, and the vineyards spread chiefly over the Charente and Charente-Maritime departments, with Grande Champagne the first ranked of the six crus. The rest of the Court's brandy table is French as well (Armagnac, Calvados, the fruit eaux de vie and marc), with grappa the one Italian.",
      "id": "e-2dxbe4wn",
      "q": "Cognac, the first brandy in the Court's table, takes its name from a town in western France. On which river does that town stand?",
      "row": "BRANDY: Region/Country",

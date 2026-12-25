@@ -58,6 +58,7 @@ const ALLOW = [
   /\b(?:three|five|ten)-year Finest\b|\bFinest, Reserve\b/g,
   /\bLiv-ex[^.;]{0,80}benchmark\b|\bblue-chip benchmark\b|\bbenchmark trading\b/g,
   /'There are no great wines, only great bottles'/g,
+  /\bthe Court calls it the best process\b/g,
   /\b(?:the )?greatest (?:number|share|volume|part)\b|\bgreat (?:deal|bulk)\b|\bthe Great Claret Trial\b/gi,
   /\b(?:the|its|their) best (?:chance|part of|candidate|apéritif|evidence|glass)\b|\b(?:reach|show|approaching|at) its best\b|\bits best years\b/gi,
   /\bfrom the coarsest particle to the finest\b|\bfinest-grained\b|\bthe best aperitif\b|\bthe best vines see the river\b/gi

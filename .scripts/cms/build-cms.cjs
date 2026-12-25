@@ -34,7 +34,9 @@
    The ids. Every question's id is 'e-' plus eight base36 digits of FNV-1a 64 (build-regions.cjs's mint) over
    JSON.stringify(['cms:' + subject, stem]); the build mints it and writes it back into the fragment once (two space
    indent, a final newline, the id first in the question). An id already present must recompute from the stem, else
-   the build refuses: a reworded stem is a new question. Never 'c-', the Village bank's prefix.
+   the build refuses: a reworded stem is a new question. Never 'c-', the Village bank's prefix. A stem corrected in place
+   keeps the id it ships under when pinned.json maps that id to the stem as it now reads (codex77, rows 30 and 31 of
+   the Wave 6 review); a later rewording misses the pin and is refused again.
 
    The deal. The engine (core.js) never shuffles options and writers key the answer first, so a bank shipped in the
    written order puts the answer at A far more often than at D (31 October: 86, 68, 55 and 37 of 246). The build deals
@@ -57,6 +59,7 @@
    elsewhere; jsDir is where the Codex's own data files are read for the names a map may use (default js/). Exits 1
    with every problem named by file and rule. */
 'use strict';
+const PINNED = (() => { try { return JSON.parse(require('node:fs').readFileSync(require('node:path').join(__dirname, 'pinned.json'), 'utf8')).pins || {}; } catch (e) { return {}; } })();
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
@@ -724,7 +727,7 @@ function build(opts) {
               else stems[key] = qf + ' ' + w;
               const want = mintId(s.id, q.q);
               if (q.id === undefined) { q.id = want; minted++; changed = true; }
-              else if (q.id !== want) { ps.push(w + '.id: ' + q.id + ' does not recompute from the stem (the mint gives ' + want + '): a reworded stem is a new question, drop the id'); return; }
+              else if (q.id !== want && PINNED[q.id] !== q.q) { ps.push(w + '.id: ' + q.id + ' does not recompute from the stem (the mint gives ' + want + '): a reworded stem is a new question, drop the id'); return; }
               else kept++;
               if (ids[q.id]) ps.push(w + '.id: duplicate id ' + q.id + ' (also ' + ids[q.id] + ')');
               ids[q.id] = qf + ' ' + w;
