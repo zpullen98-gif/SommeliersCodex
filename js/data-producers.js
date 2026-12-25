@@ -8612,7 +8612,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Tinto Fino is Tempranillo under its Ribera name',
       'PSI buys grower fruit and is not a Pingus declassification',
-      'Sisseck is Danish and also consults at Hacienda Monasterio'
+      'The founder is Danish and also consults at Hacienda Monasterio'
     ]
   },
   {
@@ -11754,7 +11754,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small Syrah label made in Lompoc, with fruit from the grower-owned Bien Nacido vineyard of the Santa María Valley and from Rim Rock in the Arroyo Grande Valley.',
     style: 'Northern Rhône in register: black cherry, black pepper, smoked meat and olive, medium-bodied, with fine tannin and lively acid.',
     t: 'Cool Central Coast Syrah: pepper, smoked meat, olive on lively acid',
-    why: 'A husband and wife label, it makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to Moorman\'s Chardonnay at Sandhi.',
+    why: 'A husband and wife label, it makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to the Chardonnay at Sandhi.',
     wines: [
       { n: 'Bien Nacido Vineyard Syrah', grape: 'Syrah', note: 'From the Santa María Valley grower\'s vineyard that Qupé made a name for cool-climate Syrah' },
       { n: 'Rim Rock Syrah', grape: 'Syrah', note: 'From the Arroyo Grande Valley' }

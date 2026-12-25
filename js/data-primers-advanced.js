@@ -256,7 +256,7 @@ exam:"Producer to region to flagship, in both directions. Monopoles, allocated w
 facts:[
 ["France","DRC's nine grand cru holdings; Leroy and d'Auvenay; Coche-Dury and Roulot in Meursault; Guigal's La-Las; Chave; Beaucastel and Rayas; d'Yquem; Pétrus and Le Pin (Thienpont)."],
 ["Italy","Giacomo Conterno (Monfortino), Bartolo Mascarello, Gaja, Biondi-Santi (invented Brunello), Sassicaia (Incisa della Rocchetta, 1968), Quintarelli, Foradori, Gravner."],
-["Iberia","Vega Sicilia Único, Pingus (Sisseck), López de Heredia, Álvaro Palacios L'Ermita, Artadi (left the DOCa), Niepoort, Taylor's."],
+["Iberia","Vega Sicilia Único, Pingus, López de Heredia, Álvaro Palacios L'Ermita, Artadi (left the DOCa), Niepoort, Taylor's."],
 ["Germanic","Egon Müller (Scharzhofberger TBA), JJ Prüm, Dönnhoff, Keller (G-Max), FX Pichler, Knoll, Moric."],
 ["New World","Screaming Eagle (1992 debut), Harlan, Ridge Monte Bello, Penfolds Grange (Max Schubert, made in secret after 1957), Henschke Hill of Grace, Catena Zapata, Sadie Family, Felton Road, Cloudy Bay (1985)."],
 ["The natural canon","Overnoy (Jura), Lapierre/Foillard/Breton/Thévenet (the Gang of Four), Gravner and Radikon, with Jules Chauvet as theorist."]],

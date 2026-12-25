@@ -106,7 +106,7 @@ exam:"Grape minimums, Provence's forgotten 1955 classification, Languedoc crus, 
 facts:[
 ["Minimums","Bandol at least 50% Mourvèdre and 18 months wood; Cahors at least 70% Malbec; Corbières-Boutenac at least 30% Carignan."],
 ["Forgotten classification","The Crus Classés des Côtes de Provence: 23 classified in 1955, 18 surviving, never revised. Palette is tiny, under 50 ha, and Château Simone makes about half of it; Crémade and Henri Bonnaud share the rest."],
-["Southwest","Madiran's Tannat and micro-oxygenation (Ducournau, early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
+["Southwest","Madiran's Tannat and micro-oxygenation (early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
 ["Roussillon","Banyuls (rimage = early-bottled vintage), Maury, Rivesaltes with rancio in glass bonbonnes."]],
 traps:[
 "Attributing Jurançon's sweetness to botrytis.",
