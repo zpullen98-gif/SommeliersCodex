@@ -5,13 +5,16 @@
    tools/house/praise-lint.mjs is the word list and tools/house/people.json the people list; the build keeps no copy of
    either. A checkout that is absent is a note and the lint is skipped; an override that names no checkout fails.
 
-   Reads the three research files under .scripts/vintages/research (port.json, champagne.json, burgundy.json) and
+   Reads the research files under .scripts/vintages/research (port.json, champagne.json, burgundy.json, and for codex79
+   the seasons: bordeaux, burgundy-early, loire, napa, santa-barbara, veneto and alsace) and
    writes js/data-vintages.js, var VINTAGES:
      port       each declared year: the year, whether it was a general declaration, the houses that declared, the
                 research's note and the sources; and each house's single quinta and second label years;
      champagne  each house: its vintage years, each with the cuvees released, and the sources;
      burgundy   each year: the weather of the season, and the red and the white each with its style and its sources,
                 every one marked as judged in 2026 and as the season, not the bottle;
+     seasons    (codex79) each place and year the verticals hold: its key, place, year, weather and style and sources,
+                linted as a Burgundy note is, the id its place's key and its year;
      alias      the names a Port house is printed under on a list (Taylor Fladgate for Taylor's).
    Declared years are facts; the Burgundy lines describe the weather and the style and carry no score.
 
@@ -33,6 +36,9 @@ const CHECK = args.includes('--check');
 const ROOT = path.resolve(args.find((a) => a.charAt(0) !== '-') || path.join(__dirname, '..', '..'));
 const OUT_REL = 'js/data-vintages.js';
 const GROUPS = ['port', 'champagne', 'burgundy'];
+/* codex79: the seasons of the places the verticals hold, each a note of one place and one year */
+const SEASONS = ['bordeaux', 'burgundy-early', 'loire', 'napa', 'santa-barbara', 'veneto', 'alsace'];
+const PLACES = { 'bordeaux-left': 'Bordeaux (left bank)', 'burgundy-red': "Burgundy (C\u00f4te d'Or)", 'loire-red': 'Loire (Touraine and Saumur, red)', napa: 'Napa Valley', 'santa-barbara': 'Santa Barbara County', veneto: 'Veneto', alsace: 'Alsace' };
 const RES = (g) => '.scripts/vintages/research/' + g + '.json';
 const JUDGED = 'as judged in 2026';
 const ALIAS = { "Taylor's": ['Taylor Fladgate'], 'Smith Woodhouse': ['Smith-Woodhouse'] };
@@ -68,7 +74,7 @@ function pubs(list) { return new Set((list || []).map((s) => String(s.publisher 
 async function build(over) {
   over = over || {};
   const read = (rel) => Object.prototype.hasOwnProperty.call(over, rel) ? over[rel] : fs.readFileSync(path.join(ROOT, rel), 'utf8');
-  const R = {}; GROUPS.forEach((g) => { R[g] = readJson(read, RES(g)); });
+  const R = {}; GROUPS.concat(SEASONS).forEach((g) => { R[g] = readJson(read, RES(g)); });
   const L = await lists(read);
   const faults = [];
   const fault = (rule, id, detail) => faults.push([rule, id, detail || '']);
@@ -101,8 +107,8 @@ async function build(over) {
       if (list.length < 2 || pubs(list).size < 2) fault('sources', c.id, n + ' rests on ' + list.length + ' source(s)');
     });
   };
-  const V = { meta: { read: '', cells: 0, open: 0 }, port: { years: [], quintas: [] }, champagne: [], burgundy: [], alias: ALIAS };
-  V.meta.read = [...new Set(GROUPS.map((g) => String(R[g].read || '')))].join(', ');
+  const V = { meta: { read: '', cells: 0, open: 0 }, port: { years: [], quintas: [] }, champagne: [], burgundy: [], seasons: [], alias: ALIAS };
+  V.meta.read = [...new Set(GROUPS.concat(SEASONS).map((g) => String(R[g].read || '')))].join(', ');
 
   R.port.cells.forEach((c) => {
     sources(c); prose(c.id, 'note', c.note);
@@ -141,16 +147,31 @@ async function build(over) {
   });
   V.burgundy = Object.keys(byYear).map((k) => byYear[k]).sort((a, b) => a.year-b.year);
 
-  V.meta.cells = GROUPS.reduce((n, g) => n + R[g].cells.length, 0);
-  V.meta.open = GROUPS.reduce((n, g) => n + (R[g].open || []).length, 0);
+  /* the seasons (codex79): the same rules as a Burgundy note, the place one the table knows, the id its key and year */
+  SEASONS.forEach((g) => R[g].cells.forEach((c) => {
+    sources(c); prose(c.id, 'weather', c.weather); prose(c.id, 'style', c.style);
+    if (c.judged !== JUDGED) fault('judged', c.id, 'not marked ' + JUDGED);
+    if (!c.weather || !c.style) fault('judged', c.id, 'a note without its weather and its style');
+    if (c.describes !== 'the season, not the bottle') fault('judged', c.id, 'not marked as the season, not the bottle');
+    const m = /^([a-z-]+)-(\d{4})$/.exec(c.id);
+    if (!m || Number(m[2]) !== Number(c.year) || !Object.prototype.hasOwnProperty.call(PLACES, m[1]) || PLACES[m[1]] !== c.place) { fault('judged', c.id, 'id, place and year disagree'); return; }
+    if (V.seasons.some((x) => x.id === c.id) || V.burgundy.some((b) => m[1] === 'burgundy-red' && b.year === Number(c.year) && b.red)) { fault('judged', c.id, 'a cell written twice'); return; }
+    V.seasons.push({ id: c.id, key: m[1], place: c.place, year: Number(c.year), weather: c.weather, style: c.style, judged: JUDGED, describes: c.describes, sources: c.sources.map(src) });
+  }));
+  V.seasons.sort((a, b) => (a.key < b.key ? -1 : a.key > b.key ? 1 : a.year - b.year));
+
+  V.meta.cells = GROUPS.concat(SEASONS).reduce((n, g) => n + R[g].cells.length, 0);
+  V.meta.open = GROUPS.concat(SEASONS).reduce((n, g) => n + (R[g].open || []).length, 0);
   const head = '/* The vintage table (codex78). Generated by .scripts/vintages/build-vintages.cjs from the research files under\n'
     + '   .scripts/vintages/research, read on ' + V.meta.read + '; do not edit by hand. Declared years are facts, each on two\n'
-    + '   sources; the Burgundy lines are the weather and the style of the season, as judged in 2026, not the bottle. */\n';
+    + '   sources; the Burgundy lines and the seasons (codex79) are the weather and the style of the season, as judged in 2026,\n'
+    + '   not the bottle. */\n';
   const body = 'var VINTAGES = {\n  meta: ' + JSON.stringify(V.meta) + ',\n  alias: ' + JSON.stringify(V.alias) + ',\n'
     + '  port: {\n    years: [\n' + V.port.years.map((x) => '      ' + JSON.stringify(x)).join(',\n') + '\n    ],\n'
     + '    quintas: [\n' + V.port.quintas.map((x) => '      ' + JSON.stringify(x)).join(',\n') + '\n    ]\n  },\n'
     + '  champagne: [\n' + V.champagne.map((x) => '    ' + JSON.stringify(x)).join(',\n') + '\n  ],\n'
-    + '  burgundy: [\n' + V.burgundy.map((x) => '    ' + JSON.stringify(x)).join(',\n') + '\n  ]\n};\n';
+    + '  burgundy: [\n' + V.burgundy.map((x) => '    ' + JSON.stringify(x)).join(',\n') + '\n  ],\n'
+    + '  seasons: [\n' + V.seasons.map((x) => '    ' + JSON.stringify(x)).join(',\n') + '\n  ]\n};\n';
   return { text: head + body, faults, linted: !!L, table: V };
 }
 
