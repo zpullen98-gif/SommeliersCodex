@@ -30,7 +30,7 @@ const fs = require('node:fs'), path = require('node:path'), url = require('node:
 const args = process.argv.slice(2);
 if (args.includes('--help')) { console.log('node .scripts/vintages/build-vintages.cjs [--check] [Codex root]\nWORLDTABLE_SRC names the WorldTable checkout (default ../WorldTable).'); process.exit(0); }
 const CHECK = args.includes('--check');
-const ROOT = path.resolve(args.find((a) => !a.startsWith('--')) || path.join(__dirname, '..', '..'));
+const ROOT = path.resolve(args.find((a) => a.charAt(0) !== '-') || path.join(__dirname, '..', '..'));
 const OUT_REL = 'js/data-vintages.js';
 const GROUPS = ['port', 'champagne', 'burgundy'];
 const RES = (g) => '.scripts/vintages/research/' + g + '.json';
@@ -77,7 +77,7 @@ async function build(over) {
   R.champagne.cells.forEach((c) => { houseNames.push(c.house); (c.years || []).forEach((y) => (y.cuvees || []).forEach((v) => houseNames.push(v))); });
   const houseFold = houseNames.map(fold);
   const living = L ? L.names.filter((n) => !houseFold.some((h) => new RegExp('(?<![\\p{L}])' + esc(n) + '(?![\\p{L}])', 'u').test(h))) : [];
-  const livingRe = living.length ? new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => b.length - a.length).map(esc).join('|') + ')(?![\\p{L}])', 'u') : null;
+  const livingRe = living.length ? new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => b.length-a.length).map(esc).join('|') + ')(?![\\p{L}])', 'u') : null;
   /* the prose a cell shows: every rule; a source: the dash alone */
   const prose = (id, field, t) => {
     if (t == null || t === '') return;
@@ -108,7 +108,7 @@ async function build(over) {
     sources(c); prose(c.id, 'note', c.note);
     if (c.wines) {
       (c.wines || []).forEach((w, i) => { prose(c.id, 'wines.' + i, w.wine); if (!Array.isArray(w.years) || !w.years.length) fault('houses', c.id, w.wine + ' has no years'); });
-      V.port.quintas.push({ id: c.id, house: c.house, wines: c.wines.map((w) => ({ wine: w.wine, years: w.years.slice().sort((a, b) => a - b) })), note: c.note || '', sources: c.sources.map(src) });
+      V.port.quintas.push({ id: c.id, house: c.house, wines: c.wines.map((w) => ({ wine: w.wine, years: w.years.slice().sort((a, b) => a-b) })), note: c.note || '', sources: c.sources.map(src) });
       return;
     }
     if (!Array.isArray(c.houses) || !c.houses.length) { fault('houses', c.id, 'a declared year without houses'); return; }
@@ -117,13 +117,13 @@ async function build(over) {
     support(c, c.support, c.houses);
     V.port.years.push({ id: c.id, year: Number(c.year), general: !!c.general, houses: c.houses.slice(), note: c.note || '', sources: c.sources.map(src) });
   });
-  V.port.years.sort((a, b) => a.year - b.year);
+  V.port.years.sort((a, b) => a.year-b.year);
 
   R.champagne.cells.forEach((c) => {
     sources(c); prose(c.id, 'house', c.house); prose(c.id, 'note', c.note);
     if (!Array.isArray(c.years) || !c.years.length) { fault('houses', c.id, 'a house without years'); return; }
     c.years.forEach((y) => { (y.cuvees || []).forEach((v) => prose(c.id, 'cuvee', v)); if (!(y.cuvees || []).length) fault('houses', c.id, y.year + ' without a cuvee'); support(c, y.support, y.cuvees || []); });
-    V.champagne.push({ id: c.id, house: c.house, years: c.years.map((y) => ({ year: Number(y.year), cuvees: y.cuvees.slice() })).sort((a, b) => a.year - b.year), sources: c.sources.map(src) });
+    V.champagne.push({ id: c.id, house: c.house, years: c.years.map((y) => ({ year: Number(y.year), cuvees: y.cuvees.slice() })).sort((a, b) => a.year-b.year), sources: c.sources.map(src) });
   });
   V.champagne.sort((a, b) => (fold(a.house).toLowerCase() < fold(b.house).toLowerCase() ? -1 : 1));
 
@@ -139,7 +139,7 @@ async function build(over) {
     if (y.weather !== c.weather) y.weatherWhite = c.weather;
     y[m[1]] = { id: c.id, style: c.style, sources: c.sources.map(src) };
   });
-  V.burgundy = Object.keys(byYear).map((k) => byYear[k]).sort((a, b) => a.year - b.year);
+  V.burgundy = Object.keys(byYear).map((k) => byYear[k]).sort((a, b) => a.year-b.year);
 
   V.meta.cells = GROUPS.reduce((n, g) => n + R[g].cells.length, 0);
   V.meta.open = GROUPS.reduce((n, g) => n + (R[g].open || []).length, 0);
