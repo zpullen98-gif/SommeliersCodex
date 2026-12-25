@@ -8612,7 +8612,7 @@ var WINE_PRODUCERS = [
     traps: [
       'Tinto Fino is Tempranillo under its Ribera name',
       'PSI buys grower fruit and is not a Pingus declassification',
-      'Sisseck is Danish and also consults at Hacienda Monasterio'
+      'The founder is Danish and also consults at Hacienda Monasterio'
     ]
   },
   {
@@ -11341,14 +11341,14 @@ var WINE_PRODUCERS = [
     holdings: 'Estate vineyards across Napa including Rutherford, Yountville, Calistoga and Carneros, farmed organically.',
     style: 'Chardonnay kept lean and citrus-driven with apple and lemon oil; reds savoury rather than sweet.',
     t: 'Grgich\'s Chardonnay line: apple, lemon oil, restraint learned at Montelena',
-    why: 'Miljenko Grgich made the Chateau Montelena Chardonnay that won the white flight in Paris in 1976, then founded this estate with Austin Hills in 1977. The name is the human link between the Paris story and a working Napa house.',
+    why: 'Miljenko Grgich made the Chateau Montelena Chardonnay that won the white flight in Paris in 1976, then founded this estate with a partner in 1977. The name is the human link between the Paris story and a working Napa house.',
     wines: [
       { n: 'Napa Valley Chardonnay', grape: 'Chardonnay', note: 'The house style that descends directly from the 1973 Montelena' },
       { n: 'Cabernet Sauvignon', grape: 'Cabernet Sauvignon', note: 'Rutherford-centred, firm and traditional' },
       { n: 'Fumé Blanc', grape: 'Sauvignon Blanc', note: 'The Mondavi-coined idiom, still in the range' }
     ],
     traps: [
-      'Hills refers to the Austin Hills partnership, not to a hillside vineyard',
+      'Hills refers to the partnership, not to a hillside vineyard',
       'Grgich made the winning wine at Montelena; the estate did not exist in 1976',
       'Grgich is Croatian-born, which examiners sometimes use as a distractor'
     ]
@@ -11754,7 +11754,7 @@ var WINE_PRODUCERS = [
     holdings: 'A small Syrah label made in Lompoc, with fruit from the grower-owned Bien Nacido vineyard of the Santa María Valley and from Rim Rock in the Arroyo Grande Valley.',
     style: 'Northern Rhône in register: black cherry, black pepper, smoked meat and olive, medium-bodied, with fine tannin and lively acid.',
     t: 'Cool Central Coast Syrah: pepper, smoked meat, olive on lively acid',
-    why: 'A husband and wife label, it makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to Moorman\'s Chardonnay at Sandhi.',
+    why: 'A husband and wife label, it makes cool-climate Syrah from Bien Nacido, the vineyard Qupé made a Syrah name, and it ties the Syrah story to the Chardonnay at Sandhi.',
     wines: [
       { n: 'Bien Nacido Vineyard Syrah', grape: 'Syrah', note: 'From the Santa María Valley grower\'s vineyard that Qupé made a name for cool-climate Syrah' },
       { n: 'Rim Rock Syrah', grape: 'Syrah', note: 'From the Arroyo Grande Valley' }

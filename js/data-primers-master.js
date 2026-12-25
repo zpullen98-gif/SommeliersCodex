@@ -41,7 +41,7 @@ exam:"Growths by commune, Sauternes' eleven premiers, Right Bank revisions and w
 facts:[
 ["The list by commune","Saint-Julien's five seconds; Pauillac's three firsts and Pichon split; Margaux's third growths; Saint-Estèphe's Cos and Montrose without a first."],
 ["Revision politics","Saint-Émilion revises each decade: 2022 left Pavie and Figeac as 'A' after Ausone, Cheval Blanc and Angélus withdrew. Pomerol has never classified anything."],
-["Vintages with character","1982 (Parker's making), 1989/1990 the twins, 2000, 2005, 2009 hedonistic versus 2010 classical, 2016; the failures 1992, 2013, the 2017 frost."],
+["Vintages with character","1982 (the vintage that made an American critic), 1989/1990 the twins, 2000, 2005, 2009 hedonistic versus 2010 classical, 2016; the failures 1992, 2013, the 2017 frost."],
 ["Commerce","Courtier takes ~2%; négociants distribute; en primeur is a futures bet; La Place now sells Opus One and Masseto."]],
 traps:[
 "Saying 'Saint-Émilion Grand Cru' as though it were a classification rank.",
@@ -106,7 +106,7 @@ exam:"Grape minimums, Provence's forgotten 1955 classification, Languedoc crus, 
 facts:[
 ["Minimums","Bandol at least 50% Mourvèdre and 18 months wood; Cahors at least 70% Malbec; Corbières-Boutenac at least 30% Carignan."],
 ["Forgotten classification","The Crus Classés des Côtes de Provence: 23 classified in 1955, 18 surviving, never revised. Palette is tiny, under 50 ha, and Château Simone makes about half of it; Crémade and Henri Bonnaud share the rest."],
-["Southwest","Madiran's Tannat and micro-oxygenation (Ducournau, early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
+["Southwest","Madiran's Tannat and micro-oxygenation (early 1990s); Jurançon's passerillage; Irouléguy's Basque terraces; Fronton's Négrette; Gaillac's Mauzac oddities."],
 ["Roussillon","Banyuls (rimage = early-bottled vintage), Maury, Rivesaltes with rancio in glass bonbonnes."]],
 traps:[
 "Attributing Jurançon's sweetness to botrytis.",
