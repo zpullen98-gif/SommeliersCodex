@@ -1672,7 +1672,7 @@ var WINE_PRODUCERS = [
     country: 'France, Burgundy and Beaujolais', r: 'Volnay', sub: 'Côte de Beaune',
     founded: '',
     holdings: 'Volnay Taillepieds and Champans, Pommard Rugiens and Pezerolles, with Côte de Nuits holdings acquired in 2005 including Vosne-Romanée Malconsorts, plus white vineyards at Puligny and Corton-Charlemagne.',
-    style: 'Austere and structured under Hubert de Montille, more supple under Etienne; whole clusters, low new oak, long ageing curve.',
+    style: 'Austere and structured under Hubert de Montille, more supple under the next generation; whole clusters, low new oak, long ageing curve.',
     t: 'Stern Volnay and Pommard: dried cherry, earth, tannin with no sugar-coating',
     why: 'Both Rugiens and Taillepieds stand in the standing argument over which premiers crus deserve promotion, and this estate owns them both.',
     wines: [
@@ -10625,7 +10625,7 @@ var WINE_PRODUCERS = [
     ],
     traps: [
       'G-Max carries no Grosse Lage or GG designation because no site is declared',
-      'The name honours two Kellers, a grandfather Georg and a son Maximilian, not a vineyard',
+      'The name honours two Kellers, a grandfather and a son, not a vineyard',
       'Rheinhessen\'s reputation for bulk sweet wine is historical; this is the region\'s current summit'
     ]
   },

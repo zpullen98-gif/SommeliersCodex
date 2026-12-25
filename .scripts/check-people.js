@@ -35,7 +35,10 @@ const BODIES = [
   ['primers', 'js/data-primers.js', 'PRIMERS'],
   ['intro primers', 'js/data-primers-intro.js', 'INTRO_PRIMERS'],
   ['advanced primers', 'js/data-primers-advanced.js', 'ADV_PRIMERS'],
-  ['master primers', 'js/data-primers-master.js', 'MASTER_PRIMERS']
+  ['master primers', 'js/data-primers-master.js', 'MASTER_PRIMERS'],
+  ['encyclopedia terroir', 'js/reference.js', 'TERROIR'],
+  ['encyclopedia producers', 'js/reference.js', 'PRODUCERS'],
+  ['encyclopedia grapes', 'js/reference.js', 'GRAPES']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -197,6 +200,8 @@ const MUTATIONS = [
   ['a living person in a Master primer', 'js/data-primers-master.js', 'var MASTER_PRIMERS=[', 'var MASTER_PRIMERS=[{"zz":"Robert Parker"},', 'the master primers name no living', ['data']],
   ['a living relative named by first name in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'run with his daughter Gaia'", 'the producers name no living', ['data']],
   ['a relative named after a first name in a Master question', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-x","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"Angelo\u2019s daughter Gaia led the return."},', 'the master name no living', ['data']],
+  ['a living person in the Encyclopedia', 'js/reference.js', 'var PRODUCERS=[', 'var PRODUCERS=[{p:"x",t:"Dirk Niepoort made it"},', 'the encyclopedia producers name no living', ['data']],
+  ['a judging word in the Encyclopedia', 'js/reference.js', 'var PRODUCERS=[', 'var PRODUCERS=[{p:"x",t:"the finest site"},', 'the encyclopedia producers carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
