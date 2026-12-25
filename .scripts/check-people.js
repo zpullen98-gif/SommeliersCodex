@@ -6,8 +6,8 @@
    both from there and keeps no copy of either.
 
    Every served Codex body is read string by string: the Library's producers, the four question banks (Introductory,
-   Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships and the CMS
-   questions. A body fails on a living person named (WorldTable's list where living and not a house's name, the
+   Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships, the CMS
+   questions and the vintage table (codex78). A body fails on a living person named (WorldTable's list where living and not a house's name, the
    flagship and Champagne lists the Codex keeps, and .scripts/people-codex.json for the names only the Codex carries),
    unless the name is a house's own (a Library producer, a flagship producer or wine, a Champagne house, or a name
    WorldTable marks houseName); and on a judging superlative by the WorldTable lint, less the plain uses ALLOW names.
@@ -38,7 +38,8 @@ const BODIES = [
   ['master primers', 'js/data-primers-master.js', 'MASTER_PRIMERS'],
   ['encyclopedia terroir', 'js/reference.js', 'TERROIR'],
   ['encyclopedia producers', 'js/reference.js', 'PRODUCERS'],
-  ['encyclopedia grapes', 'js/reference.js', 'GRAPES']
+  ['encyclopedia grapes', 'js/reference.js', 'GRAPES'],
+  ['vintages', 'js/data-vintages.js', 'VINTAGES']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -206,6 +207,8 @@ const MUTATIONS = [
   ['a judging word in the Encyclopedia terroir', 'js/reference.js', 'var TERROIR=[', 'var TERROIR=[{zz:"the finest site"},', 'the encyclopedia terroir carry no judging', ['data']],
   ['a living person in the Encyclopedia grapes', 'js/reference.js', 'var GRAPES=[', 'var GRAPES=[{zz:"Dirk Niepoort made it"},', 'the encyclopedia grapes name no living', ['data']],
   ['a judging word in the Encyclopedia grapes', 'js/reference.js', 'var GRAPES=[', 'var GRAPES=[{zz:"the finest site"},', 'the encyclopedia grapes carry no judging', ['data']],
+  ['a living person in a vintage note', 'js/data-vintages.js', '"style":"Ripe, rich and concentrated."', '"style":"Ripe, rich and concentrated, as Jancis Robinson wrote."', 'the vintages name no living', ['data']],
+  ['a judging word in a vintage note', 'js/data-vintages.js', '"style":"Ripe, rich and concentrated."', '"style":"Ripe, rich and concentrated: a legendary year."', 'the vintages carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
