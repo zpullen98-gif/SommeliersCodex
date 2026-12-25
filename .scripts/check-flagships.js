@@ -149,9 +149,10 @@ const WHOLE = {
    row 33): four say respellings follow the house's say dictionary (Bollinger, Egon Müller, Cheval des Andes, Pazo de
    Señorans), their fragments and the build, the words and ids otherwise as published. All four lines moved on 24
    December 2026 (codex77, row 31): judging words in the flagship fragments reworded through the build (years the
-   houses declare, a strong vintage, a heritage vineyard), the keys and ids as published. */
+   houses declare, a strong vintage, a heritage vineyard), the keys and ids as published. Wave one's records line moved
+   again with the widened lint (two "a great" phrases, Loire and Priorat), the keys and ids as published. */
 const PUBLISHED = {
-  one: { records: 'ba33997795176777ae1ee5110060628ea7209cd8843f43364709b714065ca0e7', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
+  one: { records: 'ce517394df205988be51639cc9ac1d1d7007fead01b1b4987bcae9daa264ab23', keys: '499df04baed82ab6d1a1645e84c210bf9c876fba178cc95d621377b477c0e67a' },
   A: { records: '47d1787a34d1937306a6cc20983c7c89a75e701b8b76ea48b43ad9ab412e77ba', keys: '89174abdd5e6ec11fb017acbea50fd8af60eb8eb32c1da514091d37fb7b7bff6' },
   B: { records: '38716ba875dae4c6d84431ef358a4a2b1cd396d33e59218841d27f5500087748', keys: 'c1438c1e3f2d88af99e4b16038884bc63d347b5733c38cb49d7670b4b190458d' },
   C: { records: '95f6816002104dbe2c0b207bae70964e3ad6892eaa1724c7c655a9fd8b909d82', keys: '4cb88684f7dcd5135f5a1474f22929e32aee1f1c84e9bbd411ed4c02ae4eeee3' }
@@ -1220,7 +1221,7 @@ function mutations() {
     ['a flagship key the ledger cannot find', 'js/codex58.js', '    if (v58IsQKey(k)) return v58QById(v58BareKey(k));\n', '', 'found by its key in its group'],
     ['a group climbing to Home', 'js/codex58.js', "  name: function (arg) { var g = v58Group(arg); return g ? g.title : v58W('tab'); },\n  parent: function () { return { view: 'flagships' }; }", "  name: function (arg) { var g = v58Group(arg); return g ? g.title : v58W('tab'); },\n  parent: function () { return { view: 'home' }; }", 'the parents: a house its group'],
     ['the cold address left unread', 'js/codex58.js', "    v32Apply(r, typeof v32CurState === 'function' ? v32CurState() : null);\n    V32.pend = 'replace';\n", '', 'each address answers cold'],
-    ['the two tags swapped in index.html', 'index.html', '<script src="js/data-flagships.js?v=5"></script>\n<script src="js/codex58.js?v=1"></script>', '<script src="js/codex58.js?v=1"></script>\n<script src="js/data-flagships.js?v=5"></script>', 'index.html loads js/data-flagships.js then js/codex58.js'],
+    ['the two tags swapped in index.html', 'index.html', '<script src="js/data-flagships.js?v=6"></script>\n<script src="js/codex58.js?v=1"></script>', '<script src="js/codex58.js?v=1"></script>\n<script src="js/data-flagships.js?v=6"></script>', 'index.html loads js/data-flagships.js then js/codex58.js'],
     ['the worker left at codex-v117', 'sw.js', "const CACHE = 'codex-v125';", "const CACHE = 'codex-v117';", 'sw.js is codex-v118 or later'],
     ['a let in the layer', 'js/codex58.js', 'var V58_SLOT = ', 'let V58_SLOT = ', 'declares with var and function only'],
     ['an unguarded wrapper', 'js/codex58.js', "if (typeof prodProfileView === 'function') {\n  var _v58ProfileView", "if (true) {\n  var _v58ProfileView", 'every wrapper'],

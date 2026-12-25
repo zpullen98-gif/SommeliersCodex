@@ -335,7 +335,7 @@ const MUTATIONS = [
   ['storage told as the opened bottle', L, "  open: /recork|reseal|return the bottle/i,", "  open: /recork|reseal|\\bkeep it (cold|cool)|return the bottle/i,", 'four service calls', ['page']],
   ['a sale with no price', L, " && !!v72Price(w); });", "; });", 'a past wine is never sold', ['page']],
   ['the tag left out of index.html', 'index.html', '<script src="js/codex72.js?v=1"></script>\n', '', 'index.html loads js/data-court-cocktails.js then js/codex72.js', ['static']],
-  ['the worker left at codex-v137', 'sw.js', "const CACHE = 'codex-v143';", "const CACHE = 'codex-v137';", 'sw.js is codex-v138 or later', ['static']],
+  ['the worker left at codex-v137', 'sw.js', "const CACHE = 'codex-v144';", "const CACHE = 'codex-v137';", 'sw.js is codex-v138 or later', ['static']],
   ['a dash in the words', L, "  doorName: 'The service practical',", "  doorName: 'The service practical " + String.fromCharCode(0x2014) + " seven stations',", 'codex72.js, its data file, its gate', ['static']],
   ['a let in the layer', L, "var V72_HEADS = [", "let V72_HEADS = [", 'codex72.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v72Render", "if (true) {\n  var _v72Render", 'codex72.js edits no earlier layer', ['static']],
