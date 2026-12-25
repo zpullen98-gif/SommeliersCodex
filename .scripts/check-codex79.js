@@ -65,7 +65,7 @@ const placeKey = (place, region, name) => {
   if (/^United States ~ (?:Cabernet Sauvignon|Pinot Noir|Other ~ Red)\b/.test(place)) {
     const napaNot = /\b(?:sonoma|alexander|knights|russian river|paso|santa|central coast|mendocino|oregon|washington|carneros)\b/;
     if (/(?:^| )napa valley$/.test(region) && !napaNot.test(region) && !napaNot.test(name)) return 'napa';
-    const sbNot = /\b(?:napa|sonoma|monterey|santa lucia|paso|mendocino|oregon|washington|santa cruz)\b/;
+    const sbNot = /\b(?:arroyo grande|edna|san luis obispo|napa|sonoma|monterey|santa lucia|paso|mendocino|oregon|washington|santa cruz)\b/;
     if (/\b(?:santa barbara county|sta rita hills|santa maria valley|ballard canyon|santa ynez valley|happy canyon)\b/.test(region) && !sbNot.test(region) && !sbNot.test(name)) return 'santa-barbara';
   }
   return '';
@@ -295,6 +295,8 @@ async function run(over, parts, shots) {
     });
     check('no note for a wrong year: every season a list row draws speaks of the row\'s own year', wrongYear.length === 0, ok(wrongYear.slice(0, 4)));
     check('no note for a wrong place: every season a list row draws is the one the gate reads from its section and its producer\'s region', wrongPlace.length === 0, ok(wrongPlace.slice(0, 4)));
+    const rim = LIST.entries.find((e) => /Piedrasassi "Rim Rock" Arroyo Grande/.test(String(e[3])));
+    check('a wine named for another area draws no season of its producer\'s region (Piedrasassi Rim Rock, Arroyo Grande Valley)', rim && !(drawn[rim[0]] && drawn[rim[0]].count), rim ? ok(drawn[rim[0]]) : 'row not found');
     check('every list row whose place and year match a season draws its one line, the hook saying the same, the weather folded beneath; worded as the season, not this bottle',
       missing.length === 0 && wordBad.length === 0 && Object.keys(keys).length === 7, ok({ keys, missing: missing.slice(0, 4), wordBad: wordBad.slice(0, 3) }));
     /* the n vintages door on every row */
@@ -405,6 +407,7 @@ const MUTATIONS = [
   ['the card without its seasons', L, "    if (row && typeof v78RowCell === 'function' && typeof v78NoteHtml === 'function') {", "    if (false) {", 'the vertical cards', ['page']],
   ['a note drawn for a wrong year', L, "  var sx = v79Seasons(), s = sx && key && year && v79Own(sx, key + '|' + year) ? sx[key + '|' + year] : null;", "  var y1 = String(Number(year) + 1), sx = v79Seasons(), s = sx && key && year && v79Own(sx, key + '|' + y1) ? sx[key + '|' + y1] : null;", 'no note for a wrong year', ['page']],
   ['a note drawn for a wrong place', L, "  if (/^France ~ Loire ~ Red ~ (?:Bourgueil|Chinon|Saumur-Champigny)$/.test(place)", "  if (/^France ~ Loire ~ /.test(place)", 'no note for a wrong place', ['page']],
+  ['an Arroyo Grande wine given its producer\'s Santa Barbara season', L, "var V79_SB_NOT = /\\b(?:arroyo grande|edna|san luis obispo|napa|", "var V79_SB_NOT = /\\b(?:napa|", 'a wine named for another area draws no season', ['page']],
   ['a white Burgundy given the red season', L, "  var m = /^France ~ Burgundy ~ Red ~ (.+)$/.exec(place);", "  var m = /^France ~ Burgundy ~ (?:Red|White) ~ (.+)$/.exec(place);", 'no note for a wrong place', ['page']],
   ['the seasons left off the list', L, "    try { return v79RowSeason(r); } catch (e) { return null; }", "    return null;", 'every list row whose place and year match a season', ['page']],
   ['the weather open', L, "(c.weather ? '<details class=\"v78-weather\"><summary>'", "(c.weather ? '<details open class=\"v78-weather\"><summary>'", 'every list row whose place and year match a season', ['page']],

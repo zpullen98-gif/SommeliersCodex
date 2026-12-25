@@ -35,7 +35,7 @@
 var V79_WORDS = {
   pageH: 'The verticals',
   pageSub: '{n} wines on the list in three vintages or more',
-  pageLead: 'A vertical is one wine the list holds in three vintages or more, from one section. The floor\'s twelve come first: the verticals with the most vintages under $250 a bottle. Every vertical follows, by section and by producer, its vintages oldest first.',
+  pageLead: 'A vertical is one wine the list holds in three vintages or more, from one section. The floor\'s twelve come first: the verticals with the most vintages under $250 a bottle, one a producer and spread across Burgundy, Bordeaux, California and the rest. Every vertical follows, by section and by producer, its vintages oldest first.',
   twelveH: 'The floor\'s twelve',
   twelveLead: 'The verticals guests order: the most vintages under $250 a 750 ml bottle, one a producer.',
   twelveMark: 'The floor\'s twelve',
@@ -141,7 +141,7 @@ var V79_LEFT_REGION = /\b(?:haut medoc|medoc|listrac medoc|moulis en medoc)\b/;
 var V79_RIGHT = /\b(?:pomerol|emilion|castillon|fronsac|cotes|superieur|entre deux mers|blaye|bourg)\b/;
 var V79_NAPA_NOT = /\b(?:sonoma|alexander|knights|russian river|paso|santa|central coast|mendocino|oregon|washington|carneros)\b/;
 var V79_SB = /\b(?:santa barbara county|sta rita hills|santa maria valley|ballard canyon|santa ynez valley|happy canyon)\b/;
-var V79_SB_NOT = /\b(?:napa|sonoma|monterey|santa lucia|paso|mendocino|oregon|washington|santa cruz)\b/;
+var V79_SB_NOT = /\b(?:arroyo grande|edna|san luis obispo|napa|sonoma|monterey|santa lucia|paso|mendocino|oregon|washington|santa cruz)\b/;
 /* The season's key of a place as the list prints it, with its producer's region and the row's name; '' when unsure. */
 function v79PlaceKey(place, region, name) {
   var m = /^France ~ Burgundy ~ Red ~ (.+)$/.exec(place);
