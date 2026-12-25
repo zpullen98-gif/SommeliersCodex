@@ -110,6 +110,8 @@ function findings(L, body, file, name) {
     L.praiseFaults(clean).forEach((w) => praise.push([p, w, t]));
     for (const m of fold(t).matchAll(L.re)) people.push([p, m[0], t]);
   }
+  /* The relative forms ("his son X"), by WorldTable's own lint. */
+  L.gate.relativeReport(strings.filter(([p]) => !SKIP.test(p)).map(([p, t]) => ({ body, who: p, at: p, text: t }))).forEach((m) => people.push([m, 'relative', '']));
   return { praise, people, strings: strings.length };
 }
 
@@ -193,6 +195,8 @@ const MUTATIONS = [
   ['a living person in an Advanced primer', 'js/data-primers-advanced.js', 'var ADV_PRIMERS=[', 'var ADV_PRIMERS=[{"zz":"Robert Parker"},', 'the advanced primers name no living', ['data']],
   ['a judging word in a Master primer', 'js/data-primers-master.js', 'var MASTER_PRIMERS=[', 'var MASTER_PRIMERS=[{"zz":"the finest site"},', 'the master primers carry no judging', ['data']],
   ['a living person in a Master primer', 'js/data-primers-master.js', 'var MASTER_PRIMERS=[', 'var MASTER_PRIMERS=[{"zz":"Robert Parker"},', 'the master primers name no living', ['data']],
+  ['a living relative named by first name in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'run with his daughter Gaia'", 'the producers name no living', ['data']],
+  ['a relative named after a first name in a Master question', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-x","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"Angelo\u2019s daughter Gaia led the return."},', 'the master name no living', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 

@@ -300,7 +300,7 @@ lead:"Dates, and then honesty. A Master-level South Africa answer acknowledges t
 exam:"Founding chronology, Pinotage's breeding, WO structure, Swartland and old-vine certification, Constantia, transformation.",
 facts:[
 ["Chronology","1659 first vintage; 1685 Constantia; 1925 Pinotage bred by Perold; 1973 WO; 1997 the KWV's statutory control ends."],
-["Old Vine Project","Certified Heritage Vineyards seal requires documented 35+ year vines with the planting date on the bottle, Rosa Kruger's registry."],
+["Old Vine Project","Certified Heritage Vineyards seal requires documented 35+ year vines with the planting date on the bottle, recorded in the project's registry."],
 ["Swartland","Dry-farmed bush vines on schist and granite; Sadie's Columella and Palladius; Mullineux bottling Syrah by soil type."],
 ["The ethical layer","The dop system's legacy, WIETA certification, equity schemes and black-owned brands: speak to it fluently."]],
 traps:[

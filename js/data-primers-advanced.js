@@ -112,7 +112,7 @@ exam:"Grape minimums by appellation, Provence rosé structure, the Languedoc's r
 facts:[
 ["Bandol","Mourvèdre at least 50% (usually far more), 18 months minimum in wood. Domaine Tempier is the reference."],
 ["Cahors","Malbec (Côt) at least 70%; iron, leather, drier grip than Mendoza's plush version."],
-["Madiran","Tannat, tamed by micro-oxygenation: invented here by Patrick Ducournau in the early 1990s."],
+["Madiran","Tannat, tamed by micro-oxygenation: invented here in the early 1990s."],
 ["Jurançon","Gros and Petit Manseng; moelleux from passerillage (on-vine raisining), never botrytis. Pacherenc du Vic-Bilh is the neighbour."],
 ["Languedoc risers","Pic Saint-Loup, Terrasses du Larzac, Faugères (schist), Saint-Chinian, La Clape, Corbières-Boutenac (at least 30% Carignan required), Fitou, Minervois La Livinière."],
 ["Roussillon VDN","Banyuls (rimage = early-bottled vintage style), Maury (Grenache; Grenat early-bottled, Tuilé oxidative), Rivesaltes (rancio in glass bonbonnes), Muscat de Rivesaltes."]],
