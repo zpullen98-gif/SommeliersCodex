@@ -82,7 +82,7 @@ async function lists(over) {
   const all = new Set([].concat(wtPeople.filter((p) => p.living && !p.houseName).map((p) => p.name), people.people.map((p) => p.name), fl, ch).map(fold));
   const dead = new Set((people.dead || []).map((p) => fold(p.name)));
   const living = [...all].filter((n) => !houseNamed.has(n) && !dead.has(n) && !houses.some((h) => new RegExp('(?<![\\p{L}])' + esc(n) + '(?![\\p{L}])', 'u').test(h)));
-  const re = new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => b.length - a.length).map(esc).join('|') + ')(?![\\p{L}])', 'gu');
+  const re = new RegExp('(?<![\\p{L}])(?:' + living.sort((a, b) => (b.length > a.length ? 1 : b.length < a.length ? -1 : 0)).map(esc).join('|') + ')(?![\\p{L}])', 'gu');
   return { praiseFaults: lint.praiseFaults, words: lint.PRAISE_WORDS, re, living, read };
 }
 
@@ -127,8 +127,8 @@ async function run(over) {
 }
 
 const MUTATIONS = [
-  ['a judging word in a producer', 'js/data-producers.js', '"p":"Château Coutet"', '"p":"Château Coutet","why2":"the finest Barsac"', 'the producers carry no judging', ['data']],
-  ['a living person in a producer', 'js/data-producers.js', '"p":"Château Coutet"', '"p":"Château Coutet","why2":"made by Christian Moueix"', 'the producers name no living', ['data']],
+  ['a judging word in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'the finest Barsac'", 'the producers carry no judging', ['data']],
+  ['a living person in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'made by Christian Moueix'", 'the producers name no living', ['data']],
   ['a judging word in an Intro question', 'js/data-intro.js', 'var INTRO_QUESTIONS=[', 'var INTRO_QUESTIONS=[{"id":"i-x","cat":"x","q":"Which is the most celebrated site?","opts":["a","b"],"a":0,"exp":"x"},', 'the intro carry no judging', ['data']],
   ['a living critic in an Intro question', 'js/data-intro.js', 'var INTRO_QUESTIONS=[', 'var INTRO_QUESTIONS=[{"id":"i-x","cat":"x","q":"Which critic is Robert Parker?","opts":["a","b"],"a":0,"exp":"x"},', 'the intro name no living', ['data']],
   ['a judging word in a Certified question', 'js/data-questions.js', 'var QUESTIONS=[', 'var QUESTIONS=[{"id":"c-x","cat":"x","q":"Name the cult estate.","opts":["a","b"],"a":0,"exp":"x"},', 'the certified carry no judging', ['data']],
@@ -145,8 +145,8 @@ const MUTATIONS = [
   ['a living person in a Champagne house', 'js/data-champagne.js', '"house":"', '"note2":"as Olivier Krug says","house":"', 'the champagne name no living', ['data']],
   ['a judging word in a flagship', 'js/data-flagships.js', '"producer":"', '"note2":"an iconic wine","producer":"', 'the flagships carry no judging', ['data']],
   ['a living person in a flagship', 'js/data-flagships.js', '"producer":"', '"note2":"Jean-Baptiste Lecaillon makes it","producer":"', 'the flagships name no living', ['data']],
-  ['a judging word in a CMS question', 'js/data-cms.js', '"exp":"', '"exp":"The finest site. ', 'the cms carry no judging', ['data']],
-  ['a living person in a CMS question', 'js/data-cms.js', '"exp":"', '"exp":"Nicolas Joly farms it, says Michel Rolland. ', 'the cms name no living', ['data']],
+  ['a judging word in a CMS question', 'js/data-cms.js', '"exp": "Each day', '"exp": "The finest site. Each day', 'the cms carry no judging', ['data']],
+  ['a living person in a CMS question', 'js/data-cms.js', '"exp": "Each day', '"exp": "Michel Rolland says so. Each day', 'the cms name no living', ['data']],
   ['a retired Master question dealt again', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-web6mt5j","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"x"},', 'the retired master', ['data']],
   ['a retired Advanced question dropped its why', 'js/data-advanced.js', '"retired":"2026-12-24","why":"', '"retired":"2026-12-24","whyNot":"', 'the retired advanced', ['data']],
   ['a retired bank read by a layer', 'js/codex76.js', 'var V76_VINTAGE_HOOK = null;', 'var V76_VINTAGE_HOOK = null; var V76_R = typeof ADV_RETIRED;', 'the retired advanced', ['data']],
