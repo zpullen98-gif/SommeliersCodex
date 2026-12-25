@@ -900,7 +900,7 @@ function mutations() {
     ['a key left an orphan in the ledger', 'js/codex59.js', '          if (left.length) orph[name] = left; else delete orph[name];\n', '', 'never an orphan in the ledger'],
     ['Present it keeping no mark', 'js/codex59.js', "    v59Sched('p', key, ok);\n", '', 'Present it: the house shown'],
     ['no door from Producers and flagships', 'js/codex59.js', "      var r = v59ForPick(f && f.key);\n      if (!r) return null;", "      return null;", 'a door from Producers and flagships'],
-    ['the two tags swapped in index.html', 'index.html', '<script src="js/data-champagne.js?v=2"></script>\n<script src="js/codex59.js?v=1"></script>', '<script src="js/codex59.js?v=1"></script>\n<script src="js/data-champagne.js?v=2"></script>', 'index.html loads js/data-champagne.js then js/codex59.js'],
+    ['the two tags swapped in index.html', 'index.html', '<script src="js/data-champagne.js?v=3"></script>\n<script src="js/codex59.js?v=1"></script>', '<script src="js/codex59.js?v=1"></script>\n<script src="js/data-champagne.js?v=3"></script>', 'index.html loads js/data-champagne.js then js/codex59.js'],
     ['a let in the layer', 'js/codex59.js', 'var V59_SLOT = ', 'let V59_SLOT = ', 'declares with var and function only'],
     ['an unguarded wrapper', 'js/codex59.js', "if (typeof v32CardFace === 'function') {\n  var _v59CardFace", "if (true) {\n  var _v59CardFace", 'every wrapper'],
     ['a selector outside .wrap', 'js/codex59.js', "'.wrap .v59-sec{", "'.v59-sec{", 'every selector of the v59-style element'],
