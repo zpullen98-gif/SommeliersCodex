@@ -68,6 +68,42 @@ codex55 the Wine Atlas tab and More's Library, codex56 the Wine Atlas as a cours
 codex57 the Grapes tab at the table, codex58 the producers and their flagships,
 codex59 the Champagne houses of the house tab, codex60 the past wine list: their sections follow).
 
+## The producers and the words (codex77, 24 December 2026)
+
+The review's wave 6d on the Codex side: rows 30 (living people) and 31 (judging superlatives) in every served body. No
+layer is drawn; the worker is `codex-v143` and `index.html` moved the `?v=` of each data file changed (data-producers,
+data-master, data-advanced, data-intro, data-questions, data-regions, data-flagships, data-cms, data-champagne). The
+pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-24T22:00:00.000Z`).
+
+- **The gate**: `.scripts/check-people.js` reads WorldTable's `tools/house/people.json` and the word list of its
+  `tools/house/praise-lint.mjs` (through `WORLDTABLE_SRC`, else `../WorldTable` beside the Codex root) and keeps no
+  copy of either, with the flagship and Champagne people lists and `.scripts/people-codex.json` (the living names only
+  the Codex carries, and a `dead` list of people another list holds as living whom two sources record as dead: John
+  Gladstones, Richard Smart). A name that is a house's own (a Library producer or wine, a flagship producer or wine, a
+  Champagne house, a WorldTable houseName) stands. It skips ids, category names, source titles, the grader's accept
+  lists and the Court's own guide as the CMS tab quotes it, and its `ALLOW` list names the plain senses the word list
+  reads as praise (the great majority, the Great Plain, a name's translation, a year the house judges exceptional, the
+  greatest share, the best chance, two sayings quoted as said). It fails on any body naming a listed living person or
+  carrying a judging word, and on a retired question dealt; `--report` prints the counts, `--list <body>` the findings;
+  one mutation or more per check, caught by name.
+- **The counts, judging words and living people, before and after**: producers 226 and 142 to 0 and 0; Introductory
+  144 and 2; Certified 77 and 2 (1 once Gladstones was found dead); Advanced 49 and 25; Master 72 and 22; regions 113;
+  grapes 0; Champagne 1; flagships 36; CMS 32; all now 0.
+- **The paths**: the Library, Master and Advanced by exact replacement asserted once inside each record; the rewrite
+  modules, then `build.py --all`, `ship.py --dry-run`, `ship.py`, `fix-accents.cjs`, `check-ids.py --logged
+  .scripts/review/applied-codex77.json` (one logged move), `check-regression.py` (0 lost), `check-cross-category.py`
+  (0 pairs); the region fragments then `build-regions.cjs` (1524 kept, `pin-ids.cjs --check`); the flagship, Champagne
+  and CMS fragments through their builds, the frozen keys files unchanged.
+- **The ids**: every reworded stem keeps its id. 66 rows join `PINNED_IDS` in `rewrite/lib.py`; the CMS gains
+  `.scripts/cms/pinned.json` (id to the stem as it now reads, read by `build-cms.cjs` and `check-cms.js`), seven stems.
+- **Retired, never deleted**: a question whose answer is a living person is kept whole with its id, a `retired` date
+  and a `why`, and never dealt: `m-aj8wnc3y` and `m-bsg27up0` in `MASTER_RETIRED` (after `m-web6mt5j`), `a-zqn7pble`
+  in the new `ADV_RETIRED` (`js/data-advanced.js`), `i-x6dl663k` in the new `INTRO_RETIRED` (`js/data-intro.js`, after
+  INTRO_QUESTIONS, which ship.py preserves). Each is replaced under a new minted id (`m-9tqx65f5`, `m-jy0qkoyy`,
+  `a-fje9ko9m`, `i-4qifh8dn`), so the banks keep 576, 720 and 1778.
+- **Pins moved**: the worker mutations of check-codex61 to 76 and check-winelist start from `codex-v143`; the swapped
+  tags mutations of check-champagne and check-flagships name the moved `?v=`; check-cms reads the CMS pins.
+
 ## The list and the rows (codex76, 24 December 2026)
 
 The review's wave 6c. `js/codex76.js`, loaded after codex75 and before boot (`?v=1`); the worker is `codex-v142`. It
