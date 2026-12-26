@@ -185,12 +185,12 @@ function v80Choices(card, step) {
   pool = (typeof shuffle === 'function') ? shuffle(pool.slice()) : pool.slice();
   if (step === 'growth') {
     var by = V80_POOL[card.deck + '|' + step].by, mine = card.c.classification;
-    pool.sort(function (a, b) { return (by[a].cl === mine ? 0 : 1) - (by[b].cl === mine ? 0 : 1); });
+    pool.sort(function (a, b) { return (by[a].cl === mine ? 0 : 1)-(by[b].cl === mine ? 0 : 1); });
   }
   var pick = right[Math.floor(Math.random() * right.length)];
   var opts = [pick].concat(pool.slice(0, 3));
-  if (step === 'place') opts.sort(function (a, b) { return v80PlaceN(a) - v80PlaceN(b); });
-  else if (step === 'level') opts.sort(function (a, b) { return v80LevelN(a) - v80LevelN(b); });
+  if (step === 'place') opts.sort(function (a, b) { return v80PlaceN(a)-v80PlaceN(b); });
+  else if (step === 'level') opts.sort(function (a, b) { return v80LevelN(a)-v80LevelN(b); });
   else if (typeof shuffle === 'function') opts = shuffle(opts);
   return { opts: opts, right: right };
 }
@@ -207,7 +207,7 @@ function v80Question(card, step) {
 }
 /* The state of the card showing, on the run: { id, n (its place in the run), steps, at, picks, choices }. */
 function v80State(run, card) {
-  var n = run.total - run.deck.length;
+  var n = run.total-run.deck.length;
   if (!run._v80 || run._v80.id !== card.id || run._v80.n !== n) {
     var steps = v80Steps(card);
     run._v80 = { id: card.id, n: n, steps: steps, at: 0, picks: [], choices: steps.map(function (s) { return v80Choices(card, s); }), ok: false };
@@ -243,7 +243,7 @@ function v80Pick(k) {
 /* =========== the card's faces =========== */
 
 function v80Eyebrow(card, run) {
-  return v80W('eyebrow', { deck: v80W(card.deck), k: Math.min(run.total, run.total - run.deck.length + 1), n: run.total });
+  return v80W('eyebrow', { deck: v80W(card.deck), k: Math.min(run.total, run.total-run.deck.length + 1), n: run.total });
 }
 function v80SecTitle(c) {
   var rows = v80Rows(), r = rows && v80Own(rows, String(c.i)) ? rows[String(c.i)] : null;
