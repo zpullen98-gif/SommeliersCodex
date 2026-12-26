@@ -249,11 +249,35 @@ function v80SecTitle(c) {
   var rows = v80Rows(), r = rows && v80Own(rows, String(c.i)) ? rows[String(c.i)] : null;
   return r && r.place ? String(r.place).split(/\s*~\s*/).join(', ') : '';
 }
+/* The name as the question shows it: the words that would give the answer away are masked (a rank, a Pradikat or a
+   dry term, and for Burgundy its level and any village of the deck); the answer shows the row whole. */
+var V80_MASK = {
+  burgundy: [/\b(?:1er|premier|grand)\s+cru\b/gi, /\b1er\b/gi],
+  bordeaux: [/(?:\b(?:1er|1st|2[\u00e8e]me|2nd|3[\u00e8e]me|3rd|4[\u00e8e]me|4th|5[\u00e8e]me|5th|premier|deuxi[\u00e8e]me|troisi[\u00e8e]me|quatri[\u00e8e]me|cinqui[\u00e8e]me)\s+)?(?:\bgrand\s+)?\bcru\s+class[\u00e9e]e?(?:\s+[AB]\b)?/gi, /\bsup[\u00e9e]rieur\b/gi],
+  germany: [/\b(?:trockenbeerenauslese|beerenauslese|sp[\u00e4a]tlese|auslese|kabinett|eiswein|gka|goldkapsel|halbtrocken|trocken|feinherb|gg)\b/gi, /\bgro(?:ss|\u00df)es\s+gew[\u00e4a]chs\b/gi]
+};
+var V80_VILLAGE_RE = { d: null, re: null };
+function v80VillageRe() {
+  var D = v80Data();
+  if (V80_VILLAGE_RE.d === D) return V80_VILLAGE_RE.re;
+  var seen = {}, list = [];
+  v80List(D && D.burgundy).forEach(function (c) { v80List(c.villages).forEach(function (v) { if (!v80Own(seen, v)) { seen[v] = 1; list.push(v); } }); });
+  list.sort(function (a, b) { return b.length-a.length; });
+  var re = list.length ? new RegExp('(?:' + list.map(function (v) { return v.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[-\s]+/g, '[-\\s]+'); }).join('|') + ')', 'gi') : null;
+  V80_VILLAGE_RE.d = D; V80_VILLAGE_RE.re = re;
+  return re;
+}
+function v80Masked(card) {
+  var s = String(card.c.name || '');
+  v80List(V80_MASK[card.deck]).forEach(function (re) { s = s.replace(re, '\u2026'); });
+  if (card.deck === 'burgundy') { var vr = v80VillageRe(); if (vr) s = s.replace(vr, '\u2026'); }
+  return s.replace(/\s+/g, ' ').replace(/(?:\u2026\s*){2,}/g, '\u2026 ').trim();
+}
 function v80FrontHtml(card, run) {
   var c = card.c, st = v80State(run, card), step = st.steps[st.at], ch = st.choices[st.at];
   var html = '<div class="card v28-front v80-face" id="v32-face" data-ld="' + v80Esc(card.id) + '" data-step="' + v80Esc(step) + '">'
     + '<p class="v28-eyebrow v28-ink">' + v80Esc(v80Eyebrow(card, run)) + '</p>'
-    + '<h3 class="v28-fname v80-name" tabindex="-1">' + v80Esc(c.name) + '</h3>'
+    + '<h3 class="v28-fname v80-name" tabindex="-1">' + v80Esc(v80Masked(card)) + '</h3>'
     + '<p class="v80-sub">' + v80Esc(c.vintage) + (c.bin ? ' \u00b7 ' + v80Esc(v80W('bin', { bin: c.bin })) : '') + '</p>';
   st.picks.forEach(function (p, i) { html += '<p class="v80-done">' + v80Esc(v80Question(card, st.steps[i])) + ' <b>' + v80Esc(p) + '</b></p>'; });
   html += '<p class="v80-q" id="v80-q">' + v80Esc(v80Question(card, step)) + '</p><div class="v80-opts" role="group" aria-labelledby="v80-q">';

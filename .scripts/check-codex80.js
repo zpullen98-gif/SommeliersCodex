@@ -193,7 +193,8 @@ async function run(over, parts, shots) {
     out.inDeck = run.cards.every((c) => !!byId[c.id]);
     for (let k = 0; k < a.plan.length && S._v32run.deck.length; k++) {
       const face = document.getElementById('v32-face'), id = face && face.getAttribute('data-ld'), c = byId[id];
-      const rec = { id, steps: [], ok: null, want: a.plan[k] };
+      const nm = face && face.querySelector('.v80-name');
+      const rec = { id, steps: [], ok: null, want: a.plan[k], front: nm ? nm.textContent : '' };
       if (!c) { out.cards.push(rec); break; }
       const steps = a.STEPS[deck].filter((s) => ANS(deck, c, s).length);
       const before = steps.map((s) => JSON.stringify(ST.q[qKey({ id: id + '-' + s })] || null));
@@ -285,10 +286,12 @@ async function run(over, parts, shots) {
       r.cards.forEach((x, k) => {
         if (!x.steps.every((s) => s.own && s.distinct && s.rights === 1 && s.opts.length >= 2 && !s.flip && s.shown === s.step)) choiceBad.push(d + ' ' + x.id + ' ' + ok(x.steps));
         if (!cardOk(x, x.want)) gradeBad.push(d + ' ' + k + ' ' + ok({ want: x.want, ok: x.ok, answers: x.answers, recs: x.recs }));
+        const gives = [].concat(x.c.praedikat || [], x.c.dry || [], x.c.villages || [], d === 'germany' ? [] : ['cru classe', 'premier cru', 'grand cru', '1er']).filter((t) => has(x.front, t));
+        if (!x.front || gives.length) choiceBad.push(d + ' ' + x.id + ' the name gives ' + gives.join(', ') + ': ' + x.front);
         if (!lineOk(x)) lineBad.push(d + ' ' + x.id + ' ' + x.line + ' ' + x.ref);
       });
     });
-    check('the choices are the deck\'s own answers: distinct, the answer file\'s right one among them, no Flip, on each drill', choiceBad.length === 0, ok(choiceBad.slice(0, 3)));
+    check('the choices are the deck\'s own answers: distinct, the answer file\'s right one among them, no Flip, the name shown masked of its answer, on each drill', choiceBad.length === 0, ok(choiceBad.slice(0, 3)));
     check('a right and a wrong answer: each drill marks a right pick right and a wrong one wrong, and records each question once under its ld- key', gradeBad.length === 0, ok(gradeBad.slice(0, 3)));
     check('the answer shows the row\'s own list line and price, and the reference it rests on', lineBad.length === 0, ok(lineBad.slice(0, 3)));
     const wide = Object.keys(rounds).map((d) => rounds[d].wide).concat(Object.keys(doors).map((k) => doors[k] ? doors[k].wide : 999));
@@ -387,6 +390,7 @@ const MUTATIONS = [
   ['the German regions without their door', L, "mosel: 'germany',", "moselx: 'germany',", 'the doors', ['page']],
   ['Back leaving for the full list', L, "return V80_FROM ? { view: V80_FROM.view, arg: V80_FROM.arg } : { view: 'fulllist' };", "return { view: 'fulllist' };", 'the doors', ['page']],
   ['a choice from outside the deck', L, "  var pool = v80Pool(card.deck, step).filter(", "  var pool = ['Pauillac', 'Kabinett', 'Margaux'].concat(v80Pool(card.deck, step)).filter(", 'the choices are the deck\'s own answers', ['page']],
+  ['the name shown whole', L, "v80Esc(v80Masked(card))", "v80Esc(c.name)", 'the choices are the deck\'s own answers', ['page']],
   ['the Flip button left on', L, "      html = html.replace(/<div class=\"v28-grade v32-ctrl\"><button type=\"button\" class=\"btn gold\" data-v32=\"flip\">[^<]*<\\/button><\\/div>/, '');\n", '', 'the choices are the deck\'s own answers', ['page']],
   ['a wrong pick marked right', L, "    var ok = st.choices[i].right.indexOf(st.picks[i]) >= 0;", "    var ok = true;", 'a right and a wrong answer', ['page']],
   ['the answer recorded twice', L, "    if (typeof v27RecordHouse === 'function') return v27RecordHouse(id, 'Our List', card.c.name, !!ok);", "    if (typeof v27RecordHouse === 'function') { v27RecordHouse(id, 'Our List', card.c.name, !!ok); return v27RecordHouse(id, 'Our List', card.c.name, !!ok); }", 'a right and a wrong answer', ['page']],
