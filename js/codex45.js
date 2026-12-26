@@ -67,7 +67,7 @@ v25MainName = function () {
 function v45SearchText(m) {
   var grapes = m.notes && m.notes.grapes ? m.notes.grapes : m.grapes;
   return v45Fold([m.title, v45CountryName(m.countryKey), m.summary, Array.isArray(grapes) ? grapes.join(' ') : grapes]
-    .concat(v45List(m.places).concat(v45List(m.areas), v45List(m.context)).map(function (p) { return p.name; })).join(' '));
+    .concat(v45List(m.places).map(function (p) { return p.name; })).join(' '));
 }
 function v45Filtered() {
   var tokens = v45Fold(V45.query).trim().split(/\s+/).filter(Boolean);
@@ -136,7 +136,7 @@ function v45ReadingActions(m) {
   var html = v45Button('All field maps', 'index');
   if (rec) {
     var key = rec.slug || (typeof v39CountryKey === 'function' ? v39CountryKey(rec) : m.countryKey);
-    html += v45Button('Read ' + (m.type === 'region' && !m.part ? m.title : rec.name || m.title) + ' in depth', m.type === 'region' ? 'reading' : 'country', key, true);
+    html += v45Button('Read ' + (m.type === 'region' ? m.title : rec.name || m.title) + ' in depth', m.type === 'region' ? 'reading' : 'country', key, true);
     if (v45List(rec.cards).length) html += v45Button('Recall cards', 'deck', 'region:' + key);
     if (v45List(rec.questions).length) html += v45Button('Region questions', 'drill', key);
   }
@@ -217,15 +217,6 @@ function v45SourcesHtml(m) {
     + (sources.length ? '<ul>' + sources.map(function (s) { return '<li>' + v45Link(s.title || s.url, s.url) + '</li>'; }).join('') + '</ul>' : '')
     + '</div></details>';
 }
-function v45PlaceNames(list) { return v45List(list).map(function (p) { return '<li>' + v45Esc(p.name) + '</li>'; }).join(''); }
-function v45AreasHtml(m) {
-  return v45List(m.areas).length ? '<h4>Areas</h4><p class="v45-small">Named in italics on the map, without a number.</p><ul>' + v45PlaceNames(m.areas) + '</ul>' : '';
-}
-function v45ContextHtml(m) {
-  return v45List(m.context).length ? '<details class="v45-context"><summary>Other towns</summary><p class="v45-small">Towns nearby that the lessons do not name. They are not drawn on the map.</p><ul>' + v45PlaceNames(m.context) + '</ul></details>' : '';
-}
-/* A region drawn in sheets (Burgundy) keeps its overview; each sheet is a map beside it. */
-function v45Parts(slug) { return v45Maps().filter(function (m) { return m.part && m.slug === slug; }); }
 function v45MapView() {
   var m = v45Map(S._v45map); if (!m) return v45IndexView();
   var places = v45List(m.places), notes = m.notes || {}, number = Math.min(3, places.length);
@@ -246,7 +237,7 @@ function v45MapView() {
       return '<li><span class="v45-place-number" aria-hidden="true">' + (i + 1) + '</span><div><h4><span class="sr-only">Location ' + (i + 1) + ': </span>'
         + v45Esc(p.name) + '</h4><p class="v45-coordinate">' + v45Esc((p.kind || 'Study location') + ' · ' + coordinate) + '</p>'
         + (p.note ? '<p>' + v45Esc(p.note) + '</p>' : '') + (v45Https(p.sourceUrl) ? '<p class="v45-place-source">' + v45Link('Location reference', p.sourceUrl) + '</p>' : '') + '</div></li>';
-    }).join('') + '</ol>' + v45AreasHtml(m) + v45ContextHtml(m) + '</section></div>'
+    }).join('') + '</ol></section></div>'
     + '<section class="v45-learning" aria-labelledby="v45-study-heading"><h3 id="v45-study-heading">From the landscape to the guest</h3>'
     + '<p>Read one section, close it and explain the idea in your own words. Then connect it to a bottle you know.</p><div id="v45-note-content">' + v45CourseContext(m) + v45NotesHtml(m) + '</div>'
     + '<section class="v45-rehearse"><h4>A short recall round</h4><ol><li>' + v45Esc(locate) + '</li>'
@@ -479,12 +470,6 @@ function v45DecorateReading() {
   var m = S.view === 'region' ? v45Map(S._v39region) : additions.length === 1 ? additions[0] : null;
   if (m) {
     var root = view.querySelector('.v39-article,.v39-country'), head = root && root.querySelector('.viewhead');
-    var parts = S.view === 'region' ? v45Parts(m.id) : [];
-    if (head && parts.length) {
-      var sheets = document.createElement('p'); sheets.className = 'v45-actions';
-      sheets.innerHTML = parts.map(function (part) { return v45Button(part.title, 'map', part.id); }).join('');
-      head.after(sheets);
-    }
     if (head) head.after(v45Door('Explore ' + m.title + ' on the map', 'Find the study locations, connect the growing conditions and rehearse a clear explanation for a guest.', m.id));
     if (S.view === 'country') {
       var subtitle = root && root.querySelector('.viewhead .sub');
