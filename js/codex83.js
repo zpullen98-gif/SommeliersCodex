@@ -341,7 +341,7 @@ function v83Choices(card) {
   return v83Shuffle([card.answer].concat(v83Shuffle(others).slice(0, 3)));
 }
 function v83State(run, card) {
-  var n = run.total - run.deck.length;
+  var n = run.total-run.deck.length;
   if (!run._v83 || run._v83.id !== card.id || run._v83.n !== n) run._v83 = { id: card.id, n: n, opts: v83Choices(card), pick: -1, ok: false };
   return run._v83;
 }
@@ -364,7 +364,7 @@ function v83Pick(k) {
   run.flip = true;
 }
 function v83DeckName(card) { return card.mode === 't' ? v83W('drillT') : v83W('drillB'); }
-function v83Eyebrow(card, run) { return v83W('eyebrow', { deck: v83DeckName(card), k: Math.min(run.total, run.total - run.deck.length + 1), n: run.total }); }
+function v83Eyebrow(card, run) { return v83W('eyebrow', { deck: v83DeckName(card), k: Math.min(run.total, run.total-run.deck.length + 1), n: run.total }); }
 function v83FrontHtml(card, run) {
   var st = v83State(run, card);
   var html = '<div class="card v28-front v83-face" id="v32-face" data-gt="' + v83Esc(card.id) + '" data-mode="' + card.mode + '">'

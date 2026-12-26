@@ -59,7 +59,7 @@ for (const e of list.entries) {
   }
   if (hit) { counts[hit]++; how[via]++; } else how.none++;
 }
-const ranked = court.map((s) => ({ slug: s, rows: counts[s] })).sort((a, b) => b.rows - a.rows || a.slug.localeCompare(b.slug));
+const ranked = court.map((s) => ({ slug: s, rows: counts[s] })).sort((a, b) => b.rows-a.rows || a.slug.localeCompare(b.slug));
 const out = {
   rule: 'The twelve of the Court\'s twenty with the most current wines on the house list.',
   method: 'One principal grape a current row (past rows never read): the row\'s own grape field, else the first grape of the house pack wine its card names, else a grape named in the row\'s name or section path, else the appellation rule in count-list.cjs (Burgundy red Pinot Noir, Burgundy white Chardonnay, Médoc and Graves Cabernet Sauvignon, Pomerol and Saint-Émilion Merlot, white Pessac-Léognan and Graves Sauvignon Blanc, and so on). Champagne and blends naming no grape are not counted.',

@@ -82,7 +82,7 @@ function lintGrape(slug, d) {
       const low = l.rungs.map((r) => fold(r.label)).reverse();
       const hit = rungs.map((r) => low.indexOf(fold(r.term))).filter((i) => i >= 0);
       if (hit.length < 2) out.push('tiers.ladder: fewer than two rung terms are labels of ' + t.ladder);
-      if (hit.some((v, i) => i && v <= hit[i - 1])) out.push('tiers.rungs: not in the order of ' + t.ladder + ', low rung first');
+      if (hit.some((v, i) => i && v <= hit[i-1])) out.push('tiers.rungs: not in the order of ' + t.ladder + ', low rung first');
     }
   }
   const arc = d.arc || [];
@@ -139,7 +139,7 @@ function main(args) {
   const first = JSON.parse(fs.readFileSync(path.join(DIR, 'twelve.json'), 'utf8')).twelve;
   const slugs = names.filter((n) => n !== 'blind' && n !== 'common');
   const place = (s) => (first.indexOf(s) < 0 ? first.length : first.indexOf(s));
-  slugs.sort((a, b) => place(a) - place(b) || a.localeCompare(b));
+  slugs.sort((a, b) => place(a)-place(b) || a.localeCompare(b));
   const grapes = {};
   slugs.forEach((s) => { const d = read(s); grapes[s] = { tiers: d.tiers, arc: d.arc, wrong: d.wrong }; });
   const data = { order: slugs, grapes, blind: has('blind') ? read('blind') : {}, common: has('common') ? read('common') : null };
