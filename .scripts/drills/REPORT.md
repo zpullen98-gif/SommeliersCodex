@@ -6,17 +6,18 @@ Built by `.scripts/drills/build-list-drills.cjs` into `js/data-list-drills.js` f
 
 | Deck | Cards | Of which |
 |---|---|---|
-| burgundy | 630 | grand cru 292, village 257, regional 74, premier cru 7 |
+| burgundy | 627 | grand cru 292, village 254, regional 74, premier cru 7 |
 | bordeaux | 209 | classified rows on the 1855 red, 1855 Sauternes and Barsac, Saint-Émilion 2022 premiers and Graves 1959 rosters |
 | germany | 66 | a Prädikat, a dry term, or both |
 
 ## Left out
 
-Burgundy, 469 of the rows on Burgundy pages:
+Burgundy, 472 of the rows on Burgundy pages:
 
 - 376 sit on a premier cru page and do not print the rank in the name. The brief counts a premier cru only where the name prints it. If the page heading is to count, set `PAGE_PRINTS_PREMIER = true` in the build and run it again. This is the one decision to take.
 - 46 on a page of several villages, 9 on the Mâconnais page, 27 Beaujolais.
 - 8 Côte de Nuits-Villages on the Bourgogne page, 2 Petit Chablis, 1 Clos des Ormes (may be a premier cru, not settled).
+- 3 more on village pages: Hubert Lamy "Derriere Chez Edouard" (a Saint-Aubin premier cru), Dubreuil-Fontaine "Clos Berthet" (a Pernand-Vergelesses premier cru), Kalin "Les Pierre Blanches" (may be Côte de Beaune, not Beaune).
 - Not counted above: up to 24 rows on half-bottle, large format and glass pages name a Burgundy wine, but the page gives no village.
 
 Bordeaux:
@@ -39,10 +40,9 @@ Germany: 16 print no Prädikat or dry term, 2 print Feinherb only. Austrian rows
 
 None. Every rank and style form on the Burgundy, Bordeaux and German rows is in `corrections.json`.
 
-## To check by eye
+## Village cards with a named climat
 
-These village cards carry a named climat. The list files each on a village page and the name prints no rank, so each is drilled as village. None was checked against a premier cru register, so a premier cru printed without its rank could be among them.
-
+These are drilled as village. On 26 December 2026 they were compared with the premier cru and village climat lists on the French Wikipedia appellation pages (for Pernand-Vergelesses, with the list of its eight premiers crus from a web search). None was found among the premiers crus; several are in neither list, and Chablis and Pernand-Vergelesses rest on the absence of the name from the premier cru list.
 - Alice et Olivier DeMoor "Bel Air et Clardy" (Chablis)
 - Alice et Olivier de Moor "L'Humeur du Temps" (Chablis)
 - Château de Béru "Clos de Beru Monopole" (Chablis)
@@ -64,7 +64,6 @@ These village cards carry a named climat. The list files each on a village page 
 - Jean- Marie Bouzereau "Les Narvaux" (Meursault)
 - Raymond Dupont-Fahn "Les Tillets" (Meursault)
 - Xavier Monnot "Le Limozin" (Meursault)
-- Domaine Hubert Lamy "Derriere Chez Edouard" (Saint-Aubin)
 - Domaine Hubert Lamy "La Princée" (Saint-Aubin)
 - Domaine Marc Colin "Les Enseignères" (Puligny-Montrachet)
 - François Carillon "Les Enseignères" (Puligny-Montrachet)
@@ -88,7 +87,6 @@ These village cards carry a named climat. The list files each on a village page 
 - Domaine Faiveley "Les Montroziers" (Nuits-Saint-Georges)
 - Domaine Jean Grivot "Les Charmois" (Nuits-Saint-Georges)
 - Domaine Mongeard-Mugneret "Les Plateaux" (Nuits-Saint-Georges)
-- Domaine Dubreuil-Fontaine "Clos Berthet" (Pernand-Vergelesses)
 - Domaine Ramonet "Les Belles Filles" (Pernand-Vergelesses)
 - Domaine du Pavillon "Les Grands Picotins" (Savigny-lès-Beaune)
 - Albert Bichot "Clos de l'Ermitage" (Beaune)
