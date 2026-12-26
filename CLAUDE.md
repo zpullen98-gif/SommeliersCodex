@@ -119,6 +119,8 @@ from the printed list with the hand map `corrections.json` and the rosters of `r
 is in `V80_WORDS`; its CSS is in `v80-style`. Its gate is `.scripts/check-codex80.js`; `check-people` reads the answer
 file as a body.
 
+- **One front, one answer:** a card whose masked name and vintage match another card's with a different answer is never
+  dealt (`v80Shared`), since its question would have two right answers; the answer file keeps it.
 - **Three drills** on codex32's card screen, decks `ld:burgundy`, `ld:bordeaux` and `ld:germany`, a round of ten (never
   asked first, then last missed): Burgundy asks a row's village, then its level; Bordeaux a chateau's growth on the
   roster the card names; Germany a row's Pradikat (or its dry term), then the Pradikat's place in the order. Choices are

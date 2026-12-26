@@ -326,12 +326,21 @@ async function run(over, parts, shots) {
     const pastDeal = await P.evaluate((e) => {
       const fake = { id: 'ld-00000000ff', i: e[0], name: e[3], vintage: String(e[4]), price: e[5], size: e[6], bin: String(e[2]), level: 'regional', villages: [], region: 'Bourgogne', ref: 'burgundy-grand-cru' };
       LIST_DRILLS.burgundy.push(fake);
+      const keep = window.v80Shared; window.v80Shared = () => ({});
       let dealt = v80Cards('burgundy').some((c) => c.id === fake.id) ? 1 : 0;
       for (let k = 0; k < 40; k++) if (v80Round('burgundy').some((c) => c.id === fake.id)) dealt++;
+      window.v80Shared = keep;
       LIST_DRILLS.burgundy.pop();
-      return { dealt, n: v80Cards('burgundy').length, all: LIST_DRILLS.burgundy.length };
+      return { dealt, n: v80Cards('burgundy').length, all: LIST_DRILLS.burgundy.length, shared: Object.keys(v80Shared('burgundy')).length };
     }, pastRow);
-    check('a past row is never dealt: a card bearing a past row\'s line is never in a deck nor a round, and every current card is', pastRow && pastDeal.dealt === 0 && pastDeal.n === pastDeal.all, ok({ pastDeal, pastRow }));
+    check('a past row is never dealt: a card bearing a past row\'s line is never in a deck nor a round, and every current card with a front of its own is', pastRow && pastDeal.dealt === 0 && pastDeal.n === pastDeal.all-pastDeal.shared, ok({ pastDeal, pastRow }));
+    /* one front, one answer: no two dealt cards show the same masked name and vintage with different answers */
+    const fronts = await P.evaluate(() => ['burgundy', 'bordeaux', 'germany'].map((d) => {
+      const by = {}; let clash = 0;
+      v80Cards(d).forEach((x) => { const k = v80Masked(x).toLowerCase() + '|' + x.c.vintage; const s = v80Sig(x.c); if (by[k] && by[k] !== s) clash++; by[k] = by[k] || s; });
+      return { d, n: v80Cards(d).length, clash, faiveley: v80Cards(d).filter((x) => /^Domaine Faiveley$/.test(v80Masked(x)) && x.c.vintage === '2022').length };
+    })).catch((e) => [{ err: e.message }]);
+    check('one front, one answer: no dealt card shares its masked name and vintage with a card of another answer (Domaine Faiveley 2022 not dealt)', fronts.every((f) => f.n > 0 && f.clash === 0) && fronts[0].faiveley === 0, ok({ fronts }));
     const t1 = await tally(P);
     /* a device with study records: the bars, the levels and the sitting card unchanged after a drill */
     await P.evaluate(() => {
@@ -363,6 +372,7 @@ const MUTATIONS = [
   ['the tags left out of index.html', 'index.html', '<script src="js/codex80.js?v=1"></script>\n', '', 'index.html loads js/data-list-drills.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex80.js',\n", '', 'sw.js lists ./js/data-list-drills.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-list-drills.js',\n", '', 'sw.js lists ./js/data-list-drills.js', ['static']],
+  ['cards sharing a front with another answer dealt', 'js/codex80.js', "    if (Object.keys(sigs).length > 1) g.forEach(function (c) { ids[c.id] = 1; });", "    if (false) g.forEach(function (c) { ids[c.id] = 1; });", 'one front, one answer', ['page']],
   ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v147';", "const CACHE = 'codex-v146';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  next: 'Next',", "  next: 'Next " + String.fromCharCode(0x2014) + " on',", 'codex80.js, its gate and its build', ['static']],
   ['a let in the layer', L, "var V80_ROUND = 10;", "let V80_ROUND = 10;", 'codex80.js declares with var and function only', ['static']],

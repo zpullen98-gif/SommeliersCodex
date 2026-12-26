@@ -120,7 +120,28 @@ function v80Dealable(c) {
 function v80Cards(deck) {
   var D = v80Data();
   if (!D || V80_DECKS.indexOf(deck) < 0) return [];
-  return v80List(D[deck]).filter(v80Dealable).map(function (c) { return { kind: 'ld', id: c.id, deck: deck, c: c }; });
+  var shared = v80Shared(deck);
+  return v80List(D[deck]).filter(function (c) { return !v80Own(shared, c.id) && v80Dealable(c); }).map(function (c) { return { kind: 'ld', id: c.id, deck: deck, c: c }; });
+}
+/* A card whose front (its masked name and vintage) is the same as another card's with a different answer is never
+   dealt: one front, one right answer. Kept per deck and per answer file. */
+var V80_SHARED = {};
+function v80Sig(c) { return JSON.stringify([c.level || null, v80List(c.villages), c.growth || null, c.classification || null, c.praedikat || null, c.dry || null, c.place || null]); }
+function v80Shared(deck) {
+  var D = v80Data(), list = v80List(D && D[deck]), memo = V80_SHARED[deck];
+  if (memo && memo.d === D && memo.n === list.length) return memo.ids;
+  var by = {}, ids = {};
+  list.forEach(function (c) {
+    var k = v80Masked({ deck: deck, c: c }).toLowerCase() + '|' + String(c.vintage);
+    (by[k] = by[k] || []).push(c);
+  });
+  Object.keys(by).forEach(function (k) {
+    var g = by[k], sigs = {};
+    g.forEach(function (c) { sigs[v80Sig(c)] = 1; });
+    if (Object.keys(sigs).length > 1) g.forEach(function (c) { ids[c.id] = 1; });
+  });
+  V80_SHARED[deck] = { d: D, n: list.length, ids: ids };
+  return ids;
 }
 function v80Key(id) {
   var q = { id: id, cat: 'Our List', q: id };
