@@ -541,7 +541,7 @@ const MUTATIONS = [
   ['the tags left out of index.html', 'index.html', '<script src="js/codex81.js?v=1"></script>\n', '', 'index.html loads js/data-ladders.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex81.js',\n", '', 'sw.js lists ./js/data-ladders.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-ladders.js',\n", '', 'sw.js lists ./js/data-ladders.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v149';", "const CACHE = 'codex-v147';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v150';", "const CACHE = 'codex-v147';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  next: 'Next',", "  next: 'Next " + String.fromCharCode(0x2014) + " on',", 'codex81.js, its gate and its build', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'codex81.js, its gate and its build', ['static']],
   ['a dash in the build', BT, '/* build-ladders: the classification ladders', '/* build-ladders ' + String.fromCharCode(45, 45) + ' the classification ladders', 'codex81.js, its gate and its build', ['static']],

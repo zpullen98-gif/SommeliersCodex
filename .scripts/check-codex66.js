@@ -169,7 +169,7 @@ async function run(over, parts, shots) {
 const L = 'js/codex66.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex66.js?v=1"></script>\n', '', 'index.html loads js/data-find-facets.js', ['static']],
-  ['the worker left at codex-v131', 'sw.js', "const CACHE = 'codex-v149';", "const CACHE = 'codex-v131';", 'sw.js is codex-v132 or later', ['static']],
+  ['the worker left at codex-v131', 'sw.js', "const CACHE = 'codex-v150';", "const CACHE = 'codex-v131';", 'sw.js is codex-v132 or later', ['static']],
   ['a dash in the words', L, "  find: 'Find',", "  find: 'Find " + String.fromCharCode(0x2014) + " now',", 'codex66.js: no dash of any spelling', ['static']],
   ['a let in the layer', L, "var V66_FACET_ROWS = null;", "let V66_FACET_ROWS = null;", 'codex66.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v32MoreHtml === 'function') {\n  var _v66MoreHtml", "if (true) {\n  var _v66MoreHtml", 'codex66.js edits no earlier layer', ['static']],

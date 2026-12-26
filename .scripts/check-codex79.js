@@ -376,7 +376,7 @@ const MUTATIONS = [
   ['the tags left out of index.html', 'index.html', '<script src="js/codex79.js?v=1"></script>\n', '', 'index.html loads js/data-verticals.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex79.js',\n", '', 'sw.js lists ./js/data-verticals.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-verticals.js',\n", '', 'sw.js lists ./js/data-verticals.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v149';", "const CACHE = 'codex-v145';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v150';", "const CACHE = 'codex-v145';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  bin: 'Bin {bin}',", "  bin: 'Bin " + String.fromCharCode(0x2014) + " {bin}',", 'codex79.js, its gate and the two builds', ['static']],
   ['a let in the layer', L, "var V79_VIEW = 'verticals', V79_CARD = 'vertical';", "let V79_VIEW = 'verticals', V79_CARD = 'vertical';", 'codex79.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v78RowCell === 'function') {\n  var _v79RowCell", "if (true) {\n  var _v79RowCell", 'codex79.js edits no earlier layer', ['static']],

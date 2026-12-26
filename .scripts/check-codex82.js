@@ -366,7 +366,7 @@ const L = 'js/codex82.js', DT = 'js/data-field-atlas.js', G = '.scripts/check-co
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex82.js?v=1"></script>\n', '', 'index.html loads js/codex82.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex82.js',\n", '', 'sw.js lists ./js/codex82.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v149';", "const CACHE = 'codex-v148';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v150';", "const CACHE = 'codex-v148';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  overview: 'Overview',", "  overview: 'Overview " + String.fromCharCode(0x2014) + " all',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BT, '/* Deterministic supplemental maps.', '/* Deterministic supplemental maps ' + String.fromCharCode(45, 45) + ' ', 'no dash', ['static']],
