@@ -22,14 +22,14 @@
       folded beneath its heading, and codex68's chips gain one chip for each
       section drawn, after Structure. A grape with nothing here draws none.
    2. TWO DRILLS on codex32's card screen: Which tier does this term name
-      (gt:t) and Which grape does this blind tell describe (gt:b), a round
+      (gtr:t) and Which grape does this blind tell describe (gtr:b), a round
       of ten. A card whose front another card shares with a different
       answer is never dealt.
    3. FIND: the word tier, a rung's term (Spatlese, Gran Selezione) and the
       words blind tell reach the right grape's section, opened in place.
 
-   THE STORE. A drill answer is recorded with statRecord under its gt- card
-   id; codex27's house key test is widened to the gt- prefix, so no level,
+   THE STORE. A drill answer is recorded with statRecord under its gtr- card
+   id; codex27's house key test is widened to the gtr- prefix, so no level,
    no Court bar and no sitting card counts it and no spaced review deals it
    (codex70's house drill rule). No wine of the list is drawn but through
    codex81's count, so no past wine is ever drawn, and the stored level is
@@ -147,7 +147,7 @@ function v83TiersHtml(slug) {
       body += '<ul class="v25rows v32rows v83-ladder"><li><button type="button" class="v25row" data-v81="ladder" data-id="' + v83Esc(l.id) + '" id="v83-ladderdoor"><span class="v25row-name">' + v83Esc(v83W('ladderDoor', { name: l.name })) + '</span><span class="v25row-line">' + v83Esc(v83W('ladderLine'))
         + (n ? ' \u00b7 <span class="v83-on" data-n="' + n + '">' + v83Esc(v83OnList(n)) + '</span>' : '') + '</span></button></li></ul>';
     }
-    body += v83DrillRow('gt:t', 'drillT', 'drillTLine');
+    body += v83DrillRow('gtr:t', 'drillT', 'drillTLine');
   }
   return v83Sec('v83-tiers', v83W('tiersH'), body);
 }
@@ -190,7 +190,7 @@ function v83BlindHtml(slug) {
   if (!b || !v83Str(b.tell)) return '';
   var body = '<p class="v83-sub">' + v83Esc(v83W('blindLine', { name: v83Name(slug) })) + '</p><p class="v83-tell">' + v83Esc(b.tell) + '</p>';
   if (v83List(b.grid).length) body += '<h4 class="v83-h4">' + v83Esc(v83W('gridH')) + '</h4><ul class="v83-grid">' + v83List(b.grid).map(function (x) { return '<li>' + v83Esc(v83GridLine(x)) + '</li>'; }).join('') + '</ul>';
-  body += v83DrillRow('gt:b', 'drillB', 'drillBLine');
+  body += v83DrillRow('gtr:b', 'drillB', 'drillBLine');
   return v83Sec('v83-blind', v83W('blindH'), body);
 }
 var V83_SECS = [['v83-tiers', 'cTiers', v83TiersHtml], ['v83-arc', 'cArc', v83ArcHtml], ['v83-wrong', 'cWrong', v83WrongHtml], ['v83-blind', 'cBlind', v83BlindHtml]];
@@ -268,8 +268,8 @@ function v83FindHtml(q) {
   }
   if (!hits.length) return '';
   var drills = '';
-  if (tierWord && v83Cards('gt:t').length) drills += '<li><button type="button" class="secbtn" data-v83="deal" data-deck="gt:t"><span>' + v83Esc(v83W('drillT')) + '</span><span class="n">' + v83Esc(v83W('findDrill')) + '</span></button></li>';
-  if (blindWord && v83Cards('gt:b').length) drills += '<li><button type="button" class="secbtn" data-v83="deal" data-deck="gt:b"><span>' + v83Esc(v83W('drillB')) + '</span><span class="n">' + v83Esc(v83W('findDrill')) + '</span></button></li>';
+  if (tierWord && v83Cards('gtr:t').length) drills += '<li><button type="button" class="secbtn" data-v83="deal" data-deck="gtr:t"><span>' + v83Esc(v83W('drillT')) + '</span><span class="n">' + v83Esc(v83W('findDrill')) + '</span></button></li>';
+  if (blindWord && v83Cards('gtr:b').length) drills += '<li><button type="button" class="secbtn" data-v83="deal" data-deck="gtr:b"><span>' + v83Esc(v83W('drillB')) + '</span><span class="n">' + v83Esc(v83W('findDrill')) + '</span></button></li>';
   return '<section class="v83-find" id="v83-find"><h3 class="secgroup">' + v83Esc(v83W('findH')) + '</h3><ul class="v32hits">' + hits.join('') + drills + '</ul></section>';
 }
 if (typeof v32SearchResults === 'function') {
@@ -283,13 +283,13 @@ if (typeof v32SearchResults === 'function') {
 
 /* =========== 2. the drills =========== */
 
-var V83_DECK_RE = /^gt:(t|b)$/;
+var V83_DECK_RE = /^gtr:(t|b)$/;
 var V83_ROUND = 10;
 function v83DeckOf(id) { var m = V83_DECK_RE.exec(String(id || '')); return m ? { kind: m[1] } : null; }
 function v83IsHouseId(k) {
   if (typeof k !== 'string') return false;
   var bare = k.indexOf('|') > -1 ? k.slice(k.indexOf('|') + 1) : k;
-  return /^gt-(?:t-[a-z0-9-]+-[0-9]+|b-[a-z0-9-]+)$/.test(bare);
+  return /^gtr-(?:t-[a-z0-9-]+-[0-9]+|b-[a-z0-9-]+)$/.test(bare);
 }
 /* every card the data makes, before the one front, one answer rule */
 function v83AllCards(kind) {
@@ -299,14 +299,14 @@ function v83AllCards(kind) {
       var rungs = v83List(v83Grape(s).tiers && v83Grape(s).tiers.rungs);
       if (rungs.length < 2) return;
       rungs.forEach(function (r, i) {
-        out.push({ kind: 'gt', mode: 't', id: 'gt-t-' + s + '-' + i, slug: s, rung: i, front: v83Term(r.term), answer: v83Str(r.means), choices: rungs.map(function (x) { return v83Str(x.means); }) });
+        out.push({ kind: 'gtr', mode: 't', id: 'gtr-t-' + s + '-' + i, slug: s, rung: i, front: v83Term(r.term), answer: v83Str(r.means), choices: rungs.map(function (x) { return v83Str(x.means); }) });
       });
     });
   } else {
     v83BlindOrder().forEach(function (s) {
       var b = v83Blind(s);
       if (!b || !v83Str(b.tell)) return;
-      out.push({ kind: 'gt', mode: 'b', id: 'gt-b-' + s, slug: s, front: v83Str(b.tell), answer: v83Name(s) });
+      out.push({ kind: 'gtr', mode: 'b', id: 'gtr-b-' + s, slug: s, front: v83Str(b.tell), answer: v83Name(s) });
     });
   }
   return out;
@@ -362,7 +362,7 @@ function v83Record(card, ok) {
 function v83RunCard() { var run = (typeof S !== 'undefined' && S) ? S._v32run : null; return run && run.v32 && run.deck.length && v83DeckOf(run.deckId) ? run.cards[run.deck[0]] : null; }
 function v83Pick(k) {
   var run = S._v32run, card = v83RunCard();
-  if (!card || card.kind !== 'gt' || run.flip) return;
+  if (!card || card.kind !== 'gtr' || run.flip) return;
   var st = v83State(run, card);
   if (k < 0 || k >= st.opts.length) return;
   st.pick = k;
@@ -396,7 +396,7 @@ function v83BackHtml(card, run) {
 if (typeof v32CardFace === 'function') {
   var _v83CardFace = v32CardFace;
   v32CardFace = function (c, run) {
-    if (c && c.kind === 'gt') { try { return run && run.flip ? v83BackHtml(c, run) : v83FrontHtml(c, run); } catch (e) { return ''; } }
+    if (c && c.kind === 'gtr') { try { return run && run.flip ? v83BackHtml(c, run) : v83FrontHtml(c, run); } catch (e) { return ''; } }
     return _v83CardFace.apply(this, arguments);
   };
 }
@@ -422,7 +422,7 @@ if (typeof v32DeckDef === 'function') {
   v32DeckDef = function (id) {
     var d = v83DeckOf(id);
     if (!d) return _v83DeckDef.apply(this, arguments);
-    var def = { id: String(id), name: d.kind === 't' ? v83W('drillT') : v83W('drillB'), cards: [], kind: 'gt', learnt: 0 };
+    var def = { id: String(id), name: d.kind === 't' ? v83W('drillT') : v83W('drillB'), cards: [], kind: 'gtr', learnt: 0 };
     try { def.cards = v83Cards(id); def.learnt = def.cards.filter(function (c) { var r = v83Rec(c.id); return !!(r && Number(r.s) >= 1); }).length; } catch (e) { def.cards = []; }
     return def;
   };
@@ -434,7 +434,7 @@ function v83Start(deckId) {
   return v32StartRun(deckId, { cards: cards, push: true, keepOrder: true });
 }
 
-/* =========== the house drill rule, widened to the gt- keys =========== */
+/* =========== the house drill rule, widened to the gtr- keys =========== */
 
 if (typeof v27IsHouseKey === 'function') {
   var _v83IsHouseKey = v27IsHouseKey;

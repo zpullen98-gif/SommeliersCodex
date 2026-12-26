@@ -157,8 +157,10 @@ async function run(over, parts, shots) {
         regions.every((r) => r.n === 1 && r.places > 0 && r.unique === r.places && r.sorted && r.all && r.oldShown === 0), ok(regions));
       check('At our tables: every served dish whose pairing names one of the grape\'s wines on our list, beside On our list, and a past dish never (Agnolotti del Plin, Lamb Shank en Cro\u00fbte, Cherries Jubilee and The Snickers served)',
         tables.every((t) => t.same && t.past.length === 0 && t.beside) && tables.find((t) => t.s === 'chardonnay').drawn > 0 && every.n > 0 && every.bad.length === 0 && every.served.length === 4, ok({ tables, every }));
+      /* codex68's own five: codex83 adds a chip after Structure for each grape tier section it draws (codex83, 26 December 2026) */
+      const own = (c) => c.list.filter((id) => !/^v83-/.test(id));
       check('five sticky chips: each lands on a section drawn and filled, every filled section has its chip, and a chip whose section is empty is not drawn',
-        chips.every((c) => c.bad.length === 0 && c.missing.length === 0 && c.sticky === 'sticky' && c.oldHidden && c.list.length >= 3) && chips[1].list.length === 5 && chips[3].list.length < 5, ok(chips));
+        chips.every((c) => c.bad.length === 0 && c.missing.length === 0 && c.sticky === 'sticky' && c.oldHidden && c.list.length >= 3) && own(chips[1]).length === 5 && own(chips[3]).length < 5, ok(chips));
       /* the chip lands under the sticky row */
       await go(P, '#/v/grape/chardonnay');
       await P.evaluate(() => document.querySelector('#v68-chips [data-to="v68-regions"]').click()); await P.waitForTimeout(250);

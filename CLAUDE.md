@@ -126,9 +126,9 @@ earlier layer and no data body; its wrappers (`v68GrapePage`, `v32SearchResults`
   codex81's own "n on our list", never a second count), The ageing arc (young, developing, mature: the grape, not the
   bottle), What can go wrong (In the glass, then At service) and The blind tell (the twenty alone). Each folded beneath
   its heading; codex68's chips gain one after Structure for each section drawn.
-- **The drills**: Which tier does this term name (`gt:t`) and Which grape does this blind tell describe (`gt:b`), a
+- **The drills**: Which tier does this term name (`gtr:t`) and Which grape does this blind tell describe (`gtr:b`), a
   round of ten on codex32's card screen. A card whose front another card shares with a different answer (Premier Cru,
-  Grand Cru, Riserva) is never dealt. Answers are recorded under `gt-` ids, which codex27's house key test now reads as
+  Grand Cru, Riserva) is never dealt. Answers are recorded under `gtr-` ids (the grape table keeps `gt-` as its own, as check-grapes-table requires), which codex27's house key test now reads as
   house drills: no level, Court bar or sitting card counts them (codex70's rule).
 - **Find**: the word tier, a rung's term (Spätlese, Gran Selezione) and the words blind tell open the right grape's
   section.

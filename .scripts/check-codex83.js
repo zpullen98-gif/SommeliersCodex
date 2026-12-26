@@ -142,6 +142,8 @@ async function run(over, parts, shots) {
     const wp = w.split('\n').map(D.voiceProblems).filter((p) => p.length).map((p) => p.join(', '));
     check('every word codex83 shows is V83_WORDS\'s, with no ranking word and no score',
       w.length > 0 && wp.length === 0 && !RANK.test(w) && !BV.SCORE.test(w), wp.join('; ') + ' ' + ((w.match(RANK) || w.match(BV.SCORE) || [])[0] || ''));
+    check('gt- stays the grape table\'s: the drills mint gtr- ids and the layer names no gt- id or prefix (check-grapes-table\'s rule)',
+      !/\bgt-[0-9a-z]{8}\b|["'`]gt-|\^gt-/.test(src) && /'gtr-t-'/.test(src) && /'gtr-b-'/.test(src), (src.match(/["'`]gt-|\^gt-/) || [''])[0]);
     const mapFresh = WRAPMAP.build(root, read), mapHad = read('docs/wrap-map.json') || '';
     check('the wrap map: docs/wrap-map.json is the chain\'s own (node .scripts/wrap-map.cjs)', mapFresh === mapHad, 'stale');
     check('the edition is documented: CLAUDE.md has the codex83 section and its gate', /## The grape tiers \(codex83/.test(doc) && /check-codex83/.test(doc));
@@ -212,7 +214,7 @@ async function run(over, parts, shots) {
     await page.screenshot({ path: path.join(shots, name + '.png'), fullPage: false });
   };
   const level = (page) => page.evaluate(() => ({ lv: activeLevel, stored: localStorage.getItem('codexLevel') }));
-  const tally = (page) => page.evaluate(() => JSON.stringify({ bars: v70Bars(), sit: ST.sit, lv: Object.keys(LEVELS).map((l) => lvlAgg(l)), srs: Object.keys(ST.srs).filter((k) => /gt-/.test(k)), theory: v70TheoryIds().filter((id) => /gt-/.test(id)).length, owned: Object.keys(ST.q).filter((k) => /gt-/.test(k) && Object.keys(LEVELS).some((l) => keyOwned(k, l))) }));
+  const tally = (page) => page.evaluate(() => JSON.stringify({ bars: v70Bars(), sit: ST.sit, lv: Object.keys(LEVELS).map((l) => lvlAgg(l)), srs: Object.keys(ST.srs).filter((k) => /gtr-/.test(k)), theory: v70TheoryIds().filter((id) => /gtr-/.test(id)).length, owned: Object.keys(ST.q).filter((k) => /gtr-/.test(k) && Object.keys(LEVELS).some((l) => keyOwned(k, l))) }));
   const wideMax = [];
   const wide = async (page) => { const w = await page.evaluate(() => document.documentElement.scrollWidth); wideMax.push(w); return w; };
   const grape = async (page, slug) => { await go(page, { view: 'grape', arg: slug }); await page.waitForFunction(() => document.querySelector('#v68-structure'), null, { timeout: 15000 }).catch(() => 0); await wait(page, 200); await wide(page); };
@@ -287,18 +289,18 @@ async function run(over, parts, shots) {
 
     /* one front, one answer */
     const fronts = await P.evaluate(() => {
-      const out = { t: v83Cards('gt:t').length, b: v83Cards('gt:b').length, clash: [], pc: 0, planted: null };
-      ['gt:t', 'gt:b'].forEach((d) => {
+      const out = { t: v83Cards('gtr:t').length, b: v83Cards('gtr:b').length, clash: [], pc: 0, planted: null };
+      ['gtr:t', 'gtr:b'].forEach((d) => {
         const by = {};
-        v83AllCards(d.slice(3)).forEach((c) => { const k = v83Fold(c.front); (by[k] = by[k] || new Set()).add(v83Fold(c.answer)); });
+        v83AllCards(d.slice(4)).forEach((c) => { const k = v83Fold(c.front); (by[k] = by[k] || new Set()).add(v83Fold(c.answer)); });
         v83Cards(d).forEach((c) => { if (by[v83Fold(c.front)].size > 1) out.clash.push(c.id); if (/premier cru|grand cru|riserva/i.test(c.front) && !/class/i.test(c.front)) out.pc++; });
       });
       GRAPE_TIERS.grapes['zz-plant'] = { tiers: { rungs: [{ term: 'Kabinett', means: 'A planted meaning of another grape.' }, { term: 'Planted rung', means: 'Another planted meaning.' }] } };
       GRAPE_TIERS.order.push('zz-plant');
-      const dealt = v83Cards('gt:t').map((c) => c.id);
-      out.planted = { kab: dealt.indexOf('gt-t-riesling-0') >= 0, plant: dealt.indexOf('gt-t-zz-plant-0') >= 0, own: dealt.indexOf('gt-t-zz-plant-1') >= 0 };
+      const dealt = v83Cards('gtr:t').map((c) => c.id);
+      out.planted = { kab: dealt.indexOf('gtr-t-riesling-0') >= 0, plant: dealt.indexOf('gtr-t-zz-plant-0') >= 0, own: dealt.indexOf('gtr-t-zz-plant-1') >= 0 };
       GRAPE_TIERS.order.pop(); delete GRAPE_TIERS.grapes['zz-plant'];
-      out.back = v83Cards('gt:t').some((c) => c.id === 'gt-t-riesling-0');
+      out.back = v83Cards('gtr:t').some((c) => c.id === 'gtr-t-riesling-0');
       return out;
     }).catch((e) => ({ err: e.message }));
     check('one front, one answer: no dealt card shares its front with another answer (Premier Cru, Grand Cru and Riserva held back), and a planted second Kabinett keeps both from the deal',
@@ -324,33 +326,33 @@ async function run(over, parts, shots) {
         if (!f) break;
         await P.evaluate((k) => document.querySelectorAll('.v83-opt')[k].click(), f.k); await wait(P, 200);
         f.back = await P.evaluate(() => ({ ok: (document.querySelector('.v83-verdict') || { getAttribute: () => '' }).getAttribute('data-ok'), next: !!document.querySelector('#v83-next') }));
-        if (i === 0) await shot(P, 'v83-drill-' + deck.slice(3) + '-back', '');
+        if (i === 0) await shot(P, 'v83-drill-' + deck.slice(4) + '-back', '');
         await P.evaluate(() => document.querySelector('#v83-next').click()); await wait(P, 250);
         out.cards.push(f);
       }
       return out;
     };
-    await P.evaluate(() => v83Start('gt:t')); await wait(P, 300);
+    await P.evaluate(() => v83Start('gtr:t')); await wait(P, 300);
     await shot(P, 'v83-drill-t-front', '');
-    await P.evaluate(() => v83Start('gt:b')); await wait(P, 300);
+    await P.evaluate(() => v83Start('gtr:b')); await wait(P, 300);
     await shot(P, 'v83-drill-b-front', '');
     await wide(P);
-    const dt = await play('gt:t', true), db = await play('gt:b', false);
+    const dt = await play('gtr:t', true), db = await play('gtr:b', false);
     const t1 = await tally(P);
     const okDrill = (d, okv) => d.view === 'housedeck' && d.cards.length === 3 && d.cards.every((c) => c.has && !c.flip && c.n >= 2 && c.back.ok === okv && c.back.next) && new Set(d.cards.map((c) => c.id)).size === 3;
     check('the drills: Which tier does this term name and Which grape does this blind tell describe, each card\'s choices holding its answer, no Flip, a pick turning the card and Next moving on',
-      okDrill(dt, '1') && okDrill(db, '0') && dt.cards.every((c) => /^gt-t-/.test(c.id)) && db.cards.every((c) => /^gt-b-/.test(c.id) && c.n === 4), ok({ dt, db }));
+      okDrill(dt, '1') && okDrill(db, '0') && dt.cards.every((c) => /^gtr-t-/.test(c.id)) && db.cards.every((c) => /^gtr-b-/.test(c.id) && c.n === 4), ok({ dt, db }));
     await P.evaluate(() => {
       v70TheoryIds().slice(0, 6).forEach((id) => { ST.q[id] = { c: 2, w: 0, s: 2 }; });
       v70Push('glasses', { d: '2026-12-20', ok: 1, all: 1, colour: 'red' }); v70Push('service', { d: '2026-12-20', h: [1, 1, 0, 1] }); v70Push('mocks', { d: '2026-12-20', n: 10, c: 7 });
       stSave();
     });
     const t2 = await tally(P);
-    await play('gt:t', false);
+    await play('gtr:t', false);
     const t3 = await tally(P);
-    const recs = await P.evaluate(() => Object.keys(ST.q).filter((k) => /gt-/.test(k)).length);
+    const recs = await P.evaluate(() => Object.keys(ST.q).filter((k) => /gtr-/.test(k)).length);
     const fr = JSON.parse(t0), af = JSON.parse(t1);
-    check('a grape tier drill counts toward no Court bar, no level and no sitting card: the bars, the levels\' tallies and the sitting record unchanged by a drill on a fresh device and one with study records, no gt- key owned or in review',
+    check('a grape tier drill counts toward no Court bar, no level and no sitting card: the bars, the levels\' tallies and the sitting record unchanged by a drill on a fresh device and one with study records, no gtr- key owned or in review',
       JSON.stringify(fr.bars) === JSON.stringify(af.bars) && JSON.stringify(fr.sit) === JSON.stringify(af.sit) && JSON.stringify(fr.lv) === JSON.stringify(af.lv) && t2 === t3 && af.srs.length === 0 && af.owned.length === 0 && JSON.parse(t3).owned.length === 0 && recs >= 6 && JSON.parse(t2).bars[0].m >= 6,
       ok({ t0: t0.slice(0, 200), t1: t1.slice(0, 200), same: t2 === t3, recs }));
 
@@ -399,7 +401,7 @@ async function run(over, parts, shots) {
     await grape(Q, 'nebbiolo');
     await Q.evaluate(() => { document.querySelectorAll('.v83-sec').forEach((d) => { d.open = true; }); });
     await wide(Q);
-    await Q.evaluate(() => v83Start('gt:b')); await wait(Q, 300);
+    await Q.evaluate(() => v83Start('gtr:b')); await wait(Q, 300);
     await Q.evaluate(() => { const b = document.querySelector('.v83-opt'); if (b) b.click(); }); await wait(Q, 200);
     await wide(Q);
     b1 = await level(Q);
@@ -426,6 +428,7 @@ const MUTATIONS = [
   ['a dash in the build', BT, '/* build-grape-tiers: js/data-grape-tiers.js', '/* build-grape-tiers ' + String.fromCharCode(45, 45) + ' js/data-grape-tiers.js', 'no dash', ['static']],
   ['a dash in the data', DT, '"term":"Kabinett"', '"term":"Kabinett ' + String.fromCharCode(0x2013) + ' light"', 'no dash', ['static']],
   ['a dash in the research', TW + '/research/gamay.json', '"slug": "gamay"', '"slug": "gamay", "x": "a ' + String.fromCharCode(45) + ' b"', 'no dash', ['static']],
+  ['the grape table\'s prefix taken', L, "id: 'gtr-b-' + s,", "id: 'gt-b-' + s,", 'gt- stays the grape table', ['static']],
   ['a let in the layer', L, 'var V83_ROUND = 10;', 'let V83_ROUND = 10;', 'codex83.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v32DeckDef === 'function') {\n  var _v83DeckDef", "if (true) {\n  var _v83DeckDef", 'codex83.js edits no earlier layer', ['static']],
   ['an earlier layer edited', 'js/codex68.js', 'function v68Node(doc, html) {', 'function v68Node(doc, html) { /* moved */', 'the published layers and fragments untouched', ['static']],
