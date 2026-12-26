@@ -1,0 +1,109 @@
+{
+ "rule": "The twelve of the Court's twenty with the most current wines on the house list.",
+ "method": "One principal grape a current row (past rows never read): the row's own grape field, else the first grape of the house pack wine its card names, else a grape named in the row's name or section path, else the appellation rule in count-list.cjs (Burgundy red Pinot Noir, Burgundy white Chardonnay, Médoc and Graves Cabernet Sauvignon, Pomerol and Saint-Émilion Merlot, white Pessac-Léognan and Graves Sauvignon Blanc, and so on). Champagne and blends naming no grape are not counted.",
+ "listRead": "2026-11-28",
+ "rowsRead": 3560,
+ "rowsBy": {
+  "field": 12,
+  "card": 239,
+  "named": 794,
+  "appellation": 1695,
+  "none": 820
+ },
+ "twelve": [
+  "pinot-noir",
+  "cabernet-sauvignon",
+  "chardonnay",
+  "riesling",
+  "syrah",
+  "nebbiolo",
+  "merlot",
+  "grenache",
+  "sangiovese",
+  "cabernet-franc",
+  "sauvignon-blanc",
+  "gamay"
+ ],
+ "counts": [
+  {
+   "slug": "pinot-noir",
+   "rows": 819
+  },
+  {
+   "slug": "cabernet-sauvignon",
+   "rows": 567
+  },
+  {
+   "slug": "chardonnay",
+   "rows": 510
+  },
+  {
+   "slug": "riesling",
+   "rows": 134
+  },
+  {
+   "slug": "syrah",
+   "rows": 131
+  },
+  {
+   "slug": "nebbiolo",
+   "rows": 104
+  },
+  {
+   "slug": "merlot",
+   "rows": 102
+  },
+  {
+   "slug": "grenache",
+   "rows": 83
+  },
+  {
+   "slug": "sangiovese",
+   "rows": 52
+  },
+  {
+   "slug": "cabernet-franc",
+   "rows": 44
+  },
+  {
+   "slug": "sauvignon-blanc",
+   "rows": 37
+  },
+  {
+   "slug": "gamay",
+   "rows": 36
+  },
+  {
+   "slug": "chenin-blanc",
+   "rows": 35
+  },
+  {
+   "slug": "tempranillo",
+   "rows": 29
+  },
+  {
+   "slug": "pinot-grigio",
+   "rows": 22
+  },
+  {
+   "slug": "malbec",
+   "rows": 13
+  },
+  {
+   "slug": "gewurztraminer",
+   "rows": 10
+  },
+  {
+   "slug": "zinfandel",
+   "rows": 10
+  },
+  {
+   "slug": "albarino",
+   "rows": 2
+  },
+  {
+   "slug": "torrontes",
+   "rows": 0
+  }
+ ]
+}
