@@ -210,7 +210,7 @@ async function run(over, parts, shots) {
         const vis = (e) => { let x = e; while (x && x !== document.body) { if (x.tagName === 'DETAILS' && !x.open && !e.closest('summary')) return false; x = x.parentElement; } return !!(e.offsetWidth || e.offsetHeight); };
         const app = document.getElementById('app');
         const doors = [...document.querySelectorAll('#v65-doors > li')].map((li) => li.querySelector('summary > span, .v25row-name').textContent);
-        const loose = [...app.querySelectorAll('button.v25row, summary')].filter((e) => vis(e) && !e.closest('#v65-doors') && !e.closest('#v65-before') && !e.closest('nav') && !e.closest('.v51-entry') && !e.closest('#v72-rdoor'));
+        const loose = [...app.querySelectorAll('button.v25row, summary')].filter((e) => vis(e) && !e.closest('#v65-doors') && !e.closest('#v65-before') && !e.closest('nav') && !e.closest('.v51-entry') && !e.closest('#v72-rdoor') && !e.closest('#v80-rehearse'));
         return { doors, loose: loose.map((e) => e.textContent.slice(0, 30)), daily: !!app.querySelector('#v48-heading-today') || [...app.querySelectorAll('[data-v53="housedue"], [data-deck="list"], [data-deck="cellar-compass"]')].some(vis) };
       });
       check('Rehearse: nine doors in view, the three daily decks one row, the daily doors gone',
