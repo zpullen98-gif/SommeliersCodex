@@ -327,7 +327,7 @@ const BYSEC = Object.fromEntries(LIVE.map((w) => [w.id, w.section]));
 const L = 'js/codex65.js';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex65.js?v=1"></script>\n', '', 'index.html loads js/codex65.js once', ['static']],
-  ['the worker left at codex-v130', 'sw.js', "const CACHE = 'codex-v146';", "const CACHE = 'codex-v130';", 'sw.js is codex-v131 or later', ['static']],
+  ['the worker left at codex-v130', 'sw.js', "const CACHE = 'codex-v147';", "const CACHE = 'codex-v130';", 'sw.js is codex-v131 or later', ['static']],
   ['a dash in the words', L, "  before: 'Before service',", "  before: 'Before service " + String.fromCharCode(0x2014) + " now',", 'codex65.js: no dash of any spelling', ['static']],
   ['a let in the layer', L, "var V65_SAYALL = null;", "let V65_SAYALL = null;", 'codex65.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v27DealGuests === 'function') {\n  var _v65DealGuests", "if (true) {\n  var _v65DealGuests", 'codex65.js edits no earlier layer', ['static']],
