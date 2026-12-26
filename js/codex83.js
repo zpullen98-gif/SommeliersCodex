@@ -60,6 +60,7 @@ var V83_WORDS = {
   blindH: 'The blind tell',
   blindLine: 'What a glass of {name} tends to show blind, two sentences read against the Court\'s grid.',
   gridH: 'From the Court\'s grid',
+  gridWhy: 'The grid\'s reasoning: {line}',
   drillT: 'Which tier does this term name',
   drillTLine: 'A term from a label: its meaning',
   drillB: 'Which grape does this blind tell describe',
@@ -178,11 +179,17 @@ function v83WrongHtml(slug) {
   }
   return v83Sec('v83-wrong', v83W('wrongH'), body);
 }
+/* a grid line said plainly: its reasoning named, its first letter a capital */
+function v83GridLine(x) {
+  var t = v83Court(x), m = /^why:\s*(.*)$/i.exec(t);
+  if (m) return v83W('gridWhy', { line: m[1] });
+  return t.charAt(0).toUpperCase() + t.slice(1);
+}
 function v83BlindHtml(slug) {
   var b = v83Blind(slug);
   if (!b || !v83Str(b.tell)) return '';
   var body = '<p class="v83-sub">' + v83Esc(v83W('blindLine', { name: v83Name(slug) })) + '</p><p class="v83-tell">' + v83Esc(b.tell) + '</p>';
-  if (v83List(b.grid).length) body += '<h4 class="v83-h4">' + v83Esc(v83W('gridH')) + '</h4><ul class="v83-grid">' + v83List(b.grid).map(function (x) { return '<li>' + v83Esc(v83Court(x)) + '</li>'; }).join('') + '</ul>';
+  if (v83List(b.grid).length) body += '<h4 class="v83-h4">' + v83Esc(v83W('gridH')) + '</h4><ul class="v83-grid">' + v83List(b.grid).map(function (x) { return '<li>' + v83Esc(v83GridLine(x)) + '</li>'; }).join('') + '</ul>';
   body += v83DrillRow('gt:b', 'drillB', 'drillBLine');
   return v83Sec('v83-blind', v83W('blindH'), body);
 }
