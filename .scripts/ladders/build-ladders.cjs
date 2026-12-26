@@ -117,12 +117,12 @@ const LADDERS = [
   L('vdp', 'Germany: the VDP pyramid', 'Germany', 'the rank of the vineyard or place, VDP members', [S('german-praedikat')[0]].concat(S('vdp')),
     [['Grosse Lage', 'Grosse Lage (top vineyard)', ger((c) => c.dry === 'Grosses Gewächs').filter((i) => !NOT_VDP.test(byIndex.get(i)[3]))], ['Erste Lage', 'Erste Lage (premier vineyard)'], ['Ortswein', 'Ortswein (village)'], ['Gutswein', 'Gutswein (estate)']]
       .map(([k, words, ids]) => R(k, ['systems', 'VDP pyramid (top growers)', words], ids))),
-  L('italy', 'Italy: DOCG to Vino', 'Italy', 'the legal tier, which is not a verdict on the bottle', S('italy'), [
+  L('italy', 'Italy: the legal tiers', 'Italy', 'the legal tier, which is not a verdict on the bottle', S('italy'), [
     P('DOCG', 'DOCG', rows((s, n, v) => italy(s) && since(v, 1981) && (/Piedmont ~ (Barolo|Barbaresco)$/.test(s) || /\b(Brunello di Montalcino|Chianti|Taurasi|Gattinara|Valtellina Superiore)\b/.test(n) || (/\bAmarone\b/.test(n) && since(v, 2010))))),
     P('DOC', 'DOC', rows((s, n) => /Italy/.test(s) && /Rosso di Montalcino|Rosso di Valtellina|Maremma Toscana|Vin Santo del Chianti|\bDOC$/.test(n))),
     P('IGT', 'IGT', rows((s, n) => italy(s) && tuscan(n))),
     P('Vino (da Tavola)', 'Vino (da Tavola)')]),
-  L('spain', 'Spain: DOCa to Vino', 'Spain', 'the legal tier of origin', S('spain'), [
+  L('spain', 'Spain: the tiers of origin', 'Spain', 'the legal tier of origin', S('spain'), [
     P('DOCa / DOQ', 'DOCa / DOQ', rows((s, n, v) => rioja(s, n, v) || priorat(s, n, v))),
     P('DO', 'DO', rows((s, n) => spain(s) && !/Rioja|Priorat/.test(s) && DO_NAMES.some((d) => has(n, d)))),
     P('Vino de Calidad (VC)', 'Vino de Calidad (VC)'), P('Vino de la Tierra', 'Vino de la Tierra'), P('Vino', 'Vino')],

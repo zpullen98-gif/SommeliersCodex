@@ -321,7 +321,7 @@ async function run(over, parts, shots) {
       });
       if (JSON.stringify(d.sources) !== JSON.stringify(l.sources.map((s) => s.title + (s.publisher ? ', ' + s.publisher : '')))) bad.push('sources');
       if (JSON.stringify(d.traps) !== JSON.stringify((l.traps || []).map((t) => t.key))) bad.push('traps');
-      const wantDrills = [].concat(UNORDERED.indexOf(l.id) < 0 ? ['lad:o:' + l.id] : [], LA.cards.row.some((c) => c.ladder === l.id) && NO_ROWS.indexOf(l.id) < 0 ? ['lad:r:' + l.id] : []);
+      const wantDrills = [].concat(UNORDERED.indexOf(l.id) < 0 ? ['lad:o:' + l.id] : [], new Set(LA.cards.row.filter((c) => c.ladder === l.id).map((c) => c.rung)).size > 1 && NO_ROWS.indexOf(l.id) < 0 ? ['lad:r:' + l.id] : []);
       if (JSON.stringify(d.drills) !== JSON.stringify(wantDrills)) bad.push('drills ' + d.drills.join(','));
       if (w > 390) bad.push('wide ' + w);
       if (bad.length) pageBad.push(l.id + ': ' + bad.join('; '));
@@ -474,10 +474,11 @@ async function run(over, parts, shots) {
 
     /* one front, one answer: every dealt front, and a planted pair on two rungs never dealt */
     const fronts = await P.evaluate((a) => {
-      const out = { clash: [], gives: [], noRows: {}, n: 0, planted: null };
+      const out = { clash: [], gives: [], noRows: {}, n: 0, planted: null, one: [] };
       LADDERS.ladders.forEach((l) => {
         const cards = v81Cards('lad:r:' + l.id), by = {};
         if (a.noRows.indexOf(l.id) >= 0) out.noRows[l.id] = cards.length;
+        if (cards.length && new Set(cards.map((x) => x.c.rung)).size < 2) out.one.push(l.id);
         cards.forEach((card) => {
           out.n++;
           const run = { total: 1, deck: [0], flip: false }, t = document.createElement('div');
@@ -498,10 +499,14 @@ async function run(over, parts, shots) {
       const dealt = v81Cards('lad:r:burgundy').filter((x) => /^lad-r-ffffffff0/.test(x.id) || x.id === real.id).map((x) => x.id);
       LADDERS.cards.row.splice(LADDERS.cards.row.length-2, 2); LADDERS.ladders.find((l) => l.id === 'burgundy').rungs[p2.rung].rows.pop();
       out.planted = { dealt, back: v81Cards('lad:r:burgundy').some((x) => x.id === real.id) };
+      out.held = a.noRows.filter((id) => !(typeof V81_NO_ROWS === 'object' && V81_NO_ROWS[id]));
       return out;
     }, { noRows: NO_ROWS }).catch((e) => ({ err: e.message }));
     check('one front, one answer: no dealt row shares its front with a row of another rung, no front names its own rung, a planted pair on two rungs never dealt, and no row drill where the rungs are not exclusive',
-      fronts && !fronts.err && fronts.n > 1000 && fronts.clash.length === 0 && fronts.gives.length === 0 && fronts.planted && fronts.planted.dealt.length === 0 && fronts.planted.back && NO_ROWS.every((id) => fronts.noRows[id] === 0), ok(fronts && { clash: fronts.clash.slice(0, 3), gives: fronts.gives.slice(0, 3), n: fronts.n, planted: fronts.planted, noRows: fronts.noRows, err: fronts.err }));
+      fronts && !fronts.err && fronts.n > 1000 && fronts.clash.length === 0 && fronts.gives.length === 0 && fronts.planted && fronts.planted.dealt.length === 0 && fronts.planted.back && fronts.held.length === 0 && NO_ROWS.every((id) => fronts.noRows[id] === 0), ok(fronts && { clash: fronts.clash.slice(0, 3), gives: fronts.gives.slice(0, 3), n: fronts.n, planted: fronts.planted, noRows: fronts.noRows, err: fronts.err }));
+
+    check('a row drill is dealt only where its cards stand on two rungs or more (none with one answer for every card: the US AVA, the VDP, Vin de France, the DAC)',
+      fronts && !fronts.err && fronts.one.length === 0 && ['us', 'vdp', 'france-origin', 'austria-dac'].every((id) => fronts.noRows[id] === undefined || fronts.noRows[id] === 0), ok(fronts && { one: fronts.one }));
 
     /* no grade counted toward a Court bar, a level or the sitting card */
     const t1 = await tally(P);
@@ -532,6 +537,7 @@ async function run(over, parts, shots) {
 
 const L = 'js/codex81.js', DT = 'js/data-ladders.js', BT = '.scripts/ladders/build-ladders.cjs', G = '.scripts/check-codex81.js';
 const MUTATIONS = [
+  ['a row drill with one answer dealt', 'js/codex81.js', "  if (Object.keys(on).length < 2) return [];", "  if (false) return [];", 'a row drill is dealt only where its cards stand on two rungs', ['page']],
   ['the tags left out of index.html', 'index.html', '<script src="js/codex81.js?v=1"></script>\n', '', 'index.html loads js/data-ladders.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex81.js',\n", '', 'sw.js lists ./js/data-ladders.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-ladders.js',\n", '', 'sw.js lists ./js/data-ladders.js', ['static']],

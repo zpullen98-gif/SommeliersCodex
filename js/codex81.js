@@ -423,11 +423,15 @@ function v81Cards(deckId) {
   }
   if (v81Own(V81_NO_ROWS, l.id) || !v81Ordered(l) || labels.length < 2) return [];
   var shared = v81Shared(l.id);
-  return v81List(D.cards.row).filter(function (c) {
+  var rc = v81List(D.cards.row).filter(function (c) {
     if (c.ladder !== l.id || v81Own(shared, c.id) || !/^lad-r-[0-9a-f]{10}$/.test(String(c.id))) return false;
     var r = l.rungs[c.rung];
     return !!(r && !r.aside && labels.indexOf(r.label) >= 0 && v81RowOk(c));
-  }).map(function (c) { return { kind: 'lad', mode: 'r', id: c.id, deck: deckId, l: l, c: c }; });
+  });
+  /* A drill whose cards all stand on one rung teaches nothing: deal it only when they stand on two or more. */
+  var on = {}; rc.forEach(function (c) { on[c.rung] = 1; });
+  if (Object.keys(on).length < 2) return [];
+  return rc.map(function (c) { return { kind: 'lad', mode: 'r', id: c.id, deck: deckId, l: l, c: c }; });
 }
 function v81Key(id) { var q = { id: id, cat: 'Ladders', q: id }; try { return (typeof qKey === 'function') ? qKey(q) : id; } catch (e) { return id; } }
 function v81Rec(id) { try { var k = v81Key(id); return (typeof ST !== 'undefined' && ST && ST.q && v81Own(ST.q, k)) ? ST.q[k] : null; } catch (e) { return null; } }
