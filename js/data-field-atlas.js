@@ -1036,13 +1036,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/2976251/"
         },
         {
-          "name": "Touraine",
-          "lon": 0.23591,
-          "lat": 47.09127,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2972291/"
-        },
-        {
           "name": "Tours",
           "lon": 0.6949,
           "lat": 47.3943,
@@ -1154,8 +1147,8 @@ var FIELD_ATLAS = {
         "Yonne"
       ],
       "file": "maps/regions-v1/loire.svg",
-      "bytes": 381670,
-      "sha256": "8c6c7b18ee7cdaf484743c5fb8b3d00e0ed14d05f7e49e2dc3a4986d804a1b87"
+      "bytes": 381012,
+      "sha256": "1652da482dbac8d51cf4797035eedb2c2aa3b8477840c478be5632f56cd1f870"
     },
     {
       "id": "burgundy",
@@ -1726,13 +1719,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3021339/"
         },
         {
-          "name": "La Crau",
-          "lon": 4.83781,
-          "lat": 43.86511,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/12314430/"
-        },
-        {
           "name": "Laudun",
           "lon": 4.65728,
           "lat": 44.10482,
@@ -1886,8 +1872,8 @@ var FIELD_ATLAS = {
         "Sane"
       ],
       "file": "maps/regions-v1/rhone.svg",
-      "bytes": 439566,
-      "sha256": "c95da55fc9be13da8ac3da519f8fa86bff43bcd7bd592ef733bf6c83dadeaf30"
+      "bytes": 438911,
+      "sha256": "64701e84207cc6e52a6d2a06317c28c4c54afb2d6b520b94fca3ede45f55d274"
     },
     {
       "id": "provence",
@@ -2354,13 +2340,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/6951319/"
         },
         {
-          "name": "Graves",
-          "lon": -0.10926,
-          "lat": 45.64843,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2981819/"
-        },
-        {
           "name": "Lalande-de-Pomerol",
           "lon": -0.2036,
           "lat": 44.9552,
@@ -2507,8 +2486,8 @@ var FIELD_ATLAS = {
         "Étang de Cazaux et de Sanguinet"
       ],
       "file": "maps/regions-v1/bordeaux.svg",
-      "bytes": 385172,
-      "sha256": "52c16e2a6f9710b1b42944470d47131e550de664a1b3909871cce04441565002"
+      "bytes": 384525,
+      "sha256": "601bc240709247171cab3ee198b1fc0cfc14fc4febf85bc34a1beb5e29112f8c"
     },
     {
       "id": "languedoc-roussillon",
@@ -3679,13 +3658,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3183364/"
         },
         {
-          "name": "Canavese",
-          "lon": 8.49715,
-          "lat": 44.6531,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8978041/"
-        },
-        {
           "name": "Canelli",
           "lon": 8.29282,
           "lat": 44.72084,
@@ -3865,8 +3837,8 @@ var FIELD_ATLAS = {
         "Varaita"
       ],
       "file": "maps/regions-v1/piedmont.svg",
-      "bytes": 411533,
-      "sha256": "f5419c8eb5c7c5c39e6ea06810a74d45ed46367a982dc7d7cbc6c2b245f6a614"
+      "bytes": 410877,
+      "sha256": "1df1eb0de5d068c263876652e342e05573133b51c47eb4a62070b6b73e69f3d8"
     },
     {
       "id": "lombardy",
@@ -4022,20 +3994,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Grumello",
-          "lon": 9.59518,
-          "lat": 45.8293,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8955456/"
-        },
-        {
-          "name": "San Colombano",
-          "lon": 10.36962,
-          "lat": 45.81258,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3168464/"
-        },
-        {
           "name": "Sondrio",
           "lon": 9.87134,
           "lat": 46.16852,
@@ -4138,8 +4096,8 @@ var FIELD_ATLAS = {
         "Ticino"
       ],
       "file": "maps/regions-v1/lombardy.svg",
-      "bytes": 413646,
-      "sha256": "3e2576dbf95a8dd8af3c343771c211f357e45f501c2ea5b4f0b19f7f6ba7ccaa"
+      "bytes": 413153,
+      "sha256": "fb519a38679b8a96f337111042e2758fd131cde7e5787d3d03f67a4812a659fe"
     },
     {
       "id": "veneto",
@@ -4796,13 +4754,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3175824/"
         },
         {
-          "name": "Mazzon",
-          "lon": 11.91205,
-          "lat": 45.57531,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8953146/"
-        },
-        {
           "name": "Terlan",
           "lon": 11.24689,
           "lat": 46.53216,
@@ -4925,8 +4876,8 @@ var FIELD_ATLAS = {
         "Salzach"
       ],
       "file": "maps/regions-v1/trentino-alto-adige.svg",
-      "bytes": 369334,
-      "sha256": "94e2fd37837cf1a9fed4fac183b2b787c28f1087120bb06f0436fb2832aef82d"
+      "bytes": 368682,
+      "sha256": "b393ee5a8273ae16c33416797aa3b0389fd5acc358e224592171c5613ff36df0"
     },
     {
       "id": "tuscany",
@@ -5098,10 +5049,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "San Casciano",
-          "lon": 10.51691,
-          "lat": 43.69039,
+          "lon": 11.18494,
+          "lat": 43.65975,
           "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8952234/"
+          "sourceUrl": "https://www.geonames.org/3168498/"
         },
         {
           "name": "Sant'Angelo in Colle",
@@ -5325,8 +5276,8 @@ var FIELD_ATLAS = {
         "Trasimeno"
       ],
       "file": "maps/regions-v1/tuscany.svg",
-      "bytes": 349634,
-      "sha256": "db7e07f65b36d3ec1d75f8a8471486e2fc97fc7f5c69c04c25e7b01b006d9b7e"
+      "bytes": 349629,
+      "sha256": "053dda4e3b4463f688a930e6529e35b8f81ccf923121945ad4c4bfd8a10f0de0"
     },
     {
       "id": "umbria",
@@ -5625,13 +5576,6 @@ var FIELD_ATLAS = {
           "lat": 42.350398,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Molise",
-          "lon": 14.49252,
-          "lat": 41.63147,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3173221/"
         }
       ],
       "sources": [
@@ -5699,8 +5643,8 @@ var FIELD_ATLAS = {
         "Salto"
       ],
       "file": "maps/regions-v1/abruzzo.svg",
-      "bytes": 355702,
-      "sha256": "ff82c87c0e1539fe8285327ba56c8e6e662d5e3a7df9ae37042492b930665106"
+      "bytes": 355024,
+      "sha256": "5d25ba4840ac7cc03a43f2358eb2941821ca097707f37baa24c337677c882d57"
     },
     {
       "id": "campania",
@@ -6722,13 +6666,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3173722/"
         },
         {
-          "name": "Montefalco",
-          "lon": 12.64827,
-          "lat": 42.89084,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3172941/"
-        },
-        {
           "name": "Morro d'Alba",
           "lon": 13.21331,
           "lat": 43.6,
@@ -6813,8 +6750,8 @@ var FIELD_ATLAS = {
         "Tiber"
       ],
       "file": "maps/regions-v1/marche.svg",
-      "bytes": 357185,
-      "sha256": "f111c3e7925a02216e3d98af8b6a6ebaaf5034f7ec96e4fbe1857145aae6cb23"
+      "bytes": 356491,
+      "sha256": "c20cdab8d2131e8d7180884de95a56c5f047970645774d8ea215dd61e5a1e724"
     },
     {
       "id": "liguria-valle-d-aosta",
@@ -10343,13 +10280,6 @@ var FIELD_ATLAS = {
           "lessonNote": "A village of granite manor houses near Nelas whose estates have bottled Dão under their own names for generations, a landmark of the region's revival."
         },
         {
-          "name": "Alva",
-          "lon": -7.95616,
-          "lat": 40.85452,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2743010/"
-        },
-        {
           "name": "Caramulo",
           "lon": -8.16974,
           "lat": 40.57194,
@@ -10519,8 +10449,8 @@ var FIELD_ATLAS = {
         "Zêzere"
       ],
       "file": "maps/regions-v1/dao.svg",
-      "bytes": 339506,
-      "sha256": "32850db95efce040e5c3c6375a2b5a3facf018c2efdc863fdd07118f00b5a230"
+      "bytes": 338835,
+      "sha256": "9d5f5eba3e82649b7183b780acb00555851e531a8ed5875eecdced017416621a"
     },
     {
       "id": "bairrada",
@@ -12426,10 +12356,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Erbach",
-          "lon": 7.68333,
-          "lat": 50.03333,
+          "lon": 8.09615,
+          "lat": 50.0212,
           "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2929800/"
+          "sourceUrl": "https://www.geonames.org/2929801/"
         },
         {
           "name": "Hallgarten",
@@ -12444,13 +12374,6 @@ var FIELD_ATLAS = {
           "lat": 50.0162,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/2909258/"
-        },
-        {
-          "name": "Höllenberg",
-          "lon": 8.14714,
-          "lat": 49.99382,
-          "kind": "hill",
-          "sourceUrl": "https://www.geonames.org/2900570/"
         },
         {
           "name": "Main",
@@ -12486,13 +12409,6 @@ var FIELD_ATLAS = {
           "lat": 50.04837,
           "kind": "river",
           "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
-        },
-        {
-          "name": "Steinberg",
-          "lon": 8,
-          "lat": 49.88333,
-          "kind": "hill",
-          "sourceUrl": "https://www.geonames.org/2828623/"
         },
         {
           "name": "Taunus",
@@ -12555,8 +12471,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/rheingau.svg",
-      "bytes": 423885,
-      "sha256": "5e95b869a66c05067c4c481babe2c6b1eb32c0408f5a472a06e3d14bb7001bdd"
+      "bytes": 422558,
+      "sha256": "108e9d981b6a0ad02778ecea3730156eadd3681e4f7e408d8f614a97d6e13646"
     },
     {
       "id": "nahe",
@@ -13189,10 +13105,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Forst",
-          "lon": 8.58083,
-          "lat": 49.15861,
+          "lon": 8.1897,
+          "lat": 49.42567,
           "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2925848/"
+          "sourceUrl": "https://www.geonames.org/2925846/"
         },
         {
           "name": "Gimmeldingen",
@@ -13329,8 +13245,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/pfalz.svg",
-      "bytes": 417891,
-      "sha256": "3e4b254ad875d2762f1a2800778dcc2c8719d31f8ba431bf7e856edcc73c54d5"
+      "bytes": 417888,
+      "sha256": "75a3cea339bb0c8aaf38ed5dfc49313307cacfba94e971006f21d329cd733e14"
     },
     {
       "id": "franken",
@@ -18026,13 +17942,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3848533/"
         },
         {
-          "name": "Los Chacayes",
-          "lon": -69.84806,
-          "lat": -32.3076,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3846313/"
-        },
-        {
           "name": "Lunlunta",
           "lon": -68.82262,
           "lat": -33.04123,
@@ -18151,8 +18060,8 @@ var FIELD_ATLAS = {
         "San Juan"
       ],
       "file": "maps/regions-v1/mendoza.svg",
-      "bytes": 601489,
-      "sha256": "04cb823507417c6bb1ca57b08c1ab1e3a7be79efbe4a5464950c499fb7d58bd2"
+      "bytes": 600824,
+      "sha256": "e7b694f3c55575b1b7c5f1053d067f2df40b08481fce0d199e3d2f1627ecfddd"
     },
     {
       "id": "patagonia",

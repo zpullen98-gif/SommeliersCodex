@@ -1,6 +1,6 @@
 # Wave 7e: the must-show list
 
-Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 793 newly sourced, 120 of them flagged as areas, 704 headings left out. Fillers: 334 on 111 maps.
+Built by must-show.cjs into must-show.json. Totals over 129 regions: 1438 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 781 newly sourced, 120 of them flagged as areas, 716 headings left out. Fillers: 334 on 111 maps.
 
 ## Limits
 
@@ -14,31 +14,31 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 |---|---|---|---|---|---|
 | champagne | 36 | 10 | 26 | 0 | 8 |
 | alsace | 28 | 10 | 18 | 2 | 0 |
-| loire | 25 | 10 | 15 | 1 | 26 |
+| loire | 24 | 10 | 14 | 1 | 27 |
 | burgundy | 34 | 10 | 24 | 2 | 22 |
 | beaujolais | 9 | 5 | 4 | 1 | 9 |
-| rhone | 24 | 10 | 14 | 0 | 9 |
+| rhone | 23 | 10 | 13 | 0 | 10 |
 | provence | 14 | 8 | 6 | 0 | 7 |
-| bordeaux | 29 | 7 | 22 | 3 | 6 |
+| bordeaux | 28 | 7 | 21 | 3 | 7 |
 | languedoc-roussillon | 28 | 10 | 18 | 3 | 9 |
 | jura (mapless) | 11 | 0 | 11 | 0 | 2 |
 | savoie (mapless) | 17 | 0 | 17 | 1 | 14 |
 | south-west-france (mapless) | 18 | 0 | 18 | 2 | 9 |
 | corsica (mapless) | 9 | 0 | 9 | 2 | 4 |
-| piedmont | 21 | 10 | 11 | 3 | 5 |
-| lombardy | 9 | 5 | 4 | 2 | 8 |
+| piedmont | 20 | 10 | 10 | 3 | 6 |
+| lombardy | 8 | 5 | 3 | 2 | 9 |
 | veneto | 20 | 10 | 10 | 1 | 10 |
 | friuli | 11 | 6 | 5 | 0 | 8 |
-| trentino-alto-adige | 18 | 5 | 13 | 5 | 16 |
+| trentino-alto-adige | 17 | 5 | 12 | 5 | 17 |
 | tuscany | 20 | 9 | 11 | 1 | 5 |
 | umbria | 10 | 6 | 4 | 0 | 4 |
-| abruzzo | 5 | 4 | 1 | 0 | 8 |
+| abruzzo | 4 | 4 | 0 | 0 | 9 |
 | campania | 14 | 9 | 5 | 3 | 7 |
 | puglia | 8 | 5 | 3 | 2 | 3 |
 | sicily | 8 | 7 | 1 | 0 | 11 |
 | sardinia | 11 | 6 | 5 | 4 | 2 |
 | emilia-romagna (mapless) | 5 | 0 | 5 | 1 | 8 |
-| marche (mapless) | 10 | 0 | 10 | 0 | 3 |
+| marche (mapless) | 9 | 0 | 9 | 0 | 4 |
 | liguria-valle-d-aosta (mapless) | 9 | 0 | 9 | 4 | 8 |
 | lazio (mapless) | 12 | 0 | 12 | 3 | 3 |
 | calabria-basilicata (mapless) | 10 | 0 | 10 | 0 | 5 |
@@ -58,7 +58,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 | ribeiro-ribeira-sacra (mapless) | 6 | 0 | 6 | 1 | 9 |
 | vinho-verde | 10 | 4 | 6 | 0 | 7 |
 | douro | 8 | 4 | 4 | 0 | 4 |
-| dao | 9 | 2 | 7 | 0 | 5 |
+| dao | 8 | 2 | 6 | 0 | 6 |
 | bairrada | 8 | 7 | 1 | 0 | 0 |
 | lisboa | 9 | 6 | 3 | 0 | 1 |
 | tejo | 6 | 6 | 0 | 0 | 0 |
@@ -67,7 +67,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 | madeira | 6 | 6 | 0 | 0 | 2 |
 | ahr | 11 | 9 | 2 | 0 | 0 |
 | mosel | 26 | 10 | 16 | 0 | 7 |
-| rheingau | 22 | 9 | 13 | 0 | 0 |
+| rheingau | 20 | 9 | 11 | 0 | 2 |
 | nahe | 16 | 9 | 7 | 0 | 3 |
 | rheinhessen | 17 | 8 | 9 | 1 | 5 |
 | pfalz | 19 | 10 | 9 | 1 | 6 |
@@ -90,7 +90,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 | salta | 11 | 4 | 7 | 1 | 3 |
 | la-rioja | 6 | 3 | 3 | 0 | 2 |
 | san-juan | 9 | 2 | 7 | 1 | 4 |
-| mendoza | 18 | 8 | 10 | 0 | 5 |
+| mendoza | 17 | 8 | 9 | 0 | 6 |
 | patagonia | 6 | 3 | 3 | 1 | 4 |
 | elqui-limari | 10 | 5 | 5 | 0 | 8 |
 | aconcagua-casablanca | 13 | 3 | 10 | 0 | 8 |
@@ -145,31 +145,31 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 ## Left out
 
 - champagne: Montagne de Reims; Vallée de la Marne; Tauxières; Côte des Blancs; Côte de Sézanne; Côte des Bar; Massif de Saint-Thierry; Vitryat
-- loire: Pays Nantais; Muscadet Sèvre et Maine; Crus communaux; Muscadet Côtes de Grandlieu; Coteaux de la Loire; Gros Plant du Pays Nantais; Anjou-Saumur; Coteaux du Layon; Quarts de Chaume; Bonnezeaux; Coteaux de l'Aubance; Anjou-Villages; Rosé d'Anjou; Cabernet d'Anjou; Saumur-Champigny; Saumur Puy-Notre-Dame; Coteaux de Saumur; Touraine AOC; Jasnières; Coteaux du Loir; Pouilly-Fumé; Coteaux du Giennois; Orléans-Cléry; Crémant de Loire; Upstream; outlying appellations
+- loire: Pays Nantais; Muscadet Sèvre et Maine; Crus communaux; Muscadet Côtes de Grandlieu; Coteaux de la Loire; Gros Plant du Pays Nantais; Anjou-Saumur; Coteaux du Layon; Quarts de Chaume; Bonnezeaux; Coteaux de l'Aubance; Anjou-Villages; Rosé d'Anjou; Cabernet d'Anjou; Saumur-Champigny; Saumur Puy-Notre-Dame; Coteaux de Saumur; Touraine (the only point found is a different place of the same name); Touraine AOC; Jasnières; Coteaux du Loir; Pouilly-Fumé; Coteaux du Giennois; Orléans-Cléry; Crémant de Loire; Upstream; outlying appellations
 - burgundy: Petit Chablis; Chablis Premier Cru; Chablis Grand Cru; Côte de Nuits; Chambertin; Chambertin-Clos de Bèze; The seven other Chambertins; Clos Saint-Jacques; Romanée-Conti; La Tâche; La Romanée; Côte de Beaune; The hill of Corton; Montrachet; Maranges; Côte Chalonnaise; Mâcon-Villages; Viré-Clessé; Pouilly-Fuissé; Pouilly-Loché; Pouilly-Vinzelles; Saint-Véran
 - beaujolais: Southern Beaujolais; Pierres Dorées; Beaujolais-Villages; The ten crus; Moulin-à-Vent (several of this name); Morgon; Côte du Py; Côte de Brouilly; Givry (only a hamlet elsewhere of the same name)
-- rhone: Northern Rhône; Côte-Rôtie; Hermitage; Southern Rhône; Côtes du Rhône; Côtes du Rhône Villages; Luberon; Costières de Nîmes; Grignan-les-Adhémar
+- rhone: Northern Rhône; Côte-Rôtie; Hermitage; Southern Rhône; Côtes du Rhône; Côtes du Rhône Villages; La Crau (the only point found is a different place of the same name); Luberon; Costières de Nîmes; Grignan-les-Adhémar
 - provence: Côtes de Provence; Sainte-Victoire; Notre-Dame des Anges; Le Plan du Castellet; Coteaux d'Aix-en-Provence; Alpilles; Coteaux Varois en Provence
-- bordeaux: Left Bank; Pessac-Léognan; Right Bank; The satellites; Canon-Fronsac; Francs Côtes de Bordeaux
+- bordeaux: Left Bank; Graves (the only point found is a different place of the same name); Pessac-Léognan; Right Bank; The satellites; Canon-Fronsac; Francs Côtes de Bordeaux
 - languedoc-roussillon: Terrasses du Larzac; Grés de Montpellier; Picpoul de Pinet; La Clape; Cabardès; Malepère; The Muscats of the coast; Agly valley; Banyuls (several of this name)
 - jura: Côtes du Jura; Sud Revermont
 - savoie: Lake Geneva; Ripaille; Crépy; Marignan; Chautagne; Marestel; Monthoux; Monterminod (only an alternative name on another town); Combe de Savoie; Maurienne; Bugey; Cerdon; Montagnieu; Manicle
 - south-west-france: Montravel; Côtes de Duras; Buzet (several of this name); Côtes du Marmandais; Entraygues-Le Fel; Côtes de Millau; Côtes de Gascogne; Tursan; Pacherenc du Vic-Bilh
 - corsica: Corse or Vin de Corse; Coteaux du Cap Corse; Muscat du Cap Corse; The eastern plain
-- piedmont: Roero; Nizza; Alto Piemonte; Colli Tortonesi; Alta Langa
-- lombardy: Inferno; Valgella; Lugana; Oltrepò Pavese; Valtènesi; Garda shore; Lambrusco Mantovano; Sorbara (only a hamlet elsewhere of the same name)
+- piedmont: Roero; Nizza; Alto Piemonte; Canavese (the only point found is a different place of the same name); Colli Tortonesi; Alta Langa
+- lombardy: Grumello (the only point found is a different place of the same name); Inferno; Valgella; Lugana; Oltrepò Pavese; Valtènesi; Garda shore; Lambrusco Mantovano; Sorbara (only a hamlet elsewhere of the same name)
 - veneto: Valpolicella; Valpolicella Classico; Valpolicella orientale; Soave Classico; Prosecco; Conegliano Valdobbiadene; Cartizze; Lugana; Lessini Durello; Isonzo (meant as a river or its zone; the only point is a locality)
 - friuli: Collio; Friuli Colli Orientali; Ramandolo; Friuli Isonzo; Friuli Grave; Carso; The lagoon plain; Lison-Pramaggiore
-- trentino-alto-adige: Alto Adige (several of this name); Südtirol (several of this name); Santa Maddalena (several of this name); Oltradige: Appiano; Caldaro; Überetsch; Bassa Atesina: Termeno; Cortaccia; Unterland; Trento DOC; Campo Rotaliano; Valle di Cembra; Vallagarina; Valle dei Laghi; Verona (only a hamlet elsewhere of the same name); Isonzo (meant as a river or its zone; the only point is a locality)
+- trentino-alto-adige: Alto Adige (several of this name); Südtirol (several of this name); Santa Maddalena (several of this name); Oltradige: Appiano; Caldaro; Überetsch; Bassa Atesina: Termeno; Cortaccia; Unterland; Trento DOC; Campo Rotaliano; Valle di Cembra; Vallagarina; Valle dei Laghi; Mazzon (the only point found is a different place of the same name); Verona (only a hamlet elsewhere of the same name); Isonzo (meant as a river or its zone; the only point is a locality)
 - tuscany: Chianti Classico; Chianti DOCG; its sub-zones; Chianti Rufina; Bolgheri Sassicaia
 - umbria: Lago di Corbara; Colli Martani; Colli del Trasimeno; neighbour to the south
-- abruzzo: Colline Teramane; Colline Pescaresi; Chieti province; L'Aquila province; Peligna valley; neighbour to the north; neighbour to the south; Casauria
+- abruzzo: Colline Teramane; Colline Pescaresi; Chieti province; L'Aquila province; Peligna valley; neighbour to the north; Molise (the only point found is a different place of the same name); neighbour to the south; Casauria
 - campania: Fiano villages; Sannio; Taburno; Vesuvius; islands; Massico; neighbour to the east
 - puglia: Murge (several of this name); Castel del Monte; Daunia
 - sicily: Etna; north slope; Randazzo to Linguaglossa; east slope; The south east slope; south east; Eloro; west; The interior: Contea di Sclafani; Pantelleria; Aeolian islands
 - sardinia: Tirso (several of this name); Planargia
 - emilia-romagna: Santa Croce (several of this name); Colli di Scandiano e di Canossa; Colli Piacentini; Gutturnio; Colli di Parma; Colli Bolognesi; The Romagna Sangiovese subzones; Bosco Eliceo
-- marche: Castelli di Jesi; Piceno; Bianchello del Metauro
+- marche: Castelli di Jesi; Piceno; Bianchello del Metauro; Montefalco (the only point found is a different place of the same name)
 - liguria-valle-d-aosta: Rossese di Dolceacqua; Ormeasco di Pornassio; Colli di Luni; Golfo del Tigullio-Portofino; Colline di Levanto; Blanc de Morgex et de La Salle; Enfer d'Arvier; Arnad-Montjovet
 - lazio: Lake Bolsena; Orvieto in Lazio; Montefalco (only a hamlet elsewhere of the same name)
 - calabria-basilicata: Terre dell'Alta Val d'Agri; Grottino di Roccanova; Cirò Classico; Greco di Bianco; Terre di Cosenza
@@ -188,12 +188,13 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 - ribeiro-ribeira-sacra: Ribeiro; Quiroga-Bibei; Ribeiras do Miño; Ribeiras do Sil; Valdeorras; O Barco de Valdeorras; Monterrei; Verín; Bierzo
 - vinho-verde: Monção e Melgaço; Lima; Cávado; Ave; Basto (several of this name); Paiva; Vinho Regional Minho
 - douro: Baixo Corgo; Cima Corgo; Douro Superior; Quinta de Vargellas
-- dao: Silgueiros (several of this name); Terras de Senhorim; Terras de Azurara; Besteiros; Porto (only a hamlet elsewhere of the same name)
+- dao: Silgueiros (several of this name); Terras de Senhorim; Terras de Azurara; Besteiros; Alva (the only point found is a different place of the same name); Porto (only a hamlet elsewhere of the same name)
 - lisboa: Encostas d'Aire
 - setubal: Sado estuary; Porto (only a hamlet elsewhere of the same name)
 - alentejo: Granja-Amareleja
 - madeira: north coast; Porto Santo
 - mosel: Mittelmosel; Bereich Bernkastel; Bernkastel; Terrassenmosel; Bereich Burg Cochem; Obermosel; Moseltor
+- rheingau: Steinberg (the only point found is a different place of the same name); Höllenberg (the only point found is a different place of the same name)
 - nahe: Upper Nahe; Middle Nahe; Lower Nahe
 - rheinhessen: Rheinterrasse; Roter Hang; Bereich Nierstein; Wonnegau; Bereich Bingen
 - pfalz: Mittelhaardt; Kirchenstück; Jesuitengarten; Ungeheuer; Pechstein; Hohenmorgen
@@ -215,7 +216,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-s
 - salta: Yacochuya; Tucumán: Amaicha; Catamarca
 - la-rioja: Valle de Famatina; Valle del Bermejo
 - san-juan: Valle de Tulum; Valle del Zonda; Valle de Ullum; Valle de Pedernal
-- mendoza: Primera Zona; Valle de Uco; Paraje Altamira; East Mendoza; North Mendoza
+- mendoza: Primera Zona; Valle de Uco; Los Chacayes (the only point found is a different place of the same name); Paraje Altamira; East Mendoza; North Mendoza
 - patagonia: Alto Valle del Río Negro; Valle Medio; La Pampa; Chubut
 - elqui-limari: Elqui Valley; Alcohuaz; Limarí Valley; Talinay; Choapa Valley; Atacama region; Choapa (the name of a valley; the only point is a locality of the same name); Rapel (only a hamlet elsewhere of the same name)
 - aconcagua-casablanca: Aconcagua Valley; Aconcagua Costa; Casablanca Valley; Casablanca town; The eastern end; San Antonio Valley; Maipo (meant as a river or its zone; the only point is a locality); Rapel (the name of a valley; the only point is a locality of the same name)

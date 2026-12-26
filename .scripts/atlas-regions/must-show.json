@@ -1,5 +1,5 @@
 {
- "inputs": "d7cc27cfbab0e7bb53f013f58cd25397cae5dbf88c6bb9d9caff76cfb0bbb8ca",
+ "inputs": "6123c66dedc8e5d830e92f8b64575e78e5e14a1eed2bf97b09833e71da3b27d4",
  "attribution": "Coordinates from GeoNames (CC BY 4.0, https://www.geonames.org/), geo.api.gouv.fr (Licence Ouverte) and Natural Earth (public domain). Points orient a reader; no boundary is implied.",
  "regions": [
   {
@@ -1162,24 +1162,6 @@
      "url": "https://www.geonames.org/2975593/"
     },
     {
-     "name": "Touraine",
-     "region": "loire",
-     "named": [
-      "record places",
-      "record say",
-      "row intro: Geography:",
-      "row intro: Geography: Climate Categories",
-      "row intro: Geography: Appellations",
-      "row intro: Winemaking",
-      "row intro: Wine: Grape Variety Names"
-     ],
-     "lon": 0.23591,
-     "lat": 47.09127,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2972291/"
-    },
-    {
      "name": "Tours",
      "region": "loire",
      "named": [
@@ -1342,6 +1324,20 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Touraine",
+     "named": [
+      "record places",
+      "record say",
+      "row intro: Geography:",
+      "row intro: Geography: Climate Categories",
+      "row intro: Geography: Appellations",
+      "row intro: Winemaking",
+      "row intro: Wine: Grape Variety Names"
+     ],
+     "why": "the only point found is a different place of the same name",
+     "area": true
     },
     {
      "name": "Touraine AOC",
@@ -2359,18 +2355,6 @@
      "url": "https://www.geonames.org/3016060/"
     },
     {
-     "name": "La Crau",
-     "region": "rhone",
-     "named": [
-      "record places"
-     ],
-     "lon": 4.83781,
-     "lat": 43.86511,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/12314430/"
-    },
-    {
      "name": "Laudun",
      "region": "rhone",
      "named": [
@@ -2596,6 +2580,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "La Crau",
+     "named": [
+      "record places"
+     ],
+     "why": "the only point found is a different place of the same name"
     },
     {
      "name": "Luberon",
@@ -3030,24 +3021,6 @@
      "url": "https://www.geonames.org/6951319/"
     },
     {
-     "name": "Graves",
-     "region": "bordeaux",
-     "named": [
-      "record places",
-      "record say",
-      "row intro: Wine Law / Appellations",
-      "row certified: Wine Law / Appellations",
-      "row certified: Wine Law / Classification",
-      "row intro: Wine Law / Classification / Producers",
-      "row certified: Wine Law / Classification / Producers"
-     ],
-     "lon": -0.10926,
-     "lat": 45.64843,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2981819/"
-    },
-    {
      "name": "Haut-Médoc",
      "region": "bordeaux",
      "named": [
@@ -3277,6 +3250,20 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window",
+     "area": true
+    },
+    {
+     "name": "Graves",
+     "named": [
+      "record places",
+      "record say",
+      "row intro: Wine Law / Appellations",
+      "row certified: Wine Law / Appellations",
+      "row certified: Wine Law / Classification",
+      "row intro: Wine Law / Classification / Producers",
+      "row certified: Wine Law / Classification / Producers"
+     ],
+     "why": "the only point found is a different place of the same name",
      "area": true
     },
     {
@@ -4791,18 +4778,6 @@
      "url": "https://www.geonames.org/6535452/"
     },
     {
-     "name": "Canavese",
-     "region": "piedmont",
-     "named": [
-      "record places"
-     ],
-     "lon": 8.49715,
-     "lat": 44.6531,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8978041/"
-    },
-    {
      "name": "Canelli",
      "region": "piedmont",
      "named": [
@@ -5032,6 +5007,13 @@
      "area": true
     },
     {
+     "name": "Canavese",
+     "named": [
+      "record places"
+     ],
+     "why": "the only point found is a different place of the same name"
+    },
+    {
      "name": "Colli Tortonesi",
      "named": [
       "record places"
@@ -5084,19 +5066,6 @@
      "area": true
     },
     {
-     "name": "Grumello",
-     "region": "lombardy",
-     "named": [
-      "record places",
-      "record say"
-     ],
-     "lon": 9.59518,
-     "lat": 45.8293,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8955456/"
-    },
-    {
      "name": "Iseo",
      "region": "lombardy",
      "named": [
@@ -5127,11 +5096,11 @@
      "named": [
       "record places"
      ],
-     "lon": 10.36962,
-     "lat": 45.81258,
+     "lon": 9.49028,
+     "lat": 45.18322,
      "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3168464/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/3168463/"
     },
     {
      "name": "Sassella",
@@ -5176,6 +5145,14 @@
     }
    ],
    "leftOut": [
+    {
+     "name": "Grumello",
+     "named": [
+      "record places",
+      "record say"
+     ],
+     "why": "the only point found is a different place of the same name"
+    },
     {
      "name": "Inferno",
      "named": [
@@ -5899,18 +5876,6 @@
      "url": "https://www.geonames.org/8962566/"
     },
     {
-     "name": "Mazzon",
-     "region": "trentino-alto-adige",
-     "named": [
-      "record say"
-     ],
-     "lon": 11.91205,
-     "lat": 45.57531,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8953146/"
-    },
-    {
      "name": "Terlan",
      "region": "trentino-alto-adige",
      "named": [
@@ -6116,6 +6081,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Mazzon",
+     "named": [
+      "record say"
+     ],
+     "why": "the only point found is a different place of the same name"
     },
     {
      "name": "Verona",
@@ -6328,13 +6300,14 @@
      "name": "San Casciano",
      "region": "tuscany",
      "named": [
-      "record say"
+      "record say",
+      "record places"
      ],
-     "lon": 10.51691,
-     "lat": 43.69039,
+     "lon": 11.18494,
+     "lat": 43.65975,
      "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8952234/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/3168498/"
     },
     {
      "name": "San Gimignano",
@@ -6634,18 +6607,6 @@
      "url": "https://www.geonames.org/3174565/"
     },
     {
-     "name": "Molise",
-     "region": "abruzzo",
-     "named": [
-      "record places"
-     ],
-     "lon": 14.49252,
-     "lat": 41.63147,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3173221/"
-    },
-    {
      "name": "Ofena",
      "region": "abruzzo",
      "named": [
@@ -6714,6 +6675,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Molise",
+     "named": [
+      "record places"
+     ],
+     "why": "the only point found is a different place of the same name"
     },
     {
      "name": "neighbour to the south",
@@ -7653,19 +7621,6 @@
      "url": "https://www.geonames.org/3173722/"
     },
     {
-     "name": "Montefalco",
-     "region": "marche",
-     "named": [
-      "row intro: Geography: Appellation",
-      "row certified: Service of Beverage"
-     ],
-     "lon": 12.64827,
-     "lat": 42.89084,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3172941/"
-    },
-    {
      "name": "Morro d'Alba",
      "region": "marche",
      "named": [
@@ -7738,6 +7693,14 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Montefalco",
+     "named": [
+      "row intro: Geography: Appellation",
+      "row certified: Service of Beverage"
+     ],
+     "why": "the only point found is a different place of the same name"
     }
    ]
   },
@@ -10385,18 +10348,6 @@
    "subject": "portugal",
    "places": [
     {
-     "name": "Alva",
-     "region": "dao",
-     "named": [
-      "record places"
-     ],
-     "lon": -7.95616,
-     "lat": 40.85452,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2743010/"
-    },
-    {
      "name": "Caramulo",
      "region": "dao",
      "named": [
@@ -10527,6 +10478,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Alva",
+     "named": [
+      "record places"
+     ],
+     "why": "the only point found is a different place of the same name"
     },
     {
      "name": "Porto",
@@ -11786,11 +11744,11 @@
       "record places",
       "record say"
      ],
-     "lon": 7.68333,
-     "lat": 50.03333,
+     "lon": 8.09615,
+     "lat": 50.0212,
      "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2929800/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/2929801/"
     },
     {
      "name": "Geisenheim",
@@ -11841,18 +11799,6 @@
      "kind": "town or village",
      "source": "GeoNames (alternative name)",
      "url": "https://www.geonames.org/2903175/"
-    },
-    {
-     "name": "Höllenberg",
-     "region": "rheingau",
-     "named": [
-      "record say"
-     ],
-     "lon": 8.14714,
-     "lat": 49.99382,
-     "kind": "hill",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2900570/"
     },
     {
      "name": "Johannisberg",
@@ -11984,18 +11930,6 @@
      "url": "https://www.geonames.org/2843396/"
     },
     {
-     "name": "Steinberg",
-     "region": "rheingau",
-     "named": [
-      "record say"
-     ],
-     "lon": 8,
-     "lat": 49.88333,
-     "kind": "hill",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2828623/"
-    },
-    {
      "name": "Taunus",
      "region": "rheingau",
      "named": [
@@ -12033,7 +11967,22 @@
      "url": "https://www.geonames.org/2808020/"
     }
    ],
-   "leftOut": []
+   "leftOut": [
+    {
+     "name": "Steinberg",
+     "named": [
+      "record say"
+     ],
+     "why": "the only point found is a different place of the same name"
+    },
+    {
+     "name": "Höllenberg",
+     "named": [
+      "record say"
+     ],
+     "why": "the only point found is a different place of the same name"
+    }
+   ]
   },
   {
    "slug": "nahe",
@@ -12580,13 +12529,14 @@
      "name": "Forst",
      "region": "pfalz",
      "named": [
-      "record say"
+      "record say",
+      "record places"
      ],
-     "lon": 8.58083,
-     "lat": 49.15861,
+     "lon": 8.1897,
+     "lat": 49.42567,
      "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2925848/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/2925846/"
     },
     {
      "name": "Gimmeldingen",
@@ -17418,19 +17368,6 @@
      "url": "https://www.geonames.org/3848533/"
     },
     {
-     "name": "Los Chacayes",
-     "region": "mendoza",
-     "named": [
-      "record places",
-      "record say"
-     ],
-     "lon": -69.84806,
-     "lat": -32.3076,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3846313/"
-    },
-    {
      "name": "Luján de Cuyo",
      "region": "mendoza",
      "named": [
@@ -17603,6 +17540,14 @@
      ],
      "why": "no gazetteer point under this name in the window",
      "area": true
+    },
+    {
+     "name": "Los Chacayes",
+     "named": [
+      "record places",
+      "record say"
+     ],
+     "why": "the only point found is a different place of the same name"
     },
     {
      "name": "Paraje Altamira",
