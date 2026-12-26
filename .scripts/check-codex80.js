@@ -373,7 +373,7 @@ const MUTATIONS = [
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex80.js',\n", '', 'sw.js lists ./js/data-list-drills.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-list-drills.js',\n", '', 'sw.js lists ./js/data-list-drills.js', ['static']],
   ['cards sharing a front with another answer dealt', 'js/codex80.js', "    if (Object.keys(sigs).length > 1) g.forEach(function (c) { ids[c.id] = 1; });", "    if (false) g.forEach(function (c) { ids[c.id] = 1; });", 'one front, one answer', ['page']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v147';", "const CACHE = 'codex-v146';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v148';", "const CACHE = 'codex-v146';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  next: 'Next',", "  next: 'Next " + String.fromCharCode(0x2014) + " on',", 'codex80.js, its gate and its build', ['static']],
   ['a let in the layer', L, "var V80_ROUND = 10;", "let V80_ROUND = 10;", 'codex80.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v32DeckDef === 'function') {\n  var _v80DeckDef", "if (true) {\n  var _v80DeckDef", 'codex80.js edits no earlier layer', ['static']],

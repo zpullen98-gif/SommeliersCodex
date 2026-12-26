@@ -269,7 +269,7 @@ const S20 = (GT_TEXT.match(/"s20":"((?:[^"\\]|\\.)*)"/) || [])[1] || 'no s20';
 const MUTATIONS = [
   ['the tag left out of index.html', 'index.html', '<script src="js/codex75.js?v=1"></script>\n', '', 'index.html loads js/data-requests.js then js/codex75.js', ['static']],
   ['the data file left out of index.html', 'index.html', '<script src="js/data-requests.js?v=1"></script>\n', '', 'index.html loads js/data-requests.js then js/codex75.js', ['static']],
-  ['the worker left at codex-v140', 'sw.js', "const CACHE = 'codex-v147';", "const CACHE = 'codex-v140';", 'sw.js is codex-v141 or later', ['static']],
+  ['the worker left at codex-v140', 'sw.js', "const CACHE = 'codex-v148';", "const CACHE = 'codex-v140';", 'sw.js is codex-v141 or later', ['static']],
   ['the data file left out of the worker', 'sw.js', "  './js/data-requests.js',\n", '', 'sw.js is codex-v141 or later', ['static']],
   ['a dash in the words', L, "  reqSay: 'Say it',", "  reqSay: 'Say " + String.fromCharCode(0x2014) + " it',", 'codex75.js, its data and its gate', ['static']],
   ['a let in the layer', L, "var V75 = { map: null, mapFor: null };", "let V75 = { map: null, mapFor: null };", 'codex75.js declares with var and function only', ['static']],

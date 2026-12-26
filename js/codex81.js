@@ -378,15 +378,19 @@ var V81_MASK_WORDS = {
   dac: ['ried', 'riedenwein', 'ortswein', 'gebietswein'],
   wachau: ['smaragd', 'federspiel', 'steinfeder']
 };
+var V81_MASK_PARTS = { praedikat: 1, ageing: 1, port: 1, dac: 1, wachau: 1 };
 var V81_MASK_OF = { '1855-medoc': 'bordeaux', '1855-sauternes': 'bordeaux', 'saint-emilion': 'bordeaux', burgundy: 'cru', 'champagne-echelle': 'cru', 'german-praedikat': 'praedikat', vdp: 'praedikat', italy: 'italy', spain: 'spain', 'spain-ageing': 'ageing', 'port-ruby': 'port', 'port-tawny': 'port', austria: 'praedikat', 'austria-dac': 'dac', wachau: 'wachau' };
 function v81Masked(c) {
   var s = String(c && c.name || '');
   V81_MASK_PHRASE.forEach(function (re) { s = s.replace(re, '\u2026'); });
   var set = V81_MASK_WORDS[V81_MASK_OF[c && c.ladder] || ''] || [], prev = false;
+  var parts = v81Own(V81_MASK_PARTS, V81_MASK_OF[c && c.ladder] || '');
   s = s.split(/\s+/).map(function (w) {
     var f = v81Fold(w);
     if (set.indexOf(f) >= 0 || (prev && /^[ab]$/.test(f))) { prev = true; return '\u2026'; }
     prev = false;
+    /* a hyphened word (Spatlese-Feinherb) is masked part by part where the rung's words are never part of a name */
+    if (parts && w.indexOf('-') > 0) return w.split('-').map(function (x) { return set.indexOf(v81Fold(x)) >= 0 ? '\u2026' : x; }).join('-');
     return w;
   }).join(' ');
   return s.replace(/(?:\u2026\s*){2,}/g, '\u2026 ').replace(/\s+/g, ' ').trim();
