@@ -7,7 +7,7 @@
 
    Every served Codex body is read string by string: the Library's producers, the four question banks (Introductory,
    Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships, the CMS
-   questions, the vintage table (codex78), the verticals (codex79), the list drills (codex80) and the ladders (codex81). A body fails on a living person named (WorldTable's list where living and not a house's name, the
+   questions, the vintage table (codex78), the verticals (codex79), the list drills (codex80), the ladders (codex81) and the grape tiers (codex83). A body fails on a living person named (WorldTable's list where living and not a house's name, the
    flagship and Champagne lists the Codex keeps, and .scripts/people-codex.json for the names only the Codex carries),
    unless the name is a house's own (a Library producer, a flagship producer or wine, a Champagne house, or a name
    WorldTable marks houseName); and on a judging superlative by the WorldTable lint, less the plain uses ALLOW names.
@@ -42,7 +42,8 @@ const BODIES = [
   ['vintages', 'js/data-vintages.js', 'VINTAGES'],
   ['verticals', 'js/data-verticals.js', 'VERTICALS'],
   ['list drills', 'js/data-list-drills.js', 'LIST_DRILLS'],
-  ['ladders', 'js/data-ladders.js', 'LADDERS']
+  ['ladders', 'js/data-ladders.js', 'LADDERS'],
+  ['grape tiers', 'js/data-grape-tiers.js', 'GRAPE_TIERS']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -218,6 +219,8 @@ const MUTATIONS = [
   ['a judging word in a list drill', 'js/data-list-drills.js', '"region":"Bourgogne"', '"region":"Bourgogne, the finest of the list"', 'the list drills carry no judging', ['data']],
   ['a living person in a ladder', 'js/data-ladders.js', '"basis":"the growths of 1855"', '"basis":"the growths of 1855, as Jancis Robinson pours them"', 'the ladders name no living', ['data']],
   ['a judging word in a ladder', 'js/data-ladders.js', '"basis":"the growths of 1855"', '"basis":"the growths of 1855, the finest of the list"', 'the ladders carry no judging', ['data']],
+  ['a living person in a grape tier', 'js/data-grape-tiers.js', '"term":"Kabinett"', '"term":"Kabinett, as Jancis Robinson pours it"', 'the grape tiers name no living', ['data']],
+  ['a judging word in a grape tier', 'js/data-grape-tiers.js', '"term":"Kabinett"', '"term":"Kabinett, the finest of the list"', 'the grape tiers carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
