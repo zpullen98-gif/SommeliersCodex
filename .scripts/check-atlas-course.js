@@ -742,8 +742,8 @@ async function main() {
   const MORE = ROSTER.MORE_LIST.map((x) => x.slug);
   const offIdx = INDEX.regions.filter((r) => r.mapless || typeof r.index !== 'number');
   const offLive = A.J('v39Regions().filter(function (a) { return v56OffMap(a); }).map(function (a) { return a.slug; })');
-  check('the index carries exactly the roster\'s ' + MORE.length + ' articles off the map, each mapless 1, no index and no field map (' + offLive.join(', ') + ')',
-    MORE.length === 14 && JSON.stringify(offIdx.map((r) => r.slug).sort()) === JSON.stringify(MORE.slice().sort()) && JSON.stringify(offLive.slice().sort()) === JSON.stringify(MORE.slice().sort()) && offIdx.every((r) => r.mapless === 1 && r.index === undefined), JSON.stringify(offIdx.map((r) => r.slug)));
+  check('the index carries exactly the roster\'s ' + MORE.length + ' articles off the map, each mapless 1, no index on the overview sheets and now with a field map of its own',
+    MORE.length === 14 && JSON.stringify(offIdx.map((r) => r.slug).sort()) === JSON.stringify(MORE.slice().sort()) && offLive.length === 0 && MORE.every((slug) => A.G('!!v56FieldMap(' + JSON.stringify(slug) + ')')) && offIdx.every((r) => r.mapless === 1 && r.index === undefined), JSON.stringify(offIdx.map((r) => r.slug)));
   const R0 = await bootDevice();
   const offHub = R0.page('S.view = "worldmap"; S.wmap = null; worldMapView();');
   drawn.push(['the root with the fourteen', offHub]);
@@ -755,14 +755,14 @@ async function main() {
     const grp = at >= 0 ? offHub.slice(at, offHub.indexOf('</section>', at)) : '';
     const line = unesc((new RegExp('data-v55-count="' + slug + '">([^<]*)<').exec(grp) || [])[1] || '');
     const n = treeNames(REC[slug] && REC[slug].places, []).length;
-    if (grp.indexOf('data-v39="region" data-slug="' + slug + '"') < 0 || line !== (n === 1 ? '1 district' : n + ' districts') + ' · field map to come' || r.districts !== n) hubBad.push(slug + ' under ' + r.key + ': ' + line);
+    if (grp.indexOf('data-v39="region" data-slug="' + slug + '"') < 0 || !new RegExp('^' + (n === 1 ? '1 district' : n + ' districts') + ' · \\d+ on its field map$').test(line) || r.districts !== n) hubBad.push(slug + ' under ' + r.key + ': ' + line);
     const i = course.indexOf('region:' + slug);
     const s = subjOf[i];
     const map = (CMS_DATA.subjects.filter((x) => x.id === s)[0] || { map: {} }).map;
     const nr = A.J('v56Near("region", ' + JSON.stringify(slug) + ')');
     if (i < 0 || i >= courtN || (map.regions || []).indexOf(slug) < 0 || !nr.prev || !nr.next) courseBad.push(slug + ' at ' + i + ' under ' + s);
   });
-  check('each on the root under its country, its line its district count (the index\'s, equal to its reading\'s) and field map to come', hubBad.length === 0, hubBad.join(' | '));
+  check('each on the root under its country, its line its district count (the index\'s, equal to its reading\'s) and the places on its field map', hubBad.length === 0, hubBad.join(' | '));
   check('each in the Court\'s part of the course, under a subject whose map names it, with Previous and Next', courseBad.length === 0, courseBad.join(' | '));
   const F = await bootDevice();
   await F.load([...new Set(MORE.map((slug) => F.G('v39PartName(v39Find(' + JSON.stringify(slug) + '))')))]);
@@ -774,12 +774,10 @@ async function main() {
     if (slug === 'jura' || slug === 'txakoli' || slug === 'virginia') drawn.push([slug + ', off the map', p]);
     const at8 = (x) => p.indexOf(x);
     const bad = [];
-    if (p.indexOf('class="v55-mapfig v55-sheetfig" data-v55-sheet="' + r.sheet + '"') < 0) bad.push('no sheet');
-    if (unesc(p).indexOf('<p class="v32-line v56-tocome">The field map of ' + r.name + ' is to come. Until it is drawn, the map of ' + r.cname + ' shows the country it belongs to; its districts are listed below.</p>') < 0) bad.push('no line');
-    if (!(at8('class="v55-map"') > at8('v56-minute-h"') && at8('class="v55-map"') < at8('<section class="v55-districts"'))) bad.push('order');
+    if (p.indexOf('v56-tocome') >= 0 || /field map[^<]{0,60}to come/i.test(unesc(p))) bad.push('still to come');
     const row = (/<nav class="v56-srow v56"[^>]*>([\s\S]*?)<\/nav>/.exec(p) || ['', ''])[1];
     const labels = attr(row, />([^<]+)<\/button>/g);
-    if (labels[0] !== 'Summary' || labels[1] !== 'Map' || labels.indexOf('Map quiz') >= 0 || row.indexOf('data-go="v56mapquiz"') >= 0 || labels.indexOf('Previous') < 0 || labels.indexOf('Next') < 0 || labels.indexOf('Districts') < 0) bad.push('row ' + labels.join(','));
+    if (labels[0] !== 'Summary' || (labels.indexOf('Map quiz') >= 0) !== F.J('v56FieldMap(' + JSON.stringify(slug) + ').places.length >= 4') || labels.indexOf('Previous') < 0 || labels.indexOf('Next') < 0 || labels.indexOf('Districts') < 0) bad.push('row ' + labels.join(','));
     const places = attr(p, /data-v55-place="([^"]*)"/g);
     const missing = treeNames(REC[slug].places, []).filter((n) => places.indexOf(n) < 0);
     if (missing.length) bad.push('missing ' + missing.slice(0, 3).join(', '));
@@ -788,14 +786,14 @@ async function main() {
     if (bad.length) pageBad.push(slug + ': ' + bad.join(', '));
     sheetsSeen[r.key] = 1;
   }
-  check('each page shows its country\'s sheet with the line that its field map is to come, after In one minute and before The districts; its study row a Map and no Map quiz; every place of its reading in The districts; In one minute from its record', pageBad.length === 0, pageBad.join(' | '));
+  check('each page says nothing of a map to come; its study row a Map quiz where its field map has four places or more; every place of its reading in The districts; In one minute from its record', pageBad.length === 0, pageBad.join(' | '));
   const cpBad = [];
   Object.keys(sheetsSeen).forEach((key) => {
     const cpage = F.page('S.view = "country"; S._v39country = ' + JSON.stringify(key) + '; v39CountryView();');
-    MORE.filter((slug) => ROW(slug).key === key).forEach((slug) => { if (!new RegExp('data-v55-count="' + slug + '">[^<]*field map to come<').test(cpage) || cpage.indexOf('data-v39="region" data-slug="' + slug + '"') < 0) cpBad.push(key + ': ' + slug); });
+    MORE.filter((slug) => ROW(slug).key === key).forEach((slug) => { if (!new RegExp('data-v55-count="' + slug + '">[^<]*on its field map<').test(cpage) || cpage.indexOf('data-v39="region" data-slug="' + slug + '"') < 0) cpBad.push(key + ': ' + slug); });
     if (key === 'france') drawn.push(['france with its four', cpage]);
   });
-  check('each country page (' + Object.keys(sheetsSeen).join(', ') + ') lists its own with the line field map to come', cpBad.length === 0, cpBad.join(' | '));
+  check('each country page (' + Object.keys(sheetsSeen).join(', ') + ') lists its own with the places on its field map', cpBad.length === 0, cpBad.join(' | '));
   F.G('S.view = "home";');
 
   /* ================================================================ */

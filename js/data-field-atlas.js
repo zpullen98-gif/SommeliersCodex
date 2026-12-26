@@ -114,6 +114,195 @@ var FIELD_ATLAS = {
           "kind": "commune",
           "note": "Southern Côte des Bar reference commune; the still Rosé des Riceys has its own appellation.",
           "sourceUrl": "https://geo.api.gouv.fr/communes/10317?fields=nom,centre"
+        },
+        {
+          "name": "Ambonnay",
+          "lon": 4.17284,
+          "lat": 49.07713,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3037897/"
+        },
+        {
+          "name": "Aÿ",
+          "lon": 4.00343,
+          "lat": 49.05457,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3035594/"
+        },
+        {
+          "name": "Bar-sur-Seine",
+          "lon": 4.37656,
+          "lat": 48.11295,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3034800/"
+        },
+        {
+          "name": "Beaumont-sur-Vesle",
+          "lon": 4.1826,
+          "lat": 49.175,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51044"
+        },
+        {
+          "name": "Celles-sur-Ource",
+          "lon": 4.4207,
+          "lat": 48.0703,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/10070"
+        },
+        {
+          "name": "Chigny-les-Roses",
+          "lon": 4.0608,
+          "lat": 49.1514,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51152"
+        },
+        {
+          "name": "Chouilly",
+          "lon": 4.01426,
+          "lat": 49.0253,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3025020/"
+        },
+        {
+          "name": "Cramant",
+          "lon": 4.0004,
+          "lat": 48.9879,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51196"
+        },
+        {
+          "name": "Cumières",
+          "lon": 3.9214,
+          "lat": 49.0715,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51202"
+        },
+        {
+          "name": "Dizy",
+          "lon": 3.9716,
+          "lat": 49.0699,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51210"
+        },
+        {
+          "name": "Hautvillers",
+          "lon": 3.942,
+          "lat": 49.0839,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51287"
+        },
+        {
+          "name": "Le Mesnil-sur-Oger",
+          "lon": 4.0183,
+          "lat": 48.9404,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51367"
+        },
+        {
+          "name": "Louvois",
+          "lon": 4.11679,
+          "lat": 49.10203,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2997320/"
+        },
+        {
+          "name": "Mailly-Champagne",
+          "lon": 4.1123,
+          "lat": 49.1528,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51338"
+        },
+        {
+          "name": "Mareuil-sur-Aÿ",
+          "lon": 4.03587,
+          "lat": 49.04581,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2995826/"
+        },
+        {
+          "name": "Marne",
+          "lon": 3.5407,
+          "lat": 49.08889,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Oger",
+          "lon": 4.01464,
+          "lat": 48.95812,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2989710/"
+        },
+        {
+          "name": "Oiry",
+          "lon": 4.0415,
+          "lat": 49.0075,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51413"
+        },
+        {
+          "name": "Pierry",
+          "lon": 3.9527,
+          "lat": 49.0195,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51431"
+        },
+        {
+          "name": "Puisieulx",
+          "lon": 4.1154,
+          "lat": 49.204,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51450"
+        },
+        {
+          "name": "Rilly-la-Montagne",
+          "lon": 4.048,
+          "lat": 49.1621,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51461"
+        },
+        {
+          "name": "Romery",
+          "lon": 3.91631,
+          "lat": 49.09643,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2982989/"
+        },
+        {
+          "name": "Sillery",
+          "lon": 4.1429,
+          "lat": 49.1921,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51536"
+        },
+        {
+          "name": "Tours-sur-Marne",
+          "lon": 4.1258,
+          "lat": 49.0517,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51576"
+        },
+        {
+          "name": "Urville",
+          "lon": 4.6712,
+          "lat": 48.1706,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/10390"
+        },
+        {
+          "name": "Vertus",
+          "lon": 4.00216,
+          "lat": 48.90609,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2969607/"
+        },
+        {
+          "name": "Verzy",
+          "lon": 4.1619,
+          "lat": 49.1451,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/51614"
         }
       ],
       "sources": [
@@ -196,6 +385,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "notes": {
@@ -255,8 +448,8 @@ var FIELD_ATLAS = {
         "Étang de Bonnevais"
       ],
       "file": "maps/regions-v1/champagne.svg",
-      "bytes": 386627,
-      "sha256": "4342debe0de3da1b69a56aa570c2f3bf92f27606455ea4391de802c092ce8ffb"
+      "bytes": 403649,
+      "sha256": "577e9ff87a70070161a5e8a79235c6ddb588d19544adde8a1fccf4477dc47a40"
     },
     {
       "id": "alsace",
@@ -385,29 +578,137 @@ var FIELD_ATLAS = {
           "lessonNote": "The southernmost and steepest Grand Cru, the volcanic Rangen, smoky Riesling and Pinot Gris."
         },
         {
-          "name": "Lauw",
-          "lon": 7.01838,
-          "lat": 47.75629,
-          "kind": "town / city context",
-          "geonameId": 3005933,
-          "sourceUrl": "https://www.geonames.org/3005933/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Le Hury",
-          "lon": 7.22975,
-          "lat": 48.24338,
-          "kind": "town / city context",
-          "geonameId": 13308161,
-          "sourceUrl": "https://www.geonames.org/13308161/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Strasbourg",
           "lon": 7.750007,
           "lat": 48.579966,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Ammerschwihr",
+          "lon": 7.2669,
+          "lat": 48.1166,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68005"
+        },
+        {
+          "name": "Andlau",
+          "lon": 7.3871,
+          "lat": 48.3935,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67010"
+        },
+        {
+          "name": "Bergheim",
+          "lon": 7.3672,
+          "lat": 48.2135,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68028"
+        },
+        {
+          "name": "Epfig",
+          "lon": 7.4675,
+          "lat": 48.3485,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67125"
+        },
+        {
+          "name": "Guebwiller",
+          "lon": 7.2097,
+          "lat": 47.9118,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68112"
+        },
+        {
+          "name": "Heiligenstein",
+          "lon": 7.4387,
+          "lat": 48.4225,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67189"
+        },
+        {
+          "name": "Hunawihr",
+          "lon": 7.2996,
+          "lat": 48.1827,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68147"
+        },
+        {
+          "name": "Kientzheim",
+          "lon": 7.28608,
+          "lat": 48.13596,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3011463/"
+        },
+        {
+          "name": "Marlenheim",
+          "lon": 7.5016,
+          "lat": 48.6209,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67282"
+        },
+        {
+          "name": "Mittelbergheim",
+          "lon": 7.44169,
+          "lat": 48.39621,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2993675/"
+        },
+        {
+          "name": "Niedermorschwihr",
+          "lon": 7.2582,
+          "lat": 48.1015,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68237"
+        },
+        {
+          "name": "Nothalten",
+          "lon": 7.4127,
+          "lat": 48.3557,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67337"
+        },
+        {
+          "name": "Rangen",
+          "lon": 7.476,
+          "lat": 48.6727,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/67383"
+        },
+        {
+          "name": "Rhine",
+          "lon": 8.28346,
+          "lat": 49.00983,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Riquewihr",
+          "lon": 7.29707,
+          "lat": 48.16672,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2983451/"
+        },
+        {
+          "name": "Vosges",
+          "lon": 7.16667,
+          "lat": 48.5,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2967682/"
+        },
+        {
+          "name": "Wettolsheim",
+          "lon": 7.3046,
+          "lat": 48.0518,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68365"
+        },
+        {
+          "name": "Wintzenheim",
+          "lon": 7.2755,
+          "lat": 48.0626,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/68374"
         }
       ],
       "sources": [
@@ -449,6 +750,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -461,6 +766,42 @@ var FIELD_ATLAS = {
         "Silvaner",
         "Pinot Noir",
         "Chardonnay"
+      ],
+      "context": [
+        {
+          "name": "Lauw",
+          "lon": 7.01838,
+          "lat": 47.75629,
+          "kind": "town / city context",
+          "geonameId": 3005933,
+          "sourceUrl": "https://www.geonames.org/3005933/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Le Hury",
+          "lon": 7.22975,
+          "lat": 48.24338,
+          "kind": "town / city context",
+          "geonameId": 13308161,
+          "sourceUrl": "https://www.geonames.org/13308161/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Bas-Rhin",
+          "lon": 7.56346,
+          "lat": 48.65693,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/3034720/"
+        },
+        {
+          "name": "Haut-Rhin",
+          "lon": 7.2719,
+          "lat": 47.87603,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/3013663/"
+        }
       ],
       "water": [
         "Aare",
@@ -475,8 +816,8 @@ var FIELD_ATLAS = {
         "Saar"
       ],
       "file": "maps/regions-v1/alsace.svg",
-      "bytes": 440520,
-      "sha256": "9276a622147fd904575a58e08fc6c41b95813d11326c592e234b83da00d20f92"
+      "bytes": 450661,
+      "sha256": "c66dd17291719bc80766b27af1203558067950689b40bdcbef8795cfecf880fc"
     },
     {
       "id": "loire",
@@ -611,21 +952,130 @@ var FIELD_ATLAS = {
           "lessonNote": "Small appellations around Orléans, the latter for Cabernet Franc red."
         },
         {
-          "name": "Rennes",
-          "lon": -1.670012,
-          "lat": 48.100021,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Nantes",
           "lon": -1.590017,
           "lat": 47.210386,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Angers",
+          "lon": -0.5629,
+          "lat": 47.4819,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/49007"
+        },
+        {
+          "name": "Châteaumeillant",
+          "lon": 2.2122,
+          "lat": 46.5537,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/18057"
+        },
+        {
+          "name": "Chavignol",
+          "lon": 2.79836,
+          "lat": 47.33755,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12310433/"
+        },
+        {
+          "name": "Cheverny",
+          "lon": 1.4579,
+          "lat": 47.4802,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/41050"
+        },
+        {
+          "name": "Cour-Cheverny",
+          "lon": 1.4725,
+          "lat": 47.5057,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/41067"
+        },
+        {
+          "name": "Loire",
+          "lon": -1.22321,
+          "lat": 47.35114,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Quincy",
+          "lon": 2.1581,
+          "lat": 47.1289,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/18190"
+        },
+        {
+          "name": "Reuilly",
+          "lon": 2.0012,
+          "lat": 47.0859,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/36171"
+        },
+        {
+          "name": "Rochefort-sur-Loire",
+          "lon": -0.6594,
+          "lat": 47.3462,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/49259"
+        },
+        {
+          "name": "Saint-Nicolas-de-Bourgueil",
+          "lon": 0.1216,
+          "lat": 47.3002,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/37228"
+        },
+        {
+          "name": "Sancerre",
+          "lon": 2.83447,
+          "lat": 47.32889,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2976251/"
+        },
+        {
+          "name": "Touraine",
+          "lon": 0.23591,
+          "lat": 47.09127,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2972291/"
+        },
+        {
+          "name": "Tours",
+          "lon": 0.6949,
+          "lat": 47.3943,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/37261"
+        },
+        {
+          "name": "Valençay",
+          "lon": 1.5545,
+          "lat": 47.1544,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/36228"
+        },
+        {
+          "name": "Vouvray",
+          "lon": 0.79892,
+          "lat": 47.41087,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2967612/"
         }
       ],
       "sources": [
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "INAO, avis de consultation publique on three dénominations géographiques complémentaires for Muscadet: Champtoceaux, La Haie-Fouassière and Vallet, 25 August to 25 October 2025",
+          "url": "https://www.inao.gouv.fr/sites/default/files/2025-08/Presse_avis_ConsPub_3DGC_Muscadet.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "The Wine Doctor, Muscadet crus communaux tasting report, February 2026 (seven crus ratified)",
+          "url": "https://www.thewinedoctor.com/tastingsformal/muscadet2026_02_crucommunal.shtml"
+        },
         {
           "title": "Atout France · Destination Vignobles",
           "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
@@ -649,6 +1099,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -664,6 +1118,24 @@ var FIELD_ATLAS = {
         "Pineau d'Aunis",
         "Chasselas",
         "Romorantin"
+      ],
+      "context": [
+        {
+          "name": "Rennes",
+          "lon": -1.670012,
+          "lat": 48.100021,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Anjou",
+          "lon": -0.5,
+          "lat": 47.33333,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3037561/"
+        }
       ],
       "water": [
         "Allier",
@@ -682,8 +1154,8 @@ var FIELD_ATLAS = {
         "Yonne"
       ],
       "file": "maps/regions-v1/loire.svg",
-      "bytes": 373004,
-      "sha256": "fa3c9066ee20cf11ccc9d0feca295c0e9a7978464d4b39d9125140b01c4e7bc0"
+      "bytes": 381670,
+      "sha256": "8c6c7b18ee7cdaf484743c5fb8b3d00e0ed14d05f7e49e2dc3a4986d804a1b87"
     },
     {
       "id": "burgundy",
@@ -995,20 +1467,32 @@ var FIELD_ATLAS = {
           "lessonNote": "The largest and southernmost cru, ringing the mountain on mixed granite and limestone: supple, fruity and generous."
         },
         {
-          "name": "Les Brigands",
-          "lon": 4.63997,
-          "lat": 46.22261,
-          "kind": "town / city context",
-          "geonameId": 12309048,
-          "sourceUrl": "https://www.geonames.org/12309048/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Givry",
+          "lon": 4.38402,
+          "lat": 46.41421,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12313984/"
         },
         {
-          "name": "Lyon",
-          "lon": 4.828085,
-          "lat": 45.771954,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Mâcon",
+          "lon": 4.8083,
+          "lat": 46.3265,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71270"
+        },
+        {
+          "name": "Régnié",
+          "lon": 4.65,
+          "lat": 46.13333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2984156/"
+        },
+        {
+          "name": "Saint-Amour",
+          "lon": 4.7422,
+          "lat": 46.24555,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2981804/"
         }
       ],
       "sources": [
@@ -1040,6 +1524,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -1047,14 +1535,41 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Les Brigands",
+          "lon": 4.63997,
+          "lat": 46.22261,
+          "kind": "town / city context",
+          "geonameId": 12309048,
+          "sourceUrl": "https://www.geonames.org/12309048/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Lyon",
+          "lon": 4.828085,
+          "lat": 45.771954,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Mâconnais",
+          "lon": 4.85,
+          "lat": 46.25,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2996877/"
+        }
+      ],
       "water": [
         "Loire",
         "Rhône",
         "Sane"
       ],
       "file": "maps/regions-v1/beaujolais.svg",
-      "bytes": 380088,
-      "sha256": "86a4b82ac4c281e0fe53a394e9ca39b17ee55596673cc2d8e6cb6ca2df36d893"
+      "bytes": 381655,
+      "sha256": "5dd8c4ca57c9a527bad6af065075cdad79233e6e30c812de3768e91417852ae1"
     },
     {
       "id": "rhone",
@@ -1183,18 +1698,116 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Grenoble",
-          "lon": 5.720002,
-          "lat": 45.18038,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Ampuis",
+          "lon": 4.8079,
+          "lat": 45.5034,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/69007"
         },
         {
-          "name": "Montpellier",
-          "lon": 3.869986,
-          "lat": 43.610399,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Avignon",
+          "lon": 4.8333,
+          "lat": 43.9416,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/84007"
+        },
+        {
+          "name": "Beaumes-de-Venise",
+          "lon": 5.0279,
+          "lat": 44.1224,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/84012"
+        },
+        {
+          "name": "Crozes-Hermitage",
+          "lon": 4.8467,
+          "lat": 45.08965,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3022251/"
+        },
+        {
+          "name": "Diois",
+          "lon": 5.33333,
+          "lat": 44.66667,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3021339/"
+        },
+        {
+          "name": "La Crau",
+          "lon": 4.83781,
+          "lat": 43.86511,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12314430/"
+        },
+        {
+          "name": "Laudun",
+          "lon": 4.65728,
+          "lat": 44.10482,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3006056/"
+        },
+        {
+          "name": "Lirac",
+          "lon": 4.6796,
+          "lat": 44.0321,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/30149"
+        },
+        {
+          "name": "Montélimar",
+          "lon": 4.7454,
+          "lat": 44.5545,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/26198"
+        },
+        {
+          "name": "Rasteau",
+          "lon": 4.9794,
+          "lat": 44.2336,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/84096"
+        },
+        {
+          "name": "Rhône",
+          "lon": 4.86183,
+          "lat": 44.87507,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Saint-Joseph",
+          "lon": 4.6208,
+          "lat": 45.5555,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/42242"
+        },
+        {
+          "name": "Saint-Péray",
+          "lon": 4.8451,
+          "lat": 44.94866,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2977623/"
+        },
+        {
+          "name": "Tain-l'Hermitage",
+          "lon": 4.8488,
+          "lat": 45.068,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/26347"
+        },
+        {
+          "name": "Vacqueyras",
+          "lon": 4.98332,
+          "lat": 44.13835,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2971205/"
+        },
+        {
+          "name": "Ventoux",
+          "lon": 5.27829,
+          "lat": 44.17346,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2970031/"
         }
       ],
       "sources": [
@@ -1236,6 +1849,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -1251,6 +1868,22 @@ var FIELD_ATLAS = {
         "Counoise",
         "Clairette"
       ],
+      "context": [
+        {
+          "name": "Grenoble",
+          "lon": 5.720002,
+          "lat": 45.18038,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Montpellier",
+          "lon": 3.869986,
+          "lat": 43.610399,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Allier",
         "Arc",
@@ -1260,8 +1893,8 @@ var FIELD_ATLAS = {
         "Sane"
       ],
       "file": "maps/regions-v1/rhone.svg",
-      "bytes": 431142,
-      "sha256": "b9da58188f57819f6e32ae088996e8c5f9b1c4be9ba5edcef646503b23824b11"
+      "bytes": 439566,
+      "sha256": "c95da55fc9be13da8ac3da519f8fa86bff43bcd7bd592ef733bf6c83dadeaf30"
     },
     {
       "id": "provence",
@@ -1415,6 +2048,48 @@ var FIELD_ATLAS = {
           "lat": 43.134186,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Gassin",
+          "lon": 6.5876,
+          "lat": 43.2385,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/83065"
+        },
+        {
+          "name": "La Cadière-d'Azur",
+          "lon": 5.7231,
+          "lat": 43.2026,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/83027"
+        },
+        {
+          "name": "La Londe",
+          "lon": 6.23362,
+          "lat": 43.13839,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3008432/"
+        },
+        {
+          "name": "Pierrefeu",
+          "lon": 7.0743,
+          "lat": 43.8883,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/06097"
+        },
+        {
+          "name": "Rhône",
+          "lon": 4.77068,
+          "lat": 43.93688,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Roussillon",
+          "lon": 5.2906,
+          "lat": 43.8959,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/84102"
         }
       ],
       "sources": [
@@ -1446,6 +2121,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -1470,8 +2149,8 @@ var FIELD_ATLAS = {
         "Varaita"
       ],
       "file": "maps/regions-v1/provence.svg",
-      "bytes": 395408,
-      "sha256": "8cfa9b71baac6d619c789f70f07a52a2ef165d6924c97c50e52150d7f22c479b"
+      "bytes": 398566,
+      "sha256": "ad2c454f3ec634e0b625805e4729f8b90e2b108550efd46441034929f7b6d8be"
     },
     {
       "id": "bordeaux",
@@ -1617,6 +2296,132 @@ var FIELD_ATLAS = {
           "note": "Town or settlement centre associated with “Pessac-Léognan” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Carved from the northern Graves in 1987, holding Haut-Brion and all sixteen crus classés of 1959: smoky reds and barrel-aged whites from Carbonnieux, Domaine de Chevalier, Haut-Bailly and La Mission Haut-Brion.",
           "reviewedMatch": true
+        },
+        {
+          "name": "Blaye",
+          "lon": -0.667,
+          "lat": 45.1311,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33058"
+        },
+        {
+          "name": "Bourg",
+          "lon": -0.5484,
+          "lat": 45.0396,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33067"
+        },
+        {
+          "name": "Cadillac",
+          "lon": -0.31855,
+          "lat": 44.63641,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3029253/"
+        },
+        {
+          "name": "Castillon",
+          "lon": -0.04506,
+          "lat": 44.85308,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3028271/"
+        },
+        {
+          "name": "Ciron",
+          "lon": -0.30114,
+          "lat": 44.60105,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/3024892/"
+        },
+        {
+          "name": "Dordogne",
+          "lon": -0.20442,
+          "lat": 44.85444,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Fronsac",
+          "lon": -0.2765,
+          "lat": 44.9213,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33174"
+        },
+        {
+          "name": "Garonne",
+          "lon": 0.07415,
+          "lat": 44.52973,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Gironde",
+          "lon": -0.60837,
+          "lat": 45.04272,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/6951319/"
+        },
+        {
+          "name": "Graves",
+          "lon": -0.10926,
+          "lat": 45.64843,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2981819/"
+        },
+        {
+          "name": "Lalande-de-Pomerol",
+          "lon": -0.2036,
+          "lat": 44.9552,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33222"
+        },
+        {
+          "name": "Libourne",
+          "lon": -0.2328,
+          "lat": 44.9125,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33243"
+        },
+        {
+          "name": "Listrac-Médoc",
+          "lon": -0.827,
+          "lat": 45.0699,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33248"
+        },
+        {
+          "name": "Loupiac",
+          "lon": -0.2856,
+          "lat": 44.6258,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33253"
+        },
+        {
+          "name": "Moulis-en-Médoc",
+          "lon": -0.7971,
+          "lat": 45.0531,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33297"
+        },
+        {
+          "name": "Preignac",
+          "lon": -0.3106,
+          "lat": 44.5719,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33337"
+        },
+        {
+          "name": "Saint-Julien",
+          "lon": -0.74167,
+          "lat": 45.16667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3225388/"
+        },
+        {
+          "name": "Sainte-Croix-du-Mont",
+          "lon": -0.2719,
+          "lat": 44.5977,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33392"
         }
       ],
       "sources": [
@@ -1658,6 +2463,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -1671,6 +2480,29 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Muscadelle"
       ],
+      "areas": [
+        {
+          "name": "Entre-Deux-Mers",
+          "lon": -0.28333,
+          "lat": 44.8,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3020129/"
+        },
+        {
+          "name": "Haut-Médoc",
+          "lon": -0.83333,
+          "lat": 45,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3013684/"
+        },
+        {
+          "name": "Médoc",
+          "lon": -0.53936,
+          "lat": 45.54923,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2994776/"
+        }
+      ],
       "water": [
         "Auvézère",
         "Charente",
@@ -1682,8 +2514,8 @@ var FIELD_ATLAS = {
         "Étang de Cazaux et de Sanguinet"
       ],
       "file": "maps/regions-v1/bordeaux.svg",
-      "bytes": 373392,
-      "sha256": "4494ce5dbdc245dfb45a83bd2d56f03add18da2b7e3e96c94f3251e579a617b4"
+      "bytes": 385172,
+      "sha256": "52c16e2a6f9710b1b42944470d47131e550de664a1b3909871cce04441565002"
     },
     {
       "id": "languedoc-roussillon",
@@ -1823,6 +2655,125 @@ var FIELD_ATLAS = {
           "lat": 43.830385,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Agly",
+          "lon": 2.99626,
+          "lat": 42.7656,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/3038617/"
+        },
+        {
+          "name": "Aniane",
+          "lon": 3.5911,
+          "lat": 43.686,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/34010"
+        },
+        {
+          "name": "Béziers",
+          "lon": 3.2342,
+          "lat": 43.3481,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/34032"
+        },
+        {
+          "name": "Calce",
+          "lon": 2.7545,
+          "lat": 42.7477,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/66030"
+        },
+        {
+          "name": "Carcassonne",
+          "lon": 2.3491,
+          "lat": 43.2078,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/11069"
+        },
+        {
+          "name": "Collioure",
+          "lon": 3.08235,
+          "lat": 42.52462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3024314/"
+        },
+        {
+          "name": "Corbières",
+          "lon": 2.0013,
+          "lat": 43.0481,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/11100"
+        },
+        {
+          "name": "Faugères",
+          "lon": 3.18882,
+          "lat": 43.56528,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3018954/"
+        },
+        {
+          "name": "Frontignan",
+          "lon": 3.7493,
+          "lat": 43.4486,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/34108"
+        },
+        {
+          "name": "Les Aspres",
+          "lon": 2.65,
+          "lat": 42.58333,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3002110/"
+        },
+        {
+          "name": "Maury",
+          "lon": 2.59294,
+          "lat": 42.81167,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2995000/"
+        },
+        {
+          "name": "Montpellier",
+          "lon": 3.8742,
+          "lat": 43.61,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/34172"
+        },
+        {
+          "name": "Narbonne",
+          "lon": 3.0337,
+          "lat": 43.1493,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/11262"
+        },
+        {
+          "name": "Perpignan",
+          "lon": 2.9045,
+          "lat": 42.699,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/66136"
+        },
+        {
+          "name": "Pic Saint-Loup",
+          "lon": 3.8112,
+          "lat": 43.77902,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2978708/"
+        },
+        {
+          "name": "Rhône",
+          "lon": 4.57423,
+          "lat": 43.70942,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Rivesaltes",
+          "lon": 2.8769,
+          "lat": 42.7761,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/66164"
         }
       ],
       "sources": [
@@ -1864,6 +2815,10 @@ var FIELD_ATLAS = {
         {
           "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
           "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
         }
       ],
       "grapes": [
@@ -1882,6 +2837,15 @@ var FIELD_ATLAS = {
         "Merlot",
         "Cabernet Sauvignon"
       ],
+      "areas": [
+        {
+          "name": "Minervois",
+          "lon": 2.7,
+          "lat": 43.35,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2993809/"
+        }
+      ],
       "water": [
         "Allier",
         "Ariège",
@@ -1895,8 +2859,704 @@ var FIELD_ATLAS = {
         "Tarn"
       ],
       "file": "maps/regions-v1/languedoc-roussillon.svg",
-      "bytes": 400478,
-      "sha256": "f3e39679c19473291b55144cde52a27d53690a09a201522886261fba00aa89e2"
+      "bytes": 411067,
+      "sha256": "fbbc9d00c2aa7ea074433cbcfcfb51f13c45c69cfa37f558119345f55b38428b"
+    },
+    {
+      "id": "jura",
+      "title": "Jura",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "jura",
+      "bounds": [
+        5.3,
+        46.3,
+        6.2,
+        47.3
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "The Jura is a narrow band of vineyards on the western foothills of the Jura mountains in eastern France, facing Burgundy across the Saône plain. Its white grapes are Chardonnay and the local Savagnin; its reds are Poulsard, Trousseau and Pinot Noir. Whites are made in two ways: topped up in cask (ouillé) for freshness, or left under a film of yeast (sous voile) for a nutty, saline style that reaches its height in vin jaune, Savagnin aged for more than six years and sold in the 62 cl clavelin. Four appellations name places, Arbois, Château-Chalon, L'Étoile and Côtes du Jura, and two name styles, Crémant du Jura and Macvin du Jura.",
+      "places": [
+        {
+          "name": "Arbois",
+          "lon": 5.773,
+          "lat": 46.8876,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39013"
+        },
+        {
+          "name": "Arlay",
+          "lon": 5.5383,
+          "lat": 46.767,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39017"
+        },
+        {
+          "name": "Château-Chalon",
+          "lon": 5.6473,
+          "lat": 46.7594,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39114"
+        },
+        {
+          "name": "Domblans",
+          "lon": 5.5898,
+          "lat": 46.7682,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39199"
+        },
+        {
+          "name": "L'Étoile",
+          "lon": 5.5332,
+          "lat": 46.7171,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39217"
+        },
+        {
+          "name": "Lons-le-Saunier",
+          "lon": 5.5574,
+          "lat": 46.6758,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39300"
+        },
+        {
+          "name": "Ménétru-le-Vignoble",
+          "lon": 5.6398,
+          "lat": 46.7728,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39321"
+        },
+        {
+          "name": "Montigny-lès-Arsures",
+          "lon": 5.776,
+          "lat": 46.938,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39355"
+        },
+        {
+          "name": "Nevy-sur-Seille",
+          "lon": 5.6478,
+          "lat": 46.7385,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39388"
+        },
+        {
+          "name": "Poligny",
+          "lon": 5.7245,
+          "lat": 46.8204,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39434"
+        },
+        {
+          "name": "Pupillin",
+          "lon": 5.7508,
+          "lat": 46.8749,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/39446"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Comité Interprofessionnel des Vins du Jura, the appellations and grapes",
+          "url": "https://www.jura-vins.com/"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Chardonnay",
+        "Savagnin",
+        "Poulsard",
+        "Trousseau",
+        "Pinot Noir",
+        "Pinot Gris / Grigio"
+      ],
+      "water": [
+        "Doubs",
+        "Geneva",
+        "Saône"
+      ],
+      "file": "maps/regions-v1/jura.svg",
+      "bytes": 454832,
+      "sha256": "ac1cdc39fc0ce68f4f47b6a5aeecf00206dbfdc0ea239453c107c41fb26ffc84"
+    },
+    {
+      "id": "savoie",
+      "title": "Savoie and Bugey",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "savoie",
+      "bounds": [
+        5.6,
+        45.4,
+        7.1,
+        46.45
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Savoie is France's alpine vineyard, a scatter of slopes in the departments of Savoie and Haute-Savoie between Lake Geneva and the Isère valley, with Bugey across the Rhône in the Ain. Its wines are light, fresh and mostly white: Jacquère for the everyday carafe, Altesse for Roussette de Savoie, Roussanne under its local name Bergeron at Chignin, and Chasselas by Lake Geneva. Mondeuse Noire gives a dark, peppery red. The regional appellation, Vin de Savoie or simply Savoie, may add one of sixteen crus to its name; Roussette de Savoie, Seyssel and Crémant de Savoie complete the list, and Bugey has its own appellations, with the sweet, pink, sparkling Cerdon.",
+      "places": [
+        {
+          "name": "Abymes",
+          "lon": 5.98836,
+          "lat": 45.50256,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3002244/"
+        },
+        {
+          "name": "Apremont",
+          "lon": 5.95,
+          "lat": 45.5,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3037366/"
+        },
+        {
+          "name": "Arbin",
+          "lon": 6.0735,
+          "lat": 45.5114,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73018"
+        },
+        {
+          "name": "Ayze",
+          "lon": 6.4455,
+          "lat": 46.08135,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3035563/"
+        },
+        {
+          "name": "Chambéry",
+          "lon": 5.9064,
+          "lat": 45.5822,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73065"
+        },
+        {
+          "name": "Chignin",
+          "lon": 6.0122,
+          "lat": 45.5237,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73084"
+        },
+        {
+          "name": "Cruet",
+          "lon": 6.093,
+          "lat": 45.5324,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73096"
+        },
+        {
+          "name": "Frangy",
+          "lon": 5.9224,
+          "lat": 46.0231,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/74131"
+        },
+        {
+          "name": "Jongieux",
+          "lon": 5.8017,
+          "lat": 45.7358,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73140"
+        },
+        {
+          "name": "Marin",
+          "lon": 6.5256,
+          "lat": 46.3742,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/74166"
+        },
+        {
+          "name": "Monterminod",
+          "lon": 5.8549,
+          "lat": 45.65362,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3005081/"
+        },
+        {
+          "name": "Montmélian",
+          "lon": 6.0564,
+          "lat": 45.5071,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73171"
+        },
+        {
+          "name": "Rhône",
+          "lon": 6.00172,
+          "lat": 46.17561,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Saint-Jean-de-la-Porte",
+          "lon": 6.1214,
+          "lat": 45.5641,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73247"
+        },
+        {
+          "name": "Saint-Jeoire-Prieuré",
+          "lon": 5.9931,
+          "lat": 45.5345,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/73249"
+        },
+        {
+          "name": "Seyssel",
+          "lon": 5.83692,
+          "lat": 45.95915,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2974649/"
+        },
+        {
+          "name": "Virieu-le-Grand",
+          "lon": 5.639,
+          "lat": 45.8465,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/01452"
+        }
+      ],
+      "sources": [
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Jacquère",
+        "Altesse",
+        "Mondeuse Noire",
+        "Roussanne",
+        "Chasselas",
+        "Gamay",
+        "Pinot Noir",
+        "Chardonnay",
+        "Gringet",
+        "Persan"
+      ],
+      "areas": [
+        {
+          "name": "Tarentaise",
+          "lon": 6.5,
+          "lat": 45.5,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/2973371/"
+        }
+      ],
+      "water": [
+        "Annecy",
+        "Arc",
+        "Dora Baltea",
+        "Geneva",
+        "Rhne",
+        "Rhône",
+        "du Bourget"
+      ],
+      "file": "maps/regions-v1/savoie.svg",
+      "bytes": 422293,
+      "sha256": "e2384108a9fb237f4866bef9ceee0a24011dc6551c0cf28b1cef7bf3de06a981"
+    },
+    {
+      "id": "south-west-france",
+      "title": "South West France",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "south-west-france",
+      "bounds": [
+        -1.6,
+        42.9,
+        2.9,
+        45.2
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "South West France, the Sud-Ouest, is the wine country between Bordeaux and the Languedoc, running from the Dordogne south to the Pyrenees and the Spanish border. It is a patchwork of small appellations and old local grapes rather than one region. Five names carry the exam: Bergerac, Bordeaux's grapes on the Dordogne; Monbazillac, its botrytised sweet white; Cahors, dark red from at least 70 per cent Malbec, called Côt here; Madiran, firm red led by Tannat; and Jurançon, Gros and Petit Manseng in the Pyrenean foothills, dry as Jurançon Sec and sweet from grapes shrivelled on the vine. Gascony's IGP whites and Gaillac's local grapes complete the picture.",
+      "places": [
+        {
+          "name": "Bergerac",
+          "lon": 0.4883,
+          "lat": 44.8519,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/24037"
+        },
+        {
+          "name": "Bordeaux",
+          "lon": -0.5848,
+          "lat": 44.8624,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/33063"
+        },
+        {
+          "name": "Cahors",
+          "lon": 1.439,
+          "lat": 44.4565,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/46042"
+        },
+        {
+          "name": "Dordogne",
+          "lon": 1.04388,
+          "lat": 44.85818,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Estaing",
+          "lon": 2.6813,
+          "lat": 44.5764,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/12098"
+        },
+        {
+          "name": "Fronton",
+          "lon": 1.3714,
+          "lat": 43.8529,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/31202"
+        },
+        {
+          "name": "Gaillac",
+          "lon": 1.8898,
+          "lat": 43.9119,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/81099"
+        },
+        {
+          "name": "Irouléguy",
+          "lon": -1.2882,
+          "lat": 43.1813,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/64274"
+        },
+        {
+          "name": "Jurançon",
+          "lon": -0.4117,
+          "lat": 43.2716,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/64284"
+        },
+        {
+          "name": "Limoux",
+          "lon": 2.2452,
+          "lat": 43.0464,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/11206"
+        },
+        {
+          "name": "Madiran",
+          "lon": -0.0587,
+          "lat": 43.5503,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/65296"
+        },
+        {
+          "name": "Marcillac",
+          "lon": 2.46454,
+          "lat": 44.47464,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2995971/"
+        },
+        {
+          "name": "Monbazillac",
+          "lon": 0.4791,
+          "lat": 44.7946,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/24274"
+        },
+        {
+          "name": "Pécharmant",
+          "lon": 0.52012,
+          "lat": 44.86746,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12277902/"
+        },
+        {
+          "name": "Saint-Mont",
+          "lon": -0.1442,
+          "lat": 43.6399,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/32398"
+        },
+        {
+          "name": "Saussignac",
+          "lon": 0.3157,
+          "lat": 44.8045,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/24523"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Union Interprofessionnelle du Vin de Cahors, the Cahors vineyard",
+          "url": "https://vindecahors.fr/en/cahors-vineyard"
+        },
+        {
+          "asOf": "2026",
+          "title": "Vins de Fronton, the appellation",
+          "url": "https://vins-de-fronton.com/en/laop/"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Malbec",
+        "Tannat",
+        "Petit Manseng",
+        "Gros Manseng",
+        "Merlot",
+        "Cabernet Franc",
+        "Cabernet Sauvignon",
+        "Sémillon",
+        "Sauvignon Blanc",
+        "Muscadelle",
+        "Colombard",
+        "Fer Servadou",
+        "Négrette",
+        "Mauzac",
+        "Len de l'El"
+      ],
+      "areas": [
+        {
+          "name": "Béarn",
+          "lon": -0.75,
+          "lat": 43.33333,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3034397/"
+        },
+        {
+          "name": "Périgord",
+          "lon": 0.5,
+          "lat": 45,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2987968/"
+        }
+      ],
+      "water": [
+        "Adour",
+        "Ariège",
+        "Aude",
+        "Auvézère",
+        "Aveyron",
+        "Dordogne",
+        "Garonne",
+        "Gave de Pau",
+        "Hers-Vif",
+        "Hourtin-Carcans",
+        "Lot",
+        "Petit étang de Biscarrosse",
+        "Tarn",
+        "Étang de Cazaux et de Sanguinet"
+      ],
+      "file": "maps/regions-v1/south-west-france.svg",
+      "bytes": 403974,
+      "sha256": "e4d636b9583b491e5fe5911ebca2b487a3495ac34e255f48173b327b00118978"
+    },
+    {
+      "id": "corsica",
+      "title": "Corsica",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "corsica",
+      "bounds": [
+        8.4,
+        41.3,
+        9.7,
+        43.1
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Corsica is a French island of granite mountains in the Mediterranean, south-east of Provence, north of Sardinia and nearer to Tuscany than to mainland France. Centuries of Genoese rule left it Italian grapes under Corsican names: Nielluccio, genetically Sangiovese, leads Patrimonio on its pocket of limestone; Sciaccarello, pale and peppery, leads Ajaccio on granite; Vermentino makes the whites. Corse, or Vin de Corse, is the island-wide appellation, with five named zones, and Muscat du Cap Corse is a vin doux naturel from the northern peninsula. Rosé is the everyday wine, and the reds and whites carry the island's character.",
+      "places": [
+        {
+          "name": "Ajaccio",
+          "lon": 8.7058,
+          "lat": 41.9228,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2A004"
+        },
+        {
+          "name": "Aléria",
+          "lon": 9.4972,
+          "lat": 42.0993,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2B009"
+        },
+        {
+          "name": "Calvi",
+          "lon": 8.7611,
+          "lat": 42.5498,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2B050"
+        },
+        {
+          "name": "Figari",
+          "lon": 9.126,
+          "lat": 41.5188,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2A114"
+        },
+        {
+          "name": "Patrimonio",
+          "lon": 9.3647,
+          "lat": 42.7092,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2B205"
+        },
+        {
+          "name": "Porto-Vecchio",
+          "lon": 9.2732,
+          "lat": 41.5849,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2A247"
+        },
+        {
+          "name": "Sartène",
+          "lon": 8.9326,
+          "lat": 41.5752,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/2A272"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Agence du Tourisme de la Corse, a renowned terroir and wines with a strong identity",
+          "url": "https://www.visit-corsica.com/en/Explore-Corsica/Our-inspirations/Wine-inspirations/A-renowned-terroir-and-wines-which-have-a-strong-identity"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Sangiovese",
+        "Sciaccarello",
+        "Vermentino",
+        "Muscat Blanc",
+        "Grenache / Garnacha",
+        "Biancu Gentile",
+        "Minustellu",
+        "Aleatico"
+      ],
+      "areas": [
+        {
+          "name": "Balagne",
+          "lon": 8.9165,
+          "lat": 42.56317,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/12025886/"
+        },
+        {
+          "name": "Nebbio",
+          "lon": 9.31857,
+          "lat": 42.61178,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/12024948/"
+        }
+      ],
+      "water": [],
+      "file": "maps/regions-v1/corsica.svg",
+      "bytes": 401148,
+      "sha256": "df184b3eb49910387bdc230b87d7c3b0659a94290960d8299854575f12edecee"
     },
     {
       "id": "piedmont",
@@ -2012,36 +3672,88 @@ var FIELD_ATLAS = {
           "lessonNote": "North of Turin at the mouth of the Aosta valley: Carema DOC trains Nebbiolo, here Picotendro, on pergolas over stone pillars; Erbaluce di Caluso DOCG makes dry, sparkling and passito whites."
         },
         {
-          "name": "Guacciorna",
-          "lon": 8.86456,
-          "lat": 44.79115,
-          "kind": "town / city context",
-          "geonameId": 8978022,
-          "sourceUrl": "https://www.geonames.org/8978022/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Piano",
-          "lon": 7.89575,
-          "lat": 44.75389,
-          "kind": "town / city context",
-          "geonameId": 8984956,
-          "sourceUrl": "https://www.geonames.org/8984956/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Milan",
-          "lon": 9.203063,
-          "lat": 45.471921,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Turin",
           "lon": 7.668015,
           "lat": 45.072333,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Acqui",
+          "lon": 8.46934,
+          "lat": 44.67552,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3183490/"
+        },
+        {
+          "name": "Alba",
+          "lon": 8.0347,
+          "lat": 44.6999,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3183364/"
+        },
+        {
+          "name": "Canavese",
+          "lon": 8.49715,
+          "lat": 44.6531,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8978041/"
+        },
+        {
+          "name": "Canelli",
+          "lon": 8.29282,
+          "lat": 44.72084,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3180850/"
+        },
+        {
+          "name": "Castiglione Falletto",
+          "lon": 7.97534,
+          "lat": 44.62254,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6535851/"
+        },
+        {
+          "name": "Dogliani",
+          "lon": 7.9451,
+          "lat": 44.53326,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3177558/"
+        },
+        {
+          "name": "Gattinara",
+          "lon": 8.36463,
+          "lat": 45.61309,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176282/"
+        },
+        {
+          "name": "La Morra",
+          "lon": 7.93078,
+          "lat": 44.6379,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175184/"
+        },
+        {
+          "name": "Monforte d'Alba",
+          "lon": 7.96793,
+          "lat": 44.58271,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173149/"
+        },
+        {
+          "name": "Tanaro",
+          "lon": 7.98553,
+          "lat": 44.7014,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Treiso",
+          "lon": 8.08814,
+          "lat": 44.68974,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6535491/"
         }
       ],
       "sources": [
@@ -2101,6 +3813,56 @@ var FIELD_ATLAS = {
         "Erbaluce",
         "Timorasso"
       ],
+      "context": [
+        {
+          "name": "Guacciorna",
+          "lon": 8.86456,
+          "lat": 44.79115,
+          "kind": "town / city context",
+          "geonameId": 8978022,
+          "sourceUrl": "https://www.geonames.org/8978022/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Piano",
+          "lon": 7.89575,
+          "lat": 44.75389,
+          "kind": "town / city context",
+          "geonameId": 8984956,
+          "sourceUrl": "https://www.geonames.org/8984956/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Milan",
+          "lon": 9.203063,
+          "lat": 45.471921,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Langhe",
+          "lon": 8,
+          "lat": 44.5,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3175164/"
+        },
+        {
+          "name": "Monferrato",
+          "lon": 8.08333,
+          "lat": 44.91667,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3173152/"
+        },
+        {
+          "name": "Neive",
+          "lon": 8.11264,
+          "lat": 44.72714,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/6536417/"
+        }
+      ],
       "water": [
         "Adda",
         "Arc",
@@ -2117,8 +3879,8 @@ var FIELD_ATLAS = {
         "Varaita"
       ],
       "file": "maps/regions-v1/piedmont.svg",
-      "bytes": 406485,
-      "sha256": "95b77fe0fd67aaf4b7a4609b3583afa418a14ad5cf49ef3e27a649c8352afd04"
+      "bytes": 411533,
+      "sha256": "f5419c8eb5c7c5c39e6ea06810a74d45ed46367a982dc7d7cbc6c2b245f6a614"
     },
     {
       "id": "lombardy",
@@ -2274,11 +4036,32 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Verona",
-          "lon": 10.990016,
-          "lat": 45.44039,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Grumello",
+          "lon": 9.59518,
+          "lat": 45.8293,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8955456/"
+        },
+        {
+          "name": "San Colombano",
+          "lon": 10.36962,
+          "lat": 45.81258,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3168464/"
+        },
+        {
+          "name": "Sondrio",
+          "lon": 9.87134,
+          "lat": 46.16852,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166397/"
+        },
+        {
+          "name": "Sorbara",
+          "lon": 10.3877,
+          "lat": 45.20099,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8956279/"
         }
       ],
       "sources": [
@@ -2335,6 +4118,31 @@ var FIELD_ATLAS = {
         "Lambrusco",
         "Riesling"
       ],
+      "context": [
+        {
+          "name": "Verona",
+          "lon": 10.990016,
+          "lat": 45.44039,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Franciacorta",
+          "lon": 10.01713,
+          "lat": 45.61486,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/13061081/"
+        },
+        {
+          "name": "Valtellina",
+          "lon": 9.91667,
+          "lat": 46.18333,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3164752/"
+        }
+      ],
       "water": [
         "Adda",
         "Adige",
@@ -2351,8 +4159,8 @@ var FIELD_ATLAS = {
         "Ticino"
       ],
       "file": "maps/regions-v1/lombardy.svg",
-      "bytes": 412735,
-      "sha256": "67994b3b6d12d0e619ad2e92f81ca2ffc98ffccd87995413332a1487724c5e86"
+      "bytes": 414301,
+      "sha256": "bc1f573027a1ca85ad61b0eccebb8ced98a6e3da1f5a7a261913fa9bcd7c131a"
     },
     {
       "id": "veneto",
@@ -2494,22 +4302,81 @@ var FIELD_ATLAS = {
           "lessonNote": "Tai, which is Friulano, as a DOCG on the plain straddling Veneto and Friuli."
         },
         {
-          "name": "Albaredo d'Adige",
-          "lon": 11.27843,
-          "lat": 45.31859,
-          "kind": "town / city context",
-          "geonameId": 3183350,
-          "sourceUrl": "https://www.geonames.org/3183350/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Colli Euganei",
+          "lon": 11.67409,
+          "lat": 45.31299,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3177329/"
         },
         {
-          "name": "Cortesi-Orni-Oneste",
-          "lon": 11.59688,
-          "lat": 45.8053,
-          "kind": "town / city context",
-          "geonameId": 8963644,
-          "sourceUrl": "https://www.geonames.org/8963644/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Conegliano",
+          "lon": 12.30201,
+          "lat": 45.88805,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3178197/"
+        },
+        {
+          "name": "Fumane",
+          "lon": 10.88548,
+          "lat": 45.5416,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176489/"
+        },
+        {
+          "name": "Isonzo",
+          "lon": 12.316,
+          "lat": 45.62661,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8957173/"
+        },
+        {
+          "name": "Monteforte d'Alpone",
+          "lon": 11.28446,
+          "lat": 45.42013,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172922/"
+        },
+        {
+          "name": "Piave",
+          "lon": 11.97291,
+          "lat": 46.00214,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Soave",
+          "lon": 11.24594,
+          "lat": 45.41955,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166468/"
+        },
+        {
+          "name": "Terlano",
+          "lon": 11.24689,
+          "lat": 46.53216,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3165789/"
+        },
+        {
+          "name": "Valdobbiadene",
+          "lon": 11.98245,
+          "lat": 45.89689,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3164931/"
+        },
+        {
+          "name": "Venice",
+          "lon": 12.33265,
+          "lat": 45.43713,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3164603/"
+        },
+        {
+          "name": "Verona",
+          "lon": 10.9938,
+          "lat": 45.43854,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3164527/"
         }
       ],
       "sources": [
@@ -2575,6 +4442,35 @@ var FIELD_ATLAS = {
         "Tai",
         "Merlot"
       ],
+      "context": [
+        {
+          "name": "Albaredo d'Adige",
+          "lon": 11.27843,
+          "lat": 45.31859,
+          "kind": "town / city context",
+          "geonameId": 3183350,
+          "sourceUrl": "https://www.geonames.org/3183350/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Cortesi-Orni-Oneste",
+          "lon": 11.59688,
+          "lat": 45.8053,
+          "kind": "town / city context",
+          "geonameId": 8963644,
+          "sourceUrl": "https://www.geonames.org/8963644/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Valpantena",
+          "lon": 11,
+          "lat": 45.53333,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3164770/"
+        }
+      ],
       "water": [
         "Adige",
         "Drau",
@@ -2586,8 +4482,8 @@ var FIELD_ATLAS = {
         "Reno"
       ],
       "file": "maps/regions-v1/veneto.svg",
-      "bytes": 391400,
-      "sha256": "84236a34f47328ff991b3dadc8b6a40eb57cabf78d133c5ec526a27dce48ea7f"
+      "bytes": 396651,
+      "sha256": "b5bb91da9c0280cdc040c6b2261f2c53468b808523e41bbe99902dbf29fecfac"
     },
     {
       "id": "friuli",
@@ -2698,18 +4594,39 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Treviso",
-          "lon": 12.240018,
-          "lat": 45.670015,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Udine",
           "lon": 13.240008,
           "lat": 46.070016,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Cividale",
+          "lon": 12.7662,
+          "lat": 45.86086,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8977899/"
+        },
+        {
+          "name": "Conegliano",
+          "lon": 12.30201,
+          "lat": 45.88805,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3178197/"
+        },
+        {
+          "name": "Gorizia",
+          "lon": 13.62167,
+          "lat": 45.94088,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175986/"
+        },
+        {
+          "name": "Lison",
+          "lon": 12.7521,
+          "lat": 45.75656,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3217954/"
         }
       ],
       "sources": [
@@ -2767,14 +4684,23 @@ var FIELD_ATLAS = {
         "Terrano",
         "Glera"
       ],
+      "context": [
+        {
+          "name": "Treviso",
+          "lon": 12.240018,
+          "lat": 45.670015,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Drau",
         "Piave",
         "Sava"
       ],
       "file": "maps/regions-v1/friuli.svg",
-      "bytes": 385298,
-      "sha256": "6ba183b62fffa9ee5ee04219893fc1de6d370c68dadc4f5c674e229cbdf7232d"
+      "bytes": 386484,
+      "sha256": "01f4ee4cefd1acc199551639cf8c129f92d5161e58b88c15eef7f7aa5889992f"
     },
     {
       "id": "trentino-alto-adige",
@@ -2870,11 +4796,74 @@ var FIELD_ATLAS = {
           "lessonNote": "The Adige valley south of Trento towards Rovereto: Marzemino on the basalt of Isera and the Ziresi vineyard, Trentino's soft, floral red."
         },
         {
-          "name": "Treviso",
-          "lon": 12.240018,
-          "lat": 45.670015,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Adige",
+          "lon": 11.10475,
+          "lat": 45.97805,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Bozen",
+          "lon": 11.33982,
+          "lat": 46.49067,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3181913/"
+        },
+        {
+          "name": "Conegliano",
+          "lon": 12.30201,
+          "lat": 45.88805,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3178197/"
+        },
+        {
+          "name": "Gries",
+          "lon": 11.33333,
+          "lat": 46.51667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175824/"
+        },
+        {
+          "name": "Isonzo",
+          "lon": 12.316,
+          "lat": 45.62661,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8957173/"
+        },
+        {
+          "name": "Mazzon",
+          "lon": 11.91205,
+          "lat": 45.57531,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8953146/"
+        },
+        {
+          "name": "Terlan",
+          "lon": 11.24689,
+          "lat": 46.53216,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3165789/"
+        },
+        {
+          "name": "Termeno",
+          "lon": 11.24228,
+          "lat": 46.34151,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3165783/"
+        },
+        {
+          "name": "Valdobbiadene",
+          "lon": 11.98245,
+          "lat": 45.89689,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3164931/"
+        },
+        {
+          "name": "Verona",
+          "lon": 12.54597,
+          "lat": 45.65902,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8976724/"
         }
       ],
       "sources": [
@@ -2928,6 +4917,45 @@ var FIELD_ATLAS = {
         "Marzemino",
         "Nosiola"
       ],
+      "context": [
+        {
+          "name": "Treviso",
+          "lon": 12.240018,
+          "lat": 45.670015,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Eisacktal",
+          "lon": 11.61667,
+          "lat": 46.75,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3175462/"
+        },
+        {
+          "name": "Val Venosta",
+          "lon": 10.58333,
+          "lat": 46.66667,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3164590/"
+        },
+        {
+          "name": "Valle Isarco",
+          "lon": 11.61667,
+          "lat": 46.75,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3175462/"
+        },
+        {
+          "name": "Vinschgau",
+          "lon": 10.58333,
+          "lat": 46.66667,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3164590/"
+        }
+      ],
       "water": [
         "Adda",
         "Adige",
@@ -2939,8 +4967,8 @@ var FIELD_ATLAS = {
         "Salzach"
       ],
       "file": "maps/regions-v1/trentino-alto-adige.svg",
-      "bytes": 364667,
-      "sha256": "6d7d453f0cbea8ff925637a0863e1f75704858bff496f268c8c66e83399c1281"
+      "bytes": 370623,
+      "sha256": "9ae667a9333c6634bc685587a65be25ba3689bdeed632a7a335f15a502db526a"
     },
     {
       "id": "tuscany",
@@ -3053,6 +5081,90 @@ var FIELD_ATLAS = {
           "kind": "town",
           "note": "Hill town inland of Grosseto, giving its name to Morellino di Scansano DOCG.",
           "sourceUrl": "https://www.visittuscany.com/en/towns-and-villages/scansano/"
+        },
+        {
+          "name": "Castagneto Carducci",
+          "lon": 10.61092,
+          "lat": 43.16073,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3179762/"
+        },
+        {
+          "name": "Castelnuovo Berardenga",
+          "lon": 11.50039,
+          "lat": 43.34548,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3179535/"
+        },
+        {
+          "name": "Gaiole in Chianti",
+          "lon": 11.43386,
+          "lat": 43.46697,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176411/"
+        },
+        {
+          "name": "Lamole",
+          "lon": 11.35603,
+          "lat": 43.54932,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175190/"
+        },
+        {
+          "name": "Monte Amiata",
+          "lon": 11.54722,
+          "lat": 42.97554,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173043/"
+        },
+        {
+          "name": "Montefioralle",
+          "lon": 11.30306,
+          "lat": 43.581,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6692312/"
+        },
+        {
+          "name": "Panzano in Chianti",
+          "lon": 11.31438,
+          "lat": 43.54422,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3171500/"
+        },
+        {
+          "name": "Pomino",
+          "lon": 11.54783,
+          "lat": 43.81781,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8379112/"
+        },
+        {
+          "name": "San Casciano",
+          "lon": 10.51691,
+          "lat": 43.69039,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8952234/"
+        },
+        {
+          "name": "Sant'Angelo in Colle",
+          "lon": 11.46093,
+          "lat": 42.99517,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3167447/"
+        },
+        {
+          "name": "Suvereto",
+          "lon": 10.6774,
+          "lat": 43.07669,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166009/"
+        },
+        {
+          "name": "Vagliagli",
+          "lon": 11.34837,
+          "lat": 43.42141,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6544068/"
         }
       ],
       "sources": [
@@ -3236,6 +5348,15 @@ var FIELD_ATLAS = {
         "Muscat Blanc",
         "Syrah / Shiraz"
       ],
+      "areas": [
+        {
+          "name": "Maremma",
+          "lon": 11.09683,
+          "lat": 42.63513,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3173975/"
+        }
+      ],
       "water": [
         "Arno",
         "Bolsena",
@@ -3246,8 +5367,8 @@ var FIELD_ATLAS = {
         "Trasimeno"
       ],
       "file": "maps/regions-v1/tuscany.svg",
-      "bytes": 342175,
-      "sha256": "371a965499d13665ebdcd8d6f9af256538a4b3b3a538c3b7b42aa7fa664c6cd1"
+      "bytes": 349634,
+      "sha256": "db7e07f65b36d3ec1d75f8a8471486e2fc97fc7f5c69c04c25e7b01b006d9b7e"
     },
     {
       "id": "umbria",
@@ -3351,24 +5472,6 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Bastardo",
-          "lon": 12.55943,
-          "lat": 42.87144,
-          "kind": "town / city context",
-          "geonameId": 7910910,
-          "sourceUrl": "https://www.geonames.org/7910910/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Castelrinaldi",
-          "lon": 12.5,
-          "lat": 42.8,
-          "kind": "town / city context",
-          "geonameId": 3179500,
-          "sourceUrl": "https://www.geonames.org/3179500/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Perugia",
           "lon": 12.389983,
           "lat": 43.110378,
@@ -3376,11 +5479,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Arezzo",
-          "lon": 11.874975,
-          "lat": 43.461726,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Jesi",
+          "lon": 13.24368,
+          "lat": 43.52142,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175628/"
+        },
+        {
+          "name": "Matelica",
+          "lon": 13.0075,
+          "lat": 43.25788,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173722/"
+        },
+        {
+          "name": "Trasimeno",
+          "lon": 12.18202,
+          "lat": 43.18116,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -3424,6 +5541,33 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Bastardo",
+          "lon": 12.55943,
+          "lat": 42.87144,
+          "kind": "town / city context",
+          "geonameId": 7910910,
+          "sourceUrl": "https://www.geonames.org/7910910/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Castelrinaldi",
+          "lon": 12.5,
+          "lat": 42.8,
+          "kind": "town / city context",
+          "geonameId": 3179500,
+          "sourceUrl": "https://www.geonames.org/3179500/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Arezzo",
+          "lon": 11.874975,
+          "lat": 43.461726,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Arno",
         "Bolsena",
@@ -3433,8 +5577,8 @@ var FIELD_ATLAS = {
         "Trasimeno"
       ],
       "file": "maps/regions-v1/umbria.svg",
-      "bytes": 357021,
-      "sha256": "ed419dd123fd43b9942eeb6d823efba961b0626f2b0659a93fbe095d3b643921"
+      "bytes": 357023,
+      "sha256": "797e557d6134b9b36dfec43d305930a344ebea0572c2553bb182cd571780bdbb"
     },
     {
       "id": "abruzzo",
@@ -3523,6 +5667,13 @@ var FIELD_ATLAS = {
           "lat": 42.350398,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Molise",
+          "lon": 14.49252,
+          "lat": 41.63147,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173221/"
         }
       ],
       "sources": [
@@ -3590,8 +5741,8 @@ var FIELD_ATLAS = {
         "Salto"
       ],
       "file": "maps/regions-v1/abruzzo.svg",
-      "bytes": 355024,
-      "sha256": "5d25ba4840ac7cc03a43f2358eb2941821ca097707f37baa24c337677c882d57"
+      "bytes": 355702,
+      "sha256": "ff82c87c0e1539fe8285327ba56c8e6e662d5e3a7df9ae37042492b930665106"
     },
     {
       "id": "campania",
@@ -3694,34 +5845,9 @@ var FIELD_ATLAS = {
           "lessonNote": "The south of the region: the Cilento DOC on the coast below Paestum, and the Colli di Salerno IGT, under which Montevetrano's Cabernet, Merlot and Aglianico blend opened the south to the world in the 1990s."
         },
         {
-          "name": "Piscinale I",
-          "lon": 14.43419,
-          "lat": 41.0985,
-          "kind": "town / city context",
-          "geonameId": 8977814,
-          "sourceUrl": "https://www.geonames.org/8977814/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Macchia V",
-          "lon": 15.08674,
-          "lat": 40.86885,
-          "kind": "town / city context",
-          "geonameId": 8965921,
-          "sourceUrl": "https://www.geonames.org/8965921/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Naples",
           "lon": 14.243066,
           "lat": 40.841971,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Foggia",
-          "lon": 15.55997,
-          "lat": 41.460478,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
@@ -3731,6 +5857,41 @@ var FIELD_ATLAS = {
           "lat": 41.133702,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Cilento",
+          "lon": 15.25,
+          "lat": 40.33333,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3178697/"
+        },
+        {
+          "name": "Furore",
+          "lon": 14.54904,
+          "lat": 40.62061,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176472/"
+        },
+        {
+          "name": "Montefusco",
+          "lon": 14.85498,
+          "lat": 41.03691,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172913/"
+        },
+        {
+          "name": "Taurasi",
+          "lon": 14.9598,
+          "lat": 41.0108,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3165900/"
+        },
+        {
+          "name": "Tufo",
+          "lon": 14.81784,
+          "lat": 41.01262,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6535641/"
         }
       ],
       "sources": [
@@ -3769,14 +5930,64 @@ var FIELD_ATLAS = {
         "Biancolella",
         "Pallagrello"
       ],
+      "context": [
+        {
+          "name": "Piscinale I",
+          "lon": 14.43419,
+          "lat": 41.0985,
+          "kind": "town / city context",
+          "geonameId": 8977814,
+          "sourceUrl": "https://www.geonames.org/8977814/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Macchia V",
+          "lon": 15.08674,
+          "lat": 40.86885,
+          "kind": "town / city context",
+          "geonameId": 8965921,
+          "sourceUrl": "https://www.geonames.org/8965921/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Foggia",
+          "lon": 15.55997,
+          "lat": 41.460478,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Amalfi coast",
+          "lon": 14.60398,
+          "lat": 40.6311,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/11127999/"
+        },
+        {
+          "name": "Campi Flegrei",
+          "lon": 14.13917,
+          "lat": 40.82836,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3181017/"
+        },
+        {
+          "name": "Irpinia",
+          "lon": 15,
+          "lat": 41,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3175468/"
+        }
+      ],
       "water": [
         "Ofanto",
         "Sacco",
         "Volturno"
       ],
       "file": "maps/regions-v1/campania.svg",
-      "bytes": 336508,
-      "sha256": "598d0813045bdf3ea8211ab3576539b41271cf34c5cdeb0a74c18db520879918"
+      "bytes": 337566,
+      "sha256": "1f3ec5f279cdc509f5150da1a9faf1ab7d9b6bfe5788c4cdc5280f66ae1f9163"
     },
     {
       "id": "puglia",
@@ -3887,18 +6098,11 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Barletta",
-          "lon": 16.270004,
-          "lat": 41.319996,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Potenza",
-          "lon": 15.798996,
-          "lat": 40.642002,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Locorotondo",
+          "lon": 17.32392,
+          "lat": 40.75661,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3174641/"
         }
       ],
       "sources": [
@@ -3944,13 +6148,45 @@ var FIELD_ATLAS = {
         "Susumaniello",
         "Fiano"
       ],
+      "context": [
+        {
+          "name": "Barletta",
+          "lon": 16.270004,
+          "lat": 41.319996,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Potenza",
+          "lon": 15.798996,
+          "lat": 40.642002,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Tavoliere",
+          "lon": 15.41667,
+          "lat": 41.58333,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3165864/"
+        },
+        {
+          "name": "Valle d'Itria",
+          "lon": 17.33333,
+          "lat": 40.71667,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3175390/"
+        }
+      ],
       "water": [
         "Ofanto",
         "Volturno"
       ],
       "file": "maps/regions-v1/puglia.svg",
-      "bytes": 333620,
-      "sha256": "78b61c9bb01d3a3b25ac2e102cabc92a633de92839561f6fb68fb59a85ae6613"
+      "bytes": 333368,
+      "sha256": "d8988882664fda061e5ce59c0b566012e64f4a475d84ac2fcf4ae0672622ccbf"
     },
     {
       "id": "sicily",
@@ -4087,11 +6323,11 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Siracusa",
-          "lon": 15.28996,
-          "lat": 37.070359,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Faro",
+          "lon": 15.58268,
+          "lat": 38.26794,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2524792/"
         }
       ],
       "sources": [
@@ -4139,12 +6375,21 @@ var FIELD_ATLAS = {
         "Perricone",
         "Syrah / Shiraz"
       ],
+      "context": [
+        {
+          "name": "Siracusa",
+          "lon": 15.28996,
+          "lat": 37.070359,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Simeto"
       ],
       "file": "maps/regions-v1/sicily.svg",
-      "bytes": 344348,
-      "sha256": "f95f639778cbd3afb56d471dc65101a497eb25160862ae5aea18c66a8cd00406"
+      "bytes": 344336,
+      "sha256": "a00ab7537afaffb4a5e8fcfdf79e371b857dccb27e808223de921cfe7d126203"
     },
     {
       "id": "sardinia",
@@ -4247,18 +6492,11 @@ var FIELD_ATLAS = {
           "lessonNote": "The west coast hills above Bosa for the rare Malvasia di Bosa, dry under flor or sweet."
         },
         {
-          "name": "Sassari",
-          "lon": 8.570009,
-          "lat": 40.730006,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Olbia",
-          "lon": 9.515072,
-          "lat": 40.914285,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Jerzu",
+          "lon": 9.51785,
+          "lat": 39.79289,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2524534/"
         }
       ],
       "sources": [
@@ -4299,10 +6537,835 @@ var FIELD_ATLAS = {
         "Nasco",
         "Malvasia di Sardegna"
       ],
+      "context": [
+        {
+          "name": "Sassari",
+          "lon": 8.570009,
+          "lat": 40.730006,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Olbia",
+          "lon": 9.515072,
+          "lat": 40.914285,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Campidano",
+          "lon": 8.78333,
+          "lat": 39.5,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2525429/"
+        },
+        {
+          "name": "Gallura",
+          "lon": 9.21667,
+          "lat": 41,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3176352/"
+        },
+        {
+          "name": "Ogliastra",
+          "lon": 9.51484,
+          "lat": 39.89617,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/13732865/"
+        },
+        {
+          "name": "Sulcis",
+          "lon": 8.68333,
+          "lat": 39.06667,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2522984/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/sardinia.svg",
-      "bytes": 344301,
-      "sha256": "6826147c0b83851e4d76a3206b958d939ebfd3a77aadb884d27c9a1f3cd910b3"
+      "bytes": 344417,
+      "sha256": "675788320cc75dbad1030a3ec78279416df1821ee1c75887d6db36cb05efb593"
+    },
+    {
+      "id": "emilia-romagna",
+      "title": "Emilia-Romagna",
+      "type": "region",
+      "countryKey": "italy",
+      "sheet": "italy",
+      "slug": "emilia-romagna",
+      "bounds": [
+        9.2,
+        43.7,
+        12.8,
+        45.15
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Emilia-Romagna crosses northern Italy from Piacenza to the Adriatic at Rimini, with the Po to its north and the Apennines to its south, and it is two wine regions in one. Emilia, the western half around Modena and Reggio, is the home of Lambrusco, a family of red grapes made into frizzante wine, mostly in tank, and sold dry, medium sweet or sweet. Romagna, the eastern half from Imola to the sea, grows Sangiovese and Albana, which in 1987 became the first white wine in Italy raised to DOCG. The food of the region, Parmigiano Reggiano, prosciutto, mortadella and balsamic vinegar, explains its wines: fresh, fizzy and made for the table.",
+      "places": [
+        {
+          "name": "Castelvetro",
+          "lon": 10.94666,
+          "lat": 44.50422,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3179447/"
+        },
+        {
+          "name": "Modena",
+          "lon": 10.92539,
+          "lat": 44.64783,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173331/"
+        },
+        {
+          "name": "Reggio Emilia",
+          "lon": 10.63125,
+          "lat": 44.69825,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3169522/"
+        },
+        {
+          "name": "Sorbara",
+          "lon": 11.00731,
+          "lat": 44.74808,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166380/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Disciplinari di produzione dei vini DOP e IGP dell'Emilia-Romagna: Lambrusco di Sorbara, Gutturnio, Colli Bolognesi Pignoletto and Romagna (Regione Emilia-Romagna, Agricoltura)",
+          "url": "https://agricoltura.regione.emilia-romagna.it/dop-igp/temi/vini-dop-e-igp-emilia-romagna"
+        },
+        {
+          "asOf": "2026",
+          "title": "Enoteca Regionale Emilia-Romagna, the DOP wines",
+          "url": "https://www.enotecaemiliaromagna.it/en/wines-and-wineries/dop-wines"
+        },
+        {
+          "asOf": "2026",
+          "title": "Italian Wine Central, the denominations (Italian Wine Central)",
+          "url": "https://italianwinecentral.com/"
+        },
+        {
+          "title": "Federdoc · Italian wine denominations and regional maps",
+          "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Lambrusco di Sorbara",
+        "Lambrusco Grasparossa",
+        "Lambrusco Salamino",
+        "Ancellotta",
+        "Sangiovese",
+        "Albana",
+        "Trebbiano Romagnolo",
+        "Pignoletto",
+        "Malvasia di Candia Aromatica",
+        "Barbera",
+        "Croatina"
+      ],
+      "areas": [
+        {
+          "name": "Romagna",
+          "lon": 12.25,
+          "lat": 44.5,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3169068/"
+        }
+      ],
+      "water": [
+        "Adda",
+        "Adige",
+        "Arno",
+        "Mincio",
+        "Oglio",
+        "Po",
+        "Reno",
+        "Tiber",
+        "Ticino"
+      ],
+      "file": "maps/regions-v1/emilia-romagna.svg",
+      "bytes": 339154,
+      "sha256": "a22a7fd635712a542d6158c2224b3b7371e050b9d87e1658881d494feae1e93c"
+    },
+    {
+      "id": "marche",
+      "title": "Marche",
+      "type": "region",
+      "countryKey": "italy",
+      "sheet": "italy",
+      "slug": "marche",
+      "bounds": [
+        12.2,
+        42.7,
+        13.95,
+        44
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "The Marche, Le Marche in Italian, is the Adriatic face of central Italy: a strip of hills between the Apennines and the sea, south of Emilia-Romagna and north of Abruzzo. Its grape is Verdicchio, a white of high acid and a bitter almond finish, made in the two DOCs the Court names: Verdicchio dei Castelli di Jesi in the hills behind Ancona and Verdicchio di Matelica in a cooler inland valley. The Riserva of each is a DOCG. Montepulciano leads the reds, nearly alone on the limestone headland of the Conero and blended with Sangiovese in Rosso Piceno, while Pecorino and Passerina are the rising whites of the south.",
+      "places": [
+        {
+          "name": "Ancona",
+          "lon": 13.5103,
+          "lat": 43.60717,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3183089/"
+        },
+        {
+          "name": "Conero",
+          "lon": 13.60511,
+          "lat": 43.5524,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3178196/"
+        },
+        {
+          "name": "Cupramontana",
+          "lon": 13.11312,
+          "lat": 43.44975,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3177684/"
+        },
+        {
+          "name": "Jesi",
+          "lon": 13.24368,
+          "lat": 43.52142,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175628/"
+        },
+        {
+          "name": "Matelica",
+          "lon": 13.0075,
+          "lat": 43.25788,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173722/"
+        },
+        {
+          "name": "Montefalco",
+          "lon": 12.64827,
+          "lat": 42.89084,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172941/"
+        },
+        {
+          "name": "Morro d'Alba",
+          "lon": 13.21331,
+          "lat": 43.6,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172570/"
+        },
+        {
+          "name": "Offida",
+          "lon": 13.69773,
+          "lat": 42.93499,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172104/"
+        },
+        {
+          "name": "Serrapetrona",
+          "lon": 13.18981,
+          "lat": 43.17671,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166660/"
+        },
+        {
+          "name": "Staffolo",
+          "lon": 13.18487,
+          "lat": 43.43326,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3166216/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Disciplinari di produzione: Castelli di Jesi Verdicchio Riserva DOCG and Verdicchio di Matelica Riserva DOCG (2010), Conero DOCG, Offida DOCG (Ministero dell'agricoltura, as published by the Associazione Italiana Sommelier)",
+          "url": "https://aisitalia.it/Disciplinari/Marche/DOCG/Offida.pdf"
+        },
+        {
+          "asOf": "2024",
+          "title": "Federdoc, the DOC and DOCG wines of the Marche (Federdoc, 2024)",
+          "url": "https://www.federdoc.com/new/regioni/en/Marches.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "Italian Wine Central, the denominations (Italian Wine Central)",
+          "url": "https://italianwinecentral.com/"
+        },
+        {
+          "title": "Federdoc · Italian wine denominations and regional maps",
+          "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Verdicchio",
+        "Montepulciano",
+        "Sangiovese",
+        "Pecorino",
+        "Passerina",
+        "Lacrima",
+        "Vernaccia Nera",
+        "Bianchello"
+      ],
+      "water": [
+        "Tiber"
+      ],
+      "file": "maps/regions-v1/marche.svg",
+      "bytes": 357185,
+      "sha256": "f111c3e7925a02216e3d98af8b6a6ebaaf5034f7ec96e4fbe1857145aae6cb23"
+    },
+    {
+      "id": "liguria-valle-d-aosta",
+      "title": "Liguria and Valle d'Aosta",
+      "type": "region",
+      "countryKey": "italy",
+      "sheet": "italy",
+      "slug": "liguria-valle-d-aosta",
+      "bounds": [
+        6.8,
+        43.75,
+        10.1,
+        46
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Two small regions of Italy's north-west, read together. Liguria is the narrow arc of coast around Genoa, where the Maritime Alps and the Apennines fall straight into the Ligurian Sea and vines cling to terraces: Vermentino and Pigato make saline whites, Rossese di Dolceacqua a pale, perfumed red, and the Cinque Terre a dry white and the sweet Sciacchetrà from dried grapes. Beyond Piedmont to the north, the Valle d'Aosta is Italy's smallest wine region, an Alpine valley under Mont Blanc with one regional DOC, seven named sub-zones and grapes found almost nowhere else: Petit Rouge, Fumin, Prié Blanc and Petite Arvine, with Nebbiolo in the lower valley.",
+      "places": [
+        {
+          "name": "Albenga",
+          "lon": 8.21829,
+          "lat": 44.04997,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3183343/"
+        },
+        {
+          "name": "Chambave",
+          "lon": 7.54931,
+          "lat": 45.74426,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3178921/"
+        },
+        {
+          "name": "Donnas",
+          "lon": 7.77491,
+          "lat": 45.60286,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6535071/"
+        },
+        {
+          "name": "Dora Baltea",
+          "lon": 7.6867,
+          "lat": 45.67931,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Nus",
+          "lon": 7.4666,
+          "lat": 45.74026,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6535075/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Le Cinque Terre, the wines of the Cinque Terre and Sciacchetrà (DOC of 29 May 1973)",
+          "url": "https://www.lecinqueterre.org/eng/cinqueterrewines.php"
+        },
+        {
+          "asOf": "2022",
+          "title": "Linkiesta, fifty years of the Rossese DOC, Liguria's first",
+          "url": "https://www.linkiesta.it/2022/08/rossese-prima-doc-ligure/"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Disciplinare di produzione della DOC Rossese di Dolceacqua o Dolceacqua (DPR 28 January 1972)",
+          "url": "https://aisitalia.it/Disciplinari/Liguria/Rossese%20di%20Dolceacqua%20o%20Dolceacqua.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "Italian Wine Central, Valle d'Aosta or Vallée d'Aoste DOC",
+          "url": "https://italianwinecentral.com/denomination/valle-daosta-vallee-daoste-doc/"
+        },
+        {
+          "asOf": "2026",
+          "title": "Regione Autonoma Valle d'Aosta, lovevda: Blanc de Morgex et de La Salle DOC",
+          "url": "https://www.lovevda.it/en/food-and-wine/wines/blanc-de-morgex-et-de-la-salle-doc"
+        },
+        {
+          "title": "Federdoc · Italian wine denominations and regional maps",
+          "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Vermentino",
+        "Pigato",
+        "Bosco",
+        "Albarola",
+        "Rossese",
+        "Dolcetto",
+        "Petit Rouge",
+        "Fumin",
+        "Nebbiolo",
+        "Prié Blanc",
+        "Petite Arvine",
+        "Cornalin",
+        "Muscat Blanc",
+        "Pinot Gris / Grigio"
+      ],
+      "areas": [
+        {
+          "name": "Cinque Terre",
+          "lon": 9.709,
+          "lat": 44.126,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/6942289/"
+        },
+        {
+          "name": "Riviera di Levante",
+          "lon": 9.5,
+          "lat": 44.25,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3174794/"
+        },
+        {
+          "name": "Riviera di Ponente",
+          "lon": 8.2933,
+          "lat": 44.15659,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3169241/"
+        },
+        {
+          "name": "Valle d'Aosta",
+          "lon": 7.33333,
+          "lat": 45.75,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3182995/"
+        }
+      ],
+      "water": [
+        "Adda",
+        "Arc",
+        "Como",
+        "Dora Baltea",
+        "Iseo",
+        "Lugano",
+        "Oglio",
+        "Po",
+        "Tanaro",
+        "Ticino",
+        "Varaita"
+      ],
+      "file": "maps/regions-v1/liguria-valle-d-aosta.svg",
+      "bytes": 391974,
+      "sha256": "b86111330bb540fff8378220b6f41d61e9376b2c18c2f03d5bfd4616f3668e67"
+    },
+    {
+      "id": "lazio",
+      "title": "Lazio",
+      "type": "region",
+      "countryKey": "italy",
+      "sheet": "italy",
+      "slug": "lazio",
+      "bounds": [
+        11.4,
+        40.8,
+        14.05,
+        42.85
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Lazio is the region of Rome, on the Tyrrhenian coast of central Italy between Tuscany and Campania, with the Apennines along its eastern side. It is volcanic country: crater lakes and old ash and tuff run from Lake Bolsena in the north to the Alban Hills just south-east of the city. Its wine to know is Frascati, the Malvasia led white of the Castelli Romani hills, a DOC since 1966, whose Superiore and sweet Cannellino became DOCGs in 2011. Cesanese del Piglio, from the native Cesanese, is the region's red DOCG, and Est! Est!! Est!!! di Montefiascone, on Lake Bolsena, is the white with the legend.",
+      "places": [
+        {
+          "name": "Affile",
+          "lon": 13.09853,
+          "lat": 41.88435,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3183457/"
+        },
+        {
+          "name": "Bolsena",
+          "lon": 11.95069,
+          "lat": 42.65961,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Frascati",
+          "lon": 12.67942,
+          "lat": 41.8091,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176589/"
+        },
+        {
+          "name": "Frosinone",
+          "lon": 13.34109,
+          "lat": 41.63976,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3176515/"
+        },
+        {
+          "name": "Gradoli",
+          "lon": 11.8558,
+          "lat": 42.64502,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3175957/"
+        },
+        {
+          "name": "Marino",
+          "lon": 12.65917,
+          "lat": 41.76984,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173914/"
+        },
+        {
+          "name": "Montefalco",
+          "lon": 12.10779,
+          "lat": 42.36673,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8967899/"
+        },
+        {
+          "name": "Montefiascone",
+          "lon": 12.03192,
+          "lat": 42.54255,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172931/"
+        },
+        {
+          "name": "Olevano Romano",
+          "lon": 13.03601,
+          "lat": 41.85869,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3172074/"
+        },
+        {
+          "name": "Piglio",
+          "lon": 13.1333,
+          "lat": 41.83006,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3170723/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Disciplinari di produzione: Frascati DOC (DPR 3 March 1966), Frascati Superiore DOCG and Cannellino di Frascati DOCG (DM 20 September 2011), Cesanese del Piglio DOCG, Est! Est!! Est!!! di Montefiascone DOC, Roma DOC (DM 2 August 2011) and Cesanese di Olevano Romano DOC (Ministero dell'agricoltura, as published by the Associazione Italiana Sommelier)",
+          "url": "https://aisitalia.it/Disciplinari/Lazio/DOC/Roma.pdf"
+        },
+        {
+          "asOf": "2024",
+          "title": "Federdoc, the DOC and DOCG wines of Lazio (Federdoc)",
+          "url": "https://www.federdoc.com/new/regioni/en/Latium.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "Italian Wine Central, the denominations (Italian Wine Central)",
+          "url": "https://italianwinecentral.com/"
+        },
+        {
+          "title": "Federdoc · Italian wine denominations and regional maps",
+          "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Malvasia del Lazio",
+        "Malvasia Bianca di Candia",
+        "Trebbiano Toscano",
+        "Bellone",
+        "Cesanese",
+        "Montepulciano",
+        "Aleatico",
+        "Merlot"
+      ],
+      "areas": [
+        {
+          "name": "Agro Pontino",
+          "lon": 12.91667,
+          "lat": 41.41667,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3170195/"
+        },
+        {
+          "name": "Castelli Romani",
+          "lon": 12.68097,
+          "lat": 41.80203,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/7302106/"
+        },
+        {
+          "name": "Roma",
+          "lon": 12.49575,
+          "lat": 41.90036,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/3169071/"
+        }
+      ],
+      "water": [
+        "Bolsena",
+        "Bracciano",
+        "Sacco",
+        "Salto",
+        "Tiber",
+        "Volturno"
+      ],
+      "file": "maps/regions-v1/lazio.svg",
+      "bytes": 336409,
+      "sha256": "af66275c2f9f3cfd1a6269943301a3a40c87bf6d97d2c590df67d64dae4080a6"
+    },
+    {
+      "id": "calabria-basilicata",
+      "title": "Calabria and Basilicata",
+      "type": "region",
+      "countryKey": "italy",
+      "sheet": "italy",
+      "slug": "calabria-basilicata",
+      "bounds": [
+        15.3,
+        37.9,
+        17.2,
+        41.15
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Two regions of the deep south, read together. Basilicata, the instep of Italy between Campania and Puglia, is mountain country whose one widely known wine is Aglianico del Vulture, grown on the slopes of an extinct volcano; its longer aged Superiore is the region's DOCG. Calabria, the toe, lies between the Tyrrhenian and Ionian seas, and its signature red is Cirò, from the pale but firm Gaglioppo on the Ionian coast; in 2025 Cirò Classico became Calabria's first DOCG. The south's Mediterranean heat is tempered by height and by the sea, and Greco di Bianco, a sweet wine from dried grapes, comes from near the tip of the toe.",
+      "places": [
+        {
+          "name": "Barile",
+          "lon": 15.67167,
+          "lat": 40.94327,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3182343/"
+        },
+        {
+          "name": "Cirò",
+          "lon": 17.06377,
+          "lat": 39.38297,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2524980/"
+        },
+        {
+          "name": "Cosenza",
+          "lon": 16.25307,
+          "lat": 39.2989,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2524907/"
+        },
+        {
+          "name": "Lamezia",
+          "lon": 16.30938,
+          "lat": 38.96255,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6534232/"
+        },
+        {
+          "name": "Matera",
+          "lon": 16.60463,
+          "lat": 40.66599,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3173721/"
+        },
+        {
+          "name": "Melissa",
+          "lon": 17.02968,
+          "lat": 39.30953,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2524185/"
+        },
+        {
+          "name": "Rionero in Vulture",
+          "lon": 15.6711,
+          "lat": 40.92328,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3169326/"
+        },
+        {
+          "name": "Savuto",
+          "lon": 16.16448,
+          "lat": 39.07194,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2523213/"
+        },
+        {
+          "name": "Venosa",
+          "lon": 15.81285,
+          "lat": 40.96283,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3164592/"
+        },
+        {
+          "name": "Vulture",
+          "lon": 15.63576,
+          "lat": 40.9508,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3163938/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2014",
+          "primary": 1,
+          "title": "Disciplinare di produzione della DOCG Aglianico del Vulture Superiore (DM 2 August 2010, modified 3 July 2014)",
+          "url": "https://aisitalia.it/Disciplinari/Basilicata/DOCG/Aglianico%20del%20Vulture%20Superiore.pdf"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Camera di commercio della Basilicata, disciplinare della DOC Aglianico del Vulture (DPR 18 February 1971)",
+          "url": "https://www.basilicata.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/disciplinare_doc_aglianico_del_vulture_1.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "Italian Wine Central, Aglianico del Vulture Superiore DOCG",
+          "url": "https://italianwinecentral.com/denomination/aglianico-del-vulture-superiore-docg/"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Disciplinare di produzione della DOC Cirò",
+          "url": "https://aisitalia.it/Disciplinari/Calabria/Ciro.pdf"
+        },
+        {
+          "asOf": "2025",
+          "title": "Decanter, what is Cirò: a regional profile",
+          "url": "https://www.decanter.com/learn/what-is-ciro-a-regional-profile-532273/"
+        },
+        {
+          "asOf": "2025",
+          "title": "Gambero Rosso, DOCG Cirò Classico",
+          "url": "https://www.gamberorosso.it/notizie/vino/docg-ciro-classico/"
+        },
+        {
+          "asOf": "2025",
+          "title": "DoctorWine, Cirò now has its own DOCG, Cirò Classico",
+          "url": "https://www.doctorwine.wine/pot-pourri-en/wine-world-news/ciro-now-has-its-own-docg-ciro-classico/?lang=en"
+        },
+        {
+          "title": "Federdoc · Italian wine denominations and regional maps",
+          "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Aglianico",
+        "Gaglioppo",
+        "Magliocco",
+        "Greco Bianco",
+        "Greco Nero",
+        "Mantonico",
+        "Malvasia",
+        "Zinfandel"
+      ],
+      "water": [
+        "Ofanto"
+      ],
+      "file": "maps/regions-v1/calabria-basilicata.svg",
+      "bytes": 339952,
+      "sha256": "11bf707c3bf130dbf0cf62c7846532927fe1b98985e0a391b0d9f0eff20b7760"
     },
     {
       "id": "rias-baixas",
@@ -4379,24 +7442,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The smallest subzone, added in 1996, at the head of the Ría de Vigo, planted almost entirely to Albariño on granite."
         },
         {
-          "name": "Oitavén",
-          "lon": -8.48051,
-          "lat": 42.33207,
-          "kind": "town / city context",
-          "geonameId": 3115224,
-          "sourceUrl": "https://www.geonames.org/3115224/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "A Portela",
-          "lon": -8.62343,
-          "lat": 42.28507,
-          "kind": "town / city context",
-          "geonameId": 8224303,
-          "sourceUrl": "https://www.geonames.org/8224303/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Vigo",
           "lon": -8.729995,
           "lat": 42.220019,
@@ -4404,11 +7449,18 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Santiago de Compostela",
-          "lon": -8.541091,
-          "lat": 42.882898,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Meis",
+          "lon": -8.75,
+          "lat": 42.5,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3116968/"
+        },
+        {
+          "name": "Minho",
+          "lon": -8.555,
+          "lat": 42.06033,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -4458,13 +7510,49 @@ var FIELD_ATLAS = {
         "Godello",
         "Mencía"
       ],
+      "context": [
+        {
+          "name": "Oitavén",
+          "lon": -8.48051,
+          "lat": 42.33207,
+          "kind": "town / city context",
+          "geonameId": 3115224,
+          "sourceUrl": "https://www.geonames.org/3115224/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "A Portela",
+          "lon": -8.62343,
+          "lat": 42.28507,
+          "kind": "town / city context",
+          "geonameId": 8224303,
+          "sourceUrl": "https://www.geonames.org/8224303/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Santiago de Compostela",
+          "lon": -8.541091,
+          "lat": 42.882898,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Rías Baixas",
+          "lon": -8.97583,
+          "lat": 42.35753,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3111870/"
+        }
+      ],
       "water": [
         "Minho",
         "Mio"
       ],
       "file": "maps/regions-v1/rias-baixas.svg",
-      "bytes": 355504,
-      "sha256": "3147708f755099420f8bbe1e279729ed381794d1a8a36bfefe711af21cb73d45"
+      "bytes": 354792,
+      "sha256": "d281167a4b12cb72c1ff3a250f2d0ad1d388d1f334884ae2c0a5feb47914e059"
     },
     {
       "id": "bierzo",
@@ -4565,15 +7653,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Valdeorras and Ribeira Sacra” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The neighbours downstream on the Sil in Galicia, not part of Bierzo but sharing its slate and its grapes: Valdeorras is Godello's home and Ribeira Sacra terraces Mencía on near-vertical canyon walls."
-        },
-        {
-          "name": "Rubiana",
-          "lon": -6.94758,
-          "lat": 42.4496,
-          "kind": "town / city context",
-          "geonameId": 3111283,
-          "sourceUrl": "https://www.geonames.org/3111283/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -4622,13 +7701,24 @@ var FIELD_ATLAS = {
         "Garnacha Tintorera",
         "Palomino"
       ],
+      "context": [
+        {
+          "name": "Rubiana",
+          "lon": -6.94758,
+          "lat": 42.4496,
+          "kind": "town / city context",
+          "geonameId": 3111283,
+          "sourceUrl": "https://www.geonames.org/3111283/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Luna",
         "Sil"
       ],
       "file": "maps/regions-v1/bierzo.svg",
-      "bytes": 342310,
-      "sha256": "bcaff7d4c1ffd20cdc4abdecdfa53c45616502a48162f9b93d0c0e68ec1705c0"
+      "bytes": 341629,
+      "sha256": "5dc3ba20e089525bb48a889a98ba93902da17d463dfee491aa764370f979d65b"
     },
     {
       "id": "ribera-del-duero",
@@ -4729,6 +7819,27 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Quintanilla de Onésimo” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The western limit of the DO and the site of the Pingus cellar; just beyond it Tudela and Sardón de Duero lie outside the boundary."
+        },
+        {
+          "name": "Aranda de Duero",
+          "lon": -3.6892,
+          "lat": 41.67041,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3129877/"
+        },
+        {
+          "name": "Douro",
+          "lon": -3.52424,
+          "lat": 41.65538,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Duero",
+          "lon": -3.52424,
+          "lat": 41.65538,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -4789,8 +7900,8 @@ var FIELD_ATLAS = {
         "pisuerga"
       ],
       "file": "maps/regions-v1/ribera-del-duero.svg",
-      "bytes": 353318,
-      "sha256": "01a6d4216188c2212e0d754ca6fdd3433c3fed1967428e2a7cb4e52300c467c3"
+      "bytes": 355194,
+      "sha256": "a15fdc9f71c5180d1323065426dd3362af3562c51a74bec7b765124ba7d042fa"
     },
     {
       "id": "rueda-toro",
@@ -4919,11 +8030,18 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Salamanca",
-          "lon": -5.67,
-          "lat": 40.970405,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Douro",
+          "lon": -5.33812,
+          "lat": 41.49982,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Duero",
+          "lon": -5.33812,
+          "lat": 41.49982,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -4983,6 +8101,15 @@ var FIELD_ATLAS = {
         "Viura",
         "Palomino"
       ],
+      "context": [
+        {
+          "name": "Salamanca",
+          "lon": -5.67,
+          "lat": 40.970405,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Adaja",
         "Duero",
@@ -4992,8 +8119,8 @@ var FIELD_ATLAS = {
         "pisuerga"
       ],
       "file": "maps/regions-v1/rueda-toro.svg",
-      "bytes": 354433,
-      "sha256": "1ef42ac3e434ddcd998079f579380cff11b2152526e1ee05ba9a1295cfbbee88"
+      "bytes": 355105,
+      "sha256": "92eac061179817de50a33465d2c03678cb871755d0145308cab8a64c15ef52da"
     },
     {
       "id": "rioja",
@@ -5135,22 +8262,32 @@ var FIELD_ATLAS = {
           "lessonNote": "Towns of the hot Ebro plain where co-operatives and large bodegas make the fruit-driven, Garnacha-rich reds of the zone."
         },
         {
-          "name": "Cihuri",
-          "lon": -2.92287,
-          "lat": 42.56499,
-          "kind": "town / city context",
-          "geonameId": 3125058,
-          "sourceUrl": "https://www.geonames.org/3125058/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Aldeanueva de Ebro",
+          "lon": -1.88735,
+          "lat": 42.22911,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3130496/"
         },
         {
-          "name": "Granjafría",
-          "lon": -1.79747,
-          "lat": 42.22635,
-          "kind": "town / city context",
-          "geonameId": 3121147,
-          "sourceUrl": "https://www.geonames.org/3121147/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Briones",
+          "lon": -2.78572,
+          "lat": 42.54397,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3127614/"
+        },
+        {
+          "name": "Ebro",
+          "lon": -2.52221,
+          "lat": 42.51028,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Labastida",
+          "lon": -2.79568,
+          "lat": 42.58974,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3119965/"
         }
       ],
       "sources": [
@@ -5203,6 +8340,35 @@ var FIELD_ATLAS = {
         "Tempranillo Blanco",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Cihuri",
+          "lon": -2.92287,
+          "lat": 42.56499,
+          "kind": "town / city context",
+          "geonameId": 3125058,
+          "sourceUrl": "https://www.geonames.org/3125058/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Granjafría",
+          "lon": -1.79747,
+          "lat": 42.22635,
+          "kind": "town / city context",
+          "geonameId": 3121147,
+          "sourceUrl": "https://www.geonames.org/3121147/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Rioja Alavesa",
+          "lon": -2.66667,
+          "lat": 42.5,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3111662/"
+        }
+      ],
       "water": [
         "Aragón",
         "Duero",
@@ -5210,8 +8376,8 @@ var FIELD_ATLAS = {
         "pisuerga"
       ],
       "file": "maps/regions-v1/rioja.svg",
-      "bytes": 399842,
-      "sha256": "5daf6ae139e2d5f57aa1a6467c9df559e834f627266eefcd27af616b88f921c6"
+      "bytes": 400390,
+      "sha256": "b872af04d820fd3878ce6885ca888190024420b44cb36738c1e2521ca64c7b03"
     },
     {
       "id": "navarra",
@@ -5292,41 +8458,9 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Metauten",
-          "lon": -2.13015,
-          "lat": 42.67714,
-          "kind": "town / city context",
-          "geonameId": 3116812,
-          "sourceUrl": "https://www.geonames.org/3116812/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Lorca",
-          "lon": -1.93333,
-          "lat": 42.66667,
-          "kind": "town / city context",
-          "geonameId": 3118092,
-          "sourceUrl": "https://www.geonames.org/3118092/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Pamplona",
           "lon": -1.649987,
           "lat": 42.820008,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Logroño",
-          "lon": -2.429991,
-          "lat": 42.470365,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Vitoria",
-          "lon": -2.669977,
-          "lat": 42.84998,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
@@ -5380,6 +8514,40 @@ var FIELD_ATLAS = {
         "Moscatel de Grano Menudo",
         "Viura"
       ],
+      "context": [
+        {
+          "name": "Metauten",
+          "lon": -2.13015,
+          "lat": 42.67714,
+          "kind": "town / city context",
+          "geonameId": 3116812,
+          "sourceUrl": "https://www.geonames.org/3116812/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Lorca",
+          "lon": -1.93333,
+          "lat": 42.66667,
+          "kind": "town / city context",
+          "geonameId": 3118092,
+          "sourceUrl": "https://www.geonames.org/3118092/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Logroño",
+          "lon": -2.429991,
+          "lat": 42.470365,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Vitoria",
+          "lon": -2.669977,
+          "lat": 42.84998,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Aragón",
         "Duero",
@@ -5387,8 +8555,8 @@ var FIELD_ATLAS = {
         "Jiloca"
       ],
       "file": "maps/regions-v1/navarra.svg",
-      "bytes": 396575,
-      "sha256": "ba6320dc3ef04640337c3f6a7ca7792c94642289803fa464fe079cfe1eac5f2d"
+      "bytes": 393849,
+      "sha256": "e1ae05b4af33c81321e033b79ceedf864a350a55dacd94dc4f9657587b32ae14"
     },
     {
       "id": "penedes",
@@ -5439,52 +8607,9 @@ var FIELD_ATLAS = {
           "lessonNote": "The administrative heart of DO Penedès and the historic wine town of the central basin, seat of the Consejo and home of the big still-wine houses."
         },
         {
-          "name": "Lavit",
-          "lon": 1.73069,
-          "lat": 41.44601,
-          "kind": "town / city context",
-          "geonameId": 3118683,
-          "sourceUrl": "https://www.geonames.org/3118683/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Can Cartró",
-          "lon": 1.73824,
-          "lat": 41.39606,
-          "kind": "town / city context",
-          "geonameId": 8335475,
-          "sourceUrl": "https://www.geonames.org/8335475/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "El Puig",
-          "lon": 1.84707,
-          "lat": 41.43612,
-          "kind": "town / city context",
-          "geonameId": 3123313,
-          "sourceUrl": "https://www.geonames.org/3123313/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Vilobí del Penedès",
-          "lon": 1.65,
-          "lat": 41.38333,
-          "kind": "town / city context",
-          "geonameId": 3104611,
-          "sourceUrl": "https://www.geonames.org/3104611/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Barcelona",
           "lon": 2.181424,
           "lat": 41.385245,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Tarragona",
-          "lon": 1.249991,
-          "lat": 41.12037,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
@@ -5549,12 +8674,57 @@ var FIELD_ATLAS = {
         "Mourvèdre / Monastrell",
         "Cabernet Sauvignon"
       ],
+      "context": [
+        {
+          "name": "Lavit",
+          "lon": 1.73069,
+          "lat": 41.44601,
+          "kind": "town / city context",
+          "geonameId": 3118683,
+          "sourceUrl": "https://www.geonames.org/3118683/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Can Cartró",
+          "lon": 1.73824,
+          "lat": 41.39606,
+          "kind": "town / city context",
+          "geonameId": 8335475,
+          "sourceUrl": "https://www.geonames.org/8335475/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "El Puig",
+          "lon": 1.84707,
+          "lat": 41.43612,
+          "kind": "town / city context",
+          "geonameId": 3123313,
+          "sourceUrl": "https://www.geonames.org/3123313/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Vilobí del Penedès",
+          "lon": 1.65,
+          "lat": 41.38333,
+          "kind": "town / city context",
+          "geonameId": 3104611,
+          "sourceUrl": "https://www.geonames.org/3104611/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Tarragona",
+          "lon": 1.249991,
+          "lat": 41.12037,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Cardener"
       ],
       "file": "maps/regions-v1/penedes.svg",
-      "bytes": 349915,
-      "sha256": "06bb065d22063520b5e9bbc771f703a85ae3a5f6a463df8a20a79fa8a2a3b6ef"
+      "bytes": 346454,
+      "sha256": "33c27cb8d4cdf6c98436e15793b00371126ef380617d0896e65c66d03d1486cb"
     },
     {
       "id": "priorat",
@@ -5670,24 +8840,6 @@ var FIELD_ATLAS = {
           "lessonNote": "Three small western villages above the Montsant river; the two Vilellas sit one above the other on a steep valley side, and all three carry Vi de Vila names."
         },
         {
-          "name": "Cabacés",
-          "lon": 0.73514,
-          "lat": 41.24856,
-          "kind": "town / city context",
-          "geonameId": 3127338,
-          "sourceUrl": "https://www.geonames.org/3127338/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Bellmunt de Priorat",
-          "lon": 0.76667,
-          "lat": 41.15,
-          "kind": "town / city context",
-          "geonameId": 3128342,
-          "sourceUrl": "https://www.geonames.org/3128342/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Tarragona",
           "lon": 1.249991,
           "lat": 41.12037,
@@ -5747,13 +8899,49 @@ var FIELD_ATLAS = {
         "Merlot",
         "Garnacha Blanca"
       ],
+      "context": [
+        {
+          "name": "Cabacés",
+          "lon": 0.73514,
+          "lat": 41.24856,
+          "kind": "town / city context",
+          "geonameId": 3127338,
+          "sourceUrl": "https://www.geonames.org/3127338/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Bellmunt de Priorat",
+          "lon": 0.76667,
+          "lat": 41.15,
+          "kind": "town / city context",
+          "geonameId": 3128342,
+          "sourceUrl": "https://www.geonames.org/3128342/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Bellmunt del Priorat",
+          "lon": 0.76442,
+          "lat": 41.16365,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/6361266/"
+        },
+        {
+          "name": "El Lloar",
+          "lon": 0.74406,
+          "lat": 41.19209,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/6361315/"
+        }
+      ],
       "water": [
         "Ebro",
         "Segre"
       ],
       "file": "maps/regions-v1/priorat.svg",
-      "bytes": 354553,
-      "sha256": "93f322c3643f710773bfc5c00fed55b5439ce1e5313366dda71ad27e953bb811"
+      "bytes": 353575,
+      "sha256": "f456760af40c938544ea93f4d2cc8fdea6ae19373b76be3d8615f0f572578fc1"
     },
     {
       "id": "la-mancha",
@@ -5842,6 +9030,20 @@ var FIELD_ATLAS = {
           "lat": 39.867036,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Jumilla",
+          "lon": -1.325,
+          "lat": 38.47917,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2516255/"
+        },
+        {
+          "name": "Tomelloso",
+          "lon": -3.02156,
+          "lat": 39.15759,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2510392/"
         }
       ],
       "sources": [
@@ -5908,8 +9110,8 @@ var FIELD_ATLAS = {
         "Zncara"
       ],
       "file": "maps/regions-v1/la-mancha.svg",
-      "bytes": 348060,
-      "sha256": "154191af3c73e80b460b5ee359c8a549ab6e7b8f6f1bb9f9085a1c4e6495666e"
+      "bytes": 349433,
+      "sha256": "f94f46311e07af8b0bb2e8701683291f502a5b1a1dd5347753dbfaa378c1b72c"
     },
     {
       "id": "jumilla-yecla",
@@ -5966,22 +9168,11 @@ var FIELD_ATLAS = {
           "lessonNote": "The Albacete DO to the north, on the road to Valencia, where Garnacha Tintorera, the red-fleshed Alicante Bouschet, makes inky reds beside Monastrell."
         },
         {
-          "name": "La traviesa",
-          "lon": -1.34724,
-          "lat": 38.4347,
-          "kind": "town / city context",
-          "geonameId": 9199889,
-          "sourceUrl": "https://www.geonames.org/9199889/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Rabosera",
-          "lon": -1.05442,
-          "lat": 38.58096,
-          "kind": "town / city context",
-          "geonameId": 2512081,
-          "sourceUrl": "https://www.geonames.org/2512081/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Hellín",
+          "lon": -1.70096,
+          "lat": 38.5106,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2516797/"
         }
       ],
       "sources": [
@@ -6038,12 +9229,32 @@ var FIELD_ATLAS = {
         "Airén",
         "Moscatel"
       ],
+      "context": [
+        {
+          "name": "La traviesa",
+          "lon": -1.34724,
+          "lat": 38.4347,
+          "kind": "town / city context",
+          "geonameId": 9199889,
+          "sourceUrl": "https://www.geonames.org/9199889/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Rabosera",
+          "lon": -1.05442,
+          "lat": 38.58096,
+          "kind": "town / city context",
+          "geonameId": 2512081,
+          "sourceUrl": "https://www.geonames.org/2512081/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Segura"
       ],
       "file": "maps/regions-v1/jumilla-yecla.svg",
-      "bytes": 345583,
-      "sha256": "8a0a1b44a60cb2b0c6258a245cb9b3745c08b484baee3198dadaee48ddf4f572"
+      "bytes": 344887,
+      "sha256": "176e6c65f0dd5c29a78701d35de0fab73876f8359e739a8af877fb7abe698ca8"
     },
     {
       "id": "jerez",
@@ -6165,6 +9376,12 @@ var FIELD_ATLAS = {
           "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2023/06/Pliego_Jerez_modif_UE.pdf"
         },
         {
+          "asOf": "2026-10-23",
+          "primary": 1,
+          "title": "Jerez-Xérès-Sherry consolidated specification, Order of 13 May 2026: B.1, B.2, C.2, C.3, D.1 and F",
+          "url": "https://www.sherry.wine/documents/597/21052026_Pliego_Jerez_1wBQg8y.pdf"
+        },
+        {
           "title": "ICEX · Spanish wine regions",
           "url": "https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/regions.html"
         },
@@ -6209,6 +9426,502 @@ var FIELD_ATLAS = {
       "file": "maps/regions-v1/jerez.svg",
       "bytes": 376213,
       "sha256": "b35f1988bb9fc76a93a489ffc452e7288a7032fdeb0888304942c4b6f1de00cd"
+    },
+    {
+      "id": "canary-islands",
+      "title": "Canary Islands",
+      "type": "region",
+      "countryKey": "spain",
+      "sheet": "spain",
+      "slug": "canary-islands",
+      "bounds": [
+        -18.2,
+        27.6,
+        -13.3,
+        29.5
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Seven main islands of volcanic rock in the Atlantic, Spanish since the fifteenth century, lying off the coast of southern Morocco at the latitude of the Sahara yet cooled by the trade winds, the Canary Current and height. Phylloxera never arrived, so the vines grow on their own roots, many of them old, in volcanic ground. Lanzarote plants each vine in a pit dug through black ash behind a crescent of stone; Tenerife, with five of the islands' eleven DOs, braids its vines into long cordons in the Orotava valley. Listán Blanco, which is Palomino, and Listán Negro make most of the wine, and Malvasía carries the history: the sweet Canary that England drank in the sixteenth and seventeenth centuries.",
+      "places": [
+        {
+          "name": "El Hierro",
+          "lon": -17.9993,
+          "lat": 27.74196,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2516747/"
+        },
+        {
+          "name": "Gran Canaria",
+          "lon": -15.58685,
+          "lat": 27.97257,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2517107/"
+        },
+        {
+          "name": "Güímar",
+          "lon": -16.41276,
+          "lat": 28.31122,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2516852/"
+        },
+        {
+          "name": "La Gomera",
+          "lon": -17.13333,
+          "lat": 28.1,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2517187/"
+        },
+        {
+          "name": "La Palma",
+          "lon": -17.85287,
+          "lat": 28.69503,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2515680/"
+        },
+        {
+          "name": "Lanzarote",
+          "lon": -13.641,
+          "lat": 29.01,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2515699/"
+        },
+        {
+          "name": "Tenerife",
+          "lon": -16.5097,
+          "lat": 28.32977,
+          "kind": "island",
+          "sourceUrl": "https://www.geonames.org/2510529/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Consejo Regulador de la DOP Islas Canarias (Canary Wine), información institucional",
+          "url": "https://www.canarywine.com/descargas/transparencia/informacion_institucional.pdf"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Ministerio de Agricultura, Pesca y Alimentación, certificate of registration of the DOP Islas Canarias",
+          "url": "https://www.mapa.gob.es/es/dam/jcr:b5c85d1b-4337-4f48-b2dc-78a183b90a5c/can_islascanarias_certificateofregistration-ao-1252_es.pdf"
+        },
+        {
+          "asOf": "2015",
+          "primary": 1,
+          "title": "Consejo Regulador de la DO La Palma, pliego de condiciones",
+          "url": "https://www.vinoslapalma.com/ficheros/pliego-de-condiciones-mayo-2015.pdf"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Consejo Regulador de la DO Valle de la Orotava, cultivation",
+          "url": "https://dovalleorotava.com/en/cultivation/"
+        },
+        {
+          "asOf": "2026",
+          "title": "Ayuntamiento de La Orotava, cordón trenzado tradicional o cordón trenzado múltiple",
+          "url": "https://www.laorotava.es/sites/default/files/documentos/cordon_trenzado_tradicional_o_cordon_trenzado_multiple.pdf"
+        },
+        {
+          "asOf": "2026",
+          "title": "Foods and Wines from Spain (ICEX), La Palma DO",
+          "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-islands/la-palma-do"
+        },
+        {
+          "asOf": "2026",
+          "title": "Decanter, Spain's exciting island wines: Canaries and Balearics",
+          "url": "https://www.decanter.com/premium/spains-exciting-island-wines-canaries-and-balearics-438851"
+        },
+        {
+          "title": "ICEX · Spanish wine regions",
+          "url": "https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/regions.html"
+        },
+        {
+          "title": "Cava regulatory board · Four zones",
+          "url": "https://www.cava.wine/en/origin-cava/4-zones/"
+        },
+        {
+          "title": "D.O. Rías Baixas · Terroir and five subzones",
+          "url": "https://doriasbaixas.com/en/terroir-rias-baixas-a-natural-paradise/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Listán Blanco",
+        "Listán Negro",
+        "Malvasía Volcánica",
+        "Malvasía Aromática",
+        "Negramoll",
+        "Marmajuelo",
+        "Baboso Negro",
+        "Muscat"
+      ],
+      "areas": [
+        {
+          "name": "La Geria",
+          "lon": -13.717,
+          "lat": 28.967,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/11873942/"
+        },
+        {
+          "name": "Valle de Güímar",
+          "lon": -16.3843,
+          "lat": 28.32286,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/2516849/"
+        },
+        {
+          "name": "Valle de la Orotava",
+          "lon": -16.52578,
+          "lat": 28.36807,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/2515691/"
+        }
+      ],
+      "water": [],
+      "file": "maps/regions-v1/canary-islands.svg",
+      "bytes": 310544,
+      "sha256": "f1ff4165683b1bf1d67595601f83e6cdc2f9497ed01041ab05b1173ca8ced18d"
+    },
+    {
+      "id": "txakoli",
+      "title": "Txakoli and the Basque Country",
+      "type": "region",
+      "countryKey": "spain",
+      "sheet": "spain",
+      "slug": "txakoli",
+      "bounds": [
+        -3.45,
+        42.9,
+        -2,
+        43.45
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Txakoli is the sharp, pale, faintly sparkling white of the Spanish Basque Country, grown on the green, rainy hills above the Bay of Biscay and poured from a height into tumblers in the bars of San Sebastián and Bilbao. Three DOs, one for each Basque province, make it: Getariako Txakolina in Gipuzkoa, the first, recognised in 1989; Bizkaiko Txakolina in Bizkaia, 1994; and Arabako Txakolina in Álava, 2001. Hondarrabi Zuri is the white grape and Hondarrabi Beltza the black one for the rare reds and rosés. Low in alcohol, high in acid and drunk young, it is the glass for anchovies and grilled fish.",
+      "places": [
+        {
+          "name": "Amurrio",
+          "lon": -3,
+          "lat": 43.05,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3130124/"
+        },
+        {
+          "name": "Bakio",
+          "lon": -2.80881,
+          "lat": 43.42917,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/7910918/"
+        },
+        {
+          "name": "Getaria",
+          "lon": -2.20444,
+          "lat": 43.30326,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3120985/"
+        },
+        {
+          "name": "Zarautz",
+          "lon": -2.16992,
+          "lat": 43.28444,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3104316/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Gobierno Vasco, Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca, DOP Getariako Txakolina",
+          "url": "https://www.euskadi.eus/web01-a2elikal/es/contenidos/informacion/dop_txakoli_getaria/es_dapa/index.shtml"
+        },
+        {
+          "asOf": "2011",
+          "primary": 1,
+          "title": "Pliego de condiciones de la DOP Getariako Txakolina (Gobierno Vasco, 29 June 2011)",
+          "url": "https://euskadi.eus/contenidos/informacion/dop_txakoli_getaria/eu_dapa/adjuntos/PLIEGO-CR-GT_29-06-2011.pdf"
+        },
+        {
+          "asOf": "2010",
+          "primary": 1,
+          "title": "Boletín Oficial del Estado, the regulation of the DO Getariako Txakolina with the order of 27 April 2007 (2 January 2010)",
+          "url": "https://boe.gob.es/boe/dias/2010/01/02/pdfs/BOE-A-2010-124.pdf"
+        },
+        {
+          "asOf": "2024",
+          "primary": 1,
+          "title": "Pliego de condiciones de la DOP Bizkaiko Txakolina, consolidated text (Gobierno Vasco, 28 November 2024)",
+          "url": "https://www.euskadi.eus/contenidos/informacion/dop_txakoli_bizkaia/es_dapa/adjuntos/BIZKAIKO-TXAKOLINAren-pliegoak-20241128-consolidado.pdf"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Documento único de la DOP Arabako Txakolina (Gobierno Vasco)",
+          "url": "https://www.euskadi.eus/contenidos/informacion/dop_txakoli_araba/es_dapa/adjuntos/documento_unico_txakolialava.pdf"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Consejo Regulador de la DO Getariako Txakolina, designation of origin and press dossier",
+          "url": "https://www.getariakotxakolina.eus/en/designation-of-origin/"
+        },
+        {
+          "asOf": "2026",
+          "title": "Foods and Wines from Spain (ICEX), Arabako Txakolina DO",
+          "url": "https://www.foodswinesfromspain.com/en/wine/regions/green-spain/chacoli-de-alava-arabako-txakolina-txakoli-de-alava-do"
+        },
+        {
+          "asOf": "2026",
+          "title": "Decanter, a fresh look at txakoli",
+          "url": "https://www.decanter.com/magazine/a-fresh-look-at-txakoli-466446/"
+        },
+        {
+          "title": "ICEX · Spanish wine regions",
+          "url": "https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/regions.html"
+        },
+        {
+          "title": "Cava regulatory board · Four zones",
+          "url": "https://www.cava.wine/en/origin-cava/4-zones/"
+        },
+        {
+          "title": "D.O. Rías Baixas · Terroir and five subzones",
+          "url": "https://doriasbaixas.com/en/terroir-rias-baixas-a-natural-paradise/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Hondarrabi Zuri",
+        "Hondarrabi Beltza",
+        "Gros Manseng",
+        "Petit Manseng",
+        "Petit Courbu",
+        "Folle Blanche",
+        "Riesling"
+      ],
+      "areas": [
+        {
+          "name": "Bizkaia",
+          "lon": -2.91667,
+          "lat": 43.25,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/3104469/"
+        },
+        {
+          "name": "Gipuzkoa",
+          "lon": -2.16667,
+          "lat": 43.16667,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/3120935/"
+        }
+      ],
+      "water": [],
+      "file": "maps/regions-v1/txakoli.svg",
+      "bytes": 394206,
+      "sha256": "6cb44ac35282f6bab2311373758a9452d0710161578bf6e06a674d9b7a917ec9"
+    },
+    {
+      "id": "ribeiro-ribeira-sacra",
+      "title": "Ribeiro, Ribeira Sacra and Valdeorras",
+      "type": "region",
+      "countryKey": "spain",
+      "sheet": "spain",
+      "slug": "ribeiro-ribeira-sacra",
+      "bounds": [
+        -8.35,
+        42.1,
+        -7.2,
+        42.8
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Inland Galicia, where the Atlantic loosens its grip along the Miño and the Sil. Four DOs share it. Ribeiro, around Ribadavia, was Galicia's historic export white and is built on Treixadura; Ribeira Sacra terraces Mencía on the steep walls of the Sil and Miño canyons; Valdeorras, the eastern gate on the Sil beside Bierzo, is the home of Godello, rescued from near loss from the 1970s; and Monterrei, on the Portuguese border, is the warmer, drier valley of the Támega. Soils run from granite to slate, the climate from Atlantic towards continental, and the wines from crisp whites to light, fragrant reds.",
+      "places": [
+        {
+          "name": "Amandi",
+          "lon": -7.51576,
+          "lat": 42.39915,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3130203/"
+        },
+        {
+          "name": "Chantada",
+          "lon": -7.77115,
+          "lat": 42.60876,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3125212/"
+        },
+        {
+          "name": "Minho",
+          "lon": -8.2884,
+          "lat": 42.13166,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Ourense",
+          "lon": -7.86407,
+          "lat": 42.33669,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3114965/"
+        },
+        {
+          "name": "Ribadavia",
+          "lon": -8.14362,
+          "lat": 42.28804,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3111863/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Ribeira Sacra 2025",
+          "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Ribeira%20Sacra%202025.pdf"
+        },
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Consello Regulador DO Ribeira Sacra, pliego de condiciones (18 February 2025)",
+          "url": "https://ribeirasacra.org/media/documentos/25%2002%2018%20Pliego%20de%20Condiciones.pdf"
+        },
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), pliego de condiciones de la DOP Ribeiro (April 2025)",
+          "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Pliego_Condiciones_DOP_Ribeiro_abril_2025_ES.pdf"
+        },
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Ribeiro 2025",
+          "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Ribeiro%202025.pdf"
+        },
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Valdeorras 2025",
+          "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Valdeorras%202025.pdf"
+        },
+        {
+          "asOf": "2025",
+          "primary": 1,
+          "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), documento único da DOP Monterrei (July 2025)",
+          "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Documento-unico-Monterrei-xullo-2025_GAL.pdf"
+        },
+        {
+          "asOf": "2023",
+          "title": "Interprofesional del Vino de España, Zona Atlántica DO",
+          "url": "https://interprofesionaldelvino.es/wp-content/uploads/2023/11/Zona-Atlantica-DO.pdf"
+        },
+        {
+          "asOf": "2020",
+          "title": "Foods and Wines from Spain (ICEX), Ribeira Sacra: the heroic wine region",
+          "url": "https://www.foodswinesfromspain.com/en/wine/articles/2020/may/ribeira-sacra-the-heroic-wine-region"
+        },
+        {
+          "title": "ICEX · Spanish wine regions",
+          "url": "https://www.foodswinesfromspain.com/content/icex-foodswines/en/wine/regions.html"
+        },
+        {
+          "title": "Cava regulatory board · Four zones",
+          "url": "https://www.cava.wine/en/origin-cava/4-zones/"
+        },
+        {
+          "title": "D.O. Rías Baixas · Terroir and five subzones",
+          "url": "https://doriasbaixas.com/en/terroir-rias-baixas-a-natural-paradise/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Treixadura",
+        "Godello",
+        "Mencía",
+        "Albariño",
+        "Loureira",
+        "Torrontés (Galicia)",
+        "Merenzao",
+        "Brancellao",
+        "Sousón",
+        "Doña Blanca",
+        "Garnacha Tintorera",
+        "Palomino"
+      ],
+      "areas": [
+        {
+          "name": "Ribeira Sacra",
+          "lon": -7.6767,
+          "lat": 42.41813,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/7115504/"
+        }
+      ],
+      "water": [
+        "Minho",
+        "Mio",
+        "Sil"
+      ],
+      "file": "maps/regions-v1/ribeiro-ribeira-sacra.svg",
+      "bytes": 354444,
+      "sha256": "06437f974bb225512d66708cbf67405e5aab52b75208ffdaa52dbb27a96da6f5"
     },
     {
       "id": "vinho-verde",
@@ -6286,24 +9999,6 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Lordelo de Cima",
-          "lon": -8.53281,
-          "lat": 42.02328,
-          "kind": "town / city context",
-          "geonameId": 2738215,
-          "sourceUrl": "https://www.geonames.org/2738215/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Bairral",
-          "lon": -8,
-          "lat": 41.1,
-          "kind": "town / city context",
-          "geonameId": 2742501,
-          "sourceUrl": "https://www.geonames.org/2742501/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Porto",
           "lon": -8.621947,
           "lat": 41.151952,
@@ -6318,18 +10013,39 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Vila Real",
-          "lon": -7.737003,
-          "lat": 41.293998,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Douro",
+          "lon": -7.94026,
+          "lat": 41.13788,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Viana Do Castelo",
-          "lon": -8.844138,
-          "lat": 41.696235,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Duero",
+          "lon": -7.94026,
+          "lat": 41.13788,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Minho",
+          "lon": -8.555,
+          "lat": 42.06033,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Ponte de Lima",
+          "lon": -8.58393,
+          "lat": 41.76719,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2736041/"
+        },
+        {
+          "name": "Sousa",
+          "lon": -8.2496,
+          "lat": 41.34494,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2733849/"
         }
       ],
       "sources": [
@@ -6382,14 +10098,48 @@ var FIELD_ATLAS = {
         "Vinhão",
         "Espadeiro"
       ],
+      "context": [
+        {
+          "name": "Lordelo de Cima",
+          "lon": -8.53281,
+          "lat": 42.02328,
+          "kind": "town / city context",
+          "geonameId": 2738215,
+          "sourceUrl": "https://www.geonames.org/2738215/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Bairral",
+          "lon": -8,
+          "lat": 41.1,
+          "kind": "town / city context",
+          "geonameId": 2742501,
+          "sourceUrl": "https://www.geonames.org/2742501/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Vila Real",
+          "lon": -7.737003,
+          "lat": 41.293998,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Viana Do Castelo",
+          "lon": -8.844138,
+          "lat": 41.696235,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Duero",
         "Minho",
         "Mio"
       ],
       "file": "maps/regions-v1/vinho-verde.svg",
-      "bytes": 337950,
-      "sha256": "6c8745c0870c30060de52bb0ceda662ae1d693ec621c21f7e499564c59f09d77"
+      "bytes": 338248,
+      "sha256": "a94f4b6dd9d07425bffdaecbaabc053339cf2623a74c016248414db4aac9c8a4"
     },
     {
       "id": "douro",
@@ -6482,25 +10232,32 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Braga",
-          "lon": -8.421331,
-          "lat": 41.554994,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Duero",
+          "lon": -7.37247,
+          "lat": 41.17451,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Bragança",
-          "lon": -6.755003,
-          "lat": 41.807997,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Favaios",
+          "lon": -7.50465,
+          "lat": 41.26876,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2739736/"
         },
         {
-          "name": "Vila Real",
-          "lon": -7.737003,
-          "lat": 41.293998,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Pinhão",
+          "lon": -7.54504,
+          "lat": 41.19063,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2736223/"
+        },
+        {
+          "name": "Vila Nova de Gaia",
+          "lon": -8.61241,
+          "lat": 41.12401,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2732544/"
         }
       ],
       "sources": [
@@ -6556,12 +10313,35 @@ var FIELD_ATLAS = {
         "Viosinho",
         "Moscatel Galego"
       ],
+      "context": [
+        {
+          "name": "Braga",
+          "lon": -8.421331,
+          "lat": 41.554994,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Bragança",
+          "lon": -6.755003,
+          "lat": 41.807997,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Vila Real",
+          "lon": -7.737003,
+          "lat": 41.293998,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Duero"
       ],
       "file": "maps/regions-v1/douro.svg",
-      "bytes": 336067,
-      "sha256": "0e71d77e744c1495835f4c81f376d67259d92b43100211e70e9201598ba0aeb3"
+      "bytes": 336636,
+      "sha256": "ed54f7e54b97c6c1fd0f02d6d5ce567fb73e4dc962c504545f8023e93d7ce53c"
     },
     {
       "id": "dao",
@@ -6611,6 +10391,116 @@ var FIELD_ATLAS = {
           "note": "Town or settlement centre associated with “Santar” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "A village of granite manor houses near Nelas whose estates have bottled Dão under their own names for generations, a landmark of the region's revival."
         },
+        {
+          "name": "Alva",
+          "lon": -7.95616,
+          "lat": 40.85452,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2743010/"
+        },
+        {
+          "name": "Caramulo",
+          "lon": -8.16974,
+          "lat": 40.57194,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2741516/"
+        },
+        {
+          "name": "Castendo",
+          "lon": -7.7,
+          "lat": 40.66667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2740983/"
+        },
+        {
+          "name": "Douro",
+          "lon": -6.94465,
+          "lat": 41.05105,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Duero",
+          "lon": -6.94465,
+          "lat": 41.05105,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Mondego",
+          "lon": -7.81477,
+          "lat": 40.50544,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Porto",
+          "lon": -7.99307,
+          "lat": 39.87143,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2264450/"
+        },
+        {
+          "name": "Serra da Estrela",
+          "lon": -7.62549,
+          "lat": 40.29824,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2739807/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Comissão Vitivinícola Regional do Dão (CVR Dão): the region, its sub-regions and grapes",
+          "url": "https://www.cvrdao.pt/"
+        },
+        {
+          "asOf": "2026",
+          "title": "Instituto da Vinha e do Vinho (IVV): designations of origin",
+          "url": "https://www.ivv.gov.pt/"
+        },
+        {
+          "title": "ViniPortugal · Wine regions",
+          "url": "https://winesofportugal.com/pt/descobrir/regioes-vitivinicolas/"
+        },
+        {
+          "title": "IVV · Regional map",
+          "url": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Touriga Nacional",
+        "Jaen",
+        "Alfrocheiro",
+        "Tinta Roriz",
+        "Rufete",
+        "Bastardo",
+        "Encruzado",
+        "Bical",
+        "Cercial",
+        "Malvasia Fina"
+      ],
+      "context": [
         {
           "name": "Prime",
           "lon": -7.83773,
@@ -6678,58 +10568,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "sources": [
-        {
-          "asOf": "2026",
-          "title": "Comissão Vitivinícola Regional do Dão (CVR Dão): the region, its sub-regions and grapes",
-          "url": "https://www.cvrdao.pt/"
-        },
-        {
-          "asOf": "2026",
-          "title": "Instituto da Vinha e do Vinho (IVV): designations of origin",
-          "url": "https://www.ivv.gov.pt/"
-        },
-        {
-          "title": "ViniPortugal · Wine regions",
-          "url": "https://winesofportugal.com/pt/descobrir/regioes-vitivinicolas/"
-        },
-        {
-          "title": "IVV · Regional map",
-          "url": "https://www.ivv.gov.pt/regioes-vitivinicolas/mapa-das-regioes/"
-        },
-        {
-          "title": "Natural Earth · Country outlines",
-          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
-        },
-        {
-          "title": "Natural Earth · Selected rivers",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
-        },
-        {
-          "title": "Natural Earth · Selected lakes",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
-        },
-        {
-          "title": "Natural Earth: public-domain geographic data",
-          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
-        },
-        {
-          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
-          "url": "https://www.geonames.org/about.html"
-        }
-      ],
-      "grapes": [
-        "Touriga Nacional",
-        "Jaen",
-        "Alfrocheiro",
-        "Tinta Roriz",
-        "Rufete",
-        "Bastardo",
-        "Encruzado",
-        "Bical",
-        "Cercial",
-        "Malvasia Fina"
-      ],
       "water": [
         "Alagón",
         "Duero",
@@ -6737,8 +10575,8 @@ var FIELD_ATLAS = {
         "Zêzere"
       ],
       "file": "maps/regions-v1/dao.svg",
-      "bytes": 340594,
-      "sha256": "76054be29005912af1b3bb07b97e69bb3866399b0d39036b0e404c237a916b89"
+      "bytes": 340185,
+      "sha256": "1b6e0b7ee9b108d0c9ca5095d6424bb70efaf9497d14f984e691e36d8553335e"
     },
     {
       "id": "bairrada",
@@ -6854,24 +10692,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The northern municipalities towards the Vouga and the Aveiro lagoon, part of the sparkling trade and of the volume vineyard."
         },
         {
-          "name": "Vale de Lobo",
-          "lon": -8.43333,
-          "lat": 40.51667,
-          "kind": "town / city context",
-          "geonameId": 2733115,
-          "sourceUrl": "https://www.geonames.org/2733115/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Sete Fontes",
-          "lon": -8.54192,
-          "lat": 40.35693,
-          "kind": "town / city context",
-          "geonameId": 2734026,
-          "sourceUrl": "https://www.geonames.org/2734026/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Coimbra",
           "lon": -8.41668,
           "lat": 40.200374,
@@ -6884,6 +10704,20 @@ var FIELD_ATLAS = {
           "lat": 40.641003,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Buçaco",
+          "lon": -8.38875,
+          "lat": 40.38964,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2741932/"
+        },
+        {
+          "name": "Luso",
+          "lon": -8.37845,
+          "lat": 40.38429,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2738108/"
         }
       ],
       "sources": [
@@ -6938,12 +10772,32 @@ var FIELD_ATLAS = {
         "Cercial",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Vale de Lobo",
+          "lon": -8.43333,
+          "lat": 40.51667,
+          "kind": "town / city context",
+          "geonameId": 2733115,
+          "sourceUrl": "https://www.geonames.org/2733115/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Sete Fontes",
+          "lon": -8.54192,
+          "lat": 40.35693,
+          "kind": "town / city context",
+          "geonameId": 2734026,
+          "sourceUrl": "https://www.geonames.org/2734026/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Mondego"
       ],
       "file": "maps/regions-v1/bairrada.svg",
-      "bytes": 340131,
-      "sha256": "984c5738f449324b7311419a6a0328f9be397021640239b6b1af638f16402e1a"
+      "bytes": 340093,
+      "sha256": "099705788305cdef45152e465f3299ebe8f03bb937ee790432b3d848d83322ff"
     },
     {
       "id": "lisboa",
@@ -7075,18 +10929,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Coimbra",
-          "lon": -8.41668,
-          "lat": 40.200374,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Leiria",
           "lon": -8.804996,
           "lat": 39.738996,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Carcavelos",
+          "lon": -9.32215,
+          "lat": 38.69105,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2270184/"
+        },
+        {
+          "name": "Serra de Montejunto",
+          "lon": -9.0486,
+          "lat": 39.1734,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2265902/"
         }
       ],
       "sources": [
@@ -7143,6 +11004,15 @@ var FIELD_ATLAS = {
         "Alicante Bouschet",
         "Cabernet Sauvignon"
       ],
+      "context": [
+        {
+          "name": "Coimbra",
+          "lon": -8.41668,
+          "lat": 40.200374,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Mondego",
         "Sado",
@@ -7150,8 +11020,8 @@ var FIELD_ATLAS = {
         "Tagus"
       ],
       "file": "maps/regions-v1/lisboa.svg",
-      "bytes": 338689,
-      "sha256": "a2d93da73b595e571930ee80179ad2779077224ee9e8e3e54ea2dd1aa319c65b"
+      "bytes": 338548,
+      "sha256": "879afbe8e3cdcd76bc7503712ef6e138c81f4069a8b70c7de5b70c6720892598"
     },
     {
       "id": "tejo",
@@ -7256,39 +11126,9 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Saborosa",
-          "lon": -8.40721,
-          "lat": 39.67398,
-          "kind": "town / city context",
-          "geonameId": 2263676,
-          "sourceUrl": "https://www.geonames.org/2263676/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Lisbon",
           "lon": -9.146812,
           "lat": 38.724669,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Setúbal",
-          "lon": -8.90001,
-          "lat": 38.529959,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Évora",
-          "lon": -7.905996,
-          "lat": 38.559996,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Leiria",
-          "lon": -8.804996,
-          "lat": 39.738996,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
@@ -7348,14 +11188,46 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Tempranillo"
       ],
+      "context": [
+        {
+          "name": "Saborosa",
+          "lon": -8.40721,
+          "lat": 39.67398,
+          "kind": "town / city context",
+          "geonameId": 2263676,
+          "sourceUrl": "https://www.geonames.org/2263676/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Setúbal",
+          "lon": -8.90001,
+          "lat": 38.529959,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Évora",
+          "lon": -7.905996,
+          "lat": 38.559996,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Leiria",
+          "lon": -8.804996,
+          "lat": 39.738996,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Sorraia",
         "Tagus",
         "Zêzere"
       ],
       "file": "maps/regions-v1/tejo.svg",
-      "bytes": 339135,
-      "sha256": "4c07b70df9b84e51a18ca8b978ce8534d50a78376b58ab0c825e8ec9311637e1"
+      "bytes": 336411,
+      "sha256": "9d92f41501df2b67bb58ff0ef7fd8a7641b2a8a7fea576e8d608323e195997fb"
     },
     {
       "id": "setubal",
@@ -7432,29 +11304,32 @@ var FIELD_ATLAS = {
           "lessonNote": "The port city on the Sado estuary, a harbour of fishing and shipping, which gave the fortified wine its name and shipped it; the vineyards lie west of it under the Arrábida."
         },
         {
-          "name": "Fonte Barreira de Cima",
-          "lon": -8.68967,
-          "lat": 38.64713,
-          "kind": "town / city context",
-          "geonameId": 2268116,
-          "sourceUrl": "https://www.geonames.org/2268116/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Mourisca",
-          "lon": -8.81099,
-          "lat": 38.53262,
-          "kind": "town / city context",
-          "geonameId": 8469080,
-          "sourceUrl": "https://www.geonames.org/8469080/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Lisbon",
           "lon": -9.146812,
           "lat": 38.724669,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Porto",
+          "lon": -9.2,
+          "lat": 38.78333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2264452/"
+        },
+        {
+          "name": "Sado",
+          "lon": -8.35216,
+          "lat": 38.12446,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Serra da Arrábida",
+          "lon": -8.96694,
+          "lat": 38.49414,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2271493/"
         }
       ],
       "sources": [
@@ -7507,13 +11382,33 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Touriga Nacional"
       ],
+      "context": [
+        {
+          "name": "Fonte Barreira de Cima",
+          "lon": -8.68967,
+          "lat": 38.64713,
+          "kind": "town / city context",
+          "geonameId": 2268116,
+          "sourceUrl": "https://www.geonames.org/2268116/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Mourisca",
+          "lon": -8.81099,
+          "lat": 38.53262,
+          "kind": "town / city context",
+          "geonameId": 8469080,
+          "sourceUrl": "https://www.geonames.org/8469080/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Sado",
         "Sorraia"
       ],
       "file": "maps/regions-v1/setubal.svg",
-      "bytes": 337877,
-      "sha256": "6e1774874f6a342c000c7a94d86f96eedcbc5ca7485c8252b39208af87f521b3"
+      "bytes": 338336,
+      "sha256": "b4632e4544e1554397ee8e97ddf864dd528c599f18909dd728a152d885981ee6"
     },
     {
       "id": "alentejo",
@@ -7630,24 +11525,6 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Bajolo",
-          "lon": -7.69281,
-          "lat": 38.78189,
-          "kind": "town / city context",
-          "geonameId": 2271216,
-          "sourceUrl": "https://www.geonames.org/2271216/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Abodaneira",
-          "lon": -7.4823,
-          "lat": 39.19726,
-          "kind": "town / city context",
-          "geonameId": 2272454,
-          "sourceUrl": "https://www.geonames.org/2272454/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Setúbal",
           "lon": -8.90001,
           "lat": 38.529959,
@@ -7655,11 +11532,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Leiria",
-          "lon": -8.804996,
-          "lat": 39.738996,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Évora",
+          "lon": -7.90405,
+          "lat": 38.56587,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2268406/"
+        },
+        {
+          "name": "Reguengos",
+          "lon": -7.53494,
+          "lat": 38.42529,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2263974/"
+        },
+        {
+          "name": "Vila de Frades",
+          "lon": -7.82339,
+          "lat": 38.2139,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2261652/"
         }
       ],
       "sources": [
@@ -7714,6 +11605,33 @@ var FIELD_ATLAS = {
         "Arinto",
         "Roupeiro"
       ],
+      "context": [
+        {
+          "name": "Bajolo",
+          "lon": -7.69281,
+          "lat": 38.78189,
+          "kind": "town / city context",
+          "geonameId": 2271216,
+          "sourceUrl": "https://www.geonames.org/2271216/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Abodaneira",
+          "lon": -7.4823,
+          "lat": 39.19726,
+          "kind": "town / city context",
+          "geonameId": 2272454,
+          "sourceUrl": "https://www.geonames.org/2272454/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Leiria",
+          "lon": -8.804996,
+          "lat": 39.738996,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Alagón",
         "Guadiana",
@@ -7724,8 +11642,8 @@ var FIELD_ATLAS = {
         "Zêzere"
       ],
       "file": "maps/regions-v1/alentejo.svg",
-      "bytes": 338517,
-      "sha256": "148ade9963bac0860bc807dfe11b762dcc822ed3a74f6793850a2b027fb8666e"
+      "bytes": 338527,
+      "sha256": "aed39e8b0725f78e50effbe2cfa132bdc1e0cfe5b31160522c563f2aec7769ca"
     },
     {
       "id": "madeira",
@@ -7826,24 +11744,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “São Vicente and the north coast” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Wetter, cloudier and cooler, facing the trade winds: the north-coast parishes of São Vicente, Seixal and Porto Moniz grow Verdelho and Sercial on narrow ledges above the sea, and much Tinta Negra on the lower slopes."
-        },
-        {
-          "name": "Prazeres",
-          "lon": -17.20433,
-          "lat": 32.75104,
-          "kind": "town / city context",
-          "geonameId": 2264324,
-          "sourceUrl": "https://www.geonames.org/2264324/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Santa Maria Maior",
-          "lon": -16.89087,
-          "lat": 32.64838,
-          "kind": "town / city context",
-          "geonameId": 2263496,
-          "sourceUrl": "https://www.geonames.org/2263496/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -7900,10 +11800,30 @@ var FIELD_ATLAS = {
         "Terrantez",
         "Bastardo"
       ],
+      "context": [
+        {
+          "name": "Prazeres",
+          "lon": -17.20433,
+          "lat": 32.75104,
+          "kind": "town / city context",
+          "geonameId": 2264324,
+          "sourceUrl": "https://www.geonames.org/2264324/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Santa Maria Maior",
+          "lon": -16.89087,
+          "lat": 32.64838,
+          "kind": "town / city context",
+          "geonameId": 2263496,
+          "sourceUrl": "https://www.geonames.org/2263496/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/madeira.svg",
-      "bytes": 295492,
-      "sha256": "11437de863a6ec4c72c99f4c6ef837c092b0c69f99d8891323208b036b4c6575"
+      "bytes": 294099,
+      "sha256": "ded5e422cb741f61799d52cc7b05016dcbd322afb14d955dd19b22bf26fee333"
     },
     {
       "id": "ahr",
@@ -8037,6 +11957,20 @@ var FIELD_ATLAS = {
           "lat": 50.720456,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Dernau",
+          "lon": 7.05,
+          "lat": 50.53333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2938068/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 7.12102,
+          "lat": 50.72871,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -8081,8 +12015,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/ahr.svg",
-      "bytes": 427109,
-      "sha256": "dc332a93b9c39f28bd82b499a081410fcde02f7afc8959c593115f0e6e7642b6"
+      "bytes": 428301,
+      "sha256": "e15efd0599902a55b628b0480ca4f9a9154a8d1a0f2b90297f0872c6a338dace"
     },
     {
       "id": "mosel",
@@ -8229,6 +12163,118 @@ var FIELD_ATLAS = {
           "lat": 50.350478,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Alf",
+          "lon": 7.12342,
+          "lat": 50.05453,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2958539/"
+        },
+        {
+          "name": "Ayl",
+          "lon": 6.55,
+          "lat": 49.63333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2953828/"
+        },
+        {
+          "name": "Bernkastel-Kues",
+          "lon": 7.07664,
+          "lat": 49.91602,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2949998/"
+        },
+        {
+          "name": "Brauneberg",
+          "lon": 6.98127,
+          "lat": 49.90583,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2945103/"
+        },
+        {
+          "name": "Calmont",
+          "lon": 7.12656,
+          "lat": 50.10949,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2940391/"
+        },
+        {
+          "name": "Eitelsbach",
+          "lon": 6.72024,
+          "lat": 49.77673,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2931384/"
+        },
+        {
+          "name": "Erden",
+          "lon": 7.01667,
+          "lat": 49.98333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2929724/"
+        },
+        {
+          "name": "Kanzem",
+          "lon": 6.57832,
+          "lat": 49.66673,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2893175/"
+        },
+        {
+          "name": "Mertesdorf",
+          "lon": 6.7329,
+          "lat": 49.77212,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2871719/"
+        },
+        {
+          "name": "Ockfen",
+          "lon": 6.58333,
+          "lat": 49.61667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2858233/"
+        },
+        {
+          "name": "Pünderich",
+          "lon": 7.12803,
+          "lat": 50.03997,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2851689/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 7.62184,
+          "lat": 50.25385,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Saar",
+          "lon": 6.60157,
+          "lat": 49.55606,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Wehlen",
+          "lon": 7.04202,
+          "lat": 49.94117,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2813295/"
+        },
+        {
+          "name": "Winningen",
+          "lon": 7.51667,
+          "lat": 50.31667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2807859/"
+        },
+        {
+          "name": "Zeltingen",
+          "lon": 7.01432,
+          "lat": 49.95575,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2804796/"
         }
       ],
       "sources": [
@@ -8278,8 +12324,8 @@ var FIELD_ATLAS = {
         "Sauer"
       ],
       "file": "maps/regions-v1/mosel.svg",
-      "bytes": 421177,
-      "sha256": "3a3915cfe8111a2d14ee2e87ca6f7adb26c3027fde29bcdadab1fcc35ec419c0"
+      "bytes": 430662,
+      "sha256": "1b6b9769abc5b02d7052b37f678dabb20a3a525ceaa1a3ce20116c44cc82e604"
     },
     {
       "id": "rheingau",
@@ -8433,6 +12479,97 @@ var FIELD_ATLAS = {
           "lat": 50.080391,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Eltville",
+          "lon": 8.11754,
+          "lat": 50.02858,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2930646/"
+        },
+        {
+          "name": "Erbach",
+          "lon": 7.68333,
+          "lat": 50.03333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2929800/"
+        },
+        {
+          "name": "Hallgarten",
+          "lon": 8.03154,
+          "lat": 50.02899,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2911482/"
+        },
+        {
+          "name": "Hattenheim",
+          "lon": 8.05384,
+          "lat": 50.0162,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2909258/"
+        },
+        {
+          "name": "Höllenberg",
+          "lon": 8.14714,
+          "lat": 49.99382,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2900570/"
+        },
+        {
+          "name": "Main",
+          "lon": 8.445,
+          "lat": 50.01997,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Mosel",
+          "lon": 7.60638,
+          "lat": 50.36384,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Nahe",
+          "lon": 7.89024,
+          "lat": 49.96779,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2867159/"
+        },
+        {
+          "name": "Oestrich",
+          "lon": 8.03097,
+          "lat": 50.00669,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2856211/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 7.78492,
+          "lat": 50.04837,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Steinberg",
+          "lon": 8,
+          "lat": 49.88333,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2828623/"
+        },
+        {
+          "name": "Taunus",
+          "lon": 8.25,
+          "lat": 50.25,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2823801/"
+        },
+        {
+          "name": "Winkel",
+          "lon": 8.0056,
+          "lat": 49.99781,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2808020/"
         }
       ],
       "sources": [
@@ -8481,8 +12618,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/rheingau.svg",
-      "bytes": 416713,
-      "sha256": "050dd4c0792afbdd466bcdb248aef0792eac033586ddf9c387514b96bf4a7766"
+      "bytes": 423885,
+      "sha256": "5e95b869a66c05067c4c481babe2c6b1eb32c0408f5a472a06e3d14bb7001bdd"
     },
     {
       "id": "nahe",
@@ -8622,6 +12759,41 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Langenlonsheim” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The warm end of the valley: Rothenberg and Löhrer Berg on loess and gravel."
+        },
+        {
+          "name": "Dorsheim",
+          "lon": 7.8735,
+          "lat": 49.92532,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2935535/"
+        },
+        {
+          "name": "Mosel",
+          "lon": 7.13323,
+          "lat": 49.96662,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Oberhausen",
+          "lon": 7.75847,
+          "lat": 49.79083,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2860415/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 7.85719,
+          "lat": 50.00247,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Traisen",
+          "lon": 7.82028,
+          "lat": 49.82124,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2821622/"
         }
       ],
       "sources": [
@@ -8669,8 +12841,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/nahe.svg",
-      "bytes": 410524,
-      "sha256": "039ebd2c7fafdc2b7d0144b11c8c26bb2dd3f08288ed2e447395b8d2f4f1c7e9"
+      "bytes": 412693,
+      "sha256": "ff846e131aa9cacc54829600d97d163875f1d922dfdee744a9e4619eea92867f"
     },
     {
       "id": "rheinhessen",
@@ -8812,20 +12984,53 @@ var FIELD_ATLAS = {
           "lessonNote": "The inland town at the centre of the triangle and the breeding station where Scheurebe was crossed in 1916."
         },
         {
-          "name": "Nothgottes",
-          "lon": 7.92619,
-          "lat": 50.00421,
-          "kind": "town / city context",
-          "geonameId": 2861759,
-          "sourceUrl": "https://www.geonames.org/2861759/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Flörsheim-Dalsheim",
+          "lon": 8.20886,
+          "lat": 49.6755,
+          "kind": "commune",
+          "sourceUrl": "https://www.geonames.org/6554843/"
         },
         {
-          "name": "Mannheim",
-          "lon": 8.470015,
-          "lat": 49.500375,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Main",
+          "lon": 8.42115,
+          "lat": 50.00597,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Mainz",
+          "lon": 8.28008,
+          "lat": 49.98185,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2874225/"
+        },
+        {
+          "name": "Nahe",
+          "lon": 7.89024,
+          "lat": 49.96779,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2867159/"
+        },
+        {
+          "name": "Nierstein",
+          "lon": 8.33647,
+          "lat": 49.87003,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2862485/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 8.41359,
+          "lat": 49.78453,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Siefersheim",
+          "lon": 7.95,
+          "lat": 49.8,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2832529/"
         }
       ],
       "sources": [
@@ -8869,6 +13074,33 @@ var FIELD_ATLAS = {
         "Pinot Blanc",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Nothgottes",
+          "lon": 7.92619,
+          "lat": 50.00421,
+          "kind": "town / city context",
+          "geonameId": 2861759,
+          "sourceUrl": "https://www.geonames.org/2861759/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Mannheim",
+          "lon": 8.470015,
+          "lat": 49.500375,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Rheinhessische Schweiz",
+          "lon": 7.94305,
+          "lat": 49.75669,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3313703/"
+        }
+      ],
       "water": [
         "Glan",
         "Main",
@@ -8876,8 +13108,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/rheinhessen.svg",
-      "bytes": 412667,
-      "sha256": "1f7b648cc31845136ce6c58f6e13bb93c0c523f284ff346a043eb7f307519488"
+      "bytes": 415013,
+      "sha256": "7211bcf631ce8c0ddfa940bfda31ae9684dbf7aa6bcb78f4c0980228e13466cd"
     },
     {
       "id": "pfalz",
@@ -9019,22 +13251,67 @@ var FIELD_ATLAS = {
           "lessonNote": "A village below the Rietburg ruin keeping ancient Traminer vines in its Rosengarten, a reminder that Gewürztraminer is an old Pfalz grape."
         },
         {
-          "name": "Wöschbach",
-          "lon": 8.56465,
-          "lat": 49.0027,
-          "kind": "town / city context",
-          "geonameId": 2806069,
-          "sourceUrl": "https://www.geonames.org/2806069/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Forst",
+          "lon": 8.58083,
+          "lat": 49.15861,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2925848/"
         },
         {
-          "name": "Kleinkarlbach",
-          "lon": 8.14972,
-          "lat": 49.53861,
-          "kind": "town / city context",
-          "geonameId": 2888676,
-          "sourceUrl": "https://www.geonames.org/2888676/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Gimmeldingen",
+          "lon": 8.15239,
+          "lat": 49.37649,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2920373/"
+        },
+        {
+          "name": "Haardt",
+          "lon": 8.14141,
+          "lat": 49.36917,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2913135/"
+        },
+        {
+          "name": "Landau in der Pfalz",
+          "lon": 8.11692,
+          "lat": 49.19844,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2881646/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 8.44996,
+          "lat": 49.49108,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Ruppertsberg",
+          "lon": 8.19611,
+          "lat": 49.40028,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2842981/"
+        },
+        {
+          "name": "Siebeldingen",
+          "lon": 8.05139,
+          "lat": 49.20889,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2832743/"
+        },
+        {
+          "name": "Wachenheim",
+          "lon": 8.18041,
+          "lat": 49.44045,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2815739/"
+        },
+        {
+          "name": "Zellertal",
+          "lon": 8.14106,
+          "lat": 49.63844,
+          "kind": "commune",
+          "sourceUrl": "https://www.geonames.org/3272932/"
         }
       ],
       "sources": [
@@ -9079,6 +13356,35 @@ var FIELD_ATLAS = {
         "Rieslaner",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Wöschbach",
+          "lon": 8.56465,
+          "lat": 49.0027,
+          "kind": "town / city context",
+          "geonameId": 2806069,
+          "sourceUrl": "https://www.geonames.org/2806069/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Kleinkarlbach",
+          "lon": 8.14972,
+          "lat": 49.53861,
+          "kind": "town / city context",
+          "geonameId": 2888676,
+          "sourceUrl": "https://www.geonames.org/2888676/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Südliche Weinstrasse",
+          "lon": 8.04752,
+          "lat": 49.21746,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/2825001/"
+        }
+      ],
       "water": [
         "Glan",
         "Neckar",
@@ -9086,8 +13392,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/pfalz.svg",
-      "bytes": 414022,
-      "sha256": "d84f4b8ebac65de76e938d36e5645db2e2097fdee5e1b2aa4fc4a17022e04f96"
+      "bytes": 417891,
+      "sha256": "3e4b254ad875d2762f1a2800778dcc2c8719d31f8ba431bf7e856edcc73c54d5"
     },
     {
       "id": "franken",
@@ -9216,18 +13522,39 @@ var FIELD_ATLAS = {
           "lessonNote": "Narrow dry stone terraces of red sandstone above the Main, the Schlossberg among them, worked by hand for Spätburgunder."
         },
         {
-          "name": "Nürnberg",
-          "lon": 11.079985,
-          "lat": 49.449991,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Frankfurt",
+          "lon": 10.53333,
+          "lat": 49.68333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2925536/"
         },
         {
-          "name": "Coburg",
-          "lon": 10.966607,
-          "lat": 50.266607,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Main",
+          "lon": 9.72356,
+          "lat": 50.03413,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Steigerwald",
+          "lon": 10.48333,
+          "lat": 49.76667,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2829032/"
+        },
+        {
+          "name": "Würzburg",
+          "lon": 9.95121,
+          "lat": 49.79391,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2805615/"
+        },
+        {
+          "name": "Würzburger Stein",
+          "lon": 9.90766,
+          "lat": 49.80533,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/11748959/"
         }
       ],
       "sources": [
@@ -9272,14 +13599,30 @@ var FIELD_ATLAS = {
         "Pinot Blanc",
         "Domina"
       ],
+      "context": [
+        {
+          "name": "Nürnberg",
+          "lon": 11.079985,
+          "lat": 49.449991,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Coburg",
+          "lon": 10.966607,
+          "lat": 50.266607,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Main",
         "Neckar",
         "Regnitz"
       ],
       "file": "maps/regions-v1/franken.svg",
-      "bytes": 355883,
-      "sha256": "cd32e8d546e2220ae0d593ecd2ae3b7ae375cf1cec358d1c6bca2a409d58349a"
+      "bytes": 356934,
+      "sha256": "a3d4368cb82407fae0b69881c61301932d11cb86eb342144dae1471f9f953054"
     },
     {
       "id": "wurttemberg",
@@ -9408,29 +13751,46 @@ var FIELD_ATLAS = {
           "lessonNote": "The Zabergäu town often called Germany's largest red wine commune, on Keuper, with Trollinger and Lemberger throughout."
         },
         {
-          "name": "Obereisesheim",
-          "lon": 9.1999,
-          "lat": 49.19561,
-          "kind": "town / city context",
-          "geonameId": 2860954,
-          "sourceUrl": "https://www.geonames.org/2860954/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Heilbronn",
+          "lon": 9.22054,
+          "lat": 49.13995,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2907669/"
         },
         {
-          "name": "Fasanenhof",
-          "lon": 9.15693,
-          "lat": 48.71084,
-          "kind": "town / city context",
-          "geonameId": 11608947,
-          "sourceUrl": "https://www.geonames.org/11608947/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Hessigheim",
+          "lon": 9.18629,
+          "lat": 48.99407,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2905298/"
         },
         {
-          "name": "Ulm",
-          "lon": 9.999999,
-          "lat": 48.400391,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Main",
+          "lon": 10.08221,
+          "lat": 49.66694,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Mundelsheim",
+          "lon": 9.20778,
+          "lat": 49.00083,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2867616/"
+        },
+        {
+          "name": "Neckar",
+          "lon": 9.26319,
+          "lat": 48.91828,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 8.50441,
+          "lat": 49.43094,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -9475,6 +13835,33 @@ var FIELD_ATLAS = {
         "Kerner",
         "Müller-Thurgau"
       ],
+      "context": [
+        {
+          "name": "Obereisesheim",
+          "lon": 9.1999,
+          "lat": 49.19561,
+          "kind": "town / city context",
+          "geonameId": 2860954,
+          "sourceUrl": "https://www.geonames.org/2860954/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Fasanenhof",
+          "lon": 9.15693,
+          "lat": 48.71084,
+          "kind": "town / city context",
+          "geonameId": 11608947,
+          "sourceUrl": "https://www.geonames.org/11608947/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Ulm",
+          "lon": 9.999999,
+          "lat": 48.400391,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Danube",
         "Main",
@@ -9482,8 +13869,8 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/wurttemberg.svg",
-      "bytes": 419251,
-      "sha256": "81725807a08b3503d7276e1a4730dcceebcfedaf011ede34620d287e154de5d2"
+      "bytes": 419854,
+      "sha256": "15e4be4f053b17c106bb22de4675e816baac63760f91f5b3a3bbed452654e3e7"
     },
     {
       "id": "baden",
@@ -9586,29 +13973,6 @@ var FIELD_ATLAS = {
           "lessonNote": "Limestone sites near Basel where serious Spätburgunder and Gutedel are made against the Swiss border."
         },
         {
-          "name": "Iffezheim",
-          "lon": 8.1431,
-          "lat": 48.82167,
-          "kind": "town / city context",
-          "geonameId": 2896727,
-          "sourceUrl": "https://www.geonames.org/2896727/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Stuttgart",
-          "lon": 9.199996,
-          "lat": 48.77998,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Mannheim",
-          "lon": 8.470015,
-          "lat": 49.500375,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Heidelberg",
           "lon": 8.699975,
           "lat": 49.419992,
@@ -9621,6 +13985,69 @@ var FIELD_ATLAS = {
           "lat": 48.999992,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Achkarren",
+          "lon": 7.62767,
+          "lat": 48.06843,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2959678/"
+        },
+        {
+          "name": "Bickensohl",
+          "lon": 7.64561,
+          "lat": 48.078,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2949288/"
+        },
+        {
+          "name": "Burkheim",
+          "lon": 7.59953,
+          "lat": 48.10083,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2940985/"
+        },
+        {
+          "name": "Freiburg",
+          "lon": 7.85222,
+          "lat": 47.9959,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2925177/"
+        },
+        {
+          "name": "Kaiserstuhl",
+          "lon": 7.66408,
+          "lat": 48.10999,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2893996/"
+        },
+        {
+          "name": "Meersburg",
+          "lon": 9.27113,
+          "lat": 47.69419,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2872486/"
+        },
+        {
+          "name": "Oberbergen",
+          "lon": 7.65641,
+          "lat": 48.09562,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2861294/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 8.49187,
+          "lat": 49.41303,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Tuniberg",
+          "lon": 7.69054,
+          "lat": 47.99933,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2820787/"
         }
       ],
       "sources": [
@@ -9664,6 +14091,61 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Iffezheim",
+          "lon": 8.1431,
+          "lat": 48.82167,
+          "kind": "town / city context",
+          "geonameId": 2896727,
+          "sourceUrl": "https://www.geonames.org/2896727/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Stuttgart",
+          "lon": 9.199996,
+          "lat": 48.77998,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Mannheim",
+          "lon": 8.470015,
+          "lat": 49.500375,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Breisgau",
+          "lon": 7.7,
+          "lat": 48,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2944797/"
+        },
+        {
+          "name": "Kraichgau",
+          "lon": 8.78622,
+          "lat": 49.1601,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2884883/"
+        },
+        {
+          "name": "Markgräflerland",
+          "lon": 7.6,
+          "lat": 47.8,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2873371/"
+        },
+        {
+          "name": "Ortenau",
+          "lon": 8.03242,
+          "lat": 48.44864,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2857016/"
+        }
+      ],
       "water": [
         "Aare",
         "Constance",
@@ -9677,8 +14159,201 @@ var FIELD_ATLAS = {
         "Rhine"
       ],
       "file": "maps/regions-v1/baden.svg",
-      "bytes": 431055,
-      "sha256": "dd3cdaecba33174fbba52840bf125b0b32bee19939aec483f5831fb3e6757351"
+      "bytes": 434981,
+      "sha256": "16a63af0cdb0f8104b783c5b7e298d42504cd7658b711ae75ba1b3adbb9eb87b"
+    },
+    {
+      "id": "mittelrhein",
+      "title": "Mittelrhein",
+      "type": "region",
+      "countryKey": "germany",
+      "sheet": "germany",
+      "slug": "mittelrhein",
+      "bounds": [
+        7.1,
+        49.95,
+        7.95,
+        50.75
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "The Mittelrhein is the Rhine's gorge from Bingen north past Koblenz to the Siebengebirge near Bonn, one of the smallest of Germany's thirteen Anbaugebiete and Riesling country above all: about two thirds of its vines are Riesling, with Spätburgunder a distant second. The river has cut deep through the Rhenish Slate Mountains, so the vineyards cling to steep terraces of Devonian slate under castles, on the bends and in the side valleys that turn to the sun. The wines are taut, racy and stony, mostly dry or off dry, and keen enough in acidity to make good Sekt. Hold four facts: steep slopes on the Rhine, a continental climate, Riesling and slate.",
+      "places": [
+        {
+          "name": "Ahr",
+          "lon": 7.27694,
+          "lat": 50.55884,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2959121/"
+        },
+        {
+          "name": "Bacharach",
+          "lon": 7.76948,
+          "lat": 50.05725,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2953702/"
+        },
+        {
+          "name": "Boppard",
+          "lon": 7.58992,
+          "lat": 50.23085,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2946366/"
+        },
+        {
+          "name": "Drachenfels",
+          "lon": 7.21064,
+          "lat": 50.66546,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2935393/"
+        },
+        {
+          "name": "Engehöll",
+          "lon": 7.71204,
+          "lat": 50.09581,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2930331/"
+        },
+        {
+          "name": "Hammerstein",
+          "lon": 7.35,
+          "lat": 50.48333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2911073/"
+        },
+        {
+          "name": "Kaub",
+          "lon": 7.76069,
+          "lat": 50.08831,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2892101/"
+        },
+        {
+          "name": "Koblenz",
+          "lon": 7.57883,
+          "lat": 50.35357,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2886946/"
+        },
+        {
+          "name": "Königswinter",
+          "lon": 7.19245,
+          "lat": 50.67734,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2885734/"
+        },
+        {
+          "name": "Leutesdorf",
+          "lon": 7.38333,
+          "lat": 50.45,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2878284/"
+        },
+        {
+          "name": "Mosel",
+          "lon": 7.2295,
+          "lat": 50.15095,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Nahe",
+          "lon": 7.89024,
+          "lat": 49.96779,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2867159/"
+        },
+        {
+          "name": "Oberwesel",
+          "lon": 7.72522,
+          "lat": 50.10777,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2858562/"
+        },
+        {
+          "name": "Rhine",
+          "lon": 7.6159,
+          "lat": 50.28689,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Siebengebirge",
+          "lon": 7.22608,
+          "lat": 50.68066,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2832708/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Deutsches Weininstitut, Wines of Germany: the Mittelrhein growing area",
+          "url": "https://www.winesofgermany.com/our-regions/growing-area/71/mittelrhein/"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "VDP. Die Prädikatsweingüter, vineyard online: Im Hahn, Bacharach, VDP.Grosse Lage",
+          "url": "https://www.vdp.de/en/the-wines/vineyardonline/lage/3070-im-hahn"
+        },
+        {
+          "asOf": "2026",
+          "title": "Mittelrhein-Wein, the regional wine body: the Bacharacher Wolfshöhle site",
+          "url": "https://www.mittelrhein-wein.com/en/a-weinbergslage-bacharacher-wolfshoehle"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "UNESCO World Heritage Centre, Upper Middle Rhine Valley (inscribed 29 June 2002)",
+          "url": "https://whc.unesco.org/en/list/1066"
+        },
+        {
+          "asOf": "2026",
+          "title": "wein.plus glossary (wein.plus): Loreley and Siebengebirge",
+          "url": "https://glossary.wein.plus/loreley"
+        },
+        {
+          "title": "German Wine Institute · Region map",
+          "url": "https://www.winesofgermany.com/our-regions/region-map"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Riesling",
+        "Pinot Noir",
+        "Müller-Thurgau",
+        "Kerner",
+        "Pinot Blanc",
+        "Pinot Gris / Grigio"
+      ],
+      "water": [
+        "Glan",
+        "Mosel",
+        "Ohm",
+        "Rhine"
+      ],
+      "file": "maps/regions-v1/mittelrhein.svg",
+      "bytes": 421902,
+      "sha256": "267561c01d689eeedb6d74b68206bed3bfd5edae15412086130c299c964b9cd0"
     },
     {
       "id": "wachau-kamptal-kremstal",
@@ -9804,6 +14479,48 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Kammern” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Beneath the Heiligenstein: the Lamm, loess and clay at the hill's foot, is the Kamptal's finest Grüner Veltliner site, and the Grub, Renner and Gaisberg rise beside it."
+        },
+        {
+          "name": "Danube",
+          "lon": 15.39788,
+          "lat": 48.30671,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Gobelsburg",
+          "lon": 15.70032,
+          "lat": 48.46057,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2778415/"
+        },
+        {
+          "name": "Krems",
+          "lon": 15.61415,
+          "lat": 48.40921,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2773549/"
+        },
+        {
+          "name": "Langenlois",
+          "lon": 15.66667,
+          "lat": 48.46667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2773010/"
+        },
+        {
+          "name": "Rohrendorf",
+          "lon": 15.65772,
+          "lat": 48.41935,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/11903602/"
+        },
+        {
+          "name": "Spitz",
+          "lon": 15.41416,
+          "lat": 48.3656,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2764783/"
         }
       ],
       "sources": [
@@ -9850,13 +14567,22 @@ var FIELD_ATLAS = {
         "Roter Veltliner",
         "Zweigelt"
       ],
+      "areas": [
+        {
+          "name": "Wagram",
+          "lon": 16.03333,
+          "lat": 48.4,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2762096/"
+        }
+      ],
       "water": [
         "Danube",
         "Thaya"
       ],
       "file": "maps/regions-v1/wachau-kamptal-kremstal.svg",
-      "bytes": 378460,
-      "sha256": "4b892f48cecbca72e0f7bf74bb838e61ee65f1c41927081ee59723b33650d816"
+      "bytes": 381654,
+      "sha256": "7dd749a6f00e902b9f8488888174230bae18e90eab7d59c32781c76019c62ea4"
     },
     {
       "id": "wien",
@@ -9959,36 +14685,25 @@ var FIELD_ATLAS = {
           "lessonNote": "The Laaer Berg in the 10th district, the city's south eastern slope on loess and gravel, warmer and drier, with Grüner Veltliner and reds."
         },
         {
-          "name": "Königsbrunn im Weinviertel",
-          "lon": 16.4092,
-          "lat": 48.34784,
-          "kind": "town / city context",
-          "geonameId": 11550362,
-          "sourceUrl": "https://www.geonames.org/11550362/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Danube",
+          "lon": 16.28297,
+          "lat": 48.38601,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Oberlanzendorf",
-          "lon": 16.431,
-          "lat": 48.108,
-          "kind": "town / city context",
-          "geonameId": 2769974,
-          "sourceUrl": "https://www.geonames.org/2769974/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Sievering",
+          "lon": 16.33333,
+          "lat": 48.25,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2600996/"
         },
         {
-          "name": "Wiener Neustadt",
-          "lon": 16.249954,
-          "lat": 47.815982,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Eisenstadt",
-          "lon": 16.533297,
-          "lat": 47.833299,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Stammersdorf",
+          "lon": 16.41802,
+          "lat": 48.30087,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2764676/"
         }
       ],
       "sources": [
@@ -10037,14 +14752,48 @@ var FIELD_ATLAS = {
         "Zweigelt",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Königsbrunn im Weinviertel",
+          "lon": 16.4092,
+          "lat": 48.34784,
+          "kind": "town / city context",
+          "geonameId": 11550362,
+          "sourceUrl": "https://www.geonames.org/11550362/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Oberlanzendorf",
+          "lon": 16.431,
+          "lat": 48.108,
+          "kind": "town / city context",
+          "geonameId": 2769974,
+          "sourceUrl": "https://www.geonames.org/2769974/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Wiener Neustadt",
+          "lon": 16.249954,
+          "lat": 47.815982,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Eisenstadt",
+          "lon": 16.533297,
+          "lat": 47.833299,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Danube",
         "Moson-Danube",
         "Neusiedl"
       ],
       "file": "maps/regions-v1/wien.svg",
-      "bytes": 351064,
-      "sha256": "1a57d0137cccddf2859b62a4635c1267e2d40187248151dc4d3a9a5f706c1902"
+      "bytes": 350091,
+      "sha256": "7498828a1bf8d9b16b1027dcb2948c2ef033e1237582322a99377f9778a76848"
     },
     {
       "id": "weinviertel",
@@ -10145,6 +14894,27 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Matzen and the eastern Weinviertel” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Towards the March valley and the Slovak border, the Marchfeld's edge: sand, gravel and marl, Zistersdorf and Hohenruppersdorf, Grüner Veltliner and Welschriesling for the cooperatives and Heuriger trade."
+        },
+        {
+          "name": "Danube",
+          "lon": 15.85638,
+          "lat": 48.40436,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Krems",
+          "lon": 15.61415,
+          "lat": 48.40921,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2773549/"
+        },
+        {
+          "name": "Röschitz",
+          "lon": 15.88659,
+          "lat": 48.66569,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2767221/"
         }
       ],
       "sources": [
@@ -10199,8 +14969,8 @@ var FIELD_ATLAS = {
         "Thaya"
       ],
       "file": "maps/regions-v1/weinviertel.svg",
-      "bytes": 371948,
-      "sha256": "6057c6bbf04de111f1a632ffa981c94acdb327cd2784063366cc6019f8505cd3"
+      "bytes": 373820,
+      "sha256": "e8e2e9e5f03518487b4a78cc29418e2dfbda0e05f9b05b15b24cccc8e88c0c83"
     },
     {
       "id": "burgenland",
@@ -10342,22 +15112,60 @@ var FIELD_ATLAS = {
           "lessonNote": "Neckenmarkt to the north under the Ödenburg hills with old vines on loam; Lutzmannsburg in the south by the Rabnitz river with its own old vine Blaufränkisch."
         },
         {
-          "name": "Helenenschacht",
-          "lon": 16.47226,
-          "lat": 47.64016,
-          "kind": "town / city context",
-          "geonameId": 8063179,
-          "sourceUrl": "https://www.geonames.org/8063179/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Apetlon",
+          "lon": 16.8302,
+          "lat": 47.74394,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2782454/"
         },
         {
-          "name": "Klostermarienberg",
-          "lon": 16.56275,
-          "lat": 47.42193,
-          "kind": "town / city context",
-          "geonameId": 2773914,
-          "sourceUrl": "https://www.geonames.org/2773914/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Danube",
+          "lon": 17.01027,
+          "lat": 48.16653,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Donnerskirchen",
+          "lon": 16.64635,
+          "lat": 47.89425,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2780842/"
+        },
+        {
+          "name": "Eisenstadt",
+          "lon": 16.52327,
+          "lat": 47.84565,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2780190/"
+        },
+        {
+          "name": "Halbturn",
+          "lon": 16.97542,
+          "lat": 47.87019,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2776957/"
+        },
+        {
+          "name": "Horitschon",
+          "lon": 16.54696,
+          "lat": 47.58729,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2775525/"
+        },
+        {
+          "name": "Lutzmannsburg",
+          "lon": 16.63665,
+          "lat": 47.46373,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2772168/"
+        },
+        {
+          "name": "Mönchhof",
+          "lon": 16.94126,
+          "lat": 47.8802,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2771284/"
         }
       ],
       "sources": [
@@ -10409,6 +15217,49 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Furmint"
       ],
+      "context": [
+        {
+          "name": "Helenenschacht",
+          "lon": 16.47226,
+          "lat": 47.64016,
+          "kind": "town / city context",
+          "geonameId": 8063179,
+          "sourceUrl": "https://www.geonames.org/8063179/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Klostermarienberg",
+          "lon": 16.56275,
+          "lat": 47.42193,
+          "kind": "town / city context",
+          "geonameId": 2773914,
+          "sourceUrl": "https://www.geonames.org/2773914/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Mittelburgenland",
+          "lon": 16.50593,
+          "lat": 47.50184,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/2769811/"
+        },
+        {
+          "name": "Seewinkel",
+          "lon": 16.81667,
+          "lat": 47.8,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/2765226/"
+        },
+        {
+          "name": "Südburgenland",
+          "lon": 16.1178,
+          "lat": 47.15179,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/7289655/"
+        }
+      ],
       "water": [
         "Danube",
         "Morava",
@@ -10418,8 +15269,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/burgenland.svg",
-      "bytes": 383969,
-      "sha256": "2be19f5bb31b8973b8bfa47989080af97710c7c2e3929ac9659fc63a92d35135"
+      "bytes": 387371,
+      "sha256": "9a19a99252712dd9bd329bd7bc5c1f5d7f2b20b6a43015389d2c393bd66c5ce6"
     },
     {
       "id": "steiermark",
@@ -10553,6 +15404,34 @@ var FIELD_ATLAS = {
           "lat": 47.077758,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Ehrenhausen",
+          "lon": 15.58667,
+          "lat": 46.72417,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2780316/"
+        },
+        {
+          "name": "Krems",
+          "lon": 15.18333,
+          "lat": 47.03333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2773552/"
+        },
+        {
+          "name": "Sausal",
+          "lon": 15.4,
+          "lat": 46.76667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2766260/"
+        },
+        {
+          "name": "Zieregg",
+          "lon": 15.6126,
+          "lat": 46.68613,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/11593255/"
         }
       ],
       "sources": [
@@ -10601,6 +15480,15 @@ var FIELD_ATLAS = {
         "Blauer Wildbacher",
         "Zweigelt"
       ],
+      "areas": [
+        {
+          "name": "Berghausen",
+          "lon": 15.59544,
+          "lat": 46.71644,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/7873459/"
+        }
+      ],
       "water": [
         "Drau",
         "Mur",
@@ -10608,8 +15496,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/steiermark.svg",
-      "bytes": 418613,
-      "sha256": "7ef3d8e33175f051fca6e66ac90ff3a2bf6f890c00664dfde44fc0f59b252a64"
+      "bytes": 420657,
+      "sha256": "69e3ddee10d5a12506ecfb0125ec99cea9eb8ad45fc5a3374810d37c73fa6a88"
     },
     {
       "id": "napa-sonoma",
@@ -10679,24 +15567,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The hot northern end under Mount St Helena, approved late 2009, trimmed 2024: volcanic soils, Chateau Montelena, Eisele Vineyard, Three Palms, cool nights."
         },
         {
-          "name": "Angwin",
-          "lon": -122.44998,
-          "lat": 38.57574,
-          "kind": "town / city context",
-          "geonameId": 5324040,
-          "sourceUrl": "https://www.geonames.org/5324040/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Kenwood",
-          "lon": -122.54609,
-          "lat": 38.4138,
-          "kind": "town / city context",
-          "geonameId": 5362885,
-          "sourceUrl": "https://www.geonames.org/5362885/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Lake County",
           "lon": -122.88,
           "lat": 38.95,
@@ -10716,11 +15586,109 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Vallejo",
-          "lon": -122.258052,
-          "lat": 38.111949,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Atlas Peak",
+          "lon": -122.26275,
+          "lat": 38.45074,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5325177/"
+        },
+        {
+          "name": "Healdsburg",
+          "lon": -122.86916,
+          "lat": 38.61047,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5356012/"
+        },
+        {
+          "name": "Howell Mountain",
+          "lon": -122.45109,
+          "lat": 38.5813,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5358425/"
+        },
+        {
+          "name": "Jenner",
+          "lon": -123.11556,
+          "lat": 38.44964,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5360614/"
+        },
+        {
+          "name": "Mount Veeder",
+          "lon": -122.44776,
+          "lat": 38.37936,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5405809/"
+        },
+        {
+          "name": "Napa",
+          "lon": -122.28553,
+          "lat": 38.29714,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5376095/"
+        },
+        {
+          "name": "Napa River",
+          "lon": -122.24446,
+          "lat": 38.0745,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/5376119/"
+        },
+        {
+          "name": "Oakville",
+          "lon": -122.4022,
+          "lat": 38.43685,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5378601/"
+        },
+        {
+          "name": "Petaluma",
+          "lon": -122.63665,
+          "lat": 38.23242,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5382232/"
+        },
+        {
+          "name": "Russian River",
+          "lon": -123.12945,
+          "lat": 38.45047,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/5389382/"
+        },
+        {
+          "name": "Rutherford",
+          "lon": -122.4246,
+          "lat": 38.45971,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5389412/"
+        },
+        {
+          "name": "San Pablo",
+          "lon": -122.34553,
+          "lat": 37.96215,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5392508/"
+        },
+        {
+          "name": "Sebastopol",
+          "lon": -122.82388,
+          "lat": 38.40214,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5394165/"
+        },
+        {
+          "name": "Sonoma Mountain",
+          "lon": -122.57498,
+          "lat": 38.32297,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5397115/"
+        },
+        {
+          "name": "St Helena",
+          "lon": -122.47026,
+          "lat": 38.50519,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5390267/"
         }
       ],
       "sources": [
@@ -10789,10 +15757,102 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Petite Sirah"
       ],
+      "context": [
+        {
+          "name": "Angwin",
+          "lon": -122.44998,
+          "lat": 38.57574,
+          "kind": "town / city context",
+          "geonameId": 5324040,
+          "sourceUrl": "https://www.geonames.org/5324040/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Kenwood",
+          "lon": -122.54609,
+          "lat": 38.4138,
+          "kind": "town / city context",
+          "geonameId": 5362885,
+          "sourceUrl": "https://www.geonames.org/5362885/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Vallejo",
+          "lon": -122.258052,
+          "lat": 38.111949,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Alexander Valley",
+          "lon": -122.76943,
+          "lat": 38.61296,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5323035/"
+        },
+        {
+          "name": "Bennett Valley",
+          "lon": -122.67665,
+          "lat": 38.44047,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5327613/"
+        },
+        {
+          "name": "Chiles Valley",
+          "lon": -122.3272,
+          "lat": 38.53296,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/5336341/"
+        },
+        {
+          "name": "Knights Valley",
+          "lon": -122.69415,
+          "lat": 38.63519,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5363615/"
+        },
+        {
+          "name": "Marin",
+          "lon": -122.74886,
+          "lat": 38.05518,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5370468/"
+        },
+        {
+          "name": "Napa County",
+          "lon": -122.33053,
+          "lat": 38.50647,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5376101/"
+        },
+        {
+          "name": "Sonoma County",
+          "lon": -122.92254,
+          "lat": 38.52529,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5397100/"
+        },
+        {
+          "name": "Sonoma Valley",
+          "lon": -122.41776,
+          "lat": 38.20825,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5397123/"
+        },
+        {
+          "name": "Wild Horse Valley",
+          "lon": -122.19414,
+          "lat": 38.3063,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5409160/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/napa-sonoma.svg",
-      "bytes": 506220,
-      "sha256": "6174f579543b07eb78cd9e27f92df90be3520de2cf230c5121c2572971e42280"
+      "bytes": 515262,
+      "sha256": "cca9fa8604c073c121f1ac3cca00efec899427926bfbaeb66d6f4e9fa7623767"
     },
     {
       "id": "central-coast",
@@ -10914,24 +15974,6 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Brookdale",
-          "lon": -122.10608,
-          "lat": 37.10634,
-          "kind": "town / city context",
-          "geonameId": 5330938,
-          "sourceUrl": "https://www.geonames.org/5330938/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Day Valley",
-          "lon": -121.86246,
-          "lat": 37.03578,
-          "kind": "town / city context",
-          "geonameId": 5341789,
-          "sourceUrl": "https://www.geonames.org/5341789/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Livermore Valley",
           "lon": -121.75,
           "lat": 37.67,
@@ -10942,6 +15984,139 @@ var FIELD_ATLAS = {
           "lon": -120.63,
           "lat": 35.24,
           "kind": "reference place"
+        },
+        {
+          "name": "Adelaida",
+          "lon": -120.87351,
+          "lat": 35.64553,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5322394/"
+        },
+        {
+          "name": "Arroyo Grande",
+          "lon": -120.59073,
+          "lat": 35.11859,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5324802/"
+        },
+        {
+          "name": "Ben Lomond Mountain",
+          "lon": -122.16802,
+          "lat": 37.13106,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5327525/"
+        },
+        {
+          "name": "Buellton",
+          "lon": -120.19265,
+          "lat": 34.6136,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5331568/"
+        },
+        {
+          "name": "Carmel Valley",
+          "lon": -121.73245,
+          "lat": 36.47968,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5334300/"
+        },
+        {
+          "name": "Chalone",
+          "lon": -121.21159,
+          "lat": 36.35497,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5372566/"
+        },
+        {
+          "name": "Estrella",
+          "lon": -120.61017,
+          "lat": 35.70552,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5346935/"
+        },
+        {
+          "name": "Monte Bello Ridge",
+          "lon": -122.13357,
+          "lat": 37.30939,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5374256/"
+        },
+        {
+          "name": "Mount Harlan",
+          "lon": -121.40521,
+          "lat": 36.69746,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5355445/"
+        },
+        {
+          "name": "Paicines",
+          "lon": -121.27854,
+          "lat": 36.72857,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5380506/"
+        },
+        {
+          "name": "Paso Robles",
+          "lon": -120.691,
+          "lat": 35.62664,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5381438/"
+        },
+        {
+          "name": "Salinas",
+          "lon": -120.88882,
+          "lat": 36.00003,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "San Benito",
+          "lon": -121.08186,
+          "lat": 36.50969,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5391690/"
+        },
+        {
+          "name": "San Juan Creek",
+          "lon": -120.37015,
+          "lat": 35.65858,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/5392234/"
+        },
+        {
+          "name": "San Lucas",
+          "lon": -121.02047,
+          "lat": 36.12885,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5392302/"
+        },
+        {
+          "name": "Santa Cruz Mountains",
+          "lon": -121.84468,
+          "lat": 37.11078,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5393093/"
+        },
+        {
+          "name": "Santa Ynez",
+          "lon": -120.07987,
+          "lat": 34.61443,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5393388/"
+        },
+        {
+          "name": "Templeton",
+          "lon": -120.706,
+          "lat": 35.54969,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5401516/"
+        },
+        {
+          "name": "York Mountain",
+          "lon": -120.83323,
+          "lat": 35.54608,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5410924/"
         }
       ],
       "sources": [
@@ -11018,6 +16193,91 @@ var FIELD_ATLAS = {
         "Chenin Blanc",
         "Pinot Blanc"
       ],
+      "context": [
+        {
+          "name": "Brookdale",
+          "lon": -122.10608,
+          "lat": 37.10634,
+          "kind": "town / city context",
+          "geonameId": 5330938,
+          "sourceUrl": "https://www.geonames.org/5330938/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Day Valley",
+          "lon": -121.86246,
+          "lat": 37.03578,
+          "kind": "town / city context",
+          "geonameId": 5341789,
+          "sourceUrl": "https://www.geonames.org/5341789/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Arroyo Grande Valley",
+          "lon": -120.631,
+          "lat": 35.10081,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5353504/"
+        },
+        {
+          "name": "Ballard Canyon",
+          "lon": -120.15932,
+          "lat": 34.60443,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5325916/"
+        },
+        {
+          "name": "Hames Valley",
+          "lon": -120.83462,
+          "lat": 35.87441,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5355060/"
+        },
+        {
+          "name": "Monterey County",
+          "lon": -121.3089,
+          "lat": 36.23977,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5374376/"
+        },
+        {
+          "name": "San Luis Obispo County",
+          "lon": -120.4522,
+          "lat": 35.38742,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5392329/"
+        },
+        {
+          "name": "Santa Barbara County",
+          "lon": -120.03078,
+          "lat": 34.53834,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5392967/"
+        },
+        {
+          "name": "Santa Clara Valley",
+          "lon": -121.83995,
+          "lat": 37.24883,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5393046/"
+        },
+        {
+          "name": "Santa Maria Valley",
+          "lon": -120.64156,
+          "lat": 34.96637,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5393207/"
+        },
+        {
+          "name": "Santa Ynez Valley",
+          "lon": -120.09737,
+          "lat": 34.58415,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5393404/"
+        }
+      ],
       "water": [
         "Millerton",
         "Salinas",
@@ -11025,8 +16285,8 @@ var FIELD_ATLAS = {
         "Stanislaus"
       ],
       "file": "maps/regions-v1/central-coast.svg",
-      "bytes": 444089,
-      "sha256": "34c17245ec95e3a7a833a07d84773a9645e6253ddde76608673020c753f99fbc"
+      "bytes": 456394,
+      "sha256": "c2d8c9f3f6a5a686ea485e5b5823a6449b02ab657300a45019f59abe58d5f274"
     },
     {
       "id": "willamette-valley",
@@ -11119,13 +16379,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Vancouver",
-          "lon": -122.639993,
-          "lat": 45.630301,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Eugene",
           "lon": -123.100016,
           "lat": 44.05001,
@@ -11140,18 +16393,39 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Albany",
-          "lon": -123.086942,
-          "lat": 44.620492,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Chehalem Mountains",
+          "lon": -123.03733,
+          "lat": 45.37623,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5718815/"
         },
         {
-          "name": "Springfield",
-          "lon": -122.978034,
-          "lat": 44.051948,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Columbia",
+          "lon": -122.7482,
+          "lat": 45.67931,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Ribbon Ridge",
+          "lon": -123.07399,
+          "lat": 45.35428,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5748140/"
+        },
+        {
+          "name": "Tualatin",
+          "lon": -122.76399,
+          "lat": 45.38401,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5757506/"
+        },
+        {
+          "name": "Willamette",
+          "lon": -123.06005,
+          "lat": 44.66621,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -11207,13 +16481,45 @@ var FIELD_ATLAS = {
         "Gamay",
         "Pinot Meunier"
       ],
+      "context": [
+        {
+          "name": "Vancouver",
+          "lon": -122.639993,
+          "lat": 45.630301,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Albany",
+          "lon": -123.086942,
+          "lat": 44.620492,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Springfield",
+          "lon": -122.978034,
+          "lat": 44.051948,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Polk County",
+          "lon": -123.41337,
+          "lat": 44.90348,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/5746351/"
+        }
+      ],
       "water": [
         "Columbia",
         "Willamette"
       ],
       "file": "maps/regions-v1/willamette-valley.svg",
-      "bytes": 732312,
-      "sha256": "1775ff653b27a4f8773e8ae6e66ad4f90076f6f1d36c174bb08b5f8a52030852"
+      "bytes": 732699,
+      "sha256": "ade8dbf1c565ede9f3e407fc2bb7a87198a5068588ec1f22d43293f65f85dea7"
     },
     {
       "id": "columbia-valley",
@@ -11373,13 +16679,74 @@ var FIELD_ATLAS = {
           "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         },
         {
-          "name": "Harrah",
-          "lon": -120.54423,
-          "lat": 46.40429,
-          "kind": "town / city context",
-          "geonameId": 5796789,
-          "sourceUrl": "https://www.geonames.org/5796789/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Beverly",
+          "lon": -119.9331,
+          "lat": 46.8368,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5787094/"
+        },
+        {
+          "name": "Candy Mountain",
+          "lon": -119.36641,
+          "lat": 46.25902,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5789026/"
+        },
+        {
+          "name": "Cascade Mountain",
+          "lon": -121.42676,
+          "lat": 47.61011,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5789311/"
+        },
+        {
+          "name": "Columbia",
+          "lon": -119.85269,
+          "lat": 48.07258,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Columbia Hills",
+          "lon": -120.7859,
+          "lat": 45.74012,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5790631/"
+        },
+        {
+          "name": "Milton-Freewater",
+          "lon": -118.38774,
+          "lat": 45.93263,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5740898/"
+        },
+        {
+          "name": "Naches Heights",
+          "lon": -120.64201,
+          "lat": 46.64096,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5804422/"
+        },
+        {
+          "name": "Rattlesnake Hills",
+          "lon": -120.33478,
+          "lat": 46.52207,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/5807968/"
+        },
+        {
+          "name": "Wahluke",
+          "lon": -119.54225,
+          "lat": 46.70958,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5814857/"
+        },
+        {
+          "name": "White Bluffs",
+          "lon": -119.48475,
+          "lat": 46.66653,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5815755/"
         }
       ],
       "sources": [
@@ -11440,6 +16807,40 @@ var FIELD_ATLAS = {
         "Gewürztraminer",
         "Blaufränkisch"
       ],
+      "context": [
+        {
+          "name": "Harrah",
+          "lon": -120.54423,
+          "lat": 46.40429,
+          "kind": "town / city context",
+          "geonameId": 5796789,
+          "sourceUrl": "https://www.geonames.org/5796789/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Columbia Gorge",
+          "lon": -121.2,
+          "lat": 45.65,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/7307439/"
+        },
+        {
+          "name": "Walla Walla Valley",
+          "lon": -118.76916,
+          "lat": 46.03597,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5814927/"
+        },
+        {
+          "name": "Yakima Valley",
+          "lon": -120.63451,
+          "lat": 46.41652,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/5816609/"
+        }
+      ],
       "water": [
         "Chelan",
         "Columbia",
@@ -11447,8 +16848,8 @@ var FIELD_ATLAS = {
         "John Day"
       ],
       "file": "maps/regions-v1/columbia-valley.svg",
-      "bytes": 693562,
-      "sha256": "4f3a1574d3dd01dc008840f5d35119a85e448e26430931203a65764299090751"
+      "bytes": 699255,
+      "sha256": "39bada83774faa7f4efe15910c054ecf742bec2bc5c524298e6f12bbe20e1aa6"
     },
     {
       "id": "finger-lakes",
@@ -11512,29 +16913,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The smaller lakes east of Cayuga, Owasco and Skaneateles among them, carry a few vineyards but little of the trade; the four western lakes hold nearly all of it."
         },
         {
-          "name": "Elbridge",
-          "lon": -76.44799,
-          "lat": 43.03451,
-          "kind": "town / city context",
-          "geonameId": 5116342,
-          "sourceUrl": "https://www.geonames.org/5116342/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Rochester",
-          "lon": -77.621896,
-          "lat": 43.172371,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Syracuse",
-          "lon": -76.150014,
-          "lat": 43.049994,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Ithaca",
           "lon": -76.496943,
           "lat": 42.440573,
@@ -11542,18 +16920,32 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Binghamton",
-          "lon": -75.918322,
-          "lat": 42.099018,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Canandaigua",
+          "lon": -77.36463,
+          "lat": 42.69793,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Elmira",
-          "lon": -76.808036,
-          "lat": 42.09013,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Cayuga",
+          "lon": -76.78017,
+          "lat": 42.7883,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Keuka",
+          "lon": -77.20052,
+          "lat": 42.42269,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Seneca",
+          "lon": -76.97003,
+          "lat": 42.88073,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -11609,6 +17001,45 @@ var FIELD_ATLAS = {
         "Concord",
         "Catawba"
       ],
+      "context": [
+        {
+          "name": "Elbridge",
+          "lon": -76.44799,
+          "lat": 43.03451,
+          "kind": "town / city context",
+          "geonameId": 5116342,
+          "sourceUrl": "https://www.geonames.org/5116342/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Rochester",
+          "lon": -77.621896,
+          "lat": 43.172371,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Syracuse",
+          "lon": -76.150014,
+          "lat": 43.049994,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Binghamton",
+          "lon": -75.918322,
+          "lat": 42.099018,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Elmira",
+          "lon": -76.808036,
+          "lat": 42.09013,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Canandaigua",
         "Cayuga",
@@ -11621,8 +17052,8 @@ var FIELD_ATLAS = {
         "Susquehanna"
       ],
       "file": "maps/regions-v1/finger-lakes.svg",
-      "bytes": 814228,
-      "sha256": "cf0624807766912626f763f497d5ab30cf54289d7b6121c012ec7817bfa9fe4e"
+      "bytes": 813540,
+      "sha256": "e5e61ddef58f36333bd900c1de4711022e04a4e46efa447f93aab8342b1ee0d2"
     },
     {
       "id": "long-island",
@@ -11732,32 +17163,32 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Bridgeport",
-          "lon": -73.201907,
-          "lat": 41.181925,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Aquebogue",
+          "lon": -72.62704,
+          "lat": 40.94454,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5107273/"
         },
         {
-          "name": "New Haven",
-          "lon": -72.900005,
-          "lat": 41.330383,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Bridgehampton",
+          "lon": -72.30092,
+          "lat": 40.93788,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5110130/"
         },
         {
-          "name": "Stamford",
-          "lon": -73.539191,
-          "lat": 41.053346,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Montauk",
+          "lon": -71.95451,
+          "lat": 41.03594,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5127321/"
         },
         {
-          "name": "New London",
-          "lon": -72.100028,
-          "lat": 41.355523,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Sagaponack",
+          "lon": -72.27814,
+          "lat": 40.92538,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/5134812/"
         }
       ],
       "sources": [
@@ -11812,13 +17243,188 @@ var FIELD_ATLAS = {
         "Pinot Noir",
         "Albariño"
       ],
+      "context": [
+        {
+          "name": "Bridgeport",
+          "lon": -73.201907,
+          "lat": 41.181925,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "New Haven",
+          "lon": -72.900005,
+          "lat": 41.330383,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Stamford",
+          "lon": -73.539191,
+          "lat": 41.053346,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "New London",
+          "lon": -72.100028,
+          "lat": 41.355523,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Connecticut",
         "Hudson"
       ],
       "file": "maps/regions-v1/long-island.svg",
-      "bytes": 497830,
-      "sha256": "a0e2afc62d15d1fd9e25689f7fddbfece3f8fd77bfcdaaf0717d9970630b48a2"
+      "bytes": 497831,
+      "sha256": "909f15859be9182d25db84d6edf87f187836c64bcae758cb5208c56481f1bd14"
+    },
+    {
+      "id": "virginia",
+      "title": "Virginia",
+      "type": "region",
+      "countryKey": "new-york",
+      "sheet": "new-york",
+      "slug": "virginia",
+      "bounds": [
+        -80.5,
+        37,
+        -77,
+        39.5
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Virginia reaches from the Chesapeake Bay on the mid-Atlantic coast west over the Blue Ridge into the Appalachians, and its wine story runs from the Jamestown law of 1619 that told every householder to plant ten vines, through Thomas Jefferson's failed vineyards at Monticello, to a modern industry built since the 1970s. Its problem is not winter cold, as in New York, but heat, humidity and summer rain, which bring rot and mildew. Viognier, promoted as its signature grape since 2011, and Cabernet Franc lead, with Petit Manseng, Petit Verdot, Chardonnay, Bordeaux blends and the native Norton beside them. Monticello, around Charlottesville, is the AVA a server meets first.",
+      "places": [
+        {
+          "name": "Barboursville",
+          "lon": -78.28167,
+          "lat": 38.17097,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/4745556/"
+        },
+        {
+          "name": "Rocky Knob",
+          "lon": -80.11227,
+          "lat": 37.5804,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/4782709/"
+        },
+        {
+          "name": "Shenandoah",
+          "lon": -78.62502,
+          "lat": 38.48512,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/4785243/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2012",
+          "primary": 1,
+          "title": "Alcohol and Tobacco Tax and Trade Bureau, Establishment of the Middleburg Virginia Viticultural Area (Federal Register, 13 September 2012)",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2012-09-13/html/2012-22596.htm"
+        },
+        {
+          "asOf": "2021",
+          "primary": 1,
+          "title": "Alcohol and Tobacco Tax and Trade Bureau, Establishment of the Virginia Peninsula Viticultural Area (Federal Register, 25 August 2021)",
+          "url": "https://regulations.justia.com/regulations/fedreg/2021/08/25/2021-18209.html"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Code of Federal Regulations, title 27, parts 4 and 9: labelling and the American Viticultural Areas",
+          "url": "https://www.law.cornell.edu/cfr/text/27/9.279"
+        },
+        {
+          "asOf": "2026",
+          "primary": 1,
+          "title": "Laws enacted by the First General Assembly of Virginia, 1619 (Online Library of Liberty, Liberty Fund)",
+          "url": "https://oll.libertyfund.org/pages/1619-laws-enacted-by-the-first-general-assembly-of-virginia"
+        },
+        {
+          "asOf": "2026",
+          "title": "Virginia Vineyards Association, Viognier: Virginia's signature grape",
+          "url": "https://virginiavineyardsassociation.org/viognier-virginias-signature-grape/"
+        },
+        {
+          "asOf": "2026",
+          "title": "WineAmerica, State profile: Virginia wine country",
+          "url": "https://wineamerica.org/news/state-profile-virginia-wine-country/"
+        },
+        {
+          "title": "New York Wine & Grape Foundation · Wine guide",
+          "url": "https://newyorkwines.org/wp-content/uploads/2020/08/2019-NY-Wine-Guide.pdf"
+        },
+        {
+          "title": "TTB · AVA Map Explorer",
+          "url": "https://www.ttb.gov/regulated-commodities/beverage-alcohol/wine/ava-map-explorer"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · State outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: place coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Viognier",
+        "Cabernet Franc",
+        "Petit Manseng",
+        "Petit Verdot",
+        "Chardonnay",
+        "Merlot",
+        "Norton",
+        "Albariño",
+        "Vidal Blanc"
+      ],
+      "areas": [
+        {
+          "name": "Northern Virginia",
+          "lon": -77.71193,
+          "lat": 38.73074,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/12216875/"
+        },
+        {
+          "name": "Shenandoah Valley",
+          "lon": -78.84975,
+          "lat": 38.48346,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/4785286/"
+        }
+      ],
+      "water": [
+        "Cowpasture",
+        "Monongahela",
+        "Potomac",
+        "Roanoke",
+        "S. Branch Potomac",
+        "Smith Mountain"
+      ],
+      "file": "maps/regions-v1/virginia.svg",
+      "bytes": 597827,
+      "sha256": "ce9c7b71303277867d179e63df8d7c2533668b9363456c62724ab48e0175aa0c"
     },
     {
       "id": "salta",
@@ -11895,24 +17501,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The northernmost province, where a handful of growers plant in the Quebrada de Humahuaca at well over 2,000 metres; a curiosity, but the far north the exam can name."
         },
         {
-          "name": "San Antonio",
-          "lon": -65.33409,
-          "lat": -24.36841,
-          "kind": "town / city context",
-          "geonameId": 3838064,
-          "sourceUrl": "https://www.geonames.org/3838064/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "La Mendieta",
-          "lon": -64.96651,
-          "lat": -24.31391,
-          "kind": "town / city context",
-          "geonameId": 3849924,
-          "sourceUrl": "https://www.geonames.org/3849924/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Salta",
           "lon": -65.416638,
           "lat": -24.783359,
@@ -11927,25 +17515,32 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Libertador General San Martín",
-          "lon": -64.789984,
-          "lat": -23.819542,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Angastaco",
+          "lon": -66.1665,
+          "lat": -25.69073,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3865766/"
         },
         {
-          "name": "Cerrillos",
-          "lon": -65.4833,
-          "lat": -24.899631,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Colalao del Valle",
+          "lon": -65.95707,
+          "lat": -26.36311,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3860897/"
         },
         {
-          "name": "San Antonio de los Cobres",
-          "lon": -66.350018,
-          "lat": -24.182931,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Colomé",
+          "lon": -66.39011,
+          "lat": -25.50309,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3860830/"
+        },
+        {
+          "name": "Payogasta",
+          "lon": -66.10068,
+          "lat": -25.0507,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3841735/"
         }
       ],
       "sources": [
@@ -11989,13 +17584,63 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Tannat"
       ],
+      "context": [
+        {
+          "name": "San Antonio",
+          "lon": -65.33409,
+          "lat": -24.36841,
+          "kind": "town / city context",
+          "geonameId": 3838064,
+          "sourceUrl": "https://www.geonames.org/3838064/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "La Mendieta",
+          "lon": -64.96651,
+          "lat": -24.31391,
+          "kind": "town / city context",
+          "geonameId": 3849924,
+          "sourceUrl": "https://www.geonames.org/3849924/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Libertador General San Martín",
+          "lon": -64.789984,
+          "lat": -23.819542,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Cerrillos",
+          "lon": -65.4833,
+          "lat": -24.899631,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "San Antonio de los Cobres",
+          "lon": -66.350018,
+          "lat": -24.182931,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Quebrada de las Conchas",
+          "lon": -65.74596,
+          "lat": -25.96746,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/11694469/"
+        }
+      ],
       "water": [
         "Dulce",
         "Salado"
       ],
       "file": "maps/regions-v1/salta.svg",
-      "bytes": 615272,
-      "sha256": "b2b8adc16d76d56592862207fdd7af4d3f1cc4850f810d1d464d5b38923a521a"
+      "bytes": 614702,
+      "sha256": "37f57db5eafdbb499dcfb51602be686837971eedf79c43bde4819761e3346666"
     },
     {
       "id": "la-rioja",
@@ -12060,36 +17705,18 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Villa Castelli",
-          "lon": -68.22339,
-          "lat": -29.01447,
-          "kind": "town / city context",
-          "geonameId": 3832785,
-          "sourceUrl": "https://www.geonames.org/3832785/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Chañarmuyo",
+          "lon": -67.58141,
+          "lat": -28.60297,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3861769/"
         },
         {
-          "name": "Sañogasta",
-          "lon": -67.11586,
-          "lat": -29.0952,
-          "kind": "town / city context",
-          "geonameId": 3836845,
-          "sourceUrl": "https://www.geonames.org/3836845/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Chamical",
-          "lon": -66.31666,
-          "lat": -30.349583,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Chumbicha",
-          "lon": -66.233306,
-          "lat": -28.866624,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Nonogasta",
+          "lon": -67.5023,
+          "lat": -29.30516,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3843006/"
         }
       ],
       "sources": [
@@ -12135,10 +17762,44 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Bonarda"
       ],
+      "context": [
+        {
+          "name": "Villa Castelli",
+          "lon": -68.22339,
+          "lat": -29.01447,
+          "kind": "town / city context",
+          "geonameId": 3832785,
+          "sourceUrl": "https://www.geonames.org/3832785/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Sañogasta",
+          "lon": -67.11586,
+          "lat": -29.0952,
+          "kind": "town / city context",
+          "geonameId": 3836845,
+          "sourceUrl": "https://www.geonames.org/3836845/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Chamical",
+          "lon": -66.31666,
+          "lat": -30.349583,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Chumbicha",
+          "lon": -66.233306,
+          "lat": -28.866624,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/la-rioja.svg",
-      "bytes": 618164,
-      "sha256": "259c1fb107e399df4773d2bc15b373d7b05674f0697c488c703d11f95a58b366"
+      "bytes": 616791,
+      "sha256": "4129c4c4e745abac8a01db66b65431054eb6594d4b751979ba83814d03e08ab4"
     },
     {
       "id": "san-juan",
@@ -12202,29 +17863,32 @@ var FIELD_ATLAS = {
           "lessonNote": "Northern valleys with scattered, high vineyards; small, traditional and rarely seen on export lists."
         },
         {
-          "name": "Villa Mercedes",
-          "lon": -68.70321,
-          "lat": -30.10836,
-          "kind": "town / city context",
-          "geonameId": 3832679,
-          "sourceUrl": "https://www.geonames.org/3832679/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Calingasta",
+          "lon": -69.4208,
+          "lat": -31.33394,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3863362/"
         },
         {
-          "name": "Tamberías",
-          "lon": -69.422,
-          "lat": -31.45868,
-          "kind": "town / city context",
-          "geonameId": 3834704,
-          "sourceUrl": "https://www.geonames.org/3834704/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Mendoza",
+          "lon": -69.42569,
+          "lat": -31.39056,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Rodeo",
-          "lon": -69.139951,
-          "lat": -30.215586,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Pedernal",
+          "lon": -68.75341,
+          "lat": -31.99305,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3841722/"
+        },
+        {
+          "name": "Zonda",
+          "lon": -69.21016,
+          "lat": -30.39258,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12560949/"
         }
       ],
       "sources": [
@@ -12272,13 +17936,49 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Pedro Giménez"
       ],
+      "context": [
+        {
+          "name": "Villa Mercedes",
+          "lon": -68.70321,
+          "lat": -30.10836,
+          "kind": "town / city context",
+          "geonameId": 3832679,
+          "sourceUrl": "https://www.geonames.org/3832679/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Tamberías",
+          "lon": -69.422,
+          "lat": -31.45868,
+          "kind": "town / city context",
+          "geonameId": 3834704,
+          "sourceUrl": "https://www.geonames.org/3834704/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Rodeo",
+          "lon": -69.139951,
+          "lat": -30.215586,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Valle de Calingasta",
+          "lon": -69.48239,
+          "lat": -31.6526,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/3863359/"
+        }
+      ],
       "water": [
         "Mendoza",
         "San Juan"
       ],
       "file": "maps/regions-v1/san-juan.svg",
-      "bytes": 600683,
-      "sha256": "f25d008e643f45d4247a2bec6bd9bac2eb71c25ae54e7d57fb2d787fb0a366e3"
+      "bytes": 601409,
+      "sha256": "633822f6d3ea501645b890f79de574f94b7f78c2b914dfaabb47d56fce2b9efd"
     },
     {
       "id": "mendoza",
@@ -12400,29 +18100,74 @@ var FIELD_ATLAS = {
           "lessonNote": "The southern oasis around San Rafael and General Alvear, 450 to 800 metres up, watered by the Diamante and Atuel rivers; Argentina's second DOC, with Malbec, Cabernet, Bonarda and some old white vines, and more hail than the north."
         },
         {
-          "name": "Bermejo",
-          "lon": -68.77954,
-          "lat": -32.86731,
-          "kind": "town / city context",
-          "geonameId": 3864299,
-          "sourceUrl": "https://www.geonames.org/3864299/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Agrelo",
+          "lon": -68.88912,
+          "lat": -33.12029,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3866905/"
         },
         {
-          "name": "San Roque",
-          "lon": -68.59729,
-          "lat": -33.02887,
-          "kind": "town / city context",
-          "geonameId": 3836586,
-          "sourceUrl": "https://www.geonames.org/3836586/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "El Peral",
+          "lon": -69.18409,
+          "lat": -33.36713,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12594756/"
         },
         {
-          "name": "La Paz",
-          "lon": -67.549996,
-          "lat": -33.466137,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Gualtallary",
+          "lon": -69.26463,
+          "lat": -33.40016,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12594563/"
+        },
+        {
+          "name": "Las Compuertas",
+          "lon": -68.97337,
+          "lat": -33.03639,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3848533/"
+        },
+        {
+          "name": "Los Chacayes",
+          "lon": -69.84806,
+          "lat": -32.3076,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3846313/"
+        },
+        {
+          "name": "Lunlunta",
+          "lon": -68.82262,
+          "lat": -33.04123,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3845366/"
+        },
+        {
+          "name": "Mendoza",
+          "lon": -69.80354,
+          "lat": -32.2103,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "San Pablo",
+          "lon": -69.32192,
+          "lat": -33.44605,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3836827/"
+        },
+        {
+          "name": "Vista Flores",
+          "lon": -69.15424,
+          "lat": -33.65064,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3832512/"
+        },
+        {
+          "name": "Vistalba",
+          "lon": -68.92536,
+          "lat": -33.04083,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3832509/"
         }
       ],
       "sources": [
@@ -12475,14 +18220,41 @@ var FIELD_ATLAS = {
         "Sémillon",
         "Chenin Blanc"
       ],
+      "context": [
+        {
+          "name": "Bermejo",
+          "lon": -68.77954,
+          "lat": -32.86731,
+          "kind": "town / city context",
+          "geonameId": 3864299,
+          "sourceUrl": "https://www.geonames.org/3864299/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "San Roque",
+          "lon": -68.59729,
+          "lat": -33.02887,
+          "kind": "town / city context",
+          "geonameId": 3836586,
+          "sourceUrl": "https://www.geonames.org/3836586/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "La Paz",
+          "lon": -67.549996,
+          "lat": -33.466137,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Mendoza",
         "Rio Rapel",
         "San Juan"
       ],
       "file": "maps/regions-v1/mendoza.svg",
-      "bytes": 597859,
-      "sha256": "b51c104393f0b177b230dbdfa8cf98236e43ee8be0cb2178c5b875e77edb7230"
+      "bytes": 601489,
+      "sha256": "04cb823507417c6bb1ca57b08c1ab1e3a7be79efbe4a5464950c499fb7d58bd2"
     },
     {
       "id": "patagonia",
@@ -12567,36 +18339,25 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Cinco Saltos",
-          "lon": -68.06293,
-          "lat": -38.82225,
-          "kind": "town / city context",
-          "geonameId": 3861061,
-          "sourceUrl": "https://www.geonames.org/3861061/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "General Roca",
+          "lon": -67.58333,
+          "lat": -39.03333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3855065/"
         },
         {
-          "name": "Plottier",
-          "lon": -68.23333,
-          "lat": -38.96667,
-          "kind": "town / city context",
-          "geonameId": 3840885,
-          "sourceUrl": "https://www.geonames.org/3840885/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Limay",
+          "lon": -68.76057,
+          "lat": -39.26645,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Cutral Có",
-          "lon": -69.240022,
-          "lat": -38.940015,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "25 de Mayo",
-          "lon": -67.683295,
-          "lat": -37.800033,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "San Patricio del Chañar",
+          "lon": -68.29585,
+          "lat": -38.63308,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12035895/"
         }
       ],
       "sources": [
@@ -12642,6 +18403,40 @@ var FIELD_ATLAS = {
         "Sémillon",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Cinco Saltos",
+          "lon": -68.06293,
+          "lat": -38.82225,
+          "kind": "town / city context",
+          "geonameId": 3861061,
+          "sourceUrl": "https://www.geonames.org/3861061/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Plottier",
+          "lon": -68.23333,
+          "lat": -38.96667,
+          "kind": "town / city context",
+          "geonameId": 3840885,
+          "sourceUrl": "https://www.geonames.org/3840885/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Cutral Có",
+          "lon": -69.240022,
+          "lat": -38.940015,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "25 de Mayo",
+          "lon": -67.683295,
+          "lat": -37.800033,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Colorado",
         "Ezequiel Ramos Mexía",
@@ -12650,8 +18445,8 @@ var FIELD_ATLAS = {
         "Neuquén"
       ],
       "file": "maps/regions-v1/patagonia.svg",
-      "bytes": 490532,
-      "sha256": "bd5aa98aab98022b2b7a580e13d0e77a0a56c020edf025f0d76da9d4711f578a"
+      "bytes": 489703,
+      "sha256": "f2e3ff9a058fee78f988b6d52dcafc66d679202676bd21b606d793d5fda42a6b"
     },
     {
       "id": "elqui-limari",
@@ -12721,24 +18516,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The area south of Ovalle towards the Coastal Range, dry and hilly, with scattered vineyards."
         },
         {
-          "name": "Andacollo",
-          "lon": -71.08534,
-          "lat": -30.23449,
-          "kind": "town / city context",
-          "geonameId": 3899680,
-          "sourceUrl": "https://www.geonames.org/3899680/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Combarbalá",
-          "lon": -71.00304,
-          "lat": -31.17863,
-          "kind": "town / city context",
-          "geonameId": 3893962,
-          "sourceUrl": "https://www.geonames.org/3893962/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "La Serena",
           "lon": -71.249977,
           "lat": -29.899998,
@@ -12751,6 +18528,48 @@ var FIELD_ATLAS = {
           "lat": -29.952915,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Choapa",
+          "lon": -70.82224,
+          "lat": -30.76588,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3894916/"
+        },
+        {
+          "name": "Ovalle",
+          "lon": -71.19901,
+          "lat": -30.60106,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3877918/"
+        },
+        {
+          "name": "Rapel",
+          "lon": -70.77177,
+          "lat": -30.72295,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3873720/"
+        },
+        {
+          "name": "Río Hurtado",
+          "lon": -71.16333,
+          "lat": -30.59389,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/3887425/"
+        },
+        {
+          "name": "Tabalí",
+          "lon": -71.42671,
+          "lat": -30.63776,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3870393/"
+        },
+        {
+          "name": "Vicuña",
+          "lon": -70.71274,
+          "lat": -30.03541,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3868308/"
         }
       ],
       "sources": [
@@ -12798,10 +18617,30 @@ var FIELD_ATLAS = {
         "Muscat",
         "Pedro Jiménez"
       ],
+      "context": [
+        {
+          "name": "Andacollo",
+          "lon": -71.08534,
+          "lat": -30.23449,
+          "kind": "town / city context",
+          "geonameId": 3899680,
+          "sourceUrl": "https://www.geonames.org/3899680/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Combarbalá",
+          "lon": -71.00304,
+          "lat": -31.17863,
+          "kind": "town / city context",
+          "geonameId": 3893962,
+          "sourceUrl": "https://www.geonames.org/3893962/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/elqui-limari.svg",
-      "bytes": 640766,
-      "sha256": "31b047ab3685284c395c57ec215543b5c05e7cf33ee7aa3821e65d8cac16051d"
+      "bytes": 642633,
+      "sha256": "4268fd5d6f9dc9d55700d854e83c1bea51e01de8b84893b6a3b1c31c0ecd0f22"
     },
     {
       "id": "aconcagua-casablanca",
@@ -12871,24 +18710,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The upper valley towns towards the mountain pass to Argentina, warm and sunny, more table grapes than wine; useful only to place the valley on the map."
         },
         {
-          "name": "Llaillay",
-          "lon": -70.95623,
-          "lat": -32.84043,
-          "kind": "town / city context",
-          "geonameId": 3883035,
-          "sourceUrl": "https://www.geonames.org/3883035/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Putaendo",
-          "lon": -70.7184,
-          "lat": -32.62642,
-          "kind": "town / city context",
-          "geonameId": 3874570,
-          "sourceUrl": "https://www.geonames.org/3874570/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Santiago",
           "lon": -70.650504,
           "lat": -33.440205,
@@ -12910,18 +18731,60 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "San Bernardo",
-          "lon": -70.699985,
-          "lat": -33.599979,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Concón",
+          "lon": -71.51619,
+          "lat": -32.92203,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3893865/"
         },
         {
-          "name": "Quillota",
-          "lon": -71.260002,
-          "lat": -32.879971,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Las Dichas",
+          "lon": -71.50832,
+          "lat": -33.28635,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3884389/"
+        },
+        {
+          "name": "Leyda",
+          "lon": -71.4531,
+          "lat": -33.61359,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3883293/"
+        },
+        {
+          "name": "Lo Abarca",
+          "lon": -71.54338,
+          "lat": -33.52181,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3882820/"
+        },
+        {
+          "name": "Maipo",
+          "lon": -70.78228,
+          "lat": -33.73321,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3880992/"
+        },
+        {
+          "name": "Ocoa",
+          "lon": -71.08305,
+          "lat": -32.84373,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3878362/"
+        },
+        {
+          "name": "Rapel",
+          "lon": -71.73721,
+          "lat": -33.94408,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3873719/"
+        },
+        {
+          "name": "Zapallar",
+          "lon": -71.4577,
+          "lat": -32.5539,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3867553/"
         }
       ],
       "sources": [
@@ -12975,13 +18838,47 @@ var FIELD_ATLAS = {
         "Riesling",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Llaillay",
+          "lon": -70.95623,
+          "lat": -32.84043,
+          "kind": "town / city context",
+          "geonameId": 3883035,
+          "sourceUrl": "https://www.geonames.org/3883035/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Putaendo",
+          "lon": -70.7184,
+          "lat": -32.62642,
+          "kind": "town / city context",
+          "geonameId": 3874570,
+          "sourceUrl": "https://www.geonames.org/3874570/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "San Bernardo",
+          "lon": -70.699985,
+          "lat": -33.599979,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Quillota",
+          "lon": -71.260002,
+          "lat": -32.879971,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Mendoza",
         "Rio Rapel"
       ],
       "file": "maps/regions-v1/aconcagua-casablanca.svg",
-      "bytes": 668553,
-      "sha256": "557652fb0907128eb1a03fa22ab89fe94bb3efc2fedf1896fad227858b7bf4b0"
+      "bytes": 670300,
+      "sha256": "3d724e26da3832b1a9dff98580cf9943496e4d7acb4abb62c22982f2d97dcfca"
     },
     {
       "id": "maipo-valley",
@@ -13071,15 +18968,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The area south of Santiago whose foothill side is Alto Jahuel; the Cousiño Macul and Santa Rita vineyards stretch across it."
         },
         {
-          "name": "Peñaflor",
-          "lon": -70.87649,
-          "lat": -33.60627,
-          "kind": "town / city context",
-          "geonameId": 3876685,
-          "sourceUrl": "https://www.geonames.org/3876685/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Paine",
           "lon": -70.74109,
           "lat": -33.80796,
@@ -13096,25 +18984,39 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Rancagua",
-          "lon": -70.739982,
-          "lat": -34.170021,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Alhué",
+          "lon": -71.21073,
+          "lat": -34.02295,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12525021/"
         },
         {
-          "name": "Viña del Mar",
-          "lon": -71.557083,
-          "lat": -33.024898,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Alto Jahuel",
+          "lon": -70.68406,
+          "lat": -33.73552,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3899931/"
         },
         {
-          "name": "San Bernardo",
-          "lon": -70.699985,
-          "lat": -33.599979,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Huelquén",
+          "lon": -70.64277,
+          "lat": -33.82875,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3887696/"
+        },
+        {
+          "name": "Macul",
+          "lon": -70.56667,
+          "lat": -33.5,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3881068/"
+        },
+        {
+          "name": "Melipilla",
+          "lon": -71.21528,
+          "lat": -33.68909,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3880107/"
         }
       ],
       "sources": [
@@ -13162,10 +19064,42 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Sauvignon Blanc"
       ],
+      "context": [
+        {
+          "name": "Peñaflor",
+          "lon": -70.87649,
+          "lat": -33.60627,
+          "kind": "town / city context",
+          "geonameId": 3876685,
+          "sourceUrl": "https://www.geonames.org/3876685/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Rancagua",
+          "lon": -70.739982,
+          "lat": -34.170021,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Viña del Mar",
+          "lon": -71.557083,
+          "lat": -33.024898,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "San Bernardo",
+          "lon": -70.699985,
+          "lat": -33.599979,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/maipo-valley.svg",
-      "bytes": 706998,
-      "sha256": "f9ccf53fb537471694434cbc42184106e796606e5570d4ef435e0de810196728"
+      "bytes": 706764,
+      "sha256": "acad124946f70dfe7f96f092a6c399d6d19ddd5b56e3c21214f335b77a91c6cc"
     },
     {
       "id": "colchagua",
@@ -13300,22 +19234,60 @@ var FIELD_ATLAS = {
           "lessonNote": "Western areas between Santa Cruz and the coastal hills: Los Vascos at Peralillo, and the Lolol hills further west, cooled by the afternoon sea breeze."
         },
         {
-          "name": "Peor Es Nada",
-          "lon": -71.04045,
-          "lat": -34.78238,
-          "kind": "town / city context",
-          "geonameId": 3876601,
-          "sourceUrl": "https://www.geonames.org/3876601/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Casablanca",
+          "lon": -71.38297,
+          "lat": -34.75963,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12013443/"
         },
         {
-          "name": "Olivar",
-          "lon": -70.81944,
-          "lat": -34.20968,
-          "kind": "town / city context",
-          "geonameId": 3878101,
-          "sourceUrl": "https://www.geonames.org/3878101/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Curicó",
+          "lon": -71.23943,
+          "lat": -34.98279,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3892870/"
+        },
+        {
+          "name": "Lolol",
+          "lon": -71.6107,
+          "lat": -34.73703,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3882653/"
+        },
+        {
+          "name": "Los Lingues",
+          "lon": -70.88485,
+          "lat": -34.51919,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3881947/"
+        },
+        {
+          "name": "Marchigüe",
+          "lon": -71.61938,
+          "lat": -34.39754,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3880534/"
+        },
+        {
+          "name": "Pumanque",
+          "lon": -71.65406,
+          "lat": -34.60234,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3874843/"
+        },
+        {
+          "name": "Rapel",
+          "lon": -71.73721,
+          "lat": -33.94408,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3873719/"
+        },
+        {
+          "name": "Tinguiririca",
+          "lon": -70.97027,
+          "lat": -34.65308,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3869790/"
         }
       ],
       "sources": [
@@ -13370,10 +19342,30 @@ var FIELD_ATLAS = {
         "Pinot Noir",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Peor Es Nada",
+          "lon": -71.04045,
+          "lat": -34.78238,
+          "kind": "town / city context",
+          "geonameId": 3876601,
+          "sourceUrl": "https://www.geonames.org/3876601/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Olivar",
+          "lon": -70.81944,
+          "lat": -34.20968,
+          "kind": "town / city context",
+          "geonameId": 3878101,
+          "sourceUrl": "https://www.geonames.org/3878101/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/colchagua.svg",
-      "bytes": 556278,
-      "sha256": "df1c2fe4d7101f898d2da9bc28539b119a826f2a95aaf678cc42903bfca14e30"
+      "bytes": 559389,
+      "sha256": "e3ac6238306c72042324ceb4e26e91b0bdf424eb43572db974e33029ab71c6d7"
     },
     {
       "id": "curico-maule",
@@ -13492,11 +19484,74 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "San Fernando",
-          "lon": -70.989967,
-          "lat": -34.580022,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Caliboro",
+          "lon": -71.90332,
+          "lat": -35.82458,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3897263/"
+        },
+        {
+          "name": "Casablanca",
+          "lon": -71.38297,
+          "lat": -34.75963,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/12013443/"
+        },
+        {
+          "name": "Colchagua",
+          "lon": -71.40066,
+          "lat": -34.54824,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3894315/"
+        },
+        {
+          "name": "Licantén",
+          "lon": -71.98549,
+          "lat": -34.98461,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3883262/"
+        },
+        {
+          "name": "Lontué",
+          "lon": -71.27279,
+          "lat": -35.05576,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3882530/"
+        },
+        {
+          "name": "Melozal",
+          "lon": -71.81056,
+          "lat": -35.74328,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3880079/"
+        },
+        {
+          "name": "Molina",
+          "lon": -71.28232,
+          "lat": -35.11428,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3879627/"
+        },
+        {
+          "name": "Sagrada Familia",
+          "lon": -71.38424,
+          "lat": -34.99919,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3872648/"
+        },
+        {
+          "name": "San Javier",
+          "lon": -71.72924,
+          "lat": -35.5952,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3872154/"
+        },
+        {
+          "name": "Talca",
+          "lon": -71.64974,
+          "lat": -35.4232,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3870294/"
         }
       ],
       "sources": [
@@ -13546,10 +19601,28 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "San Fernando",
+          "lon": -70.989967,
+          "lat": -34.580022,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Santa Rita",
+          "lon": -71.75478,
+          "lat": -35.60553,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3871443/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/curico-maule.svg",
-      "bytes": 542966,
-      "sha256": "ac62ab75d326c7df0b0fbb20a2881a3145f7d62445dc510b9982b07c995c4247"
+      "bytes": 548281,
+      "sha256": "bef5fe877ee0aa4ce76aad125ed95ad8e1084be594f66f4ee9d95a67fee52c4c"
     },
     {
       "id": "itata-bio-bio",
@@ -13658,24 +19731,6 @@ var FIELD_ATLAS = {
           "lessonNote": "A commune on the valley floor near Mulchén with cool-climate plantings on river terraces."
         },
         {
-          "name": "San Nicolás",
-          "lon": -72.21555,
-          "lat": -36.50122,
-          "kind": "town / city context",
-          "geonameId": 3871875,
-          "sourceUrl": "https://www.geonames.org/3871875/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Cabrero",
-          "lon": -72.40468,
-          "lat": -37.03394,
-          "kind": "town / city context",
-          "geonameId": 3897557,
-          "sourceUrl": "https://www.geonames.org/3897557/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Concepción",
           "lon": -73.050022,
           "lat": -36.830014,
@@ -13683,11 +19738,46 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Los Angeles",
-          "lon": -72.346924,
-          "lat": -37.479741,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Cachapoal",
+          "lon": -71.73267,
+          "lat": -36.46109,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3897526/"
+        },
+        {
+          "name": "Colchagua",
+          "lon": -72.54078,
+          "lat": -36.86662,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/11966998/"
+        },
+        {
+          "name": "Guarilihue",
+          "lon": -72.70049,
+          "lat": -36.56895,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3888353/"
+        },
+        {
+          "name": "Ñipas",
+          "lon": -72.53483,
+          "lat": -36.60506,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3878615/"
+        },
+        {
+          "name": "Portezuelo",
+          "lon": -72.42831,
+          "lat": -36.52858,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3875407/"
+        },
+        {
+          "name": "Traiguén",
+          "lon": -72.67027,
+          "lat": -38.2496,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3869381/"
         }
       ],
       "sources": [
@@ -13736,12 +19826,55 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Carignan"
       ],
+      "context": [
+        {
+          "name": "San Nicolás",
+          "lon": -72.21555,
+          "lat": -36.50122,
+          "kind": "town / city context",
+          "geonameId": 3871875,
+          "sourceUrl": "https://www.geonames.org/3871875/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Cabrero",
+          "lon": -72.40468,
+          "lat": -37.03394,
+          "kind": "town / city context",
+          "geonameId": 3897557,
+          "sourceUrl": "https://www.geonames.org/3897557/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Los Angeles",
+          "lon": -72.346924,
+          "lat": -37.479741,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Malleco",
+          "lon": -71.18333,
+          "lat": -37.88333,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3880846/"
+        },
+        {
+          "name": "Maule",
+          "lon": -71.16979,
+          "lat": -35.72111,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3880313/"
+        }
+      ],
       "water": [
         "Bío-Bío"
       ],
       "file": "maps/regions-v1/itata-bio-bio.svg",
-      "bytes": 510395,
-      "sha256": "c27c7c4e6686f3990ff54067e2ee9638da10dcb73b9434e252cc3fabe8751da0"
+      "bytes": 511921,
+      "sha256": "f34daaa118ba9787f157b696ba4b32a3c66bda1a68e1131662f8f79e87574c28"
     },
     {
       "id": "margaret-river",
@@ -13831,27 +19964,25 @@ var FIELD_ATLAS = {
           "lessonNote": "The southern end towards Cape Leeuwin, the coolest and wettest district, named for the karri forest; later harvests, bright Sauvignon Blanc, Semillon and Chardonnay, and leaner Cabernet."
         },
         {
-          "name": "Arumvale",
-          "lon": 115.08333,
-          "lat": -34.16667,
-          "kind": "town / city context",
-          "geonameId": 2077517,
-          "sourceUrl": "https://www.geonames.org/2077517/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Busselton",
-          "lon": 115.348659,
-          "lat": -33.65641,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
           "name": "Bunbury",
           "lon": 115.650243,
           "lat": -33.344284,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Geographe",
+          "lon": 115.38358,
+          "lat": -33.63974,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8348357/"
+        },
+        {
+          "name": "Yallingup",
+          "lon": 115.03514,
+          "lat": -33.64592,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2057614/"
         }
       ],
       "sources": [
@@ -13911,12 +20042,30 @@ var FIELD_ATLAS = {
         "Chenin Blanc",
         "Verdelho"
       ],
+      "context": [
+        {
+          "name": "Arumvale",
+          "lon": 115.08333,
+          "lat": -34.16667,
+          "kind": "town / city context",
+          "geonameId": 2077517,
+          "sourceUrl": "https://www.geonames.org/2077517/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Busselton",
+          "lon": 115.348659,
+          "lat": -33.65641,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Blackwood"
       ],
       "file": "maps/regions-v1/margaret-river.svg",
-      "bytes": 576967,
-      "sha256": "271440978e69baf48034d6abc65a7f11a5abf5b5763b5399993b5d9e84666b67"
+      "bytes": 576985,
+      "sha256": "6cfe33ed36bd4283cf263ffe529c8807d7e8f56120fa739496a56edb0eb58cc1"
     },
     {
       "id": "barossa-eden",
@@ -14012,15 +20161,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The town at the foot of the ranges where Yalumba was founded in 1849; it sits on the seam between the two regions."
         },
         {
-          "name": "Nain",
-          "lon": 138.91246,
-          "lat": -34.44576,
-          "kind": "town / city context",
-          "geonameId": 11747823,
-          "sourceUrl": "https://www.geonames.org/11747823/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Adelaide",
           "lon": 138.598059,
           "lat": -34.933042,
@@ -14028,11 +20168,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Gawler",
-          "lon": 138.726354,
-          "lat": -34.607359,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Murray",
+          "lon": 139.32081,
+          "lat": -34.92335,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Nuriootpa",
+          "lon": 138.99767,
+          "lat": -34.46825,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2064340/"
+        },
+        {
+          "name": "Tanunda",
+          "lon": 138.95982,
+          "lat": -34.52336,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2060604/"
         }
       ],
       "sources": [
@@ -14085,12 +20239,39 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Viognier"
       ],
+      "context": [
+        {
+          "name": "Nain",
+          "lon": 138.91246,
+          "lat": -34.44576,
+          "kind": "town / city context",
+          "geonameId": 11747823,
+          "sourceUrl": "https://www.geonames.org/11747823/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Gawler",
+          "lon": 138.726354,
+          "lat": -34.607359,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Barossa",
+          "lon": 138.96169,
+          "lat": -34.61351,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/7839648/"
+        }
+      ],
       "water": [
         "Murray"
       ],
       "file": "maps/regions-v1/barossa-eden.svg",
-      "bytes": 605500,
-      "sha256": "2541739368c95defe80735fde269e6d9eea80ac9d828c0f7d65f7ddef8add45b"
+      "bytes": 606232,
+      "sha256": "fa7b260f9eaf8b317c44d9b164526409df85f064587abbf31ea6d154af445bf0"
     },
     {
       "id": "clare-valley",
@@ -14191,24 +20372,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Penwortham” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Between Watervale and Sevenhill, the site of the valley's first vines in 1840, planted by John Horrocks, the English pioneer who died in 1846 and whose name a Watervale house and the hill above the valley still carry."
-        },
-        {
-          "name": "Stanley Flat",
-          "lon": 138.60337,
-          "lat": -33.78701,
-          "kind": "town / city context",
-          "geonameId": 11745893,
-          "sourceUrl": "https://www.geonames.org/11745893/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Mintaro",
-          "lon": 138.72146,
-          "lat": -33.91728,
-          "kind": "town / city context",
-          "geonameId": 2066131,
-          "sourceUrl": "https://www.geonames.org/2066131/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -14260,10 +20423,30 @@ var FIELD_ATLAS = {
         "Sémillon",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Stanley Flat",
+          "lon": 138.60337,
+          "lat": -33.78701,
+          "kind": "town / city context",
+          "geonameId": 11745893,
+          "sourceUrl": "https://www.geonames.org/11745893/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Mintaro",
+          "lon": 138.72146,
+          "lat": -33.91728,
+          "kind": "town / city context",
+          "geonameId": 2066131,
+          "sourceUrl": "https://www.geonames.org/2066131/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/clare-valley.svg",
-      "bytes": 599964,
-      "sha256": "b41959c7deca14ba178584b399c3aeeb137c3cb712ef485f743cfa82929406dc"
+      "bytes": 598580,
+      "sha256": "aa7eb0cd6c926d5574b4f78c92a02c6b9f3eb3be979247e2d948dc2402ee81ec"
     },
     {
       "id": "mclaren-vale",
@@ -14366,34 +20549,9 @@ var FIELD_ATLAS = {
           "lessonNote": "Between Langhorne Creek and the Southern Ocean near Goolwa, maritime and modest, with Cabernet and Shiraz."
         },
         {
-          "name": "Halletts Cove",
-          "lon": 138.5,
-          "lat": -35.06667,
-          "kind": "town / city context",
-          "geonameId": 2070182,
-          "sourceUrl": "https://www.geonames.org/2070182/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Hackham West",
-          "lon": 138.51442,
-          "lat": -35.14312,
-          "kind": "town / city context",
-          "geonameId": 9973160,
-          "sourceUrl": "https://www.geonames.org/9973160/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Adelaide",
           "lon": 138.598059,
           "lat": -34.933042,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Victor Harbor",
-          "lon": 138.617316,
-          "lat": -35.559601,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
@@ -14450,10 +20608,46 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Sangiovese"
       ],
+      "context": [
+        {
+          "name": "Halletts Cove",
+          "lon": 138.5,
+          "lat": -35.06667,
+          "kind": "town / city context",
+          "geonameId": 2070182,
+          "sourceUrl": "https://www.geonames.org/2070182/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Hackham West",
+          "lon": 138.51442,
+          "lat": -35.14312,
+          "kind": "town / city context",
+          "geonameId": 9973160,
+          "sourceUrl": "https://www.geonames.org/9973160/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Victor Harbor",
+          "lon": 138.617316,
+          "lat": -35.559601,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Onkaparinga",
+          "lon": 138.57776,
+          "lat": -35.1868,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/7839446/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/mclaren-vale.svg",
-      "bytes": 615529,
-      "sha256": "613afe9c1e18b7bd8d61342ddfa0a6b01cb1c3b83ce505b1a742607c8732dfc1"
+      "bytes": 613648,
+      "sha256": "9c465c55c2b3f29729700fd40658cd0f4444a6ba51ad66ef175d28ddebf471be"
     },
     {
       "id": "coonawarra",
@@ -14502,24 +20696,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Wrattonbully” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Immediately north of Coonawarra on the same ridge, with terra rossa of its own and a gentle rise; Cabernet and Shiraz from vineyards largely planted in the 1990s."
-        },
-        {
-          "name": "Glenroy",
-          "lon": 140.85,
-          "lat": -37.25,
-          "kind": "town / city context",
-          "geonameId": 2165201,
-          "sourceUrl": "https://www.geonames.org/2165201/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Comaum",
-          "lon": 140.92511,
-          "lat": -37.2198,
-          "kind": "town / city context",
-          "geonameId": 2170937,
-          "sourceUrl": "https://www.geonames.org/2170937/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -14573,10 +20749,30 @@ var FIELD_ATLAS = {
         "Riesling",
         "Sauvignon Blanc"
       ],
+      "context": [
+        {
+          "name": "Glenroy",
+          "lon": 140.85,
+          "lat": -37.25,
+          "kind": "town / city context",
+          "geonameId": 2165201,
+          "sourceUrl": "https://www.geonames.org/2165201/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Comaum",
+          "lon": 140.92511,
+          "lat": -37.2198,
+          "kind": "town / city context",
+          "geonameId": 2170937,
+          "sourceUrl": "https://www.geonames.org/2170937/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/coonawarra.svg",
-      "bytes": 606370,
-      "sha256": "d2f4dcd0cc2c64c061d922dc5bfdce0e835b51682874fdcb9a559ea61bbdb9d0"
+      "bytes": 605010,
+      "sha256": "9ef8549166df30a9d308d79b27436b5c595dc3fa18d7691ff71196b4d060cdfb"
     },
     {
       "id": "hunter-valley",
@@ -14668,41 +20864,9 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Abernethy",
-          "lon": 151.40219,
-          "lat": -32.88754,
-          "kind": "town / city context",
-          "geonameId": 2178350,
-          "sourceUrl": "https://www.geonames.org/2178350/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Ellalong",
-          "lon": 151.31161,
-          "lat": -32.91507,
-          "kind": "town / city context",
-          "geonameId": 8310700,
-          "sourceUrl": "https://www.geonames.org/8310700/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Newcastle",
           "lon": 151.770249,
           "lat": -32.929508,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Maitland",
-          "lon": 151.555028,
-          "lat": -32.720963,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Singleton",
-          "lon": 151.160013,
-          "lat": -32.569499,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
@@ -14756,10 +20920,44 @@ var FIELD_ATLAS = {
         "Verdelho",
         "Cabernet Sauvignon"
       ],
+      "context": [
+        {
+          "name": "Abernethy",
+          "lon": 151.40219,
+          "lat": -32.88754,
+          "kind": "town / city context",
+          "geonameId": 2178350,
+          "sourceUrl": "https://www.geonames.org/2178350/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Ellalong",
+          "lon": 151.31161,
+          "lat": -32.91507,
+          "kind": "town / city context",
+          "geonameId": 8310700,
+          "sourceUrl": "https://www.geonames.org/8310700/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Maitland",
+          "lon": 151.555028,
+          "lat": -32.720963,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Singleton",
+          "lon": 151.160013,
+          "lat": -32.569499,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/hunter-valley.svg",
-      "bytes": 583283,
-      "sha256": "bd104a2e0c828f5eed0fb735dae0bb8a76986e40a348657c3a0403fd68abdb68"
+      "bytes": 580542,
+      "sha256": "f353e5e67aeaea248e928217c8f07ab63b7926ce08f2d88cb357728a9abe3984"
     },
     {
       "id": "yarra-valley",
@@ -14906,13 +21104,6 @@ var FIELD_ATLAS = {
           "lat": -37.818086,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Cranbourne",
-          "lon": 145.283369,
-          "lat": -38.099601,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
       "sources": [
@@ -14957,10 +21148,28 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Merlot"
       ],
+      "context": [
+        {
+          "name": "Cranbourne",
+          "lon": 145.283369,
+          "lat": -38.099601,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Upper Yarra",
+          "lon": 145.68959,
+          "lat": -37.37245,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/11523967/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/yarra-valley.svg",
-      "bytes": 619361,
-      "sha256": "99e3639c31f10d4d60b670ee97cdd79f79a14f88c7a988ab97a9560959060e61"
+      "bytes": 618883,
+      "sha256": "3760c5403231a2cd1cf123d4c27340ea5262cf0bcdc6148c8d4206a32f90946c"
     },
     {
       "id": "rutherglen",
@@ -15024,27 +21233,11 @@ var FIELD_ATLAS = {
           "lessonNote": "A cool, higher granite region of the zone in the hills to the south-east, better known for Chardonnay and Shiraz than for fortifieds; a different world an hour away."
         },
         {
-          "name": "Hurdle Flat",
-          "lon": 146.73333,
-          "lat": -36.38333,
-          "kind": "town / city context",
-          "geonameId": 2162867,
-          "sourceUrl": "https://www.geonames.org/2162867/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Wangaratta",
-          "lon": 146.3,
-          "lat": -36.360017,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Albury",
-          "lon": 146.920014,
-          "lat": -36.060035,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Murray",
+          "lon": 146.84661,
+          "lat": -36.09751,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -15089,14 +21282,39 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Touriga Nacional"
       ],
+      "context": [
+        {
+          "name": "Hurdle Flat",
+          "lon": 146.73333,
+          "lat": -36.38333,
+          "kind": "town / city context",
+          "geonameId": 2162867,
+          "sourceUrl": "https://www.geonames.org/2162867/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Wangaratta",
+          "lon": 146.3,
+          "lat": -36.360017,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Albury",
+          "lon": 146.920014,
+          "lat": -36.060035,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Hume",
         "Mulwala",
         "Murray"
       ],
       "file": "maps/regions-v1/rutherglen.svg",
-      "bytes": 617502,
-      "sha256": "e923077d645262b34249e3b47dbb96c739fad1a8a198fee1b412a379aea6531b"
+      "bytes": 615958,
+      "sha256": "33c4298b4d7d56f06dfac9a09dc9538906b7a3571b780da62245b8af8f1bb3a0"
     },
     {
       "id": "tasmania",
@@ -15197,39 +21415,18 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Burnie",
-          "lon": 145.916664,
-          "lat": -41.066603,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Derwent",
+          "lon": 146.95802,
+          "lat": -42.72625,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Kingston",
-          "lon": 147.308414,
-          "lat": -42.991137,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Smithton",
-          "lon": 145.116661,
-          "lat": -40.832922,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Scottsdale",
-          "lon": 147.51667,
-          "lat": -41.149492,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Queenstown",
-          "lon": 145.55002,
-          "lat": -42.082924,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Tamar",
+          "lon": 147.10629,
+          "lat": -41.53794,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -15275,6 +21472,73 @@ var FIELD_ATLAS = {
         "Riesling",
         "Pinot Meunier"
       ],
+      "context": [
+        {
+          "name": "Burnie",
+          "lon": 145.916664,
+          "lat": -41.066603,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Kingston",
+          "lon": 147.308414,
+          "lat": -42.991137,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Smithton",
+          "lon": 145.116661,
+          "lat": -40.832922,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Scottsdale",
+          "lon": 147.51667,
+          "lat": -41.149492,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Queenstown",
+          "lon": 145.55002,
+          "lat": -42.082924,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Derwent Valley",
+          "lon": 146.65,
+          "lat": -42.75,
+          "kind": "valley",
+          "sourceUrl": "https://www.geonames.org/2168999/"
+        },
+        {
+          "name": "East Coast",
+          "lon": 148.17535,
+          "lat": -41.8491,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/11523936/"
+        },
+        {
+          "name": "Huon Valley",
+          "lon": 146.56555,
+          "lat": -43.29385,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/7839673/"
+        },
+        {
+          "name": "North West",
+          "lon": 145.36044,
+          "lat": -41.12498,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/11523938/"
+        }
+      ],
       "water": [
         "Derwent",
         "Gordon",
@@ -15282,8 +21546,8 @@ var FIELD_ATLAS = {
         "Tamar"
       ],
       "file": "maps/regions-v1/tasmania.svg",
-      "bytes": 310875,
-      "sha256": "2144ec52ef6642ac2e446c6017270af8a112d6fdd8f638a822fe31fda32265ea"
+      "bytes": 309288,
+      "sha256": "f2682ce2a8a97f01e159991758c7e569d33c058a8bbbde9f015364b866488854"
     },
     {
       "id": "gisborne",
@@ -15347,22 +21611,18 @@ var FIELD_ATLAS = {
           "lessonNote": "A locality west of the city on the Waipaoa flats, and the name of the estate whose Gewürztraminer in the 1970s and 1980s first gave Gisborne a fine wine reputation."
         },
         {
-          "name": "Outer Kaiti",
-          "lon": 178.05021,
-          "lat": -38.66824,
-          "kind": "town / city context",
-          "geonameId": 6240061,
-          "sourceUrl": "https://www.geonames.org/6240061/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Patutahi",
+          "lon": 177.9,
+          "lat": -38.61667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2184772/"
         },
         {
-          "name": "Muriwai",
-          "lon": 177.91667,
-          "lat": -38.76667,
-          "kind": "town / city context",
-          "geonameId": 2186364,
-          "sourceUrl": "https://www.geonames.org/2186364/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Waipaoa",
+          "lon": 177.9,
+          "lat": -38.53333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2180052/"
         }
       ],
       "sources": [
@@ -15415,13 +21675,42 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Outer Kaiti",
+          "lon": 178.05021,
+          "lat": -38.66824,
+          "kind": "town / city context",
+          "geonameId": 6240061,
+          "sourceUrl": "https://www.geonames.org/6240061/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Muriwai",
+          "lon": 177.91667,
+          "lat": -38.76667,
+          "kind": "town / city context",
+          "geonameId": 2186364,
+          "sourceUrl": "https://www.geonames.org/2186364/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Hexton",
+          "lon": 177.96021,
+          "lat": -38.60823,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/6240036/"
+        }
+      ],
       "water": [
         "Ruakituri",
         "Wairoa"
       ],
       "file": "maps/regions-v1/gisborne.svg",
-      "bytes": 335255,
-      "sha256": "3762049c23d2f45184d9800dc90e641118a7a9a00e0837911931e431a9bdaaf5"
+      "bytes": 335447,
+      "sha256": "a1bf53a4b7bee60ec1f848476fc6bf632507a77a945348f43f6076532ffe258c"
     },
     {
       "id": "hawkes-bay",
@@ -15498,15 +21787,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The home of Mission Estate, founded 1851 and long settled at Taradale, and of Church Road's cellars, dating from 1897; silt and gravel soils growing Chardonnay, Merlot and Syrah."
         },
         {
-          "name": "Tangoio",
-          "lon": 176.91667,
-          "lat": -39.33333,
-          "kind": "town / city context",
-          "geonameId": 2181925,
-          "sourceUrl": "https://www.geonames.org/2181925/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Gisborne",
           "lon": 178.018081,
           "lat": -38.663333,
@@ -15514,18 +21794,39 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Taupo",
-          "lon": 176.077053,
-          "lat": -38.693011,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Mangatahi",
+          "lon": 176.65,
+          "lat": -39.73333,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/2187555/"
         },
         {
-          "name": "Turangi",
-          "lon": 175.814241,
-          "lat": -38.988888,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Ngaruroro",
+          "lon": 176.44432,
+          "lat": -39.56353,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Te Mata",
+          "lon": 176.91667,
+          "lat": -39.7,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/2181452/"
+        },
+        {
+          "name": "Tukituki",
+          "lon": 176.68323,
+          "lat": -39.96366,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Tutaekuri",
+          "lon": 176.63638,
+          "lat": -39.45058,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -15585,6 +21886,40 @@ var FIELD_ATLAS = {
         "Pinot Noir",
         "Viognier"
       ],
+      "context": [
+        {
+          "name": "Tangoio",
+          "lon": 176.91667,
+          "lat": -39.33333,
+          "kind": "town / city context",
+          "geonameId": 2181925,
+          "sourceUrl": "https://www.geonames.org/2181925/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Taupo",
+          "lon": 176.077053,
+          "lat": -38.693011,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Turangi",
+          "lon": 175.814241,
+          "lat": -38.988888,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Hawke's Bay",
+          "lon": 176.5,
+          "lat": -39.66667,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/2190146/"
+        }
+      ],
       "water": [
         "Manawatu",
         "Moawhango",
@@ -15603,8 +21938,8 @@ var FIELD_ATLAS = {
         "Whakatane"
       ],
       "file": "maps/regions-v1/hawkes-bay.svg",
-      "bytes": 343366,
-      "sha256": "f6d96ed129c7ad09b0f0c2395dca1d706173ff8881397100516e0b469279a773"
+      "bytes": 344982,
+      "sha256": "54305cf90377498804842cf0916645ae5bc0b03b3593a5ab1d3a2e8239445593"
     },
     {
       "id": "martinborough",
@@ -15669,50 +22004,11 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Kahutara",
-          "lon": 175.33333,
-          "lat": -41.23333,
-          "kind": "town / city context",
-          "geonameId": 2189322,
-          "sourceUrl": "https://www.geonames.org/2189322/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Parkvale",
-          "lon": 175.55,
-          "lat": -41.05,
-          "kind": "town / city context",
-          "geonameId": 2184850,
-          "sourceUrl": "https://www.geonames.org/2184850/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Upper Hutt",
-          "lon": 175.029041,
-          "lat": -41.135477,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Levin",
-          "lon": 175.277246,
-          "lat": -40.612361,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Lower Hutt",
-          "lon": 174.912312,
-          "lat": -41.203745,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Paraparaumu",
-          "lon": 174.998931,
-          "lat": -40.903442,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Wairarapa",
+          "lon": 175.31058,
+          "lat": -41.17252,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -15764,14 +22060,62 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Kahutara",
+          "lon": 175.33333,
+          "lat": -41.23333,
+          "kind": "town / city context",
+          "geonameId": 2189322,
+          "sourceUrl": "https://www.geonames.org/2189322/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Parkvale",
+          "lon": 175.55,
+          "lat": -41.05,
+          "kind": "town / city context",
+          "geonameId": 2184850,
+          "sourceUrl": "https://www.geonames.org/2184850/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Upper Hutt",
+          "lon": 175.029041,
+          "lat": -41.135477,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Levin",
+          "lon": 175.277246,
+          "lat": -40.612361,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Lower Hutt",
+          "lon": 174.912312,
+          "lat": -41.203745,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Paraparaumu",
+          "lon": 174.998931,
+          "lat": -40.903442,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Hutt",
         "Manawatu",
         "Wairarapa"
       ],
       "file": "maps/regions-v1/martinborough.svg",
-      "bytes": 337054,
-      "sha256": "abbcbd11d46b1cc7963a01b57ca9ce348500c7f84d19b334f58a70dcae1c555c"
+      "bytes": 333465,
+      "sha256": "e93c81ea17d3a965dd963414c316bb9d7e6a23429c0e9d4dd2e3698d0ba80cad"
     },
     {
       "id": "marlborough",
@@ -15887,24 +22231,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The region's town at the junction of the Wairau and its side valleys, the base of most wineries and the place whose sunshine record the region quotes."
         },
         {
-          "name": "Hauwai",
-          "lon": 174.15,
-          "lat": -41.75,
-          "kind": "town / city context",
-          "geonameId": 2190175,
-          "sourceUrl": "https://www.geonames.org/2190175/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Fabians Valley",
-          "lon": 173.58333,
-          "lat": -41.5,
-          "kind": "town / city context",
-          "geonameId": 2191234,
-          "sourceUrl": "https://www.geonames.org/2191234/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Nelson",
           "lon": 173.247448,
           "lat": -41.292592,
@@ -15912,11 +22238,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Picton",
-          "lon": 174.016556,
-          "lat": -41.280523,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Awatere",
+          "lon": 173.7221,
+          "lat": -41.8473,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Renwick",
+          "lon": 173.83333,
+          "lat": -41.5,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2183526/"
+        },
+        {
+          "name": "Wairau",
+          "lon": 173.39663,
+          "lat": -41.59546,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -15974,6 +22314,42 @@ var FIELD_ATLAS = {
         "Grüner Veltliner",
         "Albariño"
       ],
+      "context": [
+        {
+          "name": "Hauwai",
+          "lon": 174.15,
+          "lat": -41.75,
+          "kind": "town / city context",
+          "geonameId": 2190175,
+          "sourceUrl": "https://www.geonames.org/2190175/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Fabians Valley",
+          "lon": 173.58333,
+          "lat": -41.5,
+          "kind": "town / city context",
+          "geonameId": 2191234,
+          "sourceUrl": "https://www.geonames.org/2191234/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Picton",
+          "lon": 174.016556,
+          "lat": -41.280523,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Fairhall",
+          "lon": 173.88018,
+          "lat": -41.52828,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/6243983/"
+        }
+      ],
       "water": [
         "Awatere",
         "Buller",
@@ -15987,8 +22363,8 @@ var FIELD_ATLAS = {
         "Wairau"
       ],
       "file": "maps/regions-v1/marlborough.svg",
-      "bytes": 396483,
-      "sha256": "30254856811968d1ccdcad3c65ba285126397f6c58e6df8bfc5e9183d9a21612"
+      "bytes": 396687,
+      "sha256": "d007d4fb187869b86661efc0faee7502927479fa957753ac2a233ab879315e4d"
     },
     {
       "id": "nelson",
@@ -16078,22 +22454,18 @@ var FIELD_ATLAS = {
           "lessonNote": "The hop and orchard country at the northern end of the Moutere towards the Abel Tasman coast, with small plantings on the river flats."
         },
         {
-          "name": "Stoke",
-          "lon": 173.23333,
-          "lat": -41.31667,
-          "kind": "town / city context",
-          "geonameId": 2182311,
-          "sourceUrl": "https://www.geonames.org/2182311/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Awatere",
+          "lon": 173.7221,
+          "lat": -41.8473,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Pangatotara",
-          "lon": 172.91667,
-          "lat": -41.16667,
-          "kind": "town / city context",
-          "geonameId": 2185004,
-          "sourceUrl": "https://www.geonames.org/2185004/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Wairau Valley",
+          "lon": 173.53333,
+          "lat": -41.56667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/2179940/"
         }
       ],
       "sources": [
@@ -16145,6 +22517,26 @@ var FIELD_ATLAS = {
         "Gewürztraminer",
         "Albariño"
       ],
+      "context": [
+        {
+          "name": "Stoke",
+          "lon": 173.23333,
+          "lat": -41.31667,
+          "kind": "town / city context",
+          "geonameId": 2182311,
+          "sourceUrl": "https://www.geonames.org/2182311/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Pangatotara",
+          "lon": 172.91667,
+          "lat": -41.16667,
+          "kind": "town / city context",
+          "geonameId": 2185004,
+          "sourceUrl": "https://www.geonames.org/2185004/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Awatere",
         "Buller",
@@ -16157,8 +22549,8 @@ var FIELD_ATLAS = {
         "Wairau"
       ],
       "file": "maps/regions-v1/nelson.svg",
-      "bytes": 390274,
-      "sha256": "eb916788113936c8cbe7b077026b5acd75ee7331fc35b2e3d070f7b0f00b1fa3"
+      "bytes": 390304,
+      "sha256": "454c1f926f44fa2713e65450e191905a169f9d28bd338309e7f5b88de4ec68d9"
     },
     {
       "id": "canterbury-waipara",
@@ -16229,41 +22621,9 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Amberley",
-          "lon": 172.72975,
-          "lat": -43.15589,
-          "kind": "town / city context",
-          "geonameId": 2193968,
-          "sourceUrl": "https://www.geonames.org/2193968/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Motunau",
-          "lon": 172.96667,
-          "lat": -42.96667,
-          "kind": "town / city context",
-          "geonameId": 2186522,
-          "sourceUrl": "https://www.geonames.org/2186522/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Christchurch",
           "lon": 172.630023,
           "lat": -43.535022,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Ashburton",
-          "lon": 171.748642,
-          "lat": -43.898269,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Kaiapoi",
-          "lon": 172.651036,
-          "lat": -43.381311,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
@@ -16273,6 +22633,20 @@ var FIELD_ATLAS = {
           "lat": -42.401181,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Akaroa",
+          "lon": 172.96817,
+          "lat": -43.80384,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6222028/"
+        },
+        {
+          "name": "Rakaia",
+          "lon": 171.71086,
+          "lat": -43.54412,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -16323,6 +22697,40 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Amberley",
+          "lon": 172.72975,
+          "lat": -43.15589,
+          "kind": "town / city context",
+          "geonameId": 2193968,
+          "sourceUrl": "https://www.geonames.org/2193968/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Motunau",
+          "lon": 172.96667,
+          "lat": -42.96667,
+          "kind": "town / city context",
+          "geonameId": 2186522,
+          "sourceUrl": "https://www.geonames.org/2186522/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Ashburton",
+          "lon": 171.748642,
+          "lat": -43.898269,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Kaiapoi",
+          "lon": 172.651036,
+          "lat": -43.381311,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Clarence",
         "Coleridge",
@@ -16335,8 +22743,8 @@ var FIELD_ATLAS = {
         "Waimakariri"
       ],
       "file": "maps/regions-v1/canterbury-waipara.svg",
-      "bytes": 333372,
-      "sha256": "5f17b0a8531ed2a2d946a5ba48dd94dfe40fec09fdc2a9c8c541f3d4a5d9154e"
+      "bytes": 331991,
+      "sha256": "f2b72777e149fb08d9d1b224d57359419f34f3da8ee1235d6a1010ae85f569c8"
     },
     {
       "id": "central-otago",
@@ -16452,29 +22860,25 @@ var FIELD_ATLAS = {
           "lessonNote": "A few vineyards on the lake between Queenstown and Gibbston, cool and scenic, the region's tourist face."
         },
         {
-          "name": "Queensbury",
-          "lon": 169.33333,
-          "lat": -44.83333,
-          "kind": "town / city context",
-          "geonameId": 2183890,
-          "sourceUrl": "https://www.geonames.org/2183890/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Clutha",
+          "lon": 169.31546,
+          "lat": -45.14432,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Lower Shotover",
-          "lon": 168.76667,
-          "lat": -44.98333,
-          "kind": "town / city context",
-          "geonameId": 2188158,
-          "sourceUrl": "https://www.geonames.org/2188158/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Cromwell",
+          "lon": 169.20008,
+          "lat": -45.03837,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6207775/"
         },
         {
-          "name": "Dunedin",
-          "lon": 170.491016,
-          "lat": -45.885423,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Kawarau",
+          "lon": 169.04716,
+          "lat": -45.04969,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -16525,6 +22929,33 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Gewürztraminer"
       ],
+      "context": [
+        {
+          "name": "Queensbury",
+          "lon": 169.33333,
+          "lat": -44.83333,
+          "kind": "town / city context",
+          "geonameId": 2183890,
+          "sourceUrl": "https://www.geonames.org/2183890/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Lower Shotover",
+          "lon": 168.76667,
+          "lat": -44.98333,
+          "kind": "town / city context",
+          "geonameId": 2188158,
+          "sourceUrl": "https://www.geonames.org/2188158/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Dunedin",
+          "lon": 170.491016,
+          "lat": -45.885423,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Ahuriri",
         "Benmore",
@@ -16544,8 +22975,8 @@ var FIELD_ATLAS = {
         "Wānaka"
       ],
       "file": "maps/regions-v1/central-otago.svg",
-      "bytes": 341510,
-      "sha256": "1ac1d5c240f2dfbbde9d73e80d328d376d5e58e16e0d0e7f07bad2b2cf5d6fc0"
+      "bytes": 341468,
+      "sha256": "a64ff9f00d5ea427c6623194c3ca22ef87cf65abee28713ee49d65bdd146d24b"
     },
     {
       "id": "swartland",
@@ -16622,34 +23053,9 @@ var FIELD_ATLAS = {
           "lessonNote": "West of the Swartland towards the Atlantic, Darling was a Swartland ward until 2003 and is now its own district, with Groenekloof as its ward: cool sea breezes and sharp, green Sauvignon Blanc rather than the Swartland's reds."
         },
         {
-          "name": "Zonquasdrift",
-          "lon": 18.97506,
-          "lat": -33.34293,
-          "kind": "town / city context",
-          "geonameId": 3358906,
-          "sourceUrl": "https://www.geonames.org/3358906/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Hermon",
-          "lon": 18.96591,
-          "lat": -33.43675,
-          "kind": "town / city context",
-          "geonameId": 3366875,
-          "sourceUrl": "https://www.geonames.org/3366875/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Cape Town",
           "lon": 18.433042,
           "lat": -33.918065,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Saldanha",
-          "lon": 17.930006,
-          "lat": -33.010041,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
@@ -16659,6 +23065,41 @@ var FIELD_ATLAS = {
           "lat": -33.699559,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Franschhoek",
+          "lon": 19.1198,
+          "lat": -33.91075,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367877/"
+        },
+        {
+          "name": "Paardeberg",
+          "lon": 18.81258,
+          "lat": -33.60119,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3362943/"
+        },
+        {
+          "name": "Piketberg",
+          "lon": 18.75704,
+          "lat": -32.90323,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3362870/"
+        },
+        {
+          "name": "Stellenbosch",
+          "lon": 18.86676,
+          "lat": -33.93462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3361025/"
+        },
+        {
+          "name": "Table Mountain",
+          "lon": 18.41352,
+          "lat": -33.96216,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3360688/"
         }
       ],
       "sources": [
@@ -16707,12 +23148,39 @@ var FIELD_ATLAS = {
         "Viognier",
         "Roussanne"
       ],
+      "context": [
+        {
+          "name": "Zonquasdrift",
+          "lon": 18.97506,
+          "lat": -33.34293,
+          "kind": "town / city context",
+          "geonameId": 3358906,
+          "sourceUrl": "https://www.geonames.org/3358906/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Hermon",
+          "lon": 18.96591,
+          "lat": -33.43675,
+          "kind": "town / city context",
+          "geonameId": 3366875,
+          "sourceUrl": "https://www.geonames.org/3366875/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Saldanha",
+          "lon": 17.930006,
+          "lat": -33.010041,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Olifants"
       ],
       "file": "maps/regions-v1/swartland.svg",
-      "bytes": 330675,
-      "sha256": "2f324915e11ea988405059c18d31a06a0b985cfa696a279a2bfb64e1cfdd07a4"
+      "bytes": 332092,
+      "sha256": "161bfc52e3e8b315e61a9caa6de9e39c48a31b54ae4593a04fcf7627f86a1ea2"
     },
     {
       "id": "stellenbosch",
@@ -16789,15 +23257,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The south of the district: the Helderberg's granite slopes above Somerset West, within sight of False Bay, hold Vergelegen, founded in 1700, Rust en Vrede and a run of Cabernet and Shiraz farms. Helderberg is not a ward, so the labels read Stellenbosch."
         },
         {
-          "name": "Stellenbosch NU",
-          "lon": 18.78681,
-          "lat": -33.99231,
-          "kind": "town / city context",
-          "geonameId": 11205045,
-          "sourceUrl": "https://www.geonames.org/11205045/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Cape Town",
           "lon": 18.433042,
           "lat": -33.918065,
@@ -16810,6 +23269,41 @@ var FIELD_ATLAS = {
           "lat": -33.699559,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Constantia",
+          "lon": 18.41833,
+          "lat": -34.03139,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3369056/"
+        },
+        {
+          "name": "Elgin",
+          "lon": 19.04118,
+          "lat": -34.1511,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3368061/"
+        },
+        {
+          "name": "Franschhoek",
+          "lon": 19.1198,
+          "lat": -33.91075,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367877/"
+        },
+        {
+          "name": "Papegaaiberg",
+          "lon": 18.8447,
+          "lat": -33.93342,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3363045/"
+        },
+        {
+          "name": "Table Mountain",
+          "lon": 18.41352,
+          "lat": -33.96216,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3360688/"
         }
       ],
       "sources": [
@@ -16859,10 +23353,21 @@ var FIELD_ATLAS = {
         "Cinsault",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Stellenbosch NU",
+          "lon": 18.78681,
+          "lat": -33.99231,
+          "kind": "town / city context",
+          "geonameId": 11205045,
+          "sourceUrl": "https://www.geonames.org/11205045/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/stellenbosch.svg",
-      "bytes": 332326,
-      "sha256": "4072c0e4dae75935213e91f502f6178fed97ec62d9fd296152d7ad31b32ce6a4"
+      "bytes": 335098,
+      "sha256": "5c2f3d558034e49cd03d5bb6766cd41aa90f6a4a9d28e2aef1e3595bbac3206e"
     },
     {
       "id": "paarl",
@@ -16926,29 +23431,39 @@ var FIELD_ATLAS = {
           "lessonNote": "The enclosed valley beyond the Wellington mountains, a district in its own right whose fortified wines share the Boberg name with Paarl."
         },
         {
-          "name": "Victor Verster",
-          "lon": 18.99893,
-          "lat": -33.84088,
-          "kind": "town / city context",
-          "geonameId": 12718862,
-          "sourceUrl": "https://www.geonames.org/12718862/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Goede Hoop",
-          "lon": 18.97077,
-          "lat": -33.60401,
-          "kind": "town / city context",
-          "geonameId": 3367615,
-          "sourceUrl": "https://www.geonames.org/3367615/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Cape Town",
           "lon": 18.433042,
           "lat": -33.918065,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Du Toitskloof",
+          "lon": 19.15,
+          "lat": -33.71667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3368250/"
+        },
+        {
+          "name": "Franschhoek",
+          "lon": 19.1198,
+          "lat": -33.91075,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367877/"
+        },
+        {
+          "name": "Stellenbosch",
+          "lon": 18.86676,
+          "lat": -33.93462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3361025/"
+        },
+        {
+          "name": "Table Mountain",
+          "lon": 18.41352,
+          "lat": -33.96216,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3360688/"
         }
       ],
       "sources": [
@@ -16996,10 +23511,30 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Muscat"
       ],
+      "context": [
+        {
+          "name": "Victor Verster",
+          "lon": 18.99893,
+          "lat": -33.84088,
+          "kind": "town / city context",
+          "geonameId": 12718862,
+          "sourceUrl": "https://www.geonames.org/12718862/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Goede Hoop",
+          "lon": 18.97077,
+          "lat": -33.60401,
+          "kind": "town / city context",
+          "geonameId": 3367615,
+          "sourceUrl": "https://www.geonames.org/3367615/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/paarl.svg",
-      "bytes": 331137,
-      "sha256": "2858e75af44549e09c15b2bfd96d98208d3bb6876a1efdc9566960d4fa195d80"
+      "bytes": 332528,
+      "sha256": "3dfa316c8806f21a673cf9ad9eebe684dde0d32195729efacff2143964fca05f"
     },
     {
       "id": "franschhoek",
@@ -17050,29 +23585,18 @@ var FIELD_ATLAS = {
           "lessonNote": "The folds of the Franschhoek mountains on the valley's southern side, higher and cooler, where Syrah and Sémillon are grown on the higher farms."
         },
         {
-          "name": "Groendal",
-          "lon": 19.10053,
-          "lat": -33.89264,
-          "kind": "town / city context",
-          "geonameId": 3367429,
-          "sourceUrl": "https://www.geonames.org/3367429/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Swiss Farm",
-          "lon": 19.11089,
-          "lat": -33.9366,
-          "kind": "town / city context",
-          "geonameId": 3360732,
-          "sourceUrl": "https://www.geonames.org/3360732/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Paarl",
           "lon": 18.960021,
           "lat": -33.699559,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Stellenbosch",
+          "lon": 18.86676,
+          "lat": -33.93462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3361025/"
         }
       ],
       "sources": [
@@ -17120,10 +23644,30 @@ var FIELD_ATLAS = {
         "Chenin Blanc",
         "Merlot"
       ],
+      "context": [
+        {
+          "name": "Groendal",
+          "lon": 19.10053,
+          "lat": -33.89264,
+          "kind": "town / city context",
+          "geonameId": 3367429,
+          "sourceUrl": "https://www.geonames.org/3367429/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Swiss Farm",
+          "lon": 19.11089,
+          "lat": -33.9366,
+          "kind": "town / city context",
+          "geonameId": 3360732,
+          "sourceUrl": "https://www.geonames.org/3360732/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/franschhoek.svg",
-      "bytes": 333606,
-      "sha256": "827c25af1dfaa7ffb105e57769ec8033feb488d1aef90c0a1c2ce21c567d8325"
+      "bytes": 332921,
+      "sha256": "5a733c291e0b88cf447b08cf8d43376913966931f9b83d0a3245885ac8d00d9e"
     },
     {
       "id": "constantia",
@@ -17187,29 +23731,25 @@ var FIELD_ATLAS = {
           "lessonNote": "The ward on the Atlantic side of Constantia Nek: a few small vineyards in a cool, windy bowl above the fishing harbour."
         },
         {
-          "name": "Durbanville Hills",
-          "lon": 18.63333,
-          "lat": -33.85,
-          "kind": "town / city context",
-          "geonameId": 3368253,
-          "sourceUrl": "https://www.geonames.org/3368253/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Llandudno",
-          "lon": 18.34318,
-          "lat": -34.01027,
-          "kind": "town / city context",
-          "geonameId": 3364518,
-          "sourceUrl": "https://www.geonames.org/3364518/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Cape Town",
           "lon": 18.433042,
           "lat": -33.918065,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Constantiaberg",
+          "lon": 18.38474,
+          "lat": -34.05297,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3369055/"
+        },
+        {
+          "name": "Table Mountain",
+          "lon": 18.41352,
+          "lat": -33.96216,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3360688/"
         }
       ],
       "sources": [
@@ -17266,10 +23806,30 @@ var FIELD_ATLAS = {
         "Chardonnay",
         "Syrah / Shiraz"
       ],
+      "context": [
+        {
+          "name": "Durbanville Hills",
+          "lon": 18.63333,
+          "lat": -33.85,
+          "kind": "town / city context",
+          "geonameId": 3368253,
+          "sourceUrl": "https://www.geonames.org/3368253/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Llandudno",
+          "lon": 18.34318,
+          "lat": -34.01027,
+          "kind": "town / city context",
+          "geonameId": 3364518,
+          "sourceUrl": "https://www.geonames.org/3364518/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/constantia.svg",
-      "bytes": 332869,
-      "sha256": "6deebcd23a7192c2a781b1fd50f38c69c1ff017dc50324c02e3d34bbb287f93b"
+      "bytes": 332878,
+      "sha256": "20e8d95766fcdfc58741f1518dbfcb3b86c50ff9efa504032a890c9a545bb81a"
     },
     {
       "id": "elgin",
@@ -17319,6 +23879,72 @@ var FIELD_ATLAS = {
           "note": "Town or settlement centre associated with “Sir Lowry's Pass” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The road over the mountains from Somerset West into Elgin. The climb from the False Bay coast into the high basin explains much of the change in climate from Stellenbosch's southern farms."
         },
+        {
+          "name": "Franschhoek",
+          "lon": 19.1198,
+          "lat": -33.91075,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367877/"
+        },
+        {
+          "name": "Kleinmond",
+          "lon": 19.03407,
+          "lat": -34.3394,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3365754/"
+        },
+        {
+          "name": "Stellenbosch",
+          "lon": 18.86676,
+          "lat": -33.93462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3361025/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026-10",
+          "title": "Wines of South Africa (WOSA): the Elgin district and the Cape South Coast",
+          "url": "https://www.wosa.co.za/"
+        },
+        {
+          "title": "Wines of South Africa · Regional maps",
+          "url": "https://wine.wosa.co.za/sa/maps.php"
+        },
+        {
+          "title": "Wines of South Africa · Maps and links",
+          "url": "https://www.wosa.co.za/Multimedia/Maps-Links/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Sauvignon Blanc",
+        "Chardonnay",
+        "Pinot Noir",
+        "Riesling",
+        "Syrah / Shiraz",
+        "Merlot"
+      ],
+      "context": [
         {
           "name": "Eikenhof",
           "lon": 19.04053,
@@ -17372,53 +23998,10 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "sources": [
-        {
-          "asOf": "2026-10",
-          "title": "Wines of South Africa (WOSA): the Elgin district and the Cape South Coast",
-          "url": "https://www.wosa.co.za/"
-        },
-        {
-          "title": "Wines of South Africa · Regional maps",
-          "url": "https://wine.wosa.co.za/sa/maps.php"
-        },
-        {
-          "title": "Wines of South Africa · Maps and links",
-          "url": "https://www.wosa.co.za/Multimedia/Maps-Links/"
-        },
-        {
-          "title": "Natural Earth · Country outlines",
-          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
-        },
-        {
-          "title": "Natural Earth · Selected rivers",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
-        },
-        {
-          "title": "Natural Earth · Selected lakes",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
-        },
-        {
-          "title": "Natural Earth: public-domain geographic data",
-          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
-        },
-        {
-          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
-          "url": "https://www.geonames.org/about.html"
-        }
-      ],
-      "grapes": [
-        "Sauvignon Blanc",
-        "Chardonnay",
-        "Pinot Noir",
-        "Riesling",
-        "Syrah / Shiraz",
-        "Merlot"
-      ],
       "water": [],
       "file": "maps/regions-v1/elgin.svg",
-      "bytes": 333179,
-      "sha256": "574ea3eaaf462ab77a2703faed38e91fb7ac6b4886b80b10648a7ab3816126e9"
+      "bytes": 331159,
+      "sha256": "e5ae8b74e31428e3a3150f5d98705826acc36000f95f7d1cc21143f140cf010c"
     },
     {
       "id": "walker-bay",
@@ -17509,22 +24092,46 @@ var FIELD_ATLAS = {
           "reviewedMatch": true
         },
         {
-          "name": "Voëlklip",
-          "lon": 19.28787,
-          "lat": -34.40916,
-          "kind": "town / city context",
-          "geonameId": 3359855,
-          "sourceUrl": "https://www.geonames.org/3359855/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Bot River",
+          "lon": 19.20313,
+          "lat": -34.22568,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3369569/"
         },
         {
-          "name": "Vermont",
-          "lon": 19.15176,
-          "lat": -34.41793,
-          "kind": "town / city context",
-          "geonameId": 3359982,
-          "sourceUrl": "https://www.geonames.org/3359982/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Elgin",
+          "lon": 19.04118,
+          "lat": -34.1511,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3368061/"
+        },
+        {
+          "name": "Franschhoek",
+          "lon": 19.1198,
+          "lat": -33.91075,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367877/"
+        },
+        {
+          "name": "Gansbaai",
+          "lon": 19.35048,
+          "lat": -34.58301,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3367804/"
+        },
+        {
+          "name": "Hemel-en-Aarde",
+          "lon": 19.2065,
+          "lat": -34.40842,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/8296672/"
+        },
+        {
+          "name": "Stellenbosch",
+          "lon": 18.86676,
+          "lat": -33.93462,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3361025/"
         }
       ],
       "sources": [
@@ -17575,10 +24182,39 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Chenin Blanc"
       ],
+      "context": [
+        {
+          "name": "Voëlklip",
+          "lon": 19.28787,
+          "lat": -34.40916,
+          "kind": "town / city context",
+          "geonameId": 3359855,
+          "sourceUrl": "https://www.geonames.org/3359855/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Vermont",
+          "lon": 19.15176,
+          "lat": -34.41793,
+          "kind": "town / city context",
+          "geonameId": 3359982,
+          "sourceUrl": "https://www.geonames.org/3359982/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Overberg",
+          "lon": 19.66667,
+          "lat": -34.33333,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3363124/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/walker-bay.svg",
-      "bytes": 331693,
-      "sha256": "69411b13f275f9df133450e173aa3b539f916e20785d59b28757c11f5313d763"
+      "bytes": 334657,
+      "sha256": "f92a296b026e31eedfc80b496e7c710dc0d0b2537123f3c0cde75273ff05a332"
     },
     {
       "id": "robertson",
@@ -17655,20 +24291,25 @@ var FIELD_ATLAS = {
           "lessonNote": "The upstream districts of the same region: Worcester, a large volume producer and the Cape's brandy centre, and Breedekloof, wetter and known for Chenin Blanc. They share the Breede and the Breede River Valley label with Robertson."
         },
         {
-          "name": "Angora",
-          "lon": 20.05715,
-          "lat": -33.95859,
-          "kind": "town / city context",
-          "geonameId": 1022787,
-          "sourceUrl": "https://www.geonames.org/1022787/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Brandvlei",
+          "lon": 19.4,
+          "lat": -33.73333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3369367/"
         },
         {
-          "name": "Swellendam",
-          "lon": 20.430008,
-          "lat": -34.019591,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Langeberg",
+          "lon": 20.5,
+          "lat": -33.91667,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/984690/"
+        },
+        {
+          "name": "Riviersonderend",
+          "lon": 20.26758,
+          "lat": -34.07367,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/961073/"
         }
       ],
       "sources": [
@@ -17716,10 +24357,28 @@ var FIELD_ATLAS = {
         "Cabernet Sauvignon",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Angora",
+          "lon": 20.05715,
+          "lat": -33.95859,
+          "kind": "town / city context",
+          "geonameId": 1022787,
+          "sourceUrl": "https://www.geonames.org/1022787/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Swellendam",
+          "lon": 20.430008,
+          "lat": -34.019591,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/robertson.svg",
-      "bytes": 331746,
-      "sha256": "c9700c871cbcdb7b7ab31737e6c81115ef8c9506050ac9973de34cb5897c6c31"
+      "bytes": 332437,
+      "sha256": "b50d40a6819f93f60bb8f867dbf9691b2171c2cd60b1861f0ffa0a6a2fa5d298"
     },
     {
       "id": "tokaj",
@@ -17861,22 +24520,46 @@ var FIELD_ATLAS = {
           "lessonNote": "The northern tip against the Slovak border, with the Ungvár cellar row; the vineyards over the frontier belong to the small Slovak Tokaj district."
         },
         {
-          "name": "Szőllőmájtanya",
-          "lon": 21.4,
-          "lat": 48.31667,
-          "kind": "town / city context",
-          "geonameId": 715143,
-          "sourceUrl": "https://www.geonames.org/715143/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Bodrog",
+          "lon": 21.41667,
+          "lat": 48.11667,
+          "kind": "river",
+          "sourceUrl": "https://www.geonames.org/725109/"
         },
         {
-          "name": "Rosszmalom",
-          "lon": 21.2,
-          "lat": 48.13333,
-          "kind": "town / city context",
-          "geonameId": 716033,
-          "sourceUrl": "https://www.geonames.org/716033/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Bodrogkeresztúr",
+          "lon": 21.36667,
+          "lat": 48.16667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/722190/"
+        },
+        {
+          "name": "Hegyalja",
+          "lon": 21.46667,
+          "lat": 48.3,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/720095/"
+        },
+        {
+          "name": "Hercegkút",
+          "lon": 21.53333,
+          "lat": 48.33333,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/720045/"
+        },
+        {
+          "name": "Szent Tamás",
+          "lon": 21.3,
+          "lat": 48.2,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/715316/"
+        },
+        {
+          "name": "Tokaj-Hegyalja",
+          "lon": 21.46667,
+          "lat": 48.3,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/720095/"
         }
       ],
       "sources": [
@@ -17927,14 +24610,34 @@ var FIELD_ATLAS = {
         "Kövérszőlő",
         "Kabar"
       ],
+      "context": [
+        {
+          "name": "Szőllőmájtanya",
+          "lon": 21.4,
+          "lat": 48.31667,
+          "kind": "town / city context",
+          "geonameId": 715143,
+          "sourceUrl": "https://www.geonames.org/715143/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Rosszmalom",
+          "lon": 21.2,
+          "lat": 48.13333,
+          "kind": "town / city context",
+          "geonameId": 716033,
+          "sourceUrl": "https://www.geonames.org/716033/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Hornád",
         "Latorica",
         "Sajó"
       ],
       "file": "maps/regions-v1/tokaj.svg",
-      "bytes": 378762,
-      "sha256": "c6a72609e21783e67dded4be8c416ca61d4c094966716dbfa834fc76f24c586f"
+      "bytes": 380554,
+      "sha256": "aeaec085a9b5169ceda96f89928cbc10dd280d6cad46913d860c2796d58c12e0"
     },
     {
       "id": "eger",
@@ -18057,11 +24760,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Salgótarján",
-          "lon": 19.826002,
-          "lat": 48.105,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Bükk",
+          "lon": 20.5,
+          "lat": 48.08333,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/721983/"
+        },
+        {
+          "name": "Bükkalja",
+          "lon": 20.61667,
+          "lat": 47.95,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/721981/"
+        },
+        {
+          "name": "Nagy-Eged",
+          "lon": 20.41667,
+          "lat": 47.93333,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/717393/"
         }
       ],
       "sources": [
@@ -18113,6 +24830,15 @@ var FIELD_ATLAS = {
         "Hárslevelű",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Salgótarján",
+          "lon": 19.826002,
+          "lat": 48.105,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Hornád",
         "Sajó",
@@ -18120,8 +24846,8 @@ var FIELD_ATLAS = {
         "Zagyva"
       ],
       "file": "maps/regions-v1/eger.svg",
-      "bytes": 339983,
-      "sha256": "2b3a1bb1b88e023984b126ebdaa96d2b5435e972f256612e281a1f52d6fe3b94"
+      "bytes": 341325,
+      "sha256": "27078ed4ef5bcf3926839d93db49ff312a01768b4a477712e56241741dafb111"
     },
     {
       "id": "matra",
@@ -18218,11 +24944,25 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Salgótarján",
-          "lon": 19.826002,
-          "lat": 48.105,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Gyöngyös",
+          "lon": 19.928,
+          "lat": 47.78257,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3052040/"
+        },
+        {
+          "name": "Kékes",
+          "lon": 20.00709,
+          "lat": 47.87191,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/719276/"
+        },
+        {
+          "name": "Mátraalja",
+          "lon": 19.95,
+          "lat": 47.76667,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3048299/"
         }
       ],
       "sources": [
@@ -18273,14 +25013,23 @@ var FIELD_ATLAS = {
         "Zweigelt",
         "Kadarka"
       ],
+      "context": [
+        {
+          "name": "Salgótarján",
+          "lon": 19.826002,
+          "lat": 48.105,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Ipoly",
         "Sajó",
         "Zagyva"
       ],
       "file": "maps/regions-v1/matra.svg",
-      "bytes": 339138,
-      "sha256": "a327dc78594781851d325d0193b1c5ef439215b439538316e36148ef320c658f"
+      "bytes": 340486,
+      "sha256": "9742c3959c9cc7b608ef7eebe6eb5d66724eef7a65e3cc34834cde43f5f8b786"
     },
     {
       "id": "sopron",
@@ -18342,31 +25091,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Kőszeg” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "A historic walled town fifty kilometres south of Sopron on the Austrian border, the district's outlying part under the Kőszeg Hills, cooler still, with Kékfrankos and crisp whites."
-        },
-        {
-          "name": "Piuszpuszta",
-          "lon": 16.61553,
-          "lat": 47.75023,
-          "kind": "town / city context",
-          "geonameId": 3046282,
-          "sourceUrl": "https://www.geonames.org/3046282/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Cák",
-          "lon": 16.51446,
-          "lat": 47.35376,
-          "kind": "town / city context",
-          "geonameId": 3054550,
-          "sourceUrl": "https://www.geonames.org/3054550/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Szombathely",
-          "lon": 16.628742,
-          "lat": 47.225346,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
       "sources": [
@@ -18423,14 +25147,41 @@ var FIELD_ATLAS = {
         "Gewürztraminer",
         "Leányka"
       ],
+      "context": [
+        {
+          "name": "Piuszpuszta",
+          "lon": 16.61553,
+          "lat": 47.75023,
+          "kind": "town / city context",
+          "geonameId": 3046282,
+          "sourceUrl": "https://www.geonames.org/3046282/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Cák",
+          "lon": 16.51446,
+          "lat": 47.35376,
+          "kind": "town / city context",
+          "geonameId": 3054550,
+          "sourceUrl": "https://www.geonames.org/3054550/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Szombathely",
+          "lon": 16.628742,
+          "lat": 47.225346,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Moson-Danube",
         "Neusiedl",
         "Rába"
       ],
       "file": "maps/regions-v1/sopron.svg",
-      "bytes": 336962,
-      "sha256": "eba6b163c748ae862eb0d56f4fc98a839190e6e7b56ef8effabdf869a3b5a4ca"
+      "bytes": 334901,
+      "sha256": "f1756e0c7b7499ffb50c6dd9f9e6113ee931445fa98f92dec1166c17ff97b715"
     },
     {
       "id": "badacsony",
@@ -18507,18 +25258,46 @@ var FIELD_ATLAS = {
           "lessonNote": "The south shore district, loess and sand on gentle hills, warmer and larger in scale: Olaszrizling, Chardonnay and Kékfrankos, and the base for much of Hungary's sparkling wine."
         },
         {
-          "name": "Veszprém",
-          "lon": 17.911,
-          "lat": 47.090997,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Balaton",
+          "lon": 17.82125,
+          "lat": 46.90615,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Zalaegerszeg",
-          "lon": 16.84,
-          "lat": 46.844001,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Balaton-felvidék",
+          "lon": 17.75,
+          "lat": 46.91667,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3055576/"
+        },
+        {
+          "name": "Balatonfüred",
+          "lon": 17.87187,
+          "lat": 46.96188,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/3055566/"
+        },
+        {
+          "name": "Gulács",
+          "lon": 17.50132,
+          "lat": 46.82888,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3052126/"
+        },
+        {
+          "name": "Tóti-hegy",
+          "lon": 17.52155,
+          "lat": 46.8362,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3043733/"
+        },
+        {
+          "name": "Zala",
+          "lon": 17.15284,
+          "lat": 46.65819,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         }
       ],
       "sources": [
@@ -18569,6 +25348,22 @@ var FIELD_ATLAS = {
         "Sauvignon Blanc",
         "Kékfrankos"
       ],
+      "context": [
+        {
+          "name": "Veszprém",
+          "lon": 17.911,
+          "lat": 47.090997,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Zalaegerszeg",
+          "lon": 16.84,
+          "lat": 46.844001,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Balaton",
         "Rába",
@@ -18576,8 +25371,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/badacsony.svg",
-      "bytes": 361971,
-      "sha256": "1c240803bd636b2e03ca61aea8425b997d4d8559065e2b7fd7e949aed2b104bd"
+      "bytes": 364390,
+      "sha256": "c3220812a9a3e05829309ff12a66d02ba2a67b4d79346b622bf5ee7831327fa8"
     },
     {
       "id": "somlo",
@@ -18665,24 +25460,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Kissomlyó” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "Little Somló, a third low basalt hill between the other two, with a small vineyard area that shares the district's name and rules."
-        },
-        {
-          "name": "Téglagyár",
-          "lon": 17.41667,
-          "lat": 47.1,
-          "kind": "town / city context",
-          "geonameId": 3044054,
-          "sourceUrl": "https://www.geonames.org/3044054/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Pusztalánc",
-          "lon": 17.0512,
-          "lat": 47.13573,
-          "kind": "town / city context",
-          "geonameId": 3046100,
-          "sourceUrl": "https://www.geonames.org/3046100/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -18728,14 +25505,34 @@ var FIELD_ATLAS = {
         "Tramini",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Téglagyár",
+          "lon": 17.41667,
+          "lat": 47.1,
+          "kind": "town / city context",
+          "geonameId": 3044054,
+          "sourceUrl": "https://www.geonames.org/3044054/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Pusztalánc",
+          "lon": 17.0512,
+          "lat": 47.13573,
+          "kind": "town / city context",
+          "geonameId": 3046100,
+          "sourceUrl": "https://www.geonames.org/3046100/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Balaton",
         "Rába",
         "Zala"
       ],
       "file": "maps/regions-v1/somlo.svg",
-      "bytes": 363552,
-      "sha256": "a0a5768a8288d58c27b165909cbaaa96f463aecb3ba7beb29ec9725f1237a083"
+      "bytes": 362166,
+      "sha256": "64432500b40c2ac227d924240e94bbd681f593793e7ab7b440fe1cbbf1e0b0ab"
     },
     {
       "id": "szekszard",
@@ -18823,31 +25620,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Mórágy” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The district's southern oddity, where an ancient granite block breaks through the loess and gives a few vineyards a harder, stonier footing."
-        },
-        {
-          "name": "Mőcsény",
-          "lon": 18.59024,
-          "lat": 46.25852,
-          "kind": "town / city context",
-          "geonameId": 3047996,
-          "sourceUrl": "https://www.geonames.org/3047996/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Várdomb",
-          "lon": 18.68502,
-          "lat": 46.25201,
-          "kind": "town / city context",
-          "geonameId": 3043175,
-          "sourceUrl": "https://www.geonames.org/3043175/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Pécs",
-          "lon": 18.220014,
-          "lat": 46.080429,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
       "sources": [
@@ -18900,14 +25672,50 @@ var FIELD_ATLAS = {
         "Olaszrizling",
         "Chardonnay"
       ],
+      "context": [
+        {
+          "name": "Mőcsény",
+          "lon": 18.59024,
+          "lat": 46.25852,
+          "kind": "town / city context",
+          "geonameId": 3047996,
+          "sourceUrl": "https://www.geonames.org/3047996/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Várdomb",
+          "lon": 18.68502,
+          "lat": 46.25201,
+          "kind": "town / city context",
+          "geonameId": 3043175,
+          "sourceUrl": "https://www.geonames.org/3043175/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Pécs",
+          "lon": 18.220014,
+          "lat": 46.080429,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Sárköz",
+          "lon": 18.79419,
+          "lat": 46.21412,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/3045525/"
+        }
+      ],
       "water": [
         "Danube",
         "Ferenc Csatorna",
         "Sio"
       ],
       "file": "maps/regions-v1/szekszard.svg",
-      "bytes": 382184,
-      "sha256": "29236a5cee930704b315ab1b6ddf23ce611f995e3f0dc20c8180165ac4312da5"
+      "bytes": 380348,
+      "sha256": "d27536fbc354bfdc106004f4535392543935de56320af6eda23d6ef2183d0aa2"
     },
     {
       "id": "villany",
@@ -18997,11 +25805,11 @@ var FIELD_ATLAS = {
           "lessonNote": "The castle town at the western end of the ridge, the other name in the Villány-Siklós wine road opened in 1994, the first in Hungary; the Siklós end traditionally grew more white, Olaszrizling and Hárslevelű, than red."
         },
         {
-          "name": "Pécs",
-          "lon": 18.220014,
-          "lat": 46.080429,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Szársomlyó",
+          "lon": 18.41111,
+          "lat": 45.85556,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/3044862/"
         }
       ],
       "sources": [
@@ -19054,13 +25862,22 @@ var FIELD_ATLAS = {
         "Kadarka",
         "Olaszrizling"
       ],
+      "context": [
+        {
+          "name": "Pécs",
+          "lon": 18.220014,
+          "lat": 46.080429,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Danube",
         "Mur"
       ],
       "file": "maps/regions-v1/villany.svg",
-      "bytes": 382792,
-      "sha256": "eda75dc4c5aa5a9883bccccee5aa5e3b0b8f03f3352cf9e174cac6b941c9f78d"
+      "bytes": 382810,
+      "sha256": "070fdca0104a60e28440102a7636238229b370d9a89c6d834cfe47e7c4ed06a1"
     },
     {
       "id": "kunsag",
@@ -19174,38 +25991,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Cegléd and Monor” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The northern sub-districts towards Budapest; Monor keeps a cellar village of hundreds of press-houses on a low hill, a reminder that the plain's wine was once made by the family and not the cooperative."
-        },
-        {
-          "name": "Huszthymajor",
-          "lon": 19.46181,
-          "lat": 47.28438,
-          "kind": "town / city context",
-          "geonameId": 3051226,
-          "sourceUrl": "https://www.geonames.org/3051226/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Talfája",
-          "lon": 19.69185,
-          "lat": 46.97413,
-          "kind": "town / city context",
-          "geonameId": 3044179,
-          "sourceUrl": "https://www.geonames.org/3044179/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Szeged",
-          "lon": 20.150026,
-          "lat": 46.250393,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
-        },
-        {
-          "name": "Szolnok",
-          "lon": 20.179378,
-          "lat": 47.186356,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
       "sources": [
@@ -19256,6 +26041,49 @@ var FIELD_ATLAS = {
         "Zweigelt",
         "Cabernet Sauvignon"
       ],
+      "context": [
+        {
+          "name": "Huszthymajor",
+          "lon": 19.46181,
+          "lat": 47.28438,
+          "kind": "town / city context",
+          "geonameId": 3051226,
+          "sourceUrl": "https://www.geonames.org/3051226/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Talfája",
+          "lon": 19.69185,
+          "lat": 46.97413,
+          "kind": "town / city context",
+          "geonameId": 3044179,
+          "sourceUrl": "https://www.geonames.org/3044179/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Szeged",
+          "lon": 20.150026,
+          "lat": 46.250393,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Szolnok",
+          "lon": 20.179378,
+          "lat": 47.186356,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Jászság",
+          "lon": 20,
+          "lat": 47.41667,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/719636/"
+        }
+      ],
       "water": [
         "Danube",
         "Ferenc Csatorna",
@@ -19267,8 +26095,8 @@ var FIELD_ATLAS = {
         "Zagyva"
       ],
       "file": "maps/regions-v1/kunsag.svg",
-      "bytes": 397907,
-      "sha256": "6573a8d29bce753838712b1443fa4abad6d8eaa55bc623cf1abffec346b1de84"
+      "bytes": 395380,
+      "sha256": "55a8e525a0e136deb150767bc3453ad17b046a5ffdbb8d42efaee6b53a4064c3"
     },
     {
       "id": "naoussa",
@@ -19319,22 +26147,11 @@ var FIELD_ATLAS = {
           "lessonNote": "The village just below the town where the house founded in the town in 1879 built its modern winery; the lower, warmer ground of the zone and the source of much classic Grande Reserve."
         },
         {
-          "name": "Trílofo",
-          "lon": 22.15195,
-          "lat": 40.57182,
-          "kind": "town / city context",
-          "geonameId": 734013,
-          "sourceUrl": "https://www.geonames.org/734013/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Chráni",
-          "lon": 22.50273,
-          "lat": 40.3514,
-          "kind": "town / city context",
-          "geonameId": 735761,
-          "sourceUrl": "https://www.geonames.org/735761/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Vermio",
+          "lon": 21.9522,
+          "lat": 40.55217,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/733907/"
         }
       ],
       "sources": [
@@ -19373,6 +26190,26 @@ var FIELD_ATLAS = {
         "Merlot",
         "Syrah / Shiraz"
       ],
+      "context": [
+        {
+          "name": "Trílofo",
+          "lon": 22.15195,
+          "lat": 40.57182,
+          "kind": "town / city context",
+          "geonameId": 734013,
+          "sourceUrl": "https://www.geonames.org/734013/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Chráni",
+          "lon": 22.50273,
+          "lat": 40.3514,
+          "kind": "town / city context",
+          "geonameId": 735761,
+          "sourceUrl": "https://www.geonames.org/735761/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Crna",
         "Haliacmon",
@@ -19381,8 +26218,8 @@ var FIELD_ATLAS = {
         "Vegoritida"
       ],
       "file": "maps/regions-v1/naoussa.svg",
-      "bytes": 367097,
-      "sha256": "6471828a466a14a7c414b65e002754852208782524d033a9556bd1f01a7f73b4"
+      "bytes": 366410,
+      "sha256": "cd2fccf6cea8026ce25d65f57ceaab0276d88e6da8d48c65f12fa5239d3ec358"
     },
     {
       "id": "amyndeon",
@@ -19446,22 +26283,32 @@ var FIELD_ATLAS = {
           "lessonNote": "The village and the smaller lake beside Vegoritida, in the heart of the basin, with vineyards on the sandy rises between the two lakes."
         },
         {
-          "name": "Farángi",
-          "lon": 21.78829,
-          "lat": 40.71243,
-          "kind": "town / city context",
-          "geonameId": 736268,
-          "sourceUrl": "https://www.geonames.org/736268/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Agios Panteleimon",
+          "lon": 21.74825,
+          "lat": 40.72398,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/736595/"
         },
         {
-          "name": "Pedinó",
-          "lon": 21.58858,
-          "lat": 40.65978,
-          "kind": "town / city context",
-          "geonameId": 734732,
-          "sourceUrl": "https://www.geonames.org/734732/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Florina",
+          "lon": 21.40981,
+          "lat": 40.78197,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/736229/"
+        },
+        {
+          "name": "Vegoritida",
+          "lon": 21.83436,
+          "lat": 40.79035,
+          "kind": "river",
+          "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
+        },
+        {
+          "name": "Vitsi",
+          "lon": 21.38551,
+          "lat": 40.6482,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/733885/"
         }
       ],
       "sources": [
@@ -19503,6 +26350,26 @@ var FIELD_ATLAS = {
         "Syrah / Shiraz",
         "Pinot Noir"
       ],
+      "context": [
+        {
+          "name": "Farángi",
+          "lon": 21.78829,
+          "lat": 40.71243,
+          "kind": "town / city context",
+          "geonameId": 736268,
+          "sourceUrl": "https://www.geonames.org/736268/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Pedinó",
+          "lon": 21.58858,
+          "lat": 40.65978,
+          "kind": "town / city context",
+          "geonameId": 734732,
+          "sourceUrl": "https://www.geonames.org/734732/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Crna",
         "Haliacmon",
@@ -19511,8 +26378,8 @@ var FIELD_ATLAS = {
         "Vegoritida"
       ],
       "file": "maps/regions-v1/amyndeon.svg",
-      "bytes": 378080,
-      "sha256": "eb0de7abca3c55a6a4b62a34b47625c52049128cee103b157715270c6b16a072"
+      "bytes": 379297,
+      "sha256": "e843b2d3c37f6931136db24f9b6b65525bb761f73d89a5a286ae047f2b32ad92"
     },
     {
       "id": "goumenissa",
@@ -19563,29 +26430,18 @@ var FIELD_ATLAS = {
           "lessonNote": "A village of the zone whose name the district's largest house prints on its best-known Goumenissa, a blend of Xinomavro and Negoska aged in oak."
         },
         {
-          "name": "Státhis",
-          "lon": 22.49949,
-          "lat": 40.9499,
-          "kind": "town / city context",
-          "geonameId": 734165,
-          "sourceUrl": "https://www.geonames.org/734165/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Leptokaryá",
-          "lon": 22.46201,
-          "lat": 40.86154,
-          "kind": "town / city context",
-          "geonameId": 735463,
-          "sourceUrl": "https://www.geonames.org/735463/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Thessaloniki",
           "lon": 22.883055,
           "lat": 40.698052,
           "kind": "town / city context",
           "note": "Geographic reference from Natural Earth; not a vineyard location."
+        },
+        {
+          "name": "Kilkis",
+          "lon": 22.87433,
+          "lat": 40.99302,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/735736/"
         }
       ],
       "sources": [
@@ -19626,14 +26482,34 @@ var FIELD_ATLAS = {
         "Assyrtiko",
         "Merlot"
       ],
+      "context": [
+        {
+          "name": "Státhis",
+          "lon": 22.49949,
+          "lat": 40.9499,
+          "kind": "town / city context",
+          "geonameId": 734165,
+          "sourceUrl": "https://www.geonames.org/734165/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Leptokaryá",
+          "lon": 22.46201,
+          "lat": 40.86154,
+          "kind": "town / city context",
+          "geonameId": 735463,
+          "sourceUrl": "https://www.geonames.org/735463/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [
         "Dojran",
         "Loudias",
         "Treska"
       ],
       "file": "maps/regions-v1/goumenissa.svg",
-      "bytes": 378398,
-      "sha256": "f1eed2112327d5a44e59d0bfea803759e87c6e4bcb39f655ce8f43251c3ff381"
+      "bytes": 377709,
+      "sha256": "a47d4ec95b025a52227ee6305adb539737a33c38f40672e323702c38467bc890"
     },
     {
       "id": "rapsani",
@@ -19671,42 +26547,6 @@ var FIELD_ATLAS = {
           "lessonNote": "Across the Vale, Ossa faces Olympus, and the village of Ambelakia on its slope, little vineyards in Greek, grew rich on red dye rather than wine; a name to keep apart from Rapsani."
         },
         {
-          "name": "Evangelismós",
-          "lon": 22.51675,
-          "lat": 39.83411,
-          "kind": "town / city context",
-          "geonameId": 262589,
-          "sourceUrl": "https://www.geonames.org/262589/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Pyrgetós",
-          "lon": 22.59339,
-          "lat": 39.91869,
-          "kind": "town / city context",
-          "geonameId": 255195,
-          "sourceUrl": "https://www.geonames.org/255195/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Gónnoi",
-          "lon": 22.47647,
-          "lat": 39.86153,
-          "kind": "town / city context",
-          "geonameId": 261996,
-          "sourceUrl": "https://www.geonames.org/261996/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Aigáni",
-          "lon": 22.61208,
-          "lat": 39.95278,
-          "kind": "town / city context",
-          "geonameId": 265531,
-          "sourceUrl": "https://www.geonames.org/265531/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
           "name": "Larissa",
           "lon": 22.420016,
           "lat": 39.630409,
@@ -19714,11 +26554,18 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Katerini",
-          "lon": 22.502492,
-          "lat": 40.272334,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Ambelakia",
+          "lon": 22.55683,
+          "lat": 39.85356,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/265239/"
+        },
+        {
+          "name": "Mount Olympus",
+          "lon": 22.34954,
+          "lat": 40.08175,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/734890/"
         }
       ],
       "sources": [
@@ -19757,12 +26604,57 @@ var FIELD_ATLAS = {
         "Krassato",
         "Stavroto"
       ],
+      "context": [
+        {
+          "name": "Evangelismós",
+          "lon": 22.51675,
+          "lat": 39.83411,
+          "kind": "town / city context",
+          "geonameId": 262589,
+          "sourceUrl": "https://www.geonames.org/262589/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Pyrgetós",
+          "lon": 22.59339,
+          "lat": 39.91869,
+          "kind": "town / city context",
+          "geonameId": 255195,
+          "sourceUrl": "https://www.geonames.org/255195/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Gónnoi",
+          "lon": 22.47647,
+          "lat": 39.86153,
+          "kind": "town / city context",
+          "geonameId": 261996,
+          "sourceUrl": "https://www.geonames.org/261996/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Aigáni",
+          "lon": 22.61208,
+          "lat": 39.95278,
+          "kind": "town / city context",
+          "geonameId": 265531,
+          "sourceUrl": "https://www.geonames.org/265531/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Katerini",
+          "lon": 22.502492,
+          "lat": 40.272334,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Pineios"
       ],
       "file": "maps/regions-v1/rapsani.svg",
-      "bytes": 359807,
-      "sha256": "9de62a06dd72de8165fc09050c4d681e3a58024ddf10a13df81307493934a930"
+      "bytes": 357769,
+      "sha256": "68ee9e6534c72779376a6c62570b67cc52edd43ebaa930849843939a6abeb357"
     },
     {
       "id": "nemea",
@@ -19891,29 +26783,25 @@ var FIELD_ATLAS = {
           "lessonNote": "A high village of the upper band on the plateau's limestone, with old plantings of the upper zone."
         },
         {
-          "name": "Kaliánoi",
-          "lon": 22.49476,
-          "lat": 37.88922,
-          "kind": "town / city context",
-          "geonameId": 261521,
-          "sourceUrl": "https://www.geonames.org/261521/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Gymno",
+          "lon": 22.57489,
+          "lat": 37.77641,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/251318/"
         },
         {
-          "name": "Chánia",
-          "lon": 22.79378,
-          "lat": 37.80271,
-          "kind": "town / city context",
-          "geonameId": 11128520,
-          "sourceUrl": "https://www.geonames.org/11128520/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Kyllini",
+          "lon": 22.47211,
+          "lat": 37.89802,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/263381/"
         },
         {
-          "name": "Tripoli",
-          "lon": 22.379399,
-          "lat": 37.509143,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
+          "name": "Leontio",
+          "lon": 22.5948,
+          "lat": 37.79717,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/258503/"
         }
       ],
       "sources": [
@@ -19955,10 +26843,37 @@ var FIELD_ATLAS = {
         "Roditis",
         "Malagousia"
       ],
+      "context": [
+        {
+          "name": "Kaliánoi",
+          "lon": 22.49476,
+          "lat": 37.88922,
+          "kind": "town / city context",
+          "geonameId": 261521,
+          "sourceUrl": "https://www.geonames.org/261521/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Chánia",
+          "lon": 22.79378,
+          "lat": 37.80271,
+          "kind": "town / city context",
+          "geonameId": 11128520,
+          "sourceUrl": "https://www.geonames.org/11128520/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Tripoli",
+          "lon": 22.379399,
+          "lat": 37.509143,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/nemea.svg",
-      "bytes": 367753,
-      "sha256": "b571e9881284cb7d2d74bb8766534f66de881a9b3a6ee871bab625c1386305d2"
+      "bytes": 367746,
+      "sha256": "5f90a766a76e43efb8590e18455670faeeb361e2a9343effd8d6781e8f7eba7f"
     },
     {
       "id": "mantinia",
@@ -19995,6 +26910,58 @@ var FIELD_ATLAS = {
           "note": "Town or settlement centre associated with “Tripoli” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The capital of Arcadia and the plateau's market town, at the southern edge of the vineyard heart and the address of several Mantinia estates."
         },
+        {
+          "name": "Mainalo",
+          "lon": 22.30758,
+          "lat": 37.53599,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/257993/"
+        },
+        {
+          "name": "Mantineia",
+          "lon": 22.36667,
+          "lat": 37.51667,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/257818/"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2026",
+          "title": "Wines of Greece, the wine-growing regions and PDO Mantinia",
+          "url": "https://winesofgreece.org/"
+        },
+        {
+          "title": "Wines of Greece · Wine-growing regions",
+          "url": "https://winesofgreece.org/regions-wineries/winegrowing-regions-2/"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
+          "url": "https://www.geonames.org/about.html"
+        }
+      ],
+      "grapes": [
+        "Moschofilero",
+        "Asproudes",
+        "Gewurztraminer"
+      ],
+      "context": [
         {
           "name": "Pélagos",
           "lon": 22.41987,
@@ -20041,46 +27008,19 @@ var FIELD_ATLAS = {
           "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
-      "sources": [
+      "areas": [
         {
-          "asOf": "2026",
-          "title": "Wines of Greece, the wine-growing regions and PDO Mantinia",
-          "url": "https://winesofgreece.org/"
-        },
-        {
-          "title": "Wines of Greece · Wine-growing regions",
-          "url": "https://winesofgreece.org/regions-wineries/winegrowing-regions-2/"
-        },
-        {
-          "title": "Natural Earth · Country outlines",
-          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
-        },
-        {
-          "title": "Natural Earth · Selected rivers",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
-        },
-        {
-          "title": "Natural Earth · Selected lakes",
-          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
-        },
-        {
-          "title": "Natural Earth: public-domain geographic data",
-          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
-        },
-        {
-          "title": "GeoNames gazetteer: town coordinates (CC BY 4.0)",
-          "url": "https://www.geonames.org/about.html"
+          "name": "Arcadia",
+          "lon": 22.25,
+          "lat": 37.58333,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/264644/"
         }
-      ],
-      "grapes": [
-        "Moschofilero",
-        "Asproudes",
-        "Gewurztraminer"
       ],
       "water": [],
       "file": "maps/regions-v1/mantinia.svg",
-      "bytes": 364844,
-      "sha256": "08fa9448bd7fddb97fc5fd4150aea20e44a5d260ef7f07824af40f61380193ff"
+      "bytes": 362986,
+      "sha256": "d00a59e798ea0d4471c5c329f9531a5f63304a48d8620917b481c2af1f21010e"
     },
     {
       "id": "santorini",
@@ -20196,22 +27136,39 @@ var FIELD_ATLAS = {
           "lessonNote": "The southern arm of the crescent, around the buried Bronze Age town of Akrotiri and the village of Emporio, flatter and hotter, with wide vineyards of old baskets."
         },
         {
-          "name": "Emporeío",
-          "lon": 25.44615,
-          "lat": 36.35816,
-          "kind": "town / city context",
-          "geonameId": 262696,
-          "sourceUrl": "https://www.geonames.org/262696/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Episkopi Gonia",
+          "lon": 25.4609,
+          "lat": 36.38342,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/262640/"
         },
         {
-          "name": "Exo Yialos",
-          "lon": 25.45889,
-          "lat": 36.42845,
-          "kind": "town / city context",
-          "geonameId": 12440399,
-          "sourceUrl": "https://www.geonames.org/12440399/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+          "name": "Exo Gonia",
+          "lon": 25.45768,
+          "lat": 36.38802,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/262551/"
+        },
+        {
+          "name": "Imerovigli",
+          "lon": 25.42294,
+          "lat": 36.43303,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/261787/"
+        },
+        {
+          "name": "Profitis Ilias",
+          "lon": 25.46495,
+          "lat": 36.36925,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/254650/"
+        },
+        {
+          "name": "Thirasia",
+          "lon": 25.34493,
+          "lat": 36.43494,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/252916/"
         }
       ],
       "sources": [
@@ -20257,10 +27214,30 @@ var FIELD_ATLAS = {
         "Mavrotragano",
         "Mandilaria"
       ],
+      "context": [
+        {
+          "name": "Emporeío",
+          "lon": 25.44615,
+          "lat": 36.35816,
+          "kind": "town / city context",
+          "geonameId": 262696,
+          "sourceUrl": "https://www.geonames.org/262696/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Exo Yialos",
+          "lon": 25.45889,
+          "lat": 36.42845,
+          "kind": "town / city context",
+          "geonameId": 12440399,
+          "sourceUrl": "https://www.geonames.org/12440399/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/santorini.svg",
-      "bytes": 371175,
-      "sha256": "269ea0cfea9d706a46b53af28a9f7274393c855be7c5868c42f8054441316584"
+      "bytes": 372388,
+      "sha256": "ece4a168560be88c868d5f653272dafc6f9224353a5157f1db1458f9f25f28ba"
     },
     {
       "id": "crete",
@@ -20361,6 +27338,20 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Chania and Rethymno” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The wetter, greener west under the White Mountains, with no appellation but regional wines of character, Romeiko as the local red, and a new generation of estates working with local and Rhône grapes."
+        },
+        {
+          "name": "Archanes",
+          "lon": 25.1617,
+          "lat": 35.23384,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/6950986/"
+        },
+        {
+          "name": "Heraklion",
+          "lon": 25.14341,
+          "lat": 35.32787,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/261745/"
         }
       ],
       "sources": [
@@ -20411,10 +27402,19 @@ var FIELD_ATLAS = {
         "Malvasia di Candia Aromatica",
         "Syrah / Shiraz"
       ],
+      "areas": [
+        {
+          "name": "Lasithi",
+          "lon": 25.83333,
+          "lat": 35.08333,
+          "kind": "administrative area",
+          "sourceUrl": "https://www.geonames.org/258569/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/crete.svg",
-      "bytes": 327714,
-      "sha256": "d561c8cd964847b2f62f5784334e807fb6d01026a708d25bc59da4f4c7fd2094"
+      "bytes": 329281,
+      "sha256": "7f6ae13cc88a8d36e31a85a47d91fece69520fe8804d6b496e22f920607d1a7a"
     },
     {
       "id": "kefalonia",
@@ -20463,24 +27463,6 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Argostoli” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The island's capital on its sheltered bay, with vineyards and estates in the hills around it."
-        },
-        {
-          "name": "Troïanáta",
-          "lon": 20.55503,
-          "lat": 38.15987,
-          "kind": "town / city context",
-          "geonameId": 252574,
-          "sourceUrl": "https://www.geonames.org/252574/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
-        },
-        {
-          "name": "Razáta",
-          "lon": 20.52425,
-          "lat": 38.18639,
-          "kind": "town / city context",
-          "geonameId": 254367,
-          "sourceUrl": "https://www.geonames.org/254367/",
-          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
         }
       ],
       "sources": [
@@ -20522,10 +27504,39 @@ var FIELD_ATLAS = {
         "Zakynthino",
         "Tsaousi"
       ],
+      "context": [
+        {
+          "name": "Troïanáta",
+          "lon": 20.55503,
+          "lat": 38.15987,
+          "kind": "town / city context",
+          "geonameId": 252574,
+          "sourceUrl": "https://www.geonames.org/252574/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        },
+        {
+          "name": "Razáta",
+          "lon": 20.52425,
+          "lat": 38.18639,
+          "kind": "town / city context",
+          "geonameId": 254367,
+          "sourceUrl": "https://www.geonames.org/254367/",
+          "note": "Nearby settlement for geographic orientation. Inclusion does not assert that it is a vineyard or a recognised wine appellation."
+        }
+      ],
+      "areas": [
+        {
+          "name": "Argostoli",
+          "lon": 20.48994,
+          "lat": 38.17986,
+          "kind": "district",
+          "sourceUrl": "https://www.geonames.org/9847697/"
+        }
+      ],
       "water": [],
       "file": "maps/regions-v1/kefalonia.svg",
-      "bytes": 364883,
-      "sha256": "d9b9319d8d3f108e84352940a752024612d80ca422173ee6ca9e85ae583f9407"
+      "bytes": 363716,
+      "sha256": "3b77ef99297e8e96b47be1f958f59df48c00415f93a34b6a1aabb7435b942b83"
     },
     {
       "id": "samos",
@@ -20600,6 +27611,27 @@ var FIELD_ATLAS = {
           "match": "exact normalized lesson heading",
           "note": "Town or settlement centre associated with “Vathy” in the regional guide. The dot locates the settlement, not an appellation boundary or an individual vineyard.",
           "lessonNote": "The capital and port on a deep bay in the north-east, the harbour from which the island's wine has long been shipped."
+        },
+        {
+          "name": "Ampelos",
+          "lon": 26.80181,
+          "lat": 37.80154,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/443656/"
+        },
+        {
+          "name": "Karlovasi",
+          "lon": 26.7049,
+          "lat": 37.79209,
+          "kind": "town or village",
+          "sourceUrl": "https://www.geonames.org/256492/"
+        },
+        {
+          "name": "Kerkis",
+          "lon": 26.6329,
+          "lat": 37.72737,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/443471/"
         }
       ],
       "sources": [
@@ -20640,8 +27672,566 @@ var FIELD_ATLAS = {
         "Byk Menderes"
       ],
       "file": "maps/regions-v1/samos.svg",
-      "bytes": 417892,
-      "sha256": "4b3a9be7b6257e51fc3d21452552deb2f51fa72c1f8c54f39b3eb230e78e528b"
+      "bytes": 419935,
+      "sha256": "8b3642ca236809ae5a7ee77f89cab658860b887630a88a9f79ba44df93083cae"
+    },
+    {
+      "id": "burgundy-chablis",
+      "title": "Chablis and the Auxerrois",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "burgundy",
+      "part": true,
+      "bounds": [
+        3.4,
+        47.4,
+        4.15,
+        48.05
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Chardonnay on Kimmeridgian marl around the Serein at Chablis, with Irancy, Saint-Bris and Chitry to the west near Auxerre.",
+      "places": [
+        {
+          "name": "Chablis",
+          "lon": 3.7932,
+          "lat": 47.806,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89068"
+        },
+        {
+          "name": "Auxerre",
+          "lon": 3.5821,
+          "lat": 47.7939,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89024"
+        },
+        {
+          "name": "Chitry",
+          "lon": 3.6982,
+          "lat": 47.7703,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89108"
+        },
+        {
+          "name": "Irancy",
+          "lon": 3.7016,
+          "lat": 47.7117,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89202"
+        },
+        {
+          "name": "Saint-Bris-le-Vineux",
+          "lon": 3.6606,
+          "lat": 47.7428,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89337"
+        },
+        {
+          "name": "Tonnerre",
+          "lon": 3.9771,
+          "lat": 47.8403,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/89418"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2025",
+          "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
+          "url": "https://www.bourgogne-wines.com/"
+        },
+        {
+          "asOf": "2024",
+          "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
+          "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay",
+        "Aligoté",
+        "Gamay",
+        "Sauvignon Blanc"
+      ],
+      "water": [
+        "Ouanne",
+        "Yonne"
+      ],
+      "file": "maps/regions-v1/burgundy-chablis.svg",
+      "bytes": 384183,
+      "sha256": "9b00d7b71330332add06e9baf5d3466ae56fbb18d505390e1090987d31f03de2"
+    },
+    {
+      "id": "burgundy-cote-d-or",
+      "title": "The Côte d'Or",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "burgundy",
+      "part": true,
+      "bounds": [
+        4.55,
+        46.85,
+        5.15,
+        47.35
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "The Côte de Nuits from Marsannay to Corgoloin, then the Côte de Beaune from Ladoix to the Maranges: one slope facing broadly east, read village by village from north to south.",
+      "places": [
+        {
+          "name": "Marsannay-la-Côte",
+          "lon": 4.9875,
+          "lat": 47.2803,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21390"
+        },
+        {
+          "name": "Fixin",
+          "lon": 4.9633,
+          "lat": 47.2483,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21265"
+        },
+        {
+          "name": "Gevrey-Chambertin",
+          "lon": 4.9865,
+          "lat": 47.2188,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21295"
+        },
+        {
+          "name": "Morey-Saint-Denis",
+          "lon": 4.9649,
+          "lat": 47.2001,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21442"
+        },
+        {
+          "name": "Chambolle-Musigny",
+          "lon": 4.9505,
+          "lat": 47.1871,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21133"
+        },
+        {
+          "name": "Vougeot",
+          "lon": 4.9607,
+          "lat": 47.1734,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21716"
+        },
+        {
+          "name": "Flagey-Echézeaux",
+          "lon": 4.9744,
+          "lat": 47.1611,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21267"
+        },
+        {
+          "name": "Vosne-Romanée",
+          "lon": 4.9563,
+          "lat": 47.1592,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21714"
+        },
+        {
+          "name": "Nuits-Saint-Georges",
+          "lon": 4.9414,
+          "lat": 47.1518,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21464"
+        },
+        {
+          "name": "Corgoloin",
+          "lon": 4.9354,
+          "lat": 47.081,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21194"
+        },
+        {
+          "name": "Ladoix-Serrigny",
+          "lon": 4.9156,
+          "lat": 47.0672,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21606"
+        },
+        {
+          "name": "Aloxe-Corton",
+          "lon": 4.8628,
+          "lat": 47.068,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21010"
+        },
+        {
+          "name": "Pernand-Vergelesses",
+          "lon": 4.8513,
+          "lat": 47.0778,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21480"
+        },
+        {
+          "name": "Savigny-lès-Beaune",
+          "lon": 4.8042,
+          "lat": 47.0795,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21590"
+        },
+        {
+          "name": "Chorey-les-Beaune",
+          "lon": 4.8716,
+          "lat": 47.0519,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21173"
+        },
+        {
+          "name": "Beaune",
+          "lon": 4.8421,
+          "lat": 47.0272,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21054"
+        },
+        {
+          "name": "Pommard",
+          "lon": 4.7938,
+          "lat": 47.0144,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21492"
+        },
+        {
+          "name": "Volnay",
+          "lon": 4.7783,
+          "lat": 46.9987,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21712"
+        },
+        {
+          "name": "Monthelie",
+          "lon": 4.7627,
+          "lat": 47.0007,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21428"
+        },
+        {
+          "name": "Auxey-Duresses",
+          "lon": 4.7299,
+          "lat": 46.989,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21037"
+        },
+        {
+          "name": "Saint-Romain",
+          "lon": 4.7066,
+          "lat": 47.0133,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21569"
+        },
+        {
+          "name": "Meursault",
+          "lon": 4.7749,
+          "lat": 46.9717,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21412"
+        },
+        {
+          "name": "Puligny-Montrachet",
+          "lon": 4.7603,
+          "lat": 46.9478,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21512"
+        },
+        {
+          "name": "Chassagne-Montrachet",
+          "lon": 4.7282,
+          "lat": 46.9326,
+          "kind": "grand cru commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21150"
+        },
+        {
+          "name": "Saint-Aubin",
+          "lon": 4.7076,
+          "lat": 46.9505,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21541"
+        },
+        {
+          "name": "Santenay",
+          "lon": 4.6929,
+          "lat": 46.9184,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/21582"
+        },
+        {
+          "name": "Dezize-lès-Maranges",
+          "lon": 4.6613,
+          "lat": 46.923,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71174"
+        },
+        {
+          "name": "Cheilly-lès-Maranges",
+          "lon": 4.6648,
+          "lat": 46.8965,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71122"
+        },
+        {
+          "name": "Sampigny-lès-Maranges",
+          "lon": 4.652,
+          "lat": 46.9021,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71496"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2025",
+          "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
+          "url": "https://www.bourgogne-wines.com/"
+        },
+        {
+          "asOf": "2024",
+          "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
+          "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay",
+        "Aligoté",
+        "Gamay",
+        "Sauvignon Blanc"
+      ],
+      "water": [
+        "Doubs",
+        "Saône"
+      ],
+      "file": "maps/regions-v1/burgundy-cote-d-or.svg",
+      "bytes": 395166,
+      "sha256": "76c5cdf8e825593c2482f814411f657aab731eb28cade93d0634e7b1e2001095"
+    },
+    {
+      "id": "burgundy-chalonnaise-maconnais",
+      "title": "The Côte Chalonnaise and the Mâconnais",
+      "type": "region",
+      "countryKey": "france",
+      "sheet": "france",
+      "slug": "burgundy",
+      "part": true,
+      "bounds": [
+        4.4,
+        46.2,
+        5.05,
+        46.95
+      ],
+      "scope": "Orientation map with representative study locations and selected rivers and towns. Country and state outlines are geographic context, not appellation boundaries. No vineyard parcels or elevation model are implied.",
+      "summary": "Bouzeron, Rully, Mercurey, Givry and Montagny make the Côte Chalonnaise; further south the Mâconnais runs from Viré and Clessé to the villages of Pouilly-Fuissé and Saint-Véran.",
+      "places": [
+        {
+          "name": "Bouzeron",
+          "lon": 4.7277,
+          "lat": 46.8908,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71051"
+        },
+        {
+          "name": "Rully",
+          "lon": 4.7601,
+          "lat": 46.871,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71378"
+        },
+        {
+          "name": "Mercurey",
+          "lon": 4.7279,
+          "lat": 46.8383,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71294"
+        },
+        {
+          "name": "Givry",
+          "lon": 4.7505,
+          "lat": 46.7689,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71221"
+        },
+        {
+          "name": "Montagny-lès-Buxy",
+          "lon": 4.6706,
+          "lat": 46.706,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71302"
+        },
+        {
+          "name": "Viré",
+          "lon": 4.8483,
+          "lat": 46.4437,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71584"
+        },
+        {
+          "name": "Clessé",
+          "lon": 4.8239,
+          "lat": 46.4188,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71135"
+        },
+        {
+          "name": "Verzé",
+          "lon": 4.7403,
+          "lat": 46.3834,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71574"
+        },
+        {
+          "name": "Milly-Lamartine",
+          "lon": 4.6972,
+          "lat": 46.3501,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71299"
+        },
+        {
+          "name": "Mâcon",
+          "lon": 4.8083,
+          "lat": 46.3265,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71270"
+        },
+        {
+          "name": "Solutré-Pouilly",
+          "lon": 4.7272,
+          "lat": 46.2948,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71526"
+        },
+        {
+          "name": "Vergisson",
+          "lon": 4.7117,
+          "lat": 46.3094,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71567"
+        },
+        {
+          "name": "Fuissé",
+          "lon": 4.7445,
+          "lat": 46.2783,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71210"
+        },
+        {
+          "name": "Vinzelles",
+          "lon": 4.777,
+          "lat": 46.2666,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71583"
+        },
+        {
+          "name": "Saint-Vérand",
+          "lon": 4.7288,
+          "lat": 46.2539,
+          "kind": "commune",
+          "sourceUrl": "https://geo.api.gouv.fr/communes/71487"
+        }
+      ],
+      "sources": [
+        {
+          "asOf": "2025",
+          "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
+          "url": "https://www.bourgogne-wines.com/"
+        },
+        {
+          "asOf": "2024",
+          "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
+          "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
+        },
+        {
+          "title": "Atout France · Destination Vignobles",
+          "url": "https://www.atout-france.fr/sites/default/files/imce/plaquette_dv_2022_def.pdf"
+        },
+        {
+          "title": "Natural Earth · Country outlines",
+          "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-0-countries/"
+        },
+        {
+          "title": "Natural Earth · Selected rivers",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-rivers-lake-centerlines/"
+        },
+        {
+          "title": "Natural Earth · Selected lakes",
+          "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/10m-lakes/"
+        },
+        {
+          "title": "Natural Earth: public-domain geographic data",
+          "url": "https://www.naturalearthdata.com/about/terms-of-use/"
+        },
+        {
+          "title": "geo.api.gouv.fr: French commune centres (Licence Ouverte)",
+          "url": "https://geo.api.gouv.fr/decoupage-administratif"
+        }
+      ],
+      "grapes": [
+        "Pinot Noir",
+        "Chardonnay",
+        "Aligoté",
+        "Gamay",
+        "Sauvignon Blanc"
+      ],
+      "water": [
+        "Doubs",
+        "Sane",
+        "Saône"
+      ],
+      "file": "maps/regions-v1/burgundy-chalonnaise-maconnais.svg",
+      "bytes": 390159,
+      "sha256": "4c0740029ce511b3128c1809a6751ac7078ef44b74bc35920e82b9818cd30f51"
     },
     {
       "id": "country-canada",
@@ -20708,7 +28298,26 @@ var FIELD_ATLAS = {
           "lon": -72.75,
           "lat": 45.25,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Lake Ontario and the Niagara Escarpment shape Niagara mesoclimates. The Okanagan has glacial soils, warm summers and marked variation from its cooler north to warmer south."
+        ],
+        "grapes": [
+          "Riesling, Chardonnay, Pinot Noir and Cabernet Franc are important in Niagara. Okanagan plantings also include Merlot, Pinot Gris and Syrah. Vidal is important for Icewine."
+        ],
+        "growing": [
+          "Study winter injury, frost exposure and lake moderation. A country-wide latitude alone cannot predict ripening across these widely separated sites."
+        ],
+        "cellar": [
+          "Ontario Icewine uses grapes frozen naturally on the vine. Do not confuse this method with ordinary late harvest or assume all Canadian wine is sweet."
+        ],
+        "service": [
+          "Ask whether the guest wants a dry table wine, sparkling wine or Icewine. At Brennan’s, verify the Inniskillin bottle and current list before discussing the vintage or price."
+        ]
+      },
+      "context": [
         {
           "name": "Vancouver",
           "lon": -123.12359,
@@ -20759,23 +28368,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Lake Ontario and the Niagara Escarpment shape Niagara mesoclimates. The Okanagan has glacial soils, warm summers and marked variation from its cooler north to warmer south."
-        ],
-        "grapes": [
-          "Riesling, Chardonnay, Pinot Noir and Cabernet Franc are important in Niagara. Okanagan plantings also include Merlot, Pinot Gris and Syrah. Vidal is important for Icewine."
-        ],
-        "growing": [
-          "Study winter injury, frost exposure and lake moderation. A country-wide latitude alone cannot predict ripening across these widely separated sites."
-        ],
-        "cellar": [
-          "Ontario Icewine uses grapes frozen naturally on the vine. Do not confuse this method with ordinary late harvest or assume all Canadian wine is sweet."
-        ],
-        "service": [
-          "Ask whether the guest wants a dry table wine, sparkling wine or Icewine. At Brennan’s, verify the Inniskillin bottle and current list before discussing the vintage or price."
-        ]
-      },
       "water": [
         "Abitibi",
         "Albany",
@@ -20953,8 +28545,8 @@ var FIELD_ATLAS = {
         "Yellowstone"
       ],
       "file": "maps/regions-v1/country-canada.svg",
-      "bytes": 819360,
-      "sha256": "4648248a7d7204a458c16983124bf651309d059b6060c1f8a709d1c0446f3dc6"
+      "bytes": 814573,
+      "sha256": "331887553f9d57c5ad4dd74e19163450c44042200824bde0872db641c285b9db"
     },
     {
       "id": "country-uk",
@@ -21023,7 +28615,26 @@ var FIELD_ATLAS = {
           "lon": -4.75,
           "lat": 50.42,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The southeast includes chalk, Greensand and clay rather than one uniform soil. Essex and Kent are relatively warm and dry; western sites face stronger maritime influence."
+        ],
+        "grapes": [
+          "Chardonnay, Pinot Noir and Meunier underpin many traditional-method sparkling wines. Bacchus is an important still-wine name; Welsh vineyards also use varieties such as Seyval Blanc and Solaris."
+        ],
+        "growing": [
+          "Site exposure, ripening time and seasonal weather are central. Cooler northern and western sites require careful grape and site selection."
+        ],
+        "cellar": [
+          "Traditional method describes a bottle-fermentation process, not Champagne origin. Check sweetness and lees ageing on the individual wine."
+        ],
+        "service": [
+          "For a guest who enjoys Champagne, offer an English sparkling comparison by grape, method and taste. Brennan’s list has included Chapel Down and Ridgeview; confirm the bottle in hand."
+        ]
+      },
+      "context": [
         {
           "name": "London",
           "lon": -0.118668,
@@ -21067,23 +28678,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The southeast includes chalk, Greensand and clay rather than one uniform soil. Essex and Kent are relatively warm and dry; western sites face stronger maritime influence."
-        ],
-        "grapes": [
-          "Chardonnay, Pinot Noir and Meunier underpin many traditional-method sparkling wines. Bacchus is an important still-wine name; Welsh vineyards also use varieties such as Seyval Blanc and Solaris."
-        ],
-        "growing": [
-          "Site exposure, ripening time and seasonal weather are central. Cooler northern and western sites require careful grape and site selection."
-        ],
-        "cellar": [
-          "Traditional method describes a bottle-fermentation process, not Champagne origin. Check sweetness and lees ageing on the individual wine."
-        ],
-        "service": [
-          "For a guest who enjoys Champagne, offer an English sparkling comparison by grape, method and taste. Brennan’s list has included Chapel Down and Ridgeview; confirm the bottle in hand."
-        ]
-      },
       "water": [
         "Great Ouse",
         "Severn",
@@ -21095,8 +28689,8 @@ var FIELD_ATLAS = {
         "Wye"
       ],
       "file": "maps/regions-v1/country-uk.svg",
-      "bytes": 429706,
-      "sha256": "68ef1e1dbb21c8af5db2ec58f822a9cea3f6b0402efaa5fb6e168cf0259b615a"
+      "bytes": 425613,
+      "sha256": "3bd3564035170b20fe7512cd7c5f39e1cfba8575c3c5f49e40917f2e83d0427d"
     },
     {
       "id": "country-lebanon",
@@ -21163,7 +28757,26 @@ var FIELD_ATLAS = {
           "lon": 35.66,
           "lat": 34.02,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The Bekaa lies inland between mountain ranges. Musar describes its southern Bekaa red vineyards on gravelly soils over limestone, with white vineyards higher on mountain slopes."
+        ],
+        "grapes": [
+          "Château Musar Red combines Cabernet Sauvignon, Cinsault and Carignan. Obaideh and Merwah are key names for its white; other Lebanese producers grow a wider range."
+        ],
+        "growing": [
+          "Elevation and exposure create important differences within a sunny Mediterranean setting. Producer-specific vineyard information is more reliable than a single national climate formula."
+        ],
+        "cellar": [
+          "Musar’s long maturation and separate cuvées reward bottle-specific study. Do not apply one Musar recipe or ageing schedule to every Lebanese wine."
+        ],
+        "service": [
+          "Brennan’s has listed older Musar and Hochar. Confirm cuvée, vintage and condition, then discuss the actual bottle; neither an old vintage nor a traditional reputation excuses a fault."
+        ]
+      },
+      "context": [
         {
           "name": "Beirut",
           "lon": 35.507762,
@@ -21193,29 +28806,12 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The Bekaa lies inland between mountain ranges. Musar describes its southern Bekaa red vineyards on gravelly soils over limestone, with white vineyards higher on mountain slopes."
-        ],
-        "grapes": [
-          "Château Musar Red combines Cabernet Sauvignon, Cinsault and Carignan. Obaideh and Merwah are key names for its white; other Lebanese producers grow a wider range."
-        ],
-        "growing": [
-          "Elevation and exposure create important differences within a sunny Mediterranean setting. Producer-specific vineyard information is more reliable than a single national climate formula."
-        ],
-        "cellar": [
-          "Musar’s long maturation and separate cuvées reward bottle-specific study. Do not apply one Musar recipe or ageing schedule to every Lebanese wine."
-        ],
-        "service": [
-          "Brennan’s has listed older Musar and Hochar. Confirm cuvée, vintage and condition, then discuss the actual bottle; neither an old vintage nor a traditional reputation excuses a fault."
-        ]
-      },
       "water": [
         "Jordan"
       ],
       "file": "maps/regions-v1/country-lebanon.svg",
-      "bytes": 302153,
-      "sha256": "142542b82b2961c40a154c92e91df177a88eccaffc4721addebfe2524c9d751b"
+      "bytes": 299393,
+      "sha256": "88d96aa3a2c13ba8e59ba49a4d34f161fbad032a2df0892e67d0997c6cf70e7c"
     },
     {
       "id": "country-mexico",
@@ -21282,7 +28878,26 @@ var FIELD_ATLAS = {
           "lon": -102.3,
           "lat": 21.89,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The Pacific coast and interior plateaus offer distinct growing settings. Region, elevation, water access and the producer’s own vineyard evidence matter more than a broad latitude rule."
+        ],
+        "grapes": [
+          "Learn the variety or blend on the bottle before predicting flavour. Mexico’s regional diversity supports numerous international varieties, rather than a single defining grape."
+        ],
+        "growing": [
+          "Water supply, local exposure and harvest weather should be checked for the specific site. Avoid importing Baja conditions into every inland vineyard."
+        ],
+        "cellar": [
+          "Mexico now has protected geographical indications: Vinos de la Región Vitivinícola de Querétaro received protection in March 2025. Older statements that Mexico has no such protected wine geography need updating."
+        ],
+        "service": [
+          "Lead with the actual region, grapes and style. Explain an unfamiliar origin through a familiar flavour comparison without promising that it tastes like the comparison wine."
+        ]
+      },
+      "context": [
         {
           "name": "Mexico City",
           "lon": -99.132934,
@@ -21333,23 +28948,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The Pacific coast and interior plateaus offer distinct growing settings. Region, elevation, water access and the producer’s own vineyard evidence matter more than a broad latitude rule."
-        ],
-        "grapes": [
-          "Learn the variety or blend on the bottle before predicting flavour. Mexico’s regional diversity supports numerous international varieties, rather than a single defining grape."
-        ],
-        "growing": [
-          "Water supply, local exposure and harvest weather should be checked for the specific site. Avoid importing Baja conditions into every inland vineyard."
-        ],
-        "cellar": [
-          "Mexico now has protected geographical indications: Vinos de la Región Vitivinícola de Querétaro received protection in March 2025. Older statements that Mexico has no such protected wine geography need updating."
-        ],
-        "service": [
-          "Lead with the actual region, grapes and style. Explain an unfamiliar origin through a familiar flavour comparison without promising that it tastes like the comparison wine."
-        ]
-      },
       "water": [
         "Amistad",
         "Atengo",
@@ -21394,8 +28992,8 @@ var FIELD_ATLAS = {
         "Álvaro Obregón Dam"
       ],
       "file": "maps/regions-v1/country-mexico.svg",
-      "bytes": 451179,
-      "sha256": "7f344beb8480a9ac0efbc4a2abe1d6390549de653100a3b6c1748e85f86c873f"
+      "bytes": 446360,
+      "sha256": "b35b6c776f4dead91285836d455bd91a59ea6386d8b71256ddd114f54a581ed2"
     },
     {
       "id": "country-switzerland",
@@ -21464,7 +29062,26 @@ var FIELD_ATLAS = {
           "lon": 8.64,
           "lat": 47.25,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Valais follows the upper Rhône; Vaud includes Lake Geneva terraces; Ticino faces south of the Alps. Slope, aspect and lake influence vary at a much finer scale."
+        ],
+        "grapes": [
+          "Chasselas is a key western white. Pinot Noir and Müller-Thurgau are central in German-speaking Switzerland; Merlot dominates Ticino."
+        ],
+        "growing": [
+          "Steep or terraced sites change access and labour. Compare exposure and local climate rather than assuming every Alpine vineyard is cold or high."
+        ],
+        "cellar": [
+          "Swiss styles include still, sparkling and sweet wines. Read canton, appellation, variety and producer together; a national map does not establish an AOC’s rules."
+        ],
+        "service": [
+          "Translate an unfamiliar name into grape, texture and intended use. A Chasselas suggestion can begin with a delicate white style, then be refined by tasting the particular wine."
+        ]
+      },
+      "context": [
         {
           "name": "Bern",
           "lon": 7.466976,
@@ -21508,23 +29125,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Valais follows the upper Rhône; Vaud includes Lake Geneva terraces; Ticino faces south of the Alps. Slope, aspect and lake influence vary at a much finer scale."
-        ],
-        "grapes": [
-          "Chasselas is a key western white. Pinot Noir and Müller-Thurgau are central in German-speaking Switzerland; Merlot dominates Ticino."
-        ],
-        "growing": [
-          "Steep or terraced sites change access and labour. Compare exposure and local climate rather than assuming every Alpine vineyard is cold or high."
-        ],
-        "cellar": [
-          "Swiss styles include still, sparkling and sweet wines. Read canton, appellation, variety and producer together; a national map does not establish an AOC’s rules."
-        ],
-        "service": [
-          "Translate an unfamiliar name into grape, texture and intended use. A Chasselas suggestion can begin with a delicate white style, then be refined by tasting the particular wine."
-        ]
-      },
       "water": [
         "Aare",
         "Adda",
@@ -21560,8 +29160,8 @@ var FIELD_ATLAS = {
         "du Bourget"
       ],
       "file": "maps/regions-v1/country-switzerland.svg",
-      "bytes": 432299,
-      "sha256": "91ed54c86b3a84d64b32c08edc4fedf12562eafac9843a846d0785bb2535f26f"
+      "bytes": 428227,
+      "sha256": "4a43e134df7045e56a53a2cf063b3e6d4f915d7b6b4ce8ccdbfd1ba41e2f9ca4"
     },
     {
       "id": "country-uruguay",
@@ -21634,7 +29234,26 @@ var FIELD_ATLAS = {
           "lon": -57.88,
           "lat": -31.4,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Canelones and Montevideo have sediment-derived soils and river-estuary influence. Maldonado has stronger Atlantic exposure and varied rocky sites; northern regions are generally warmer."
+        ],
+        "grapes": [
+          "Tannat is the emblematic red. Albariño, Sauvignon Blanc, Chardonnay and Viognier widen the white selection; Merlot and Cabernet Franc are useful red comparisons."
+        ],
+        "growing": [
+          "Rainfall and humidity affect vineyard decisions. Canopy, airflow and harvest timing matter; avoid equating every southern-hemisphere vineyard with a dry climate."
+        ],
+        "cellar": [
+          "Tannat can be made in different extraction and maturation styles. The grape name alone does not establish oak use, ageability or how much tannin a guest will perceive."
+        ],
+        "service": [
+          "Ask about preferred weight and tannin. Offer a tasted Tannat with a suitably rich dish when its structure fits; use the sauce and guest preference to refine the match."
+        ]
+      },
+      "context": [
         {
           "name": "Durazno",
           "lon": -56.51005,
@@ -21678,23 +29297,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Canelones and Montevideo have sediment-derived soils and river-estuary influence. Maldonado has stronger Atlantic exposure and varied rocky sites; northern regions are generally warmer."
-        ],
-        "grapes": [
-          "Tannat is the emblematic red. Albariño, Sauvignon Blanc, Chardonnay and Viognier widen the white selection; Merlot and Cabernet Franc are useful red comparisons."
-        ],
-        "growing": [
-          "Rainfall and humidity affect vineyard decisions. Canopy, airflow and harvest timing matter; avoid equating every southern-hemisphere vineyard with a dry climate."
-        ],
-        "cellar": [
-          "Tannat can be made in different extraction and maturation styles. The grape name alone does not establish oak use, ageability or how much tannin a guest will perceive."
-        ],
-        "service": [
-          "Ask about preferred weight and tannin. Offer a tasted Tannat with a suitably rich dish when its structure fits; use the sauce and guest preference to refine the match."
-        ]
-      },
       "water": [
         "Lagoa Mirim",
         "Negro",
@@ -21703,8 +29305,8 @@ var FIELD_ATLAS = {
         "Uruguay"
       ],
       "file": "maps/regions-v1/country-uruguay.svg",
-      "bytes": 442073,
-      "sha256": "53e3a86ee33e9625da67d2699cabd0271e58f56e52ef631f84688dd7bc95fe65"
+      "bytes": 437964,
+      "sha256": "bb3294e4dabaad72c69ce0fc739daa9b9bdbeb0a840ab757d351375934f94854"
     },
     {
       "id": "country-croatia",
@@ -21773,7 +29375,26 @@ var FIELD_ATLAS = {
           "lon": 15.67,
           "lat": 45.73,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Dalmatia faces the Adriatic; Istria links maritime and inland hills; the Croatian Uplands and Slavonia sit farther inland. The climate gradient is the first map lesson."
+        ],
+        "grapes": [
+          "Connect Plavac Mali with Dalmatia, Malvazija Istarska with Istria and Graševina with the continental interior. Pošip is another important island white."
+        ],
+        "growing": [
+          "Island and coastal slopes differ from inland hills. Site exposure and water availability should be studied locally, rather than inferred from Croatia’s national coastline."
+        ],
+        "cellar": [
+          "The same grape can appear in young, matured, still or sparkling styles. Graševina is Welschriesling, not a Croatian synonym for Riesling."
+        ],
+        "service": [
+          "Use one clear bridge: a coastal white for a guest seeking freshness, or a tasted Plavac Mali for a guest seeking fuller red structure. Verify the producer’s actual style."
+        ]
+      },
+      "context": [
         {
           "name": "Zagreb",
           "lon": 15.999995,
@@ -21817,23 +29438,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Dalmatia faces the Adriatic; Istria links maritime and inland hills; the Croatian Uplands and Slavonia sit farther inland. The climate gradient is the first map lesson."
-        ],
-        "grapes": [
-          "Connect Plavac Mali with Dalmatia, Malvazija Istarska with Istria and Graševina with the continental interior. Pošip is another important island white."
-        ],
-        "growing": [
-          "Island and coastal slopes differ from inland hills. Site exposure and water availability should be studied locally, rather than inferred from Croatia’s national coastline."
-        ],
-        "cellar": [
-          "The same grape can appear in young, matured, still or sparkling styles. Graševina is Welschriesling, not a Croatian synonym for Riesling."
-        ],
-        "service": [
-          "Use one clear bridge: a coastal white for a guest seeking freshness, or a tasted Plavac Mali for a guest seeking fuller red structure. Verify the producer’s actual style."
-        ]
-      },
       "water": [
         "Bosna",
         "Danube",
@@ -21856,8 +29460,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/country-croatia.svg",
-      "bytes": 440492,
-      "sha256": "cf3f1cf4db1be185eccd1f3c322057150d32749d4851618c6e79682fd6f60383"
+      "bytes": 436425,
+      "sha256": "445e6bd142990f863cc39f121df79fb4c5ddc0c495a5aef591c039c701c7bf77"
     },
     {
       "id": "country-slovenia",
@@ -21926,13 +29530,6 @@ var FIELD_ATLAS = {
           "lon": 15.17,
           "lat": 45.8,
           "kind": "study location"
-        },
-        {
-          "name": "Ljubljana",
-          "lon": 14.514969,
-          "lat": 46.055288,
-          "kind": "town / city context",
-          "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
       "notes": {
@@ -21952,6 +29549,15 @@ var FIELD_ATLAS = {
           "Explain amber wine through method and texture before aroma poetry: a white grape fermented with its skins may bring more grip. Ask whether that texture appeals to the guest."
         ]
       },
+      "context": [
+        {
+          "name": "Ljubljana",
+          "lon": 14.514969,
+          "lat": 46.055288,
+          "kind": "town / city context",
+          "note": "Geographic reference from Natural Earth; not a vineyard location."
+        }
+      ],
       "water": [
         "Drau",
         "Kupa",
@@ -21962,8 +29568,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/country-slovenia.svg",
-      "bytes": 373548,
-      "sha256": "71de9a80b16db9aea95fde54c318b47454f95be3b7c55bcf77206af6ed31d3b1"
+      "bytes": 372861,
+      "sha256": "b2eed5c3aa715b87bc8b506286d5d3bde4448b2950560bd6985a413495583b14"
     },
     {
       "id": "country-georgia",
@@ -22036,7 +29642,26 @@ var FIELD_ATLAS = {
           "lon": 41.87,
           "lat": 42.51,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The country spans humid western and more continental eastern settings. Mountains, valleys and exposure create regional differences that cannot be reduced to one national soil."
+        ],
+        "grapes": [
+          "Saperavi and Rkatsiteli are key starting points in Kakheti. Imereti brings names including Tsitska and Tsolikouri; regional varieties broaden the study beyond those two eastern grapes."
+        ],
+        "growing": [
+          "Match grape and site to the regional climate. Harvest date, fruit condition and the intended style matter alongside a wine’s traditional identity."
+        ],
+        "cellar": [
+          "Qvevri are earthenware vessels associated with Georgian traditional winemaking. Skin and stem handling varies by region and producer; qvevri does not mean every wine is amber or sweet."
+        ],
+        "service": [
+          "Ask whether a guest wants dry or sweet, then red, white or amber. Describe a tasted amber wine’s grip clearly; the vessel alone does not guarantee a particular flavour."
+        ]
+      },
+      "context": [
         {
           "name": "Tbilisi",
           "lon": 44.78885,
@@ -22080,23 +29705,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The country spans humid western and more continental eastern settings. Mountains, valleys and exposure create regional differences that cannot be reduced to one national soil."
-        ],
-        "grapes": [
-          "Saperavi and Rkatsiteli are key starting points in Kakheti. Imereti brings names including Tsitska and Tsolikouri; regional varieties broaden the study beyond those two eastern grapes."
-        ],
-        "growing": [
-          "Match grape and site to the regional climate. Harvest date, fruit condition and the intended style matter alongside a wine’s traditional identity."
-        ],
-        "cellar": [
-          "Qvevri are earthenware vessels associated with Georgian traditional winemaking. Skin and stem handling varies by region and producer; qvevri does not mean every wine is amber or sweet."
-        ],
-        "service": [
-          "Ask whether a guest wants dry or sweet, then red, white or amber. Describe a tasted amber wine’s grip clearly; the vessel alone does not guarantee a particular flavour."
-        ]
-      },
       "water": [
         "Alazani",
         "Assa",
@@ -22116,8 +29724,8 @@ var FIELD_ATLAS = {
         "Çıldır"
       ],
       "file": "maps/regions-v1/country-georgia.svg",
-      "bytes": 717143,
-      "sha256": "099251903af23a412dfc3ef64d41862e71461f0521eec6e8bbbb4860454c5874"
+      "bytes": 713053,
+      "sha256": "2af24a6c9b6f39dcbb565850b6975b3bba22eb488d1cc8e5dac3198a0a20fa5b"
     },
     {
       "id": "country-romania",
@@ -22190,7 +29798,26 @@ var FIELD_ATLAS = {
           "lon": 21.51,
           "lat": 45.8,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Region and elevation matter across Romania’s inland and coastal settings. Dealu Mare is a southern foothill reference; Târnave lies within the Transylvanian interior."
+        ],
+        "grapes": [
+          "Separate the white Fetească Albă and Fetească Regală from the red Fetească Neagră. Romanian bottles also use numerous international grapes."
+        ],
+        "growing": [
+          "Different exposures and ripening conditions support different styles. A broad country profile should lead to the appellation and producer’s specific vineyard information."
+        ],
+        "cellar": [
+          "Romania has DOC specifications for individual wine origins and styles. A ripe-harvest term should not be treated as a universal guarantee of finished sweetness."
+        ],
+        "service": [
+          "Introduce the unfamiliar variety first, then describe the tasted wine’s fruit, acidity and texture. Do not conflate Romania’s historic Moldavia region with the Republic of Moldova."
+        ]
+      },
+      "context": [
         {
           "name": "Bucharest",
           "lon": 26.098001,
@@ -22234,23 +29861,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Region and elevation matter across Romania’s inland and coastal settings. Dealu Mare is a southern foothill reference; Târnave lies within the Transylvanian interior."
-        ],
-        "grapes": [
-          "Separate the white Fetească Albă and Fetească Regală from the red Fetească Neagră. Romanian bottles also use numerous international grapes."
-        ],
-        "growing": [
-          "Different exposures and ripening conditions support different styles. A broad country profile should lead to the appellation and producer’s specific vineyard information."
-        ],
-        "cellar": [
-          "Romania has DOC specifications for individual wine origins and styles. A ripe-harvest term should not be treated as a universal guarantee of finished sweetness."
-        ],
-        "service": [
-          "Introduce the unfamiliar variety first, then describe the tasted wine’s fruit, acidity and texture. Do not conflate Romania’s historic Moldavia region with the Republic of Moldova."
-        ]
-      },
       "water": [
         "Argeș",
         "Balta Bistre?",
@@ -22302,8 +29912,8 @@ var FIELD_ATLAS = {
         "Zagyva"
       ],
       "file": "maps/regions-v1/country-romania.svg",
-      "bytes": 678086,
-      "sha256": "38f6adc03f0de782288688815b65c7bd21d05ea3aca60db3b91e0eac15248e96"
+      "bytes": 673979,
+      "sha256": "fa07424ce706fc658e4e76703a1eddeecefa95076a1181a8eaa4c65811714170"
     },
     {
       "id": "country-bulgaria",
@@ -22372,7 +29982,26 @@ var FIELD_ATLAS = {
           "lon": 25.9,
           "lat": 41.93,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The Danube Plain lies north of the Balkan range. The Thracian Valley is a southern reference; the Struma Valley has stronger Mediterranean influence and the coast a maritime setting."
+        ],
+        "grapes": [
+          "Mavrud and Rubin are useful Thracian names. Broad-leaved Melnik belongs to the southwestern story; Gamza is associated with the north, while Dimyat is important near the coast."
+        ],
+        "growing": [
+          "Exposure and the timing of ripening differ across these settings. The country’s indigenous varieties should be learned alongside their regional homes."
+        ],
+        "cellar": [
+          "Regional travel routes, protected origins and individual wine labels are different layers. These study dots locate places without claiming to trace legal denominations."
+        ],
+        "service": [
+          "Offer a local-grape comparison using the wine’s actual body, acidity and tannin. Avoid making every Bulgarian red sound like the same heavy, oaked style."
+        ]
+      },
+      "context": [
         {
           "name": "Sofia",
           "lon": 23.314708,
@@ -22416,23 +30045,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The Danube Plain lies north of the Balkan range. The Thracian Valley is a southern reference; the Struma Valley has stronger Mediterranean influence and the coast a maritime setting."
-        ],
-        "grapes": [
-          "Mavrud and Rubin are useful Thracian names. Broad-leaved Melnik belongs to the southwestern story; Gamza is associated with the north, while Dimyat is important near the coast."
-        ],
-        "growing": [
-          "Exposure and the timing of ripening differ across these settings. The country’s indigenous varieties should be learned alongside their regional homes."
-        ],
-        "cellar": [
-          "Regional travel routes, protected origins and individual wine labels are different layers. These study dots locate places without claiming to trace legal denominations."
-        ],
-        "service": [
-          "Offer a local-grape comparison using the wine’s actual body, acidity and tannin. Avoid making every Bulgarian red sound like the same heavy, oaked style."
-        ]
-      },
       "water": [
         "Arda",
         "Argeș",
@@ -22466,8 +30078,8 @@ var FIELD_ATLAS = {
         "Yantra"
       ],
       "file": "maps/regions-v1/country-bulgaria.svg",
-      "bytes": 733355,
-      "sha256": "d8fdacdf90f901a115b01bddecea1d7d6aaa2e0a42e153feaffc8de8c16e6c48"
+      "bytes": 729266,
+      "sha256": "c546ee69b02f88e5d6927e2171360b18e4ffd9df27778c3464a95b86d3a0e44b"
     },
     {
       "id": "country-moldova",
@@ -22534,7 +30146,26 @@ var FIELD_ATLAS = {
           "lon": 28.19,
           "lat": 45.9,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Codru lies centrally; Ștefan Vodă is in the southeast; Valul lui Traian spans the south. Hills, exposure and soil variation matter within each broad region."
+        ],
+        "grapes": [
+          "Rară Neagră, Fetească Neagră, Fetească Albă and Fetească Regală are useful local names. Viorica is a further distinctive variety to recognise."
+        ],
+        "growing": [
+          "Read the precise origin and producer before inferring growing conditions. A wine-PGI name describes a defined region, not an identical vineyard environment everywhere inside it."
+        ],
+        "cellar": [
+          "Modern Moldovan bottles include varietal wines, blends and sparkling wines. Verify the individual production method instead of assuming sweetness or Soviet-era bulk-wine style."
+        ],
+        "service": [
+          "Say Republic of Moldova clearly when confusion with Romanian Moldavia is possible. Introduce a local grape through the tasted wine, then connect it to the guest’s preferred style."
+        ]
+      },
+      "context": [
         {
           "name": "Tiraspol",
           "lon": 29.639989,
@@ -22557,23 +30188,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Codru lies centrally; Ștefan Vodă is in the southeast; Valul lui Traian spans the south. Hills, exposure and soil variation matter within each broad region."
-        ],
-        "grapes": [
-          "Rară Neagră, Fetească Neagră, Fetească Albă and Fetească Regală are useful local names. Viorica is a further distinctive variety to recognise."
-        ],
-        "growing": [
-          "Read the precise origin and producer before inferring growing conditions. A wine-PGI name describes a defined region, not an identical vineyard environment everywhere inside it."
-        ],
-        "cellar": [
-          "Modern Moldovan bottles include varietal wines, blends and sparkling wines. Verify the individual production method instead of assuming sweetness or Soviet-era bulk-wine style."
-        ],
-        "service": [
-          "Say Republic of Moldova clearly when confusion with Romanian Moldavia is possible. Introduce a local grape through the tasted wine, then connect it to the guest’s preferred style."
-        ]
-      },
       "water": [
         "Bistrița",
         "Bratul Chillia",
@@ -22589,8 +30203,8 @@ var FIELD_ATLAS = {
         "Yalpug"
       ],
       "file": "maps/regions-v1/country-moldova.svg",
-      "bytes": 671257,
-      "sha256": "5836901c1f12a225114daff8f7d9025d3152d2eabba1032bbb42f6e75bed2e3c"
+      "bytes": 669205,
+      "sha256": "dac5ec5e2929275bb75da97297effa3573d40628c7236e524de395727b273173"
     },
     {
       "id": "country-czechia",
@@ -22663,7 +30277,26 @@ var FIELD_ATLAS = {
           "lon": 14.13,
           "lat": 50.53,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "Mikulov, Znojmo, Velké Pavlovice and Slovácko form distinct Moravian study areas. Bohemian vineyards are farther north; local slopes and exposure still matter."
+        ],
+        "grapes": [
+          "Recognise Veltlínské zelené as Grüner Veltliner, Ryzlink rýnský as Riesling and Ryzlink vlašský as Welschriesling. These are not interchangeable names for one grape."
+        ],
+        "growing": [
+          "Cool-climate ripening and harvest conditions are useful questions for the grower. Do not derive a bottle’s sweetness from the country’s northerly position."
+        ],
+        "cellar": [
+          "The country makes whites, reds, rosés and sparkling wines. Harvest-ripeness terms and the finished wine’s sweetness are separate facts to check."
+        ],
+        "service": [
+          "Translate the grape name first. Then offer a concise description of the actual wine’s acidity, fruit and texture so unfamiliar spelling does not become a barrier."
+        ]
+      },
+      "context": [
         {
           "name": "Prague",
           "lon": 14.422939,
@@ -22707,23 +30340,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "Mikulov, Znojmo, Velké Pavlovice and Slovácko form distinct Moravian study areas. Bohemian vineyards are farther north; local slopes and exposure still matter."
-        ],
-        "grapes": [
-          "Recognise Veltlínské zelené as Grüner Veltliner, Ryzlink rýnský as Riesling and Ryzlink vlašský as Welschriesling. These are not interchangeable names for one grape."
-        ],
-        "growing": [
-          "Cool-climate ripening and harvest conditions are useful questions for the grower. Do not derive a bottle’s sweetness from the country’s northerly position."
-        ],
-        "cellar": [
-          "The country makes whites, reds, rosés and sparkling wines. Harvest-ripeness terms and the finished wine’s sweetness are separate facts to check."
-        ],
-        "service": [
-          "Translate the grape name first. Then offer a concise description of the actual wine’s acidity, fruit and texture so unfamiliar spelling does not become a barrier."
-        ]
-      },
       "water": [
         "Black Elster",
         "Bóbr",
@@ -22753,8 +30369,8 @@ var FIELD_ATLAS = {
         "Úhlava"
       ],
       "file": "maps/regions-v1/country-czechia.svg",
-      "bytes": 406792,
-      "sha256": "69470f4093124b1d4bf937024df48697affb39104198411b8032035c61774668"
+      "bytes": 402711,
+      "sha256": "44426850e6f525dac9c45ec96245d1479e9f7ae22f11959a1b4943013aaf489b"
     },
     {
       "id": "country-slovakia",
@@ -22827,7 +30443,26 @@ var FIELD_ATLAS = {
           "lon": 21.68,
           "lat": 48.47,
           "kind": "study location"
-        },
+        }
+      ],
+      "notes": {
+        "terroir": [
+          "The Little Carpathian foothills are a major western reference. Eastern Tokaj sits near the Bodrog basin and Zemplín hills; national borders do not make the shared Tokaj landscape disappear."
+        ],
+        "grapes": [
+          "Frankovka is a useful red name in the Little Carpathian story. Furmint, Lipovina and Yellow Muscat are key Slovak Tokaj names."
+        ],
+        "growing": [
+          "Southern slopes and local exposure help orient vineyard sites. Distinguish a wine region from a tourist wine route: their names and boundaries need not coincide."
+        ],
+        "cellar": [
+          "Tokaj includes a tradition of sweet wines and maturation in tuff cellars, but Slovak wine as a whole is not necessarily sweet. Confirm the category on the actual bottle."
+        ],
+        "service": [
+          "State the country and exact origin, especially for Tokaj. Ask the guest’s sweetness preference before recommending a bottle whose regional name alone may be unfamiliar."
+        ]
+      },
+      "context": [
         {
           "name": "Bratislava",
           "lon": 17.116981,
@@ -22864,23 +30499,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "notes": {
-        "terroir": [
-          "The Little Carpathian foothills are a major western reference. Eastern Tokaj sits near the Bodrog basin and Zemplín hills; national borders do not make the shared Tokaj landscape disappear."
-        ],
-        "grapes": [
-          "Frankovka is a useful red name in the Little Carpathian story. Furmint, Lipovina and Yellow Muscat are key Slovak Tokaj names."
-        ],
-        "growing": [
-          "Southern slopes and local exposure help orient vineyard sites. Distinguish a wine region from a tourist wine route: their names and boundaries need not coincide."
-        ],
-        "cellar": [
-          "Tokaj includes a tradition of sweet wines and maturation in tuff cellars, but Slovak wine as a whole is not necessarily sweet. Confirm the category on the actual bottle."
-        ],
-        "service": [
-          "State the country and exact origin, especially for Tokaj. Ask the guest’s sweetness preference before recommending a bottle whose regional name alone may be unfamiliar."
-        ]
-      },
       "water": [
         "Danube",
         "Dunajec",
@@ -22903,8 +30521,8 @@ var FIELD_ATLAS = {
         "Zagyva"
       ],
       "file": "maps/regions-v1/country-slovakia.svg",
-      "bytes": 418958,
-      "sha256": "8d909f54b54496bd4db85e6877713e1cd3774150a15b547d1b129e098a4408c0"
+      "bytes": 415539,
+      "sha256": "8a7d860fc087b82421c871558712bca0eba911200d6b109fe8d35df80030a56c"
     }
   ]
 };

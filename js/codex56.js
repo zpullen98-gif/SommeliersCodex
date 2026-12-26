@@ -1369,7 +1369,7 @@ function v56Shuffle(a) {
 function v56Maps() { try { return (typeof v45Maps === 'function') ? v45Maps() : []; } catch (e) { return []; } }
 function v56MapName(m) {
   if (!m) return '';
-  if (m.type === 'region') { var a = v39Find(m.slug || m.id); if (a) return v56Str(a.name); }
+  if (m.type === 'region' && !m.part) { var a = v39Find(m.slug || m.id); if (a) return v56Str(a.name); }
   return v56Str(m.title);
 }
 /* The map's own parent: its region, else its country. */

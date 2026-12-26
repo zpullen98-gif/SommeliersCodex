@@ -1,6 +1,6 @@
 # Wave 7e: the must-show list
 
-Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 839 newly sourced, 122 of them flagged as areas, 672 headings left out. Fillers: 334 on 111 maps.
+Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 825 newly sourced, 123 of them flagged as areas, 672 headings left out. Fillers: 334 on 111 maps.
 
 ## Limits
 
@@ -16,10 +16,10 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | alsace | 28 | 10 | 18 | 2 | 0 |
 | loire | 25 | 10 | 15 | 1 | 26 |
 | burgundy | 34 | 10 | 24 | 2 | 22 |
-| beaujolais | 11 | 5 | 6 | 1 | 8 |
+| beaujolais | 10 | 5 | 5 | 1 | 8 |
 | rhone | 24 | 10 | 14 | 0 | 9 |
 | provence | 14 | 8 | 6 | 0 | 7 |
-| bordeaux | 29 | 7 | 22 | 2 | 6 |
+| bordeaux | 29 | 7 | 22 | 3 | 6 |
 | languedoc-roussillon | 28 | 10 | 18 | 3 | 9 |
 | jura (mapless) | 11 | 0 | 11 | 0 | 2 |
 | savoie (mapless) | 18 | 0 | 18 | 1 | 13 |
@@ -28,18 +28,18 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | piedmont | 21 | 10 | 11 | 3 | 5 |
 | lombardy | 10 | 5 | 5 | 2 | 7 |
 | veneto | 21 | 10 | 11 | 1 | 9 |
-| friuli | 12 | 6 | 6 | 0 | 8 |
+| friuli | 11 | 6 | 5 | 0 | 8 |
 | trentino-alto-adige | 20 | 5 | 15 | 5 | 14 |
 | tuscany | 20 | 9 | 11 | 1 | 5 |
 | umbria | 10 | 6 | 4 | 0 | 4 |
 | abruzzo | 5 | 4 | 1 | 0 | 8 |
 | campania | 14 | 9 | 5 | 3 | 7 |
-| puglia | 10 | 5 | 5 | 2 | 3 |
+| puglia | 8 | 5 | 3 | 2 | 3 |
 | sicily | 8 | 7 | 1 | 0 | 11 |
 | sardinia | 11 | 6 | 5 | 4 | 2 |
 | emilia-romagna (mapless) | 5 | 0 | 5 | 1 | 8 |
 | marche (mapless) | 10 | 0 | 10 | 0 | 3 |
-| liguria-valle-d-aosta (mapless) | 10 | 0 | 10 | 4 | 8 |
+| liguria-valle-d-aosta (mapless) | 9 | 0 | 9 | 4 | 8 |
 | lazio (mapless) | 13 | 0 | 13 | 3 | 2 |
 | calabria-basilicata (mapless) | 10 | 0 | 10 | 0 | 5 |
 | rias-baixas | 7 | 4 | 3 | 1 | 5 |
@@ -68,14 +68,14 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | ahr | 11 | 9 | 2 | 0 | 0 |
 | mosel | 26 | 10 | 16 | 0 | 7 |
 | rheingau | 22 | 9 | 13 | 0 | 0 |
-| nahe | 21 | 9 | 12 | 0 | 3 |
+| nahe | 16 | 9 | 7 | 0 | 3 |
 | rheinhessen | 17 | 8 | 9 | 1 | 5 |
 | pfalz | 19 | 10 | 9 | 1 | 6 |
 | franken | 13 | 8 | 5 | 0 | 3 |
 | wurttemberg | 14 | 10 | 4 | 0 | 7 |
 | baden | 19 | 10 | 9 | 4 | 4 |
 | mittelrhein (mapless) | 15 | 0 | 15 | 0 | 7 |
-| wachau-kamptal-kremstal | 16 | 8 | 8 | 2 | 10 |
+| wachau-kamptal-kremstal | 15 | 8 | 7 | 2 | 10 |
 | wien | 9 | 6 | 3 | 0 | 0 |
 | weinviertel | 10 | 5 | 5 | 1 | 3 |
 | burgenland | 20 | 8 | 12 | 3 | 4 |
@@ -94,7 +94,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | patagonia | 6 | 3 | 3 | 1 | 4 |
 | elqui-limari | 12 | 5 | 7 | 0 | 6 |
 | aconcagua-casablanca | 15 | 3 | 12 | 0 | 6 |
-| maipo-valley | 13 | 5 | 8 | 0 | 3 |
+| maipo-valley | 12 | 5 | 7 | 0 | 3 |
 | colchagua | 16 | 8 | 8 | 0 | 4 |
 | curico-maule | 18 | 6 | 12 | 1 | 4 |
 | itata-bio-bio | 16 | 6 | 10 | 2 | 5 |
@@ -108,7 +108,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | rutherglen | 5 | 4 | 1 | 0 | 6 |
 | tasmania | 7 | 1 | 6 | 4 | 3 |
 | gisborne | 6 | 3 | 3 | 1 | 2 |
-| hawkes-bay | 11 | 4 | 7 | 1 | 7 |
+| hawkes-bay | 10 | 4 | 6 | 1 | 7 |
 | martinborough | 4 | 3 | 1 | 0 | 4 |
 | marlborough | 12 | 8 | 4 | 1 | 8 |
 | nelson | 7 | 4 | 3 | 0 | 3 |
@@ -136,7 +136,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1496 must-s
 | goumenissa | 4 | 3 | 1 | 0 | 2 |
 | rapsani | 3 | 1 | 2 | 0 | 2 |
 | nemea | 10 | 7 | 3 | 0 | 6 |
-| mantinia | 5 | 2 | 3 | 1 | 3 |
+| mantinia | 4 | 2 | 2 | 1 | 3 |
 | santorini | 10 | 6 | 4 | 0 | 4 |
 | crete | 8 | 6 | 2 | 1 | 3 |
 | kefalonia | 3 | 1 | 2 | 1 | 4 |

@@ -11,7 +11,7 @@
 const fs=require('fs'),path=require('path'),vm=require('vm'),crypto=require('crypto');
 const root=path.resolve(__dirname,'../..'),here=f=>path.join(__dirname,f);
 const catalog=require('../atlas-v3/catalog.cjs'),windows=require('./windows.cjs'),curation=require('./must-show-curation.cjs');
-const INPUTS=['js/data-regions.js','js/data-cms.js','js/data-field-atlas.js','.scripts/atlas-regions/lesson-places.json','.scripts/atlas-regions/windows.cjs','.scripts/atlas-regions/must-show-curation.cjs','.scripts/atlas-regions/must-show.cjs',
+const INPUTS=['js/data-regions.js','js/data-cms.js','.scripts/atlas-regions/lesson-places.json','.scripts/atlas-regions/windows.cjs','.scripts/atlas-regions/must-show-curation.cjs','.scripts/atlas-regions/must-show.cjs',
  ...fs.readdirSync(path.join(root,'js/regions')).filter(f=>f.endsWith('.json')).sort().map(f=>'js/regions/'+f)];
 const inputsHash=()=>crypto.createHash('sha256').update(INPUTS.map(f=>f+'\0'+fs.readFileSync(path.join(root,f),'utf8')).join('\0')).digest('hex');
 const OUT=here('must-show.json');
@@ -109,7 +109,7 @@ const namedText={};
 for(const r of REGIONS.regions){
  const R=rec[r.slug],S=subjectFor(r),iso=SLUG_ISO[r.slug]||ISO[r.sheet];
  if(!iso)throw Error('No country for '+r.slug);
- const b=windows[r.slug]||curation.windows[r.slug];if(!b)throw Error('No window '+r.slug);
+ const b=windows[r.slug];if(!b)throw Error('No window '+r.slug);
  const ix=load(iso),has=n=>n.length>=3&&!/^\d+$/.test(n)&&(ix.main.has(n)&&ix.main.get(n).some(g=>inB(g,b))||water.has(n)&&water.get(n).some(p=>inB({lon:p[0],lat:p[1]},b)));
  const producers=new Set(JSON.stringify(R.producers||[]).match(/"name":"[^"]+"/g)?.map(x=>norm(x.slice(8,-1)))||[]);
  const cand=new Map();
@@ -137,12 +137,12 @@ for(const r of REGIONS.regions){
 }
 /* fillers: context towns nothing names and that are not the anchor city */
 const fillers={};
-for(const m of ATLAS.maps){
+for(const m of ATLAS.maps.filter(m=>!m.part)){
  const r=REGIONS.regions.find(x=>x.slug===m.id);
  const entry=r&&catalog.sheets[r.sheet].regions[r.index];
- const anchors=r?[r.name,...entry.anchors.map(a=>a.name||a.label)].map(norm):[];
+ const anchors=r?[r.name,...(entry?entry.anchors:[]).map(a=>a.name||a.label)].map(norm):[];
  const text=r?namedText[r.slug].text:Object.values(namedText).filter(t=>t.sheet===m.countryKey).map(t=>t.text).join(' ')+' '+norm(JSON.stringify([m.notes,m.summary,CMS.subjects.filter(s=>(s.map.countries||[]).includes(m.countryKey)).map(s=>s.rows)]))+' ';
- const f=m.places.filter(p=>p.kind==='town / city context'&&!text.includes(' '+norm(p.name)+' ')&&!anchors.includes(norm(p.name))).map(p=>p.name);
+ const f=m.places.concat(m.context||[]).filter(p=>p.kind==='town / city context'&&!text.includes(' '+norm(p.name)+' ')&&!anchors.includes(norm(p.name))).map(p=>p.name);
  if(f.length)fillers[m.id]=f;
 }
 fs.writeFileSync(OUT,JSON.stringify({inputs:inputsHash(),attribution:'Coordinates from GeoNames (CC BY 4.0, https://www.geonames.org/), geo.api.gouv.fr (Licence Ouverte) and Natural Earth (public domain). Points orient a reader; no boundary is implied.',regions:regionsOut,fillers},null,1)+'\n');
