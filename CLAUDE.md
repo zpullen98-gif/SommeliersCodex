@@ -129,7 +129,7 @@ boot (`?v=1`); the worker is `codex-v148`. The layer edits no earlier layer and 
 - **Two drills** on codex32's card screen: `lad:o:<id>` (Put it in order) and `lad:r:<id>` (Which rung is this row),
   a round of ten. A row's front is its name masked of the rung's words, its vintage and its list page; a front shared
   by two rungs is never dealt (`v81Shared`), and the tawny styles and the Austrian categories have no row drill
-  (their rungs are not exclusive). Answers go to `statRecord` under the `lad-` card id; codex27's house key test is
+  (their rungs are not exclusive), nor does a ladder whose rows all stand on one rung. Answers go to `statRecord` under the `lad-` card id; codex27's house key test is
   widened to `lad-`, so no level, no Court bar and no sitting card counts them. The stored level is never moved.
 - **The doors**: `#v81-atlas` on the Atlas root, `#v81-class` on the classification pages (the index, and each
   country's own ladders), `#v81-cms` under the thread Ladders and labels, `#v81-find` in Find (ladder, 1855,
