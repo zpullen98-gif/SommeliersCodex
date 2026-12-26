@@ -4,7 +4,8 @@
    OOT_SHARED names the shared folder (default ../WorldTable/static/shared beside the Codex).
 
    Each rung's line is a quotation from INTRO_CLASS (js/data-intro.js): the build stops if the words are no longer
-   there. "On our list" takes current rows only (never past rows), and only where the section and the printed name
+   there; where INTRO_CLASS is wrong or silent on a rung, the line says what a source says and names it ("said"),
+   and REPORT.md lists it. "On our list" takes current rows only (never past rows), and only where the section and the printed name
    settle the rung; LIST_DRILLS (js/data-list-drills.js) and the drills' corrections.json are reused. A rung marked
    aside is shown but never ordered. A card whose front would carry two answers is not dealt. --check exits 1 when
    js/data-ladders.js is stale. js/data-ladders.js is generated and never edited by hand. */
@@ -37,6 +38,8 @@ const since = (v, y) => year(v) === null || year(v) >= y;
 const bdx = (cls, growth) => drills.bordeaux.filter((c) => c.classification === cls && c.growth === growth).map((c) => c.i);
 const bur = (level) => drills.burgundy.filter((c) => c.level === level).map((c) => c.i);
 const ger = (test) => drills.germany.filter(test).map((c) => c.i);
+/* a GG from an estate not found on the VDP's member list does not settle the VDP rung */
+const NOT_VDP = /Max Ferdinand Richter/;
 const pra = (p) => ger((c) => c.praedikat === p);
 
 /* Saint-Émilion below the premiers: the whole name on the 2022 Grand Cru Classé roster */
@@ -63,12 +66,14 @@ const austria = (s) => /Austria/.test(s);
 const country = (c) => intro.cls.find((x) => x.name === c) || fail('no country ' + c);
 function quote(cty, spec) {
   const [kind, key, words] = spec;
+  if (kind === 'said') return { line: key, from: words };
   const c = country(cty);
   if (kind === 'pyramid') { const r = c.pyramid.find((x) => x.t === key) || fail(cty + ' pyramid: no ' + key); return { line: r.d, from: 'INTRO_CLASS ' + cty + ', pyramid "' + key + '"' }; }
   const box = kind === 'systems' ? c.systems.find((x) => x.n === key) : kind === 'aging' ? c.aging.find((x) => x.t === key) : { d: c[kind] };
   if (!box || !box.d || !box.d.includes(words)) fail(cty + ' ' + kind + ' ' + key + ': the words are gone: ' + words);
   return { line: words, from: 'INTRO_CLASS ' + cty + ', ' + kind + (key ? ' "' + key + '"' : '') };
 }
+const SAID = (line, from) => ['said', line, from];
 const R = (label, q, ids, extra) => Object.assign({ label, q, ids: ids || [] }, extra);
 const P = (label, t, ids, extra) => R(label, ['pyramid', t], ids, extra);
 const L = (id, name, cty, basis, sources, rungs, note) => ({ id, name, cty, basis, sources, rungs, note });
@@ -86,11 +91,11 @@ const LADDERS = [
     growth('Quatrième Cru (fourth growth)', 'fourth growth', 'ranked into FIVE growths, Premier to Cinquième Cru'),
     growth('Cinquième Cru (fifth growth)', 'fifth growth', 'ranked into FIVE growths, Premier to Cinquième Cru')]),
   L('1855-sauternes', '1855: Sauternes and Barsac', 'France', 'the classes of 1855', S('bordeaux-1855-sweet'),
-    [['Premier Cru Supérieur', "Premier Cru Supérieur (d'Yquem)"], ['Premier Cru', 'above Premiers and Deuxièmes Crus'], ['Deuxième Cru', 'Premiers and Deuxièmes Crus']]
+    [['Premier Cru Supérieur', "Premier Cru Supérieur (d'Yquem)"], ['Premier Cru', 'Premiers and Deuxièmes Crus'], ['Deuxième Cru', 'Premiers and Deuxièmes Crus']]
       .map(([k, words]) => R(k, ['systems', B1855, words], bdx('bordeaux-1855-sweet', k)))),
   L('saint-emilion', 'Saint-Émilion', 'France', 'the ranks of the classification, 2022 edition', S('saint-emilion-2022').concat(S('saint-emilion-gcc')), [
     R('Premier Grand Cru Classé A', ['systems', SE, 'Premier Grand Cru Classé A'], bdx('saint-emilion-2022', 'Premier Grand Cru Classé A')),
-    R('Premier Grand Cru Classé (B)', ['systems', SE, 'then B'], bdx('saint-emilion-2022', 'Premier Grand Cru Classé')),
+    R('Premier Grand Cru Classé', SAID('The second rank, called Premier Grand Cru Classé; the 2022 edition adds no B.', 'the 2022 classification (Conseil des Vins de Saint-Émilion)'), bdx('saint-emilion-2022', 'Premier Grand Cru Classé')),
     R('Grand Cru Classé', ['systems', SE, 'then Grand Cru Classé'], gcc),
     R('Grand Cru', ['systems', SE, "plain 'Grand Cru' (the broad entry tier)"], plainGrandCru)]),
   L('burgundy', 'Burgundy', 'France', 'the rank of the vineyard or place', S('burgundy-grand-cru'), [
@@ -100,7 +105,8 @@ const LADDERS = [
     R('Regional', ['systems', 'Burgundy', 'Regional (Bourgogne)'], bur('regional'))]),
   L('champagne-echelle', 'Champagne: the Échelle des Crus', 'France', 'the rank of the village', S('champagne'),
     ['Grand Cru', 'Premier Cru'].map((k) => R(k, ['systems', 'Champagne: Échelle des Crus', 'Grand Cru and Premier Cru rank whole VILLAGES (communes)'],
-      rows((s, n) => champ(s) && (k === 'Grand Cru' ? /\bGrand Cru\b/i : /\b(Premier|1er) Cru\b/i).test(n))))),
+      rows((s, n) => champ(s) && (k === 'Grand Cru' ? /\bGrand Cru\b/i : /\b(Premier|1er) Cru\b/i).test(n)))),
+    'The percentage scale behind these ranks no longer sets grape prices; the Grand Cru and Premier Cru village titles remain.'),
   L('france-origin', 'France: the origin tiers', 'France', 'the strictness of the origin rule', S('france'), [
     P('AOC / AOP', 'AOC / AOP'), P('IGP (Vin de Pays)', 'IGP (Vin de Pays)'), P('Vin de France', 'Vin de France', rows((s, n) => has(n, 'Vin de France')))]),
   L('german-praedikat', 'Germany: the Prädikat', 'Germany', 'must weight at harvest, not sweetness', S('german-praedikat').concat(S('eiswein')),
@@ -108,8 +114,8 @@ const LADDERS = [
       .map(([k, words]) => R(k, ['pyramid', 'Prädikatswein (by ripeness)'], pra(k), { words }))
       .concat([R('Eiswein', ['systems', 'Prädikat ladder (ripeness)', 'BA, Eiswein and TBA are always sweet, nobly-concentrated dessert wines'], pra('Eiswein'), { aside: true })]),
     'Eiswein stands beside the ladder: it must reach at least the must weight of Beerenauslese, so it is not a step between it and Trockenbeerenauslese.'),
-  L('vdp', 'Germany: the VDP pyramid', 'Germany', 'the rank of the vineyard or place, VDP members', [S('german-praedikat')[0]],
-    [['Grosse Lage', 'Grosse Lage (top vineyard)', ger((c) => c.dry === 'Grosses Gewächs')], ['Erste Lage', 'Erste Lage (premier vineyard)'], ['Ortswein', 'Ortswein (village)'], ['Gutswein', 'Gutswein (estate)']]
+  L('vdp', 'Germany: the VDP pyramid', 'Germany', 'the rank of the vineyard or place, VDP members', [S('german-praedikat')[0]].concat(S('vdp')),
+    [['Grosse Lage', 'Grosse Lage (top vineyard)', ger((c) => c.dry === 'Grosses Gewächs').filter((i) => !NOT_VDP.test(byIndex.get(i)[3]))], ['Erste Lage', 'Erste Lage (premier vineyard)'], ['Ortswein', 'Ortswein (village)'], ['Gutswein', 'Gutswein (estate)']]
       .map(([k, words, ids]) => R(k, ['systems', 'VDP pyramid (top growers)', words], ids))),
   L('italy', 'Italy: DOCG to Vino', 'Italy', 'the legal tier, which is not a verdict on the bottle', S('italy'), [
     P('DOCG', 'DOCG', rows((s, n, v) => italy(s) && since(v, 1981) && (/Piedmont ~ (Barolo|Barbaresco)$/.test(s) || /\b(Brunello di Montalcino|Chianti|Taurasi|Gattinara|Valtellina Superiore)\b/.test(n) || (/\bAmarone\b/.test(n) && since(v, 2010))))),
@@ -131,13 +137,14 @@ const LADDERS = [
     R('Ruby', ['systems', PORTR, 'Ruby'], []),
     R('Crusted', ['systems', PORTR, 'Crusted'], rows((s, n) => port(s) && /\bCrusted\b/.test(n)), { aside: true })],
     'Crusted stands beside the ladder: the IVDP ascending list does not place it.'),
-  L('port-tawny', 'Port: the tawny family', 'Portugal', 'the order the IVDP and the Codex list the styles, plain Tawny first', S('port'), [
+  L('port-tawny', 'Port: the tawny family', 'Portugal', 'the styles as the IVDP lists them, which is not a ranking', S('port'), [
     R('Colheita', ['systems', PORTT, 'Colheita (a single-vintage tawny aged in wood)'], rows((s, n) => port(s) && /\bColheita\b/.test(n))),
     R('Aged Tawny (10 / 20 / 30 / 40 Year)', ['systems', PORTT, 'Aged Tawny with an indication of age (10 / 20 / 30 / 40 Year)'], rows((s, n) => port(s) && /\b[1-4]0 Year/i.test(n))),
     R('Reserve Tawny', ['systems', PORTT, 'Reserve Tawny'], rows((s, n) => port(s) && /Reserve Tawny|Tawny Reserve/i.test(n))),
-    R('Tawny', ['systems', PORTT, 'Tawny'], [])]),
+    R('Tawny', ['systems', PORTT, 'Tawny'], [])],
+    'No order card: the IVDP does not call this list an order of rank, and a Colheita is a single year rather than a step above an aged tawny.'),
   L('austria', 'Austria: the pyramid', 'Austria', 'the legal quality categories', S('austria'), [
-    P('Prädikatswein (sweet)', 'Prädikatswein (sweet)', rows((s, n) => austria(s) && /\b(Spätlese|Auslese|Beerenauslese|Trockenbeerenauslese|Eiswein)\b/.test(n))),
+    R('Prädikatswein (sweet)', ['pyramid', 'Prädikatswein (sweet)'], rows((s, n) => austria(s) && /\b(Spätlese|Auslese|Beerenauslese|Trockenbeerenauslese|Eiswein)\b/.test(n)), { words: 'Ripeness ladder like Germany' }),
     P('Qualitätswein', 'Qualitätswein'), P('Landwein', 'Landwein'), P('Wein', 'Wein')]),
   L('austria-dac', 'Austria: the DAC tiers', 'Austria', 'how narrow the origin is', S('dac'),
     [['Riedenwein', "Riedenwein (single vineyard / 'Ried')", rows((s, n) => austria(s) && /\bRied\b/.test(n))], ['Ortswein', 'Ortswein (village)'], ['Gebietswein', 'Gebietswein (region)']]
@@ -147,15 +154,18 @@ const LADDERS = [
       .map(([k, words]) => R(k, ['systems', 'Wachau: Vinea Wachau tiers', words], rows((s, n) => austria(s) && has(n, k))))),
   L('us', 'United States: the appellations', 'United States', 'how narrow the origin is, not quality', S('us'), [
     P('AVA', 'AVA (American Viticultural Area)', rows((s) => /United States .*Napa Valley/.test(s)), { noCards: true }),
-    P('County / State', 'County / State appellation'), P('American (multi-state)', 'American (multi-state)')]),
+    P('County / State', 'County / State appellation'),
+    R('American (the whole country)', SAID("'American' names the whole country, the broadest appellation.", 'TTB, appellations of origin, and 27 CFR 4.25'))],
+    'A multi-state appellation (two or three contiguous states) is narrower than American and is named for its states.'),
   L('australia', 'Australia: the GIs', 'Australia', 'how narrow the origin is, not quality', S('australia'),
     [['Region', 'GI: Region'], ['Zone', 'GI: Zone'], ['State / South Eastern Australia', "GI: State / 'South Eastern Australia'"]].map(([k, t]) => P(k, t))),
   L('south-africa', 'South Africa: Wine of Origin', 'South Africa', 'how narrow the origin is, smallest first', S('south-africa'),
     ['Ward', 'District', 'Region', 'Geographical Unit'].map((k) => P(k, k))),
   L('argentina', 'Argentina: the origin tiers', 'Argentina', 'the legal categories of origin', S('argentina'),
-    ['DOC', 'IG (Indicación Geográfica)', 'Wines without IG'].map((k) => P(k, k))),
+    ['DOC', 'IG (Indicación Geográfica)'].map((k) => P(k, k)).concat([R('IP (Indicación de Procedencia)',
+      SAID('Reserved for table wines and regional wines.', 'Ley 25.163, articles 2 and 3'))])),
   L('chile', 'Chile: the DO', 'Chile', 'how narrow the origin is', S('chile'),
-    [['Valley / Sub-region', 'DO: Valley/Sub-region'], ['Region', 'DO: Region'], ['Without DO', 'Without DO']].map(([k, t]) => P(k, t)))
+    [['Valley (sub-region or zone)', 'DO: Valley/Sub-region'], ['Region', 'DO: Region'], ['Without DO', 'Without DO']].map(([k, t]) => P(k, t)))
 ];
 
 /* ---- the trap questions, attached by hand: index, the question's opening, ladder (null: under its country) ---- */
@@ -168,6 +178,7 @@ if (!fs.existsSync(KEYS_FILE)) fs.writeFileSync(KEYS_FILE, JSON.stringify(keys) 
 if (JSON.stringify(read(KEYS_FILE)) !== JSON.stringify(keys)) fail('the trap questions have changed: check the hand map TRAPS, then delete trap-keys.json');
 
 /* ---- assemble ---- */
+const NO_ORDER = new Set(['port-tawny']);
 const out = { meta: { list: list.readOn }, ladders: [], unattached: {}, cards: { order: [], row: [] } };
 const dropped = [];
 for (const l of LADDERS) {
@@ -182,10 +193,12 @@ for (const l of LADDERS) {
   });
   const traps = Object.entries(TRAPS).filter(([, id]) => id === l.id).map(([n]) => ({ q: Number(n), key: keys[n] }));
   traps.forEach((t) => { if (intro.traps[t.q].cty !== l.cty) fail('trap ' + t.q + ' is not ' + l.cty); });
-  const o = { id: l.id, name: l.name, cty: l.cty, basis: l.basis, sources: l.sources, rungs, traps };
+  const sources = l.sources.filter((x, n) => l.sources.findIndex((y) => y.url === x.url) === n);
+  const o = { id: l.id, name: l.name, cty: l.cty, basis: l.basis, sources, rungs, traps };
+  if (NO_ORDER.has(l.id)) o.ordered = false;
   if (l.note) o.note = l.note;
   out.ladders.push(o);
-  out.cards.order.push({ id: 'lad-o-' + l.id, ladder: l.id, rungs: rungs.filter((r) => !r.aside).map((r) => r.label) });
+  if (!NO_ORDER.has(l.id)) out.cards.order.push({ id: 'lad-o-' + l.id, ladder: l.id, rungs: rungs.filter((r) => !r.aside).map((r) => r.label) });
   const front = (w) => fold(w.name) + '|' + w.vintage + '|' + byIndex.get(w.i)[1];
   /* one front (name, vintage and list page) with two rungs, or one row on two rungs: never dealt */
   const fronts = new Map(), seenRow = new Map();
