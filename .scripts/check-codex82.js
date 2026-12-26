@@ -258,7 +258,7 @@ async function run(over, parts, shots) {
     for (let i = 0; i < 4; i++) {
       await P.evaluate((k) => { const c = document.querySelectorAll('.v82-sheets [data-v55="choose"]')[k]; if (c) c.click(); }, i);
       await wait(P, 400);
-      await shot(P, 'v82-burgundy-' + ['overview', 'chablis', 'cote-d-or', 'chalonnaise-maconnais'][i], '.v82-sheets', 110);
+      await shot(P, 'v82-burgundy-' + ['overview', 'chablis', 'cote-d-or', 'chalonnaise-maconnais'][i], '.v82-sheets', 230);
       await wide(P);
     }
     await P.evaluate(() => { const c = document.querySelector('.v82-sheets [data-v55="choose"]'); if (c) c.click(); });
@@ -304,7 +304,7 @@ async function run(over, parts, shots) {
       const fold = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\u2018\u2019'`]/g, '');
       v45Maps().forEach((m) => {
         const pool = v56QPlaces(m), ctx = (m.context || []).map((p) => p.name);
-        pool.forEach((q) => { const src = m.places[q.i]; if (!src || q.n !== q.i + 1 || src.name !== q.name || src.kind === a.ctx || ctx.indexOf(q.name) >= 0) out.bad.push(m.id + ': ' + q.name); });
+        pool.forEach((q) => { const src = m.places[q.i]; if (!src || q.n !== q.i + 1 || src.name !== q.name || src.kind === a.ctx || ctx.indexOf(q.name) >= 0 || fold(q.name) === fold(m.title)) out.bad.push(m.id + ': ' + q.name); });
         m.places.forEach((p, i) => { if (p.kind !== a.ctx && fold(p.name) !== fold(m.title) && !pool.some((q) => q.i === i)) out.uncovered.push(m.id + ': ' + p.name); });
       });
       const qm = v56QMaps();
