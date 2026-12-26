@@ -240,7 +240,9 @@ async function run(over, onlyStatic, shots) {
       const b = v56QPlaces(v45Map('burgundy'));
       return { maps, kinds: Object.keys(kinds), crowdedFind: crowdedFind.slice(0, 3), anyCrowded: b.some((p) => v63Crowded(p, b)) };
     });
-    check('the map quiz asks lesson towns, communes and towns only (' + quiz.maps + ' maps)', quiz.maps > 0 && quiz.kinds.every((k) => ['lesson town', 'commune', 'town'].indexOf(k) >= 0), JSON.stringify(quiz.kinds));
+    /* codex82 (wave 7e) widened the quiz from lesson towns, communes and towns to every numbered place, the
+       must-show places, but a context town; the pin moved with it. */
+    check('the map quiz asks every numbered place but a context town (' + quiz.maps + ' maps)', quiz.maps > 0 && quiz.kinds.indexOf('town / city context') < 0 && ['lesson town', 'commune', 'town'].every((k) => quiz.kinds.indexOf(k) >= 0), JSON.stringify(quiz.kinds));
     check('a place whose dot sits within 24 px of another\'s is asked by name, never to be found', quiz.anyCrowded && quiz.crowdedFind.length === 0, JSON.stringify(quiz));
 
     /* ---------- A8. the course ---------- */
@@ -463,7 +465,7 @@ const MUTATIONS = [
   ['the restaurant\'s own page again', L63, "    if (key === 'bottleNone') {", "    if (key === 'bottleNoneX') {", 'a wine by the glass only reads', false],
   ['the Introductory rows left as not essential', L63, "      blank.textContent = v63W('introStill');", "      blank.textContent = blank.textContent;", 'the CMS rows the guide gives', false],
   ['honors left', L63, "    if (/\\bhonors\\b/.test(t)) t = t.replace(/\\bhonors\\b/g, 'honours');\n", '', 'the guide\'s misprints carry a note', false],
-  ['a study location asked', L63, "var V63_QKINDS = ['lesson town', 'commune', 'town'];", "var V63_QKINDS = ['lesson town', 'commune', 'town', 'study location', 'town / city context', 'reference place'];", 'the map quiz asks lesson towns', false],
+  ['a context town asked', 'js/codex82.js', "|| v82IsContext(p) || ", "|| ", 'the map quiz asks every numbered place', false],
   ['a crowded dot asked to be found', L63, "        if (!it || it.mode !== 'find' || !v63Crowded(it.p, all)) return;", "        if (true) return;", 'a place whose dot sits within 24 px', false],
   ['the theory subjects claiming places', L63, "var V63_THEORY = ['viticulture', 'vinification'];", "var V63_THEORY = [];", 'the course follows the Court\'s order', false],
   ['a spaced hyphen left in the Court\'s rows', L63, "  t = t.replace(/\\s+-\\s+/g, ', ');\n", '', 'the Court\'s rows on Grapes', false],
