@@ -77,3 +77,12 @@ A rung line quotes `INTRO_CLASS` unless marked here; the marked ones say what th
 ## Sources to weigh
 
 Several rung sources are Wikipedia. The Austria second source (Wine-Searcher) was seen as a search result only. The Berry Bros. & Rudd ageing page and the Decanter pages on Port and Italy did not rank clearly or did not load; each ladder has another source that does.
+
+## The layer (codex81)
+
+`js/codex81.js` draws the file at `#/v/ladders` and `#/v/ladder/<id>`; its gate is `.scripts/check-codex81.js`.
+
+- Trap count: the file holds 16 traps on ladders and 18 under their countries (34 in all), not 17 and 17.
+- No row drill for the Port tawny styles (not ranked) or the Austrian pyramid (a Prädikatswein is a Qualitätswein in Austrian law, so a row could stand on two rungs). Their rows are still shown. 1211 row cards are dealt: four German rows are held back because, masked of the Prädikat, their front matches a row on another rung.
+- A row's front masks the words that name its rung (1er Cru Classé, Grand Cru, Spätlese, DOCG, Reserva and the like); the list page stays whole, so a Burgundy grand cru page or a Barolo page still gives the rung away.
+- Saint-Émilion: the A and the plain Premier Grand Cru Classé are dealt as two exclusive ranks, as the 2022 edition prints them.
