@@ -150,7 +150,7 @@ async function run(over, parts, shots) {
   if (want('data')) {
     const ref = JSON.parse(read('.scripts/drills/reference.json')), map = JSON.parse(read('.scripts/drills/corrections.json'));
     const b = buildDrills(read);
-    check('every rank and style spelling on a drilled row is in the hand map: the build names none it does not know', b.status === 0 && !/unknown forms used/.test(b.said), b.said.split('\n').slice(0, 3).join(' | '));
+    check('every rank and style spelling on a drilled row is in the hand map: the build names none it does not know, on any Burgundy, Bordeaux or German row', b.status === 0 && !/unknown forms used/.test(b.said) && /\nUNKNOWN\n*$/.test('\n' + b.said.replace(/\s+$/, '')), b.said.split('\n').filter((l) => /unknown|"/i.test(l)).slice(0, 3).join(' | '));
     check('the answer file is the build\'s own: build-list-drills, run on the list, writes the served bytes', b.text && b.text === read('js/data-list-drills.js'), b.status ? 'build failed' : 'stale');
     readCards(LD, ref, map, 'served', check);
     let LB = null; try { LB = b.text ? load(b.text, 'LIST_DRILLS') : null; } catch (e) { LB = null; }
@@ -199,6 +199,7 @@ async function run(over, parts, shots) {
       const before = steps.map((s) => JSON.stringify(ST.q[qKey({ id: id + '-' + s })] || null));
       for (const s of steps) {
         const f = document.getElementById('v32-face');
+        if (!f) break;
         const opts = [...f.querySelectorAll('[data-v80="pick"]')].map((b) => b.getAttribute('data-val'));
         const right = ANS(deck, c, s);
         out.wide = Math.max(out.wide, document.documentElement.scrollWidth);
@@ -209,6 +210,7 @@ async function run(over, parts, shots) {
         b.click(); await wait(60);
       }
       const back = document.getElementById('v32-face');
+      if (!back) { out.cards.push(rec); break; }
       out.wide = Math.max(out.wide, document.documentElement.scrollWidth);
       const line = back.querySelector('.v80-line'), refs = back.querySelector('.v80-refs');
       rec.ok = back.getAttribute('data-ok');
@@ -221,9 +223,10 @@ async function run(over, parts, shots) {
       rec.c = c;
       out.cards.push(rec);
       if (a.keep && k === a.plan.length-1) break;
-      document.getElementById('v80-next').click(); await wait(80);
+      const nx = document.getElementById('v80-next'); if (!nx) break;
+      nx.click(); await wait(80);
     }
-    out.left = S._v32run.deck.length;
+    out.left = S._v32run ? S._v32run.deck.length : -1;
     return out;
   }, { ANSWERS, STEPS, plan: plan.picks, keep: !!plan.keep });
   const cardOk = (r, want) => r && r.c && r.ok === String(want) && r.answers.every((x) => x === String(want)) && r.recs.every((x) => x === (want ? '1:0' : '0:1')) && r.steps.every((s) => s.own && s.distinct && s.rights === 1 && s.opts.length >= 2 && !s.flip && s.shown === s.step);
@@ -307,10 +310,14 @@ async function run(over, parts, shots) {
       const w = ['burgundy', 'bordeaux', 'germany'].map((d) => LIST_DRILLS[d]).reduce((a, x) => a.concat(x), []).find((x) => { const u = document.createElement('div'); u.innerHTML = v80DoorsHtml(x); return !!u.querySelector('[data-door="wine"]'); });
       const u = document.createElement('div'); u.innerHTML = v80DoorsHtml(w); document.body.appendChild(u);
       u.querySelector('[data-door="wine"]').click(); await new Promise((r) => setTimeout(r, 400)); u.remove();
-      return { vertical: v, wine: S.view, had: !!b };
+      const pw = v28House().wines.find((x) => v79Past(x)), rows = v79Rows(), r = rows[String(w.i)], had = r.card;
+      r.card = pw ? pw.id : had;
+      const y = document.createElement('div'); y.innerHTML = v80DoorsHtml(w);
+      r.card = had;
+      return { vertical: v, wine: S.view, had: !!b, past: pw ? !!y.querySelector('[data-door="wine"]') : null };
     }).catch((e) => ({ err: e.message }));
-    check('the answer\'s doors: its served card and its vertical where the list has one, none where it has not, each opening its page',
-      doorBad.length === 0 && nv >= 20 && nw >= 5 && doorGo.vertical && /^verticals?$/.test(doorGo.vertical) && doorGo.wine === 'cellar', ok({ doorBad: doorBad.slice(0, 3), nv, nw, doorGo }));
+    check('the answer\'s doors: its served card and its vertical where the list has one, none where it has not, each opening its page, never a past wine\'s card',
+      doorBad.length === 0 && nv >= 20 && nw >= 5 && doorGo.vertical && /^verticals?$/.test(doorGo.vertical) && doorGo.wine === 'cellar' && doorGo.past === false, ok({ doorBad: doorBad.slice(0, 3), nv, nw, doorGo }));
     /* a past row never dealt: a card planted with a past row's line */
     const pastRow = LIST.past.map((p) => p.entries).reduce((a, x) => a.concat(x), []).find((e) => /Burgundy/.test(e[1]) && !(ENT[e[0]] && ENT[e[0]][3] === e[3] && String(ENT[e[0]][4]) === String(e[4])));
     const pastDeal = await P.evaluate((e) => {
@@ -362,7 +369,7 @@ const MUTATIONS = [
   ['a wrapper added without the map', L, "if (typeof v32DeckDef === 'function') {\n  var _v80DeckDef", "if (typeof v29Close === 'function') {\n  var _v80Close = v29Close;\n  v29Close = function () { return _v80Close.apply(this, arguments); };\n}\nif (typeof v32DeckDef === 'function') {\n  var _v80DeckDef", 'the wrap map', ['static']],
   ['the edition left undocumented', 'CLAUDE.md', '## The list drills (codex80', '## List drills (codex80', 'the edition is documented', ['static']],
   ['an existing id moved', '.scripts/flagships/keys.v1.json', '"about": "Every id', '"about": "Every  id', 'no existing id moved', ['static']],
-  ['an unknown spelling used without a map entry', CR, '"GKA":"Auslese, Goldkapsel",', '', 'every rank and style spelling on a drilled row is in the hand map', ['data']],
+  ['an unknown spelling used without a map entry', CR, '  "GKA": "Auslese, Goldkapsel",\n', '', 'every rank and style spelling on a drilled row is in the hand map', ['data']],
   ['the answer file stale against its build', DT, '"price":90,"size":"750ml","bin":"34522"', '"price":95,"size":"750ml","bin":"34522"', 'the answer file is the build\'s own', ['data']],
   ['a past row dealt', DT, '  burgundy: [\n', '  burgundy: [\n    {"id":"ld-0000000000","i":707,"name":"Sylvaine & Alain Normand","vintage":"2022","price":60,"size":"750ml","bin":"22221","level":"regional","villages":[],"region":"Bourgogne","ref":"burgundy-grand-cru"},\n', 'no past row dealt (served)', ['data']],
   ['the build dealing past rows', BT, '\nfor (const e of list.entries) {', '\nfor (const e of list.entries.concat([].concat.apply([], list.past.map((p) => p.entries.map((x) => [x[0] + 100000].concat(x.slice(1))))))) {', 'no past row dealt (built)', ['data']],
@@ -373,10 +380,11 @@ const MUTATIONS = [
   ['the build trusting a printed rank', BT, "  if (bad) { report.mismatches.push(", "  if (bad && false) { report.mismatches.push(", 'every growth the roster\'s (built)', ['data']],
   ['a Pr\u00e4dikat out of order', DT, '"praedikat":"Kabinett","place":1', '"praedikat":"Kabinett","place":2', 'every Pr\u00e4dikat in its order (served)', ['data']],
   ['the order itself swapped', DT, '"order":["Kabinett","Sp\u00e4tlese"', '"order":["Sp\u00e4tlese","Kabinett"', 'every Pr\u00e4dikat in its order (served)', ['data']],
+  ['the build placing a Pr\u00e4dikat out of order', BT, 'place: level ? ORDER.indexOf(level) + 1 : null', 'place: level ? ORDER.indexOf(level) + 2 : null', 'every Pr\u00e4dikat in its order (built)', ['data']],
   ['a drill card id re-minted', DT, '"id":"ld-5eced7c554"', '"id":"ld-5eced7c555"', 'every drill card id its row\'s own (served)', ['data']],
   ['the build minting ids from the price', BT, "update(JSON.stringify([section, bin, name, vintage]))", "update(JSON.stringify([section, bin, name, vintage, price]))", 'every drill card id its row\'s own (built)', ['data']],
   ['a door left off the full list', L, "  if (S.view === 'fulllist') { try { v80PageDoors(root, 'v80-list', '#v79-list-door'); } catch (e) { } }", '', 'the doors', ['page']],
-  ['the German regions without their door', L, "nahe: 'germany', pfalz", "nahe: 'germany', pfalzx", 'the doors', ['page']],
+  ['the German regions without their door', L, "mosel: 'germany',", "moselx: 'germany',", 'the doors', ['page']],
   ['Back leaving for the full list', L, "return V80_FROM ? { view: V80_FROM.view, arg: V80_FROM.arg } : { view: 'fulllist' };", "return { view: 'fulllist' };", 'the doors', ['page']],
   ['a choice from outside the deck', L, "  var pool = v80Pool(card.deck, step).filter(", "  var pool = ['Pauillac', 'Kabinett', 'Margaux'].concat(v80Pool(card.deck, step)).filter(", 'the choices are the deck\'s own answers', ['page']],
   ['the Flip button left on', L, "      html = html.replace(/<div class=\"v28-grade v32-ctrl\"><button type=\"button\" class=\"btn gold\" data-v32=\"flip\">[^<]*<\\/button><\\/div>/, '');\n", '', 'the choices are the deck\'s own answers', ['page']],
@@ -390,7 +398,7 @@ const MUTATIONS = [
   ['a past row dealt by the layer', L, "  var rows = v80Rows();\n  if (!rows) return true;", "  var rows = null;\n  if (!rows) return true;", 'a past row is never dealt', ['page']],
   ['a drill grade counted toward a Court bar', L, "  var id = card.id + '-' + step;\n", "  var id = card.id + '-' + step;\n  if (typeof v70Push === 'function') v70Push('glasses', { d: '2026-12-26', ok: ok ? 1 : 0, all: 1, colour: 'red' });\n", 'a drill grade counts toward no Court bar', ['page']],
   ['the house drill rule not widened', L, "  v27IsHouseKey = function (k) { return v80IsHouseId(k) || _v80IsHouseKey.apply(this, arguments); };", "  v27IsHouseKey = function (k) { return _v80IsHouseKey.apply(this, arguments); };", 'a drill grade counts toward no Court bar', ['page']],
-  ['the stored level moved', L, "function v80Click(ev) {\n  var t = ev && ev.target;", "function v80Click(ev) {\n  if (typeof applyLevel === 'function') applyLevel('certified', true);\n  var t = ev && ev.target;", 'over the walk the stored level never moved', ['page']],
+  ['the stored level moved', L, "  var cards = v80Round(deck);", "  if (typeof applyLevel === 'function') applyLevel('certified', true);\n  var cards = v80Round(deck);", 'over the walk the stored level never moved', ['page']],
   ['a page error', L, "function v80Click(ev) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v80Click(ev) {", 'no page error on the walk', ['page']]
 ];
 
