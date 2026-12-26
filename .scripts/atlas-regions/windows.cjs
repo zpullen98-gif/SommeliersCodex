@@ -63,7 +63,7 @@ module.exports = {
   jura:[5.3,46.3,6.2,47.3], savoie:[5.6,45.4,7.1,46.45], 'south-west-france':[-1.6,42.9,2.9,45.2], corsica:[8.4,41.3,9.7,43.1],
   'emilia-romagna':[9.2,43.7,12.8,45.15], marche:[12.2,42.7,13.95,44], 'liguria-valle-d-aosta':[6.8,43.75,10.1,46], lazio:[11.4,40.8,14.05,42.85],
   'calabria-basilicata':[15.3,37.9,17.2,41.15], 'canary-islands':[-18.2,27.6,-13.3,29.5], txakoli:[-3.45,42.9,-2,43.45], 'ribeiro-ribeira-sacra':[-8.35,42.1,-7.2,42.8],
-  mittelrhein:[7.1,49.95,7.95,50.75], virginia:[-80.5,37,-77,39.5],
+  mittelrhein:[7.1,49.95,7.95,50.75], virginia:[-80.7,36.6,-77,39.5],
   'burgundy-chablis':[3.4,47.4,4.15,48.05], 'burgundy-cote-d-or':[4.55,46.85,5.15,47.35],
   'burgundy-chalonnaise-maconnais':[4.4,46.2,5.05,46.95],
   nemea:[22.1,37.4,23,38.2], mantinia:[21.9,37.2,22.9,38],

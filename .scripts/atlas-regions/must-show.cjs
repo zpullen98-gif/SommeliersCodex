@@ -126,9 +126,10 @@ for(const r of REGIONS.regions){
  const places=[],leftOut=[];
  for(const c of cand.values()){
   const fromRecord=c.named.some(w=>w.startsWith('record'));
-  const at=locate(c.name,r.slug,iso,b);
+  const left=((curation.leave||{})[r.slug]||{})[c.name];
+  const at=left?{why:left}:locate(c.name,r.slug,iso,b);
   const named=fromRecord?c.named:c.named.slice(0,3);
-  if(at.why){if(c.heading)leftOut.push({name:c.name,named,why:at.why,...(c.parent?{area:true}:{})});continue;}
+  if(at.why){if(c.heading||left)leftOut.push({name:c.name,named,why:at.why,...(c.parent?{area:true}:{})});continue;}
   const area=isArea(at.kind)||(curation.areas[r.slug]||[]).includes(c.name);
   places.push({name:c.name,region:r.slug,named,lon:at.lon,lat:at.lat,kind:at.kind,source:at.source,url:at.url,...(area?{area:true}:{})});
  }
@@ -149,14 +150,14 @@ fs.writeFileSync(OUT,JSON.stringify({inputs:inputsHash(),attribution:'Coordinate
 const sum=f=>regionsOut.reduce((n,r)=>n+f(r),0),reuse=p=>p.source.startsWith('lesson-places');
 const nf=Object.values(fillers).reduce((n,a)=>n+a.length,0);
 const rows=regionsOut.map(r=>`| ${r.slug}${r.mapless?' (mapless)':''} | ${r.places.length} | ${r.places.filter(reuse).length} | ${r.places.filter(p=>!reuse(p)).length} | ${r.places.filter(p=>p.area).length} | ${r.leftOut.length} |`);
-const left=regionsOut.filter(r=>r.leftOut.length).map(r=>`- ${r.slug}: ${r.leftOut.map(l=>l.name+(l.why.startsWith('several')?' (several of this name)':'')).join('; ')}`);
+const left=regionsOut.filter(r=>r.leftOut.length).map(r=>`- ${r.slug}: ${r.leftOut.map(l=>l.name+(l.why.startsWith('no gazetteer')?'':l.why.startsWith('several')?' (several of this name)':' ('+l.why+')')).join('; ')}`);
 fs.writeFileSync(here('REPORT-7e.md'),`# Wave 7e: the must-show list
 
 Built by must-show.cjs into must-show.json. Totals over ${regionsOut.length} regions: ${sum(r=>r.places.length)} must-show entries (a place counts once in each region that names it), ${sum(r=>r.places.filter(reuse).length)} matched to an existing lesson-places coordinate, ${sum(r=>r.places.filter(p=>!reuse(p)).length)} newly sourced, ${sum(r=>r.places.filter(p=>p.area).length)} of them flagged as areas, ${sum(r=>r.leftOut.length)} headings left out. Fillers: ${nf} on ${Object.keys(fillers).length} maps.
 
 ## Limits
 
-- Left out lists region record headings only: those are places by design. A capitalised phrase in a row or a say list that matches no gazetteer point cannot be told from a grape, style or producer, so it is not listed.
+- Left out lists region record headings (places by design), and names from must-show-curation.cjs whose only point is not the place meant, with the reason. A capitalised phrase in a row or a say list that matches no gazetteer point cannot be told from a grape, style or producer, so it is not listed.
 - Headings left out are mostly districts, appellations and vineyards with no gazetteer point of that name; none was given a guessed coordinate.
 - A match by name is not proof of the sense meant. The names were read once and the homonyms put in must-show-curation.cjs; check a dot again when it is drawn.
 - Rows are those of the one Court subject codex69 draws for a region. A shared subject's place goes to each region whose window holds it.

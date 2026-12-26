@@ -1,5 +1,5 @@
 {
- "inputs": "2d1e3aaa4b666ba280ed630f11743da71eb7c4272940a8b6cca903972a596ee9",
+ "inputs": "d7cc27cfbab0e7bb53f013f58cd25397cae5dbf88c6bb9d9caff76cfb0bbb8ca",
  "attribution": "Coordinates from GeoNames (CC BY 4.0, https://www.geonames.org/), geo.api.gouv.fr (Licence Ouverte) and Natural Earth (public domain). Points orient a reader; no boundary is implied.",
  "regions": [
   {
@@ -2084,18 +2084,6 @@
      "url": "https://www.geonames.org/3018306/"
     },
     {
-     "name": "Givry",
-     "region": "beaujolais",
-     "named": [
-      "row certified: Wine Law / Appellation/ Classification"
-     ],
-     "lon": 4.38402,
-     "lat": 46.41421,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/12313984/"
-    },
-    {
      "name": "Juliénas",
      "region": "beaujolais",
      "named": [
@@ -2218,6 +2206,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Givry",
+     "named": [
+      "row certified: Wine Law / Appellation/ Classification"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -4051,18 +4046,6 @@
      "url": "https://geo.api.gouv.fr/communes/74166"
     },
     {
-     "name": "Monterminod",
-     "region": "savoie",
-     "named": [
-      "record places"
-     ],
-     "lon": 5.8549,
-     "lat": 45.65362,
-     "kind": "town or village",
-     "source": "GeoNames (alternative name)",
-     "url": "https://www.geonames.org/3005081/"
-    },
-    {
      "name": "Montmélian",
      "region": "savoie",
      "named": [
@@ -4199,6 +4182,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Monterminod",
+     "named": [
+      "record places"
+     ],
+     "why": "only an alternative name on another town"
     },
     {
      "name": "Combe de Savoie",
@@ -5169,18 +5159,6 @@
      "url": "https://www.geonames.org/3166397/"
     },
     {
-     "name": "Sorbara",
-     "region": "lombardy",
-     "named": [
-      "row certified: Wine Law/Appellations: DOC and DOCGs"
-     ],
-     "lon": 10.3877,
-     "lat": 45.20099,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8956279/"
-    },
-    {
      "name": "Valtellina",
      "region": "lombardy",
      "named": [
@@ -5246,6 +5224,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Sorbara",
+     "named": [
+      "row certified: Wine Law/Appellations: DOC and DOCGs"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -5357,18 +5342,6 @@
      "kind": "town or village",
      "source": "lesson-places (GeoNames)",
      "url": "https://www.geonames.org/6535581/"
-    },
-    {
-     "name": "Isonzo",
-     "region": "veneto",
-     "named": [
-      "row certified: Wine Law / Appellations: DOCGs/DOCs"
-     ],
-     "lon": 12.316,
-     "lat": 45.62661,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8957173/"
     },
     {
      "name": "Lison",
@@ -5593,6 +5566,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Isonzo",
+     "named": [
+      "row certified: Wine Law / Appellations: DOCGs/DOCs"
+     ],
+     "why": "meant as a river or its zone; the only point is a locality"
     }
    ]
   },
@@ -5630,13 +5610,14 @@
      "name": "Cividale",
      "region": "friuli",
      "named": [
-      "record say"
+      "record say",
+      "record places"
      ],
-     "lon": 12.7662,
-     "lat": 45.86086,
+     "lon": 13.42861,
+     "lat": 46.09019,
      "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8977899/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/3178605/"
     },
     {
      "name": "Conegliano",
@@ -5905,18 +5886,6 @@
      "url": "https://www.geonames.org/6534997/"
     },
     {
-     "name": "Isonzo",
-     "region": "trentino-alto-adige",
-     "named": [
-      "row certified: Wine Law / Appellations: DOCGs/DOCs"
-     ],
-     "lon": 12.316,
-     "lat": 45.62661,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8957173/"
-    },
-    {
      "name": "Magrè",
      "region": "trentino-alto-adige",
      "named": [
@@ -6033,18 +6002,6 @@
      "area": true
     },
     {
-     "name": "Verona",
-     "region": "trentino-alto-adige",
-     "named": [
-      "row intro: Geography: Location"
-     ],
-     "lon": 12.54597,
-     "lat": 45.65902,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8976724/"
-    },
-    {
      "name": "Vinschgau",
      "region": "trentino-alto-adige",
      "named": [
@@ -6159,6 +6116,20 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Verona",
+     "named": [
+      "row intro: Geography: Location"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
+    },
+    {
+     "name": "Isonzo",
+     "named": [
+      "row certified: Wine Law / Appellations: DOCGs/DOCs"
+     ],
+     "why": "meant as a river or its zone; the only point is a locality"
     }
    ]
   },
@@ -8061,19 +8032,6 @@
      "url": "https://www.geonames.org/3173914/"
     },
     {
-     "name": "Montefalco",
-     "region": "lazio",
-     "named": [
-      "row intro: Geography: Appellation",
-      "row certified: Service of Beverage"
-     ],
-     "lon": 12.10779,
-     "lat": 42.36673,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/8967899/"
-    },
-    {
      "name": "Montefiascone",
      "region": "lazio",
      "named": [
@@ -8140,6 +8098,14 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Montefalco",
+     "named": [
+      "row intro: Geography: Appellation",
+      "row certified: Service of Beverage"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -10493,20 +10459,6 @@
      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
     },
     {
-     "name": "Porto",
-     "region": "dao",
-     "named": [
-      "row intro: Soil: Type and/or Name",
-      "row certified: Soil: Type and/or Name",
-      "row certified: Grape Growing"
-     ],
-     "lon": -7.99307,
-     "lat": 39.87143,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2264450/"
-    },
-    {
      "name": "Santar",
      "region": "dao",
      "named": [
@@ -10575,6 +10527,15 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Porto",
+     "named": [
+      "row intro: Soil: Type and/or Name",
+      "row certified: Soil: Type and/or Name",
+      "row certified: Grape Growing"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -10946,20 +10907,6 @@
      "url": "https://www.geonames.org/2264982/"
     },
     {
-     "name": "Porto",
-     "region": "setubal",
-     "named": [
-      "row intro: Soil: Type and/or Name",
-      "row certified: Soil: Type and/or Name",
-      "row certified: Grape Growing"
-     ],
-     "lon": -9.2,
-     "lat": 38.78333,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2264452/"
-    },
-    {
      "name": "Sado",
      "region": "setubal",
      "named": [
@@ -11004,6 +10951,15 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Porto",
+     "named": [
+      "row intro: Soil: Type and/or Name",
+      "row certified: Soil: Type and/or Name",
+      "row certified: Grape Growing"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -12908,18 +12864,6 @@
      "url": "https://www.geonames.org/2929014/"
     },
     {
-     "name": "Frankfurt",
-     "region": "franken",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": 10.53333,
-     "lat": 49.68333,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2925536/"
-    },
-    {
      "name": "Iphofen",
      "region": "franken",
      "named": [
@@ -13055,6 +12999,13 @@
      ],
      "why": "no gazetteer point under this name in the window",
      "area": true
+    },
+    {
+     "name": "Frankfurt",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -14198,11 +14149,11 @@
      "named": [
       "record places"
      ],
-     "lon": 16.33333,
+     "lon": 16.31667,
      "lat": 48.25,
      "kind": "town or village",
-     "source": "GeoNames (alternative name)",
-     "url": "https://www.geonames.org/2600996/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/2762645/"
     },
     {
      "name": "Stammersdorf",
@@ -14759,18 +14710,6 @@
      "url": "https://www.geonames.org/2773929/"
     },
     {
-     "name": "Krems",
-     "region": "steiermark",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": 15.18333,
-     "lat": 47.03333,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/2773552/"
-    },
-    {
      "name": "Leutschach",
      "region": "steiermark",
      "named": [
@@ -14855,6 +14794,13 @@
      ],
      "why": "no gazetteer point under this name in the window",
      "area": true
+    },
+    {
+     "name": "Krems",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -15108,20 +15054,6 @@
      "kind": "town or village",
      "source": "GeoNames",
      "url": "https://www.geonames.org/5389412/"
-    },
-    {
-     "name": "San Pablo",
-     "region": "napa-sonoma",
-     "named": [
-      "row intro: Geography: Location",
-      "row intro: Geography: Climate Categories",
-      "row intro: Geography: Physical Feature"
-     ],
-     "lon": -122.34553,
-     "lat": 37.96215,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/5392508/"
     },
     {
      "name": "Sebastopol",
@@ -15400,6 +15332,15 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "San Pablo",
+     "named": [
+      "row intro: Geography: Location",
+      "row intro: Geography: Climate Categories",
+      "row intro: Geography: Physical Feature"
+     ],
+     "why": "meant as San Pablo Bay, not the city"
     }
    ]
   },
@@ -15493,18 +15434,6 @@
      "kind": "town or village",
      "source": "GeoNames",
      "url": "https://www.geonames.org/5334300/"
-    },
-    {
-     "name": "Chalone",
-     "region": "central-coast",
-     "named": [
-      "record places"
-     ],
-     "lon": -121.21159,
-     "lat": 36.35497,
-     "kind": "town or village",
-     "source": "GeoNames (alternative name)",
-     "url": "https://www.geonames.org/5372566/"
     },
     {
      "name": "Estrella",
@@ -15901,6 +15830,13 @@
      "why": "several places of this name in the window"
     },
     {
+     "name": "Chalone",
+     "named": [
+      "record places"
+     ],
+     "why": "the only point is a town on the valley floor of this former name"
+    },
+    {
      "name": "Cienega Valley",
      "named": [
       "record places"
@@ -16278,18 +16214,6 @@
      "url": "https://www.geonames.org/5789026/"
     },
     {
-     "name": "Cascade Mountain",
-     "region": "columbia-valley",
-     "named": [
-      "row intro: Geography: Physical Feature"
-     ],
-     "lon": -121.42676,
-     "lat": 47.61011,
-     "kind": "hill",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/5789311/"
-    },
-    {
      "name": "Chelan",
      "region": "columbia-valley",
      "named": [
@@ -16554,6 +16478,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Cascade Mountain",
+     "named": [
+      "row intro: Geography: Physical Feature"
+     ],
+     "why": "meant as the range; the only point is one peak"
     }
    ]
   },
@@ -16904,23 +16835,11 @@
      "named": [
       "record places"
      ],
-     "lon": -80.11227,
-     "lat": 37.5804,
+     "lon": -80.34228,
+     "lat": 36.81958,
      "kind": "hill",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/4782709/"
-    },
-    {
-     "name": "Shenandoah",
-     "region": "virginia",
-     "named": [
-      "record say"
-     ],
-     "lon": -78.62502,
-     "lat": 38.48512,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/4785243/"
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/4782688/"
     },
     {
      "name": "Shenandoah Valley",
@@ -17001,6 +16920,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Shenandoah",
+     "named": [
+      "record say"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
     }
    ]
   },
@@ -17821,18 +17747,6 @@
    "subject": "chile",
    "places": [
     {
-     "name": "Choapa",
-     "region": "elqui-limari",
-     "named": [
-      "record say"
-     ],
-     "lon": -70.82224,
-     "lat": -30.76588,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3894916/"
-    },
-    {
      "name": "Coquimbo",
      "region": "elqui-limari",
      "named": [
@@ -17921,18 +17835,6 @@
      "url": "https://www.geonames.org/3874815/"
     },
     {
-     "name": "Rapel",
-     "region": "elqui-limari",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -70.77177,
-     "lat": -30.72295,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3873720/"
-    },
-    {
      "name": "Río Hurtado",
      "region": "elqui-limari",
      "named": [
@@ -18015,6 +17917,20 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Choapa",
+     "named": [
+      "record say"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
+    },
+    {
+     "name": "Rapel",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -18101,19 +18017,6 @@
      "url": "https://www.geonames.org/3882434/"
     },
     {
-     "name": "Maipo",
-     "region": "aconcagua-casablanca",
-     "named": [
-      "row intro: Wine Law / Appellations",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -70.78228,
-     "lat": -33.73321,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3880992/"
-    },
-    {
      "name": "Ocoa",
      "region": "aconcagua-casablanca",
      "named": [
@@ -18138,18 +18041,6 @@
      "kind": "town or village",
      "source": "lesson-places (GeoNames)",
      "url": "https://www.geonames.org/3877310/"
-    },
-    {
-     "name": "Rapel",
-     "region": "aconcagua-casablanca",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.73721,
-     "lat": -33.94408,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3873719/"
     },
     {
      "name": "San Antonio",
@@ -18257,6 +18148,21 @@
      ],
      "why": "no gazetteer point under this name in the window",
      "area": true
+    },
+    {
+     "name": "Maipo",
+     "named": [
+      "row intro: Wine Law / Appellations",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "meant as a river or its zone; the only point is a locality"
+    },
+    {
+     "name": "Rapel",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
     }
    ]
   },
@@ -18340,20 +18246,6 @@
      "kind": "town or village",
      "source": "GeoNames",
      "url": "https://www.geonames.org/3881068/"
-    },
-    {
-     "name": "Maipo",
-     "region": "maipo-valley",
-     "named": [
-      "record say",
-      "row intro: Wine Law / Appellations",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -70.78228,
-     "lat": -33.73321,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3880992/"
     },
     {
      "name": "Melipilla",
@@ -18442,6 +18334,15 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Maipo",
+     "named": [
+      "record say",
+      "row intro: Wine Law / Appellations",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
     }
    ]
   },
@@ -18450,19 +18351,6 @@
    "mapless": false,
    "subject": "chile",
    "places": [
-    {
-     "name": "Casablanca",
-     "region": "colchagua",
-     "named": [
-      "row intro: Wine Law / Appellations",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.38297,
-     "lat": -34.75963,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/12013443/"
-    },
     {
      "name": "Chimbarongo",
      "region": "colchagua",
@@ -18475,19 +18363,6 @@
      "kind": "town or village",
      "source": "lesson-places (GeoNames)",
      "url": "https://www.geonames.org/3895061/"
-    },
-    {
-     "name": "Colchagua",
-     "region": "colchagua",
-     "named": [
-      "record say",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.40066,
-     "lat": -34.54824,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3894315/"
     },
     {
      "name": "Curicó",
@@ -18592,19 +18467,6 @@
      "url": "https://www.geonames.org/3874843/"
     },
     {
-     "name": "Rapel",
-     "region": "colchagua",
-     "named": [
-      "record say",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.73721,
-     "lat": -33.94408,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3873719/"
-    },
-    {
      "name": "Rengo",
      "region": "colchagua",
      "named": [
@@ -18685,6 +18547,30 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Rapel",
+     "named": [
+      "record say",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
+    },
+    {
+     "name": "Colchagua",
+     "named": [
+      "record say",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
+    },
+    {
+     "name": "Casablanca",
+     "named": [
+      "row intro: Wine Law / Appellations",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -18704,19 +18590,6 @@
      "kind": "town or village",
      "source": "GeoNames (alternative name)",
      "url": "https://www.geonames.org/3897263/"
-    },
-    {
-     "name": "Casablanca",
-     "region": "curico-maule",
-     "named": [
-      "row intro: Wine Law / Appellations",
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.38297,
-     "lat": -34.75963,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/12013443/"
     },
     {
      "name": "Cauquenes",
@@ -18743,18 +18616,6 @@
      "kind": "town or village",
      "source": "lesson-places (GeoNames)",
      "url": "https://www.geonames.org/3894319/"
-    },
-    {
-     "name": "Colchagua",
-     "region": "curico-maule",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.40066,
-     "lat": -34.54824,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3894315/"
     },
     {
      "name": "Curicó",
@@ -18883,19 +18744,6 @@
      "url": "https://www.geonames.org/3872154/"
     },
     {
-     "name": "Santa Rita",
-     "region": "curico-maule",
-     "named": [
-      "row certified: Producer/Proprietary Brand"
-     ],
-     "lon": -71.75478,
-     "lat": -35.60553,
-     "kind": "district",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3871443/",
-     "area": true
-    },
-    {
      "name": "Talca",
      "region": "curico-maule",
      "named": [
@@ -18951,6 +18799,28 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Casablanca",
+     "named": [
+      "row intro: Wine Law / Appellations",
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
+    },
+    {
+     "name": "Colchagua",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
+    },
+    {
+     "name": "Santa Rita",
+     "named": [
+      "row certified: Producer/Proprietary Brand"
+     ],
+     "why": "meant as the producer"
     }
    ]
   },
@@ -18970,18 +18840,6 @@
      "kind": "river",
      "source": "Natural Earth (a point on the course)",
      "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
-    },
-    {
-     "name": "Cachapoal",
-     "region": "itata-bio-bio",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.73267,
-     "lat": -36.46109,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3897526/"
     },
     {
      "name": "Chillán",
@@ -19010,18 +18868,6 @@
      "url": "https://www.geonames.org/3894446/"
     },
     {
-     "name": "Colchagua",
-     "region": "itata-bio-bio",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -72.54078,
-     "lat": -36.86662,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/11966998/"
-    },
-    {
      "name": "Concepción",
      "region": "itata-bio-bio",
      "named": [
@@ -19045,32 +18891,6 @@
      "kind": "town or village",
      "source": "GeoNames",
      "url": "https://www.geonames.org/3888353/"
-    },
-    {
-     "name": "Malleco",
-     "region": "itata-bio-bio",
-     "named": [
-      "record say"
-     ],
-     "lon": -71.18333,
-     "lat": -37.88333,
-     "kind": "district",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3880846/",
-     "area": true
-    },
-    {
-     "name": "Maule",
-     "region": "itata-bio-bio",
-     "named": [
-      "row certified: Wine Law / Appellations"
-     ],
-     "lon": -71.16979,
-     "lat": -35.72111,
-     "kind": "district",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/3880313/",
-     "area": true
     },
     {
      "name": "Mulchén",
@@ -19201,6 +19021,34 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Malleco",
+     "named": [
+      "record say"
+     ],
+     "why": "the name of a valley; the only point is a locality of the same name"
+    },
+    {
+     "name": "Colchagua",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
+    },
+    {
+     "name": "Cachapoal",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
+    },
+    {
+     "name": "Maule",
+     "named": [
+      "row certified: Wine Law / Appellations"
+     ],
+     "why": "only a hamlet elsewhere of the same name"
     }
    ]
   },
@@ -24217,13 +24065,14 @@
      "name": "Kyllini",
      "region": "nemea",
      "named": [
-      "record say"
+      "record say",
+      "record places"
      ],
-     "lon": 22.47211,
-     "lat": 37.89802,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/263381/"
+     "lon": 22.39656,
+     "lat": 37.93929,
+     "kind": "hill",
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/259812/"
     },
     {
      "name": "Leontio",
@@ -24348,13 +24197,14 @@
      "name": "Mainalo",
      "region": "mantinia",
      "named": [
-      "record say"
+      "record say",
+      "record places"
      ],
-     "lon": 22.30758,
-     "lat": 37.53599,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/257993/"
+     "lon": 22.26485,
+     "lat": 37.64898,
+     "kind": "hill",
+     "source": "GeoNames (reviewed)",
+     "url": "https://www.geonames.org/257992/"
     },
     {
      "name": "Mantineia",
@@ -24723,18 +24573,6 @@
      "area": true
     },
     {
-     "name": "Kefalonia",
-     "region": "kefalonia",
-     "named": [
-      "record say"
-     ],
-     "lon": 20.50246,
-     "lat": 38.12227,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/7290409/"
-    },
-    {
      "name": "Lixouri",
      "region": "kefalonia",
      "named": [
@@ -24776,6 +24614,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Kefalonia",
+     "named": [
+      "record say"
+     ],
+     "why": "meant as the island; the only point is a village"
     }
    ]
   },
@@ -24784,18 +24629,6 @@
    "mapless": false,
    "subject": "greece",
    "places": [
-    {
-     "name": "Ampelos",
-     "region": "samos",
-     "named": [
-      "record say"
-     ],
-     "lon": 26.80181,
-     "lat": 37.80154,
-     "kind": "town or village",
-     "source": "GeoNames",
-     "url": "https://www.geonames.org/443656/"
-    },
     {
      "name": "Karlovasi",
      "region": "samos",
@@ -24894,6 +24727,13 @@
       "record places"
      ],
      "why": "no gazetteer point under this name in the window"
+    },
+    {
+     "name": "Ampelos",
+     "named": [
+      "record say"
+     ],
+     "why": "meant as the mountain; the only point is a village"
     }
    ]
   }

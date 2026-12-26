@@ -1467,13 +1467,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The largest and southernmost cru, ringing the mountain on mixed granite and limestone: supple, fruity and generous."
         },
         {
-          "name": "Givry",
-          "lon": 4.38402,
-          "lat": 46.41421,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/12313984/"
-        },
-        {
           "name": "Mâcon",
           "lon": 4.8083,
           "lat": 46.3265,
@@ -1568,8 +1561,8 @@ var FIELD_ATLAS = {
         "Sane"
       ],
       "file": "maps/regions-v1/beaujolais.svg",
-      "bytes": 381655,
-      "sha256": "5dd8c4ca57c9a527bad6af065075cdad79233e6e30c812de3768e91417852ae1"
+      "bytes": 380976,
+      "sha256": "7dcf7fad0cc39d922263b7e3de3a6aadd0a5bf89df0f483112112681bb6fcab7"
     },
     {
       "id": "rhone",
@@ -3091,13 +3084,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://geo.api.gouv.fr/communes/74166"
         },
         {
-          "name": "Monterminod",
-          "lon": 5.8549,
-          "lat": 45.65362,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3005081/"
-        },
-        {
           "name": "Montmélian",
           "lon": 6.0564,
           "lat": 45.5071,
@@ -3201,8 +3187,8 @@ var FIELD_ATLAS = {
         "du Bourget"
       ],
       "file": "maps/regions-v1/savoie.svg",
-      "bytes": 422293,
-      "sha256": "e2384108a9fb237f4866bef9ceee0a24011dc6551c0cf28b1cef7bf3de06a981"
+      "bytes": 421631,
+      "sha256": "87fa61bc422efa37854417a8a92af4a5fb93cbc4d2da4613bc445140901f94c7"
     },
     {
       "id": "south-west-france",
@@ -4055,13 +4041,6 @@ var FIELD_ATLAS = {
           "lat": 46.16852,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/3166397/"
-        },
-        {
-          "name": "Sorbara",
-          "lon": 10.3877,
-          "lat": 45.20099,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8956279/"
         }
       ],
       "sources": [
@@ -4159,8 +4138,8 @@ var FIELD_ATLAS = {
         "Ticino"
       ],
       "file": "maps/regions-v1/lombardy.svg",
-      "bytes": 414301,
-      "sha256": "bc1f573027a1ca85ad61b0eccebb8ced98a6e3da1f5a7a261913fa9bcd7c131a"
+      "bytes": 413646,
+      "sha256": "3e2576dbf95a8dd8af3c343771c211f357e45f501c2ea5b4f0b19f7f6ba7ccaa"
     },
     {
       "id": "veneto",
@@ -4323,13 +4302,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3176489/"
         },
         {
-          "name": "Isonzo",
-          "lon": 12.316,
-          "lat": 45.62661,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8957173/"
-        },
-        {
           "name": "Monteforte d'Alpone",
           "lon": 11.28446,
           "lat": 45.42013,
@@ -4482,8 +4454,8 @@ var FIELD_ATLAS = {
         "Reno"
       ],
       "file": "maps/regions-v1/veneto.svg",
-      "bytes": 396651,
-      "sha256": "b5bb91da9c0280cdc040c6b2261f2c53468b808523e41bbe99902dbf29fecfac"
+      "bytes": 395999,
+      "sha256": "ce66f08a18d488e95ee3b52908ff90e856edc9f65a177d7f0d8a72020cbe76df"
     },
     {
       "id": "friuli",
@@ -4602,10 +4574,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Cividale",
-          "lon": 12.7662,
-          "lat": 45.86086,
+          "lon": 13.42861,
+          "lat": 46.09019,
           "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8977899/"
+          "sourceUrl": "https://www.geonames.org/3178605/"
         },
         {
           "name": "Conegliano",
@@ -4699,8 +4671,8 @@ var FIELD_ATLAS = {
         "Sava"
       ],
       "file": "maps/regions-v1/friuli.svg",
-      "bytes": 386484,
-      "sha256": "01f4ee4cefd1acc199551639cf8c129f92d5161e58b88c15eef7f7aa5889992f"
+      "bytes": 386482,
+      "sha256": "18b5c54729ff1f3a47c89074513dbb563c063e15692abef692f02e45c90fb6db"
     },
     {
       "id": "trentino-alto-adige",
@@ -4824,13 +4796,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3175824/"
         },
         {
-          "name": "Isonzo",
-          "lon": 12.316,
-          "lat": 45.62661,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8957173/"
-        },
-        {
           "name": "Mazzon",
           "lon": 11.91205,
           "lat": 45.57531,
@@ -4857,13 +4822,6 @@ var FIELD_ATLAS = {
           "lat": 45.89689,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/3164931/"
-        },
-        {
-          "name": "Verona",
-          "lon": 12.54597,
-          "lat": 45.65902,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8976724/"
         }
       ],
       "sources": [
@@ -4967,8 +4925,8 @@ var FIELD_ATLAS = {
         "Salzach"
       ],
       "file": "maps/regions-v1/trentino-alto-adige.svg",
-      "bytes": 370623,
-      "sha256": "9ae667a9333c6634bc685587a65be25ba3689bdeed632a7a335f15a502db526a"
+      "bytes": 369334,
+      "sha256": "94e2fd37837cf1a9fed4fac183b2b787c28f1087120bb06f0436fb2832aef82d"
     },
     {
       "id": "tuscany",
@@ -7084,13 +7042,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3173914/"
         },
         {
-          "name": "Montefalco",
-          "lon": 12.10779,
-          "lat": 42.36673,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/8967899/"
-        },
-        {
           "name": "Montefiascone",
           "lon": 12.03192,
           "lat": 42.54255,
@@ -7196,8 +7147,8 @@ var FIELD_ATLAS = {
         "Volturno"
       ],
       "file": "maps/regions-v1/lazio.svg",
-      "bytes": 336409,
-      "sha256": "af66275c2f9f3cfd1a6269943301a3a40c87bf6d97d2c590df67d64dae4080a6"
+      "bytes": 335715,
+      "sha256": "bcccbe6f3d2c5a0c602d3239a28ccaa4cda270f952eadf39b151395193df833c"
     },
     {
       "id": "calabria-basilicata",
@@ -10434,13 +10385,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/"
         },
         {
-          "name": "Porto",
-          "lon": -7.99307,
-          "lat": 39.87143,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2264450/"
-        },
-        {
           "name": "Serra da Estrela",
           "lon": -7.62549,
           "lat": 40.29824,
@@ -10575,8 +10519,8 @@ var FIELD_ATLAS = {
         "Zêzere"
       ],
       "file": "maps/regions-v1/dao.svg",
-      "bytes": 340185,
-      "sha256": "1b6e0b7ee9b108d0c9ca5095d6424bb70efaf9497d14f984e691e36d8553335e"
+      "bytes": 339506,
+      "sha256": "32850db95efce040e5c3c6375a2b5a3facf018c2efdc863fdd07118f00b5a230"
     },
     {
       "id": "bairrada",
@@ -11311,13 +11255,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Porto",
-          "lon": -9.2,
-          "lat": 38.78333,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2264452/"
-        },
-        {
           "name": "Sado",
           "lon": -8.35216,
           "lat": 38.12446,
@@ -11407,8 +11344,8 @@ var FIELD_ATLAS = {
         "Sorraia"
       ],
       "file": "maps/regions-v1/setubal.svg",
-      "bytes": 338336,
-      "sha256": "b4632e4544e1554397ee8e97ddf864dd528c599f18909dd728a152d885981ee6"
+      "bytes": 337681,
+      "sha256": "ddbdd8d5614597e9134aebdbef2563afb01310dd952f6ce9415438014fbabd8f"
     },
     {
       "id": "alentejo",
@@ -13522,13 +13459,6 @@ var FIELD_ATLAS = {
           "lessonNote": "Narrow dry stone terraces of red sandstone above the Main, the Schlossberg among them, worked by hand for Spätburgunder."
         },
         {
-          "name": "Frankfurt",
-          "lon": 10.53333,
-          "lat": 49.68333,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2925536/"
-        },
-        {
           "name": "Main",
           "lon": 9.72356,
           "lat": 50.03413,
@@ -13621,8 +13551,8 @@ var FIELD_ATLAS = {
         "Regnitz"
       ],
       "file": "maps/regions-v1/franken.svg",
-      "bytes": 356934,
-      "sha256": "a3d4368cb82407fae0b69881c61301932d11cb86eb342144dae1471f9f953054"
+      "bytes": 356273,
+      "sha256": "dc2245b91b2c6f9e7ebcbbfb4bf140312e575f396ae2b70c8bb57a75d213b3c9"
     },
     {
       "id": "wurttemberg",
@@ -14693,10 +14623,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Sievering",
-          "lon": 16.33333,
+          "lon": 16.31667,
           "lat": 48.25,
           "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2600996/"
+          "sourceUrl": "https://www.geonames.org/2762645/"
         },
         {
           "name": "Stammersdorf",
@@ -14792,8 +14722,8 @@ var FIELD_ATLAS = {
         "Neusiedl"
       ],
       "file": "maps/regions-v1/wien.svg",
-      "bytes": 350091,
-      "sha256": "7498828a1bf8d9b16b1027dcb2948c2ef033e1237582322a99377f9778a76848"
+      "bytes": 350094,
+      "sha256": "8571be16819d0a4d20dc0198f634d669e81669e88687d1651e77537ce08d4efb"
     },
     {
       "id": "weinviertel",
@@ -15413,13 +15343,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/2780316/"
         },
         {
-          "name": "Krems",
-          "lon": 15.18333,
-          "lat": 47.03333,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/2773552/"
-        },
-        {
           "name": "Sausal",
           "lon": 15.4,
           "lat": 46.76667,
@@ -15496,8 +15419,8 @@ var FIELD_ATLAS = {
         "Zala"
       ],
       "file": "maps/regions-v1/steiermark.svg",
-      "bytes": 420657,
-      "sha256": "69e3ddee10d5a12506ecfb0125ec99cea9eb8ad45fc5a3374810d37c73fa6a88"
+      "bytes": 420008,
+      "sha256": "b7a830ea05a9b4aa6202894ac3c0ce4aa4ce296cc02d627df81bc7cb68e99b00"
     },
     {
       "id": "napa-sonoma",
@@ -15661,13 +15584,6 @@ var FIELD_ATLAS = {
           "lat": 38.45971,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/5389412/"
-        },
-        {
-          "name": "San Pablo",
-          "lon": -122.34553,
-          "lat": 37.96215,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/5392508/"
         },
         {
           "name": "Sebastopol",
@@ -15851,8 +15767,8 @@ var FIELD_ATLAS = {
       ],
       "water": [],
       "file": "maps/regions-v1/napa-sonoma.svg",
-      "bytes": 515262,
-      "sha256": "cca9fa8604c073c121f1ac3cca00efec899427926bfbaeb66d6f4e9fa7623767"
+      "bytes": 514606,
+      "sha256": "8f30800386be203e6e90927e2cef43cb9ba185a05f3b6524b189e0d49c4b82e5"
     },
     {
       "id": "central-coast",
@@ -16019,13 +15935,6 @@ var FIELD_ATLAS = {
           "lat": 36.47968,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/5334300/"
-        },
-        {
-          "name": "Chalone",
-          "lon": -121.21159,
-          "lat": 36.35497,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/5372566/"
         },
         {
           "name": "Estrella",
@@ -16285,8 +16194,8 @@ var FIELD_ATLAS = {
         "Stanislaus"
       ],
       "file": "maps/regions-v1/central-coast.svg",
-      "bytes": 456394,
-      "sha256": "c2d8c9f3f6a5a686ea485e5b5823a6449b02ab657300a45019f59abe58d5f274"
+      "bytes": 455741,
+      "sha256": "a8f99c62f4c950f8d1d07a5fb34df81c5cc44a35e392ee270eb0ee3d2fc4cea4"
     },
     {
       "id": "willamette-valley",
@@ -16693,13 +16602,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/5789026/"
         },
         {
-          "name": "Cascade Mountain",
-          "lon": -121.42676,
-          "lat": 47.61011,
-          "kind": "hill",
-          "sourceUrl": "https://www.geonames.org/5789311/"
-        },
-        {
           "name": "Columbia",
           "lon": -119.85269,
           "lat": 48.07258,
@@ -16848,8 +16750,8 @@ var FIELD_ATLAS = {
         "John Day"
       ],
       "file": "maps/regions-v1/columbia-valley.svg",
-      "bytes": 699255,
-      "sha256": "39bada83774faa7f4efe15910c054ecf742bec2bc5c524298e6f12bbe20e1aa6"
+      "bytes": 698573,
+      "sha256": "f67fcff9297e3513295ee1293cabd2af46b16eedae17ce3933f85c19952ab847"
     },
     {
       "id": "finger-lakes",
@@ -17289,8 +17191,8 @@ var FIELD_ATLAS = {
       "sheet": "new-york",
       "slug": "virginia",
       "bounds": [
-        -80.5,
-        37,
+        -80.7,
+        36.6,
         -77,
         39.5
       ],
@@ -17306,17 +17208,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Rocky Knob",
-          "lon": -80.11227,
-          "lat": 37.5804,
+          "lon": -80.34228,
+          "lat": 36.81958,
           "kind": "hill",
-          "sourceUrl": "https://www.geonames.org/4782709/"
-        },
-        {
-          "name": "Shenandoah",
-          "lon": -78.62502,
-          "lat": 38.48512,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/4785243/"
+          "sourceUrl": "https://www.geonames.org/4782688/"
         }
       ],
       "sources": [
@@ -17416,15 +17311,18 @@ var FIELD_ATLAS = {
       ],
       "water": [
         "Cowpasture",
+        "Gaston",
+        "Kerr",
         "Monongahela",
+        "New",
         "Potomac",
         "Roanoke",
         "S. Branch Potomac",
         "Smith Mountain"
       ],
       "file": "maps/regions-v1/virginia.svg",
-      "bytes": 597827,
-      "sha256": "ce9c7b71303277867d179e63df8d7c2533668b9363456c62724ab48e0175aa0c"
+      "bytes": 586258,
+      "sha256": "0a0a7349b03cdb553c9aabcfa68d1c884d11b009c6c3f51a6be1fd7d7c2778b1"
     },
     {
       "id": "salta",
@@ -18530,25 +18428,11 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Choapa",
-          "lon": -70.82224,
-          "lat": -30.76588,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3894916/"
-        },
-        {
           "name": "Ovalle",
           "lon": -71.19901,
           "lat": -30.60106,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/3877918/"
-        },
-        {
-          "name": "Rapel",
-          "lon": -70.77177,
-          "lat": -30.72295,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3873720/"
         },
         {
           "name": "Río Hurtado",
@@ -18639,8 +18523,8 @@ var FIELD_ATLAS = {
       ],
       "water": [],
       "file": "maps/regions-v1/elqui-limari.svg",
-      "bytes": 642633,
-      "sha256": "4268fd5d6f9dc9d55700d854e83c1bea51e01de8b84893b6a3b1c31c0ecd0f22"
+      "bytes": 642143,
+      "sha256": "a4516987c2d1dc7655cd934306a649d4d5c055ad35edd5ac90147cdc2e887fab"
     },
     {
       "id": "aconcagua-casablanca",
@@ -18759,25 +18643,11 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3882820/"
         },
         {
-          "name": "Maipo",
-          "lon": -70.78228,
-          "lat": -33.73321,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3880992/"
-        },
-        {
           "name": "Ocoa",
           "lon": -71.08305,
           "lat": -32.84373,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/3878362/"
-        },
-        {
-          "name": "Rapel",
-          "lon": -71.73721,
-          "lat": -33.94408,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3873719/"
         },
         {
           "name": "Zapallar",
@@ -18877,8 +18747,8 @@ var FIELD_ATLAS = {
         "Rio Rapel"
       ],
       "file": "maps/regions-v1/aconcagua-casablanca.svg",
-      "bytes": 670300,
-      "sha256": "3d724e26da3832b1a9dff98580cf9943496e4d7acb4abb62c22982f2d97dcfca"
+      "bytes": 669002,
+      "sha256": "374ac3b0baf5762f71f7cbd661310664e84450dbf14b83f7c79633aaec7dfd6e"
     },
     {
       "id": "maipo-valley",
@@ -19234,13 +19104,6 @@ var FIELD_ATLAS = {
           "lessonNote": "Western areas between Santa Cruz and the coastal hills: Los Vascos at Peralillo, and the Lolol hills further west, cooled by the afternoon sea breeze."
         },
         {
-          "name": "Casablanca",
-          "lon": -71.38297,
-          "lat": -34.75963,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/12013443/"
-        },
-        {
           "name": "Curicó",
           "lon": -71.23943,
           "lat": -34.98279,
@@ -19274,13 +19137,6 @@ var FIELD_ATLAS = {
           "lat": -34.60234,
           "kind": "town or village",
           "sourceUrl": "https://www.geonames.org/3874843/"
-        },
-        {
-          "name": "Rapel",
-          "lon": -71.73721,
-          "lat": -33.94408,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3873719/"
         },
         {
           "name": "Tinguiririca",
@@ -19364,8 +19220,8 @@ var FIELD_ATLAS = {
       ],
       "water": [],
       "file": "maps/regions-v1/colchagua.svg",
-      "bytes": 559389,
-      "sha256": "e3ac6238306c72042324ceb4e26e91b0bdf424eb43572db974e33029ab71c6d7"
+      "bytes": 558076,
+      "sha256": "14e72b8bbac34f066b4713e73c4d878b5ae7c5a75fe6c74550564c455a6a425e"
     },
     {
       "id": "curico-maule",
@@ -19491,20 +19347,6 @@ var FIELD_ATLAS = {
           "sourceUrl": "https://www.geonames.org/3897263/"
         },
         {
-          "name": "Casablanca",
-          "lon": -71.38297,
-          "lat": -34.75963,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/12013443/"
-        },
-        {
-          "name": "Colchagua",
-          "lon": -71.40066,
-          "lat": -34.54824,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3894315/"
-        },
-        {
           "name": "Licantén",
           "lon": -71.98549,
           "lat": -34.98461,
@@ -19610,19 +19452,10 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "areas": [
-        {
-          "name": "Santa Rita",
-          "lon": -71.75478,
-          "lat": -35.60553,
-          "kind": "district",
-          "sourceUrl": "https://www.geonames.org/3871443/"
-        }
-      ],
       "water": [],
       "file": "maps/regions-v1/curico-maule.svg",
-      "bytes": 548281,
-      "sha256": "bef5fe877ee0aa4ce76aad125ed95ad8e1084be594f66f4ee9d95a67fee52c4c"
+      "bytes": 546747,
+      "sha256": "cbfc34d9b1ff56be677d2be1ac7196d4447934fbadd5394deac2d163f41fd939"
     },
     {
       "id": "itata-bio-bio",
@@ -19738,20 +19571,6 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         },
         {
-          "name": "Cachapoal",
-          "lon": -71.73267,
-          "lat": -36.46109,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/3897526/"
-        },
-        {
-          "name": "Colchagua",
-          "lon": -72.54078,
-          "lat": -36.86662,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/11966998/"
-        },
-        {
           "name": "Guarilihue",
           "lon": -72.70049,
           "lat": -36.56895,
@@ -19853,28 +19672,12 @@ var FIELD_ATLAS = {
           "note": "Geographic reference from Natural Earth; not a vineyard location."
         }
       ],
-      "areas": [
-        {
-          "name": "Malleco",
-          "lon": -71.18333,
-          "lat": -37.88333,
-          "kind": "district",
-          "sourceUrl": "https://www.geonames.org/3880846/"
-        },
-        {
-          "name": "Maule",
-          "lon": -71.16979,
-          "lat": -35.72111,
-          "kind": "district",
-          "sourceUrl": "https://www.geonames.org/3880313/"
-        }
-      ],
       "water": [
         "Bío-Bío"
       ],
       "file": "maps/regions-v1/itata-bio-bio.svg",
-      "bytes": 511921,
-      "sha256": "f34daaa118ba9787f157b696ba4b32a3c66bda1a68e1131662f8f79e87574c28"
+      "bytes": 510207,
+      "sha256": "125c3acd07b609ce226f1d70a09f694e709260a41d23d3bee68b3903810bc4fa"
     },
     {
       "id": "margaret-river",
@@ -26791,10 +26594,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Kyllini",
-          "lon": 22.47211,
-          "lat": 37.89802,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/263381/"
+          "lon": 22.39656,
+          "lat": 37.93929,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/259812/"
         },
         {
           "name": "Leontio",
@@ -26873,7 +26676,7 @@ var FIELD_ATLAS = {
       "water": [],
       "file": "maps/regions-v1/nemea.svg",
       "bytes": 367746,
-      "sha256": "5f90a766a76e43efb8590e18455670faeeb361e2a9343effd8d6781e8f7eba7f"
+      "sha256": "85112cb2ba4e42723d1604a7a9d7c10dd190212d25971f9243d821bdcee131c3"
     },
     {
       "id": "mantinia",
@@ -26912,10 +26715,10 @@ var FIELD_ATLAS = {
         },
         {
           "name": "Mainalo",
-          "lon": 22.30758,
-          "lat": 37.53599,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/257993/"
+          "lon": 22.26485,
+          "lat": 37.64898,
+          "kind": "hill",
+          "sourceUrl": "https://www.geonames.org/257992/"
         },
         {
           "name": "Mantineia",
@@ -27020,7 +26823,7 @@ var FIELD_ATLAS = {
       "water": [],
       "file": "maps/regions-v1/mantinia.svg",
       "bytes": 362986,
-      "sha256": "d00a59e798ea0d4471c5c329f9531a5f63304a48d8620917b481c2af1f21010e"
+      "sha256": "1f012ce07b166c4581ed819abea80f3e910ace4f90d73c20292ad02b14e4d2c3"
     },
     {
       "id": "santorini",
@@ -27613,13 +27416,6 @@ var FIELD_ATLAS = {
           "lessonNote": "The capital and port on a deep bay in the north-east, the harbour from which the island's wine has long been shipped."
         },
         {
-          "name": "Ampelos",
-          "lon": 26.80181,
-          "lat": 37.80154,
-          "kind": "town or village",
-          "sourceUrl": "https://www.geonames.org/443656/"
-        },
-        {
           "name": "Karlovasi",
           "lon": 26.7049,
           "lat": 37.79209,
@@ -27672,8 +27468,8 @@ var FIELD_ATLAS = {
         "Byk Menderes"
       ],
       "file": "maps/regions-v1/samos.svg",
-      "bytes": 419935,
-      "sha256": "8b3642ca236809ae5a7ee77f89cab658860b887630a88a9f79ba44df93083cae"
+      "bytes": 419254,
+      "sha256": "9f08151ea859c2a5b7c3fef590822b3a0f56786816d09fd903efb6730b375aa4"
     },
     {
       "id": "burgundy-chablis",

@@ -1,10 +1,10 @@
 # Wave 7e: the must-show list
 
-Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 825 newly sourced, 123 of them flagged as areas, 672 headings left out. Fillers: 334 on 111 maps.
+Built by must-show.cjs into must-show.json. Totals over 129 regions: 1450 must-show entries (a place counts once in each region that names it), 657 matched to an existing lesson-places coordinate, 793 newly sourced, 120 of them flagged as areas, 704 headings left out. Fillers: 334 on 111 maps.
 
 ## Limits
 
-- Left out lists region record headings only: those are places by design. A capitalised phrase in a row or a say list that matches no gazetteer point cannot be told from a grape, style or producer, so it is not listed.
+- Left out lists region record headings (places by design), and names from must-show-curation.cjs whose only point is not the place meant, with the reason. A capitalised phrase in a row or a say list that matches no gazetteer point cannot be told from a grape, style or producer, so it is not listed.
 - Headings left out are mostly districts, appellations and vineyards with no gazetteer point of that name; none was given a guessed coordinate.
 - A match by name is not proof of the sense meant. The names were read once and the homonyms put in must-show-curation.cjs; check a dot again when it is drawn.
 - Rows are those of the one Court subject codex69 draws for a region. A shared subject's place goes to each region whose window holds it.
@@ -16,20 +16,20 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | alsace | 28 | 10 | 18 | 2 | 0 |
 | loire | 25 | 10 | 15 | 1 | 26 |
 | burgundy | 34 | 10 | 24 | 2 | 22 |
-| beaujolais | 10 | 5 | 5 | 1 | 8 |
+| beaujolais | 9 | 5 | 4 | 1 | 9 |
 | rhone | 24 | 10 | 14 | 0 | 9 |
 | provence | 14 | 8 | 6 | 0 | 7 |
 | bordeaux | 29 | 7 | 22 | 3 | 6 |
 | languedoc-roussillon | 28 | 10 | 18 | 3 | 9 |
 | jura (mapless) | 11 | 0 | 11 | 0 | 2 |
-| savoie (mapless) | 18 | 0 | 18 | 1 | 13 |
+| savoie (mapless) | 17 | 0 | 17 | 1 | 14 |
 | south-west-france (mapless) | 18 | 0 | 18 | 2 | 9 |
 | corsica (mapless) | 9 | 0 | 9 | 2 | 4 |
 | piedmont | 21 | 10 | 11 | 3 | 5 |
-| lombardy | 10 | 5 | 5 | 2 | 7 |
-| veneto | 21 | 10 | 11 | 1 | 9 |
+| lombardy | 9 | 5 | 4 | 2 | 8 |
+| veneto | 20 | 10 | 10 | 1 | 10 |
 | friuli | 11 | 6 | 5 | 0 | 8 |
-| trentino-alto-adige | 20 | 5 | 15 | 5 | 14 |
+| trentino-alto-adige | 18 | 5 | 13 | 5 | 16 |
 | tuscany | 20 | 9 | 11 | 1 | 5 |
 | umbria | 10 | 6 | 4 | 0 | 4 |
 | abruzzo | 5 | 4 | 1 | 0 | 8 |
@@ -40,7 +40,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | emilia-romagna (mapless) | 5 | 0 | 5 | 1 | 8 |
 | marche (mapless) | 10 | 0 | 10 | 0 | 3 |
 | liguria-valle-d-aosta (mapless) | 9 | 0 | 9 | 4 | 8 |
-| lazio (mapless) | 13 | 0 | 13 | 3 | 2 |
+| lazio (mapless) | 12 | 0 | 12 | 3 | 3 |
 | calabria-basilicata (mapless) | 10 | 0 | 10 | 0 | 5 |
 | rias-baixas | 7 | 4 | 3 | 1 | 5 |
 | bierzo | 6 | 5 | 1 | 0 | 1 |
@@ -58,11 +58,11 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | ribeiro-ribeira-sacra (mapless) | 6 | 0 | 6 | 1 | 9 |
 | vinho-verde | 10 | 4 | 6 | 0 | 7 |
 | douro | 8 | 4 | 4 | 0 | 4 |
-| dao | 10 | 2 | 8 | 0 | 4 |
+| dao | 9 | 2 | 7 | 0 | 5 |
 | bairrada | 8 | 7 | 1 | 0 | 0 |
 | lisboa | 9 | 6 | 3 | 0 | 1 |
 | tejo | 6 | 6 | 0 | 0 | 0 |
-| setubal | 7 | 4 | 3 | 0 | 1 |
+| setubal | 6 | 4 | 2 | 0 | 2 |
 | alentejo | 11 | 9 | 2 | 0 | 1 |
 | madeira | 6 | 6 | 0 | 0 | 2 |
 | ahr | 11 | 9 | 2 | 0 | 0 |
@@ -71,7 +71,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | nahe | 16 | 9 | 7 | 0 | 3 |
 | rheinhessen | 17 | 8 | 9 | 1 | 5 |
 | pfalz | 19 | 10 | 9 | 1 | 6 |
-| franken | 13 | 8 | 5 | 0 | 3 |
+| franken | 12 | 8 | 4 | 0 | 4 |
 | wurttemberg | 14 | 10 | 4 | 0 | 7 |
 | baden | 19 | 10 | 9 | 4 | 4 |
 | mittelrhein (mapless) | 15 | 0 | 15 | 0 | 7 |
@@ -79,25 +79,25 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | wien | 9 | 6 | 3 | 0 | 0 |
 | weinviertel | 10 | 5 | 5 | 1 | 3 |
 | burgenland | 20 | 8 | 12 | 3 | 4 |
-| steiermark | 13 | 9 | 4 | 1 | 3 |
-| napa-sonoma | 28 | 2 | 26 | 10 | 24 |
-| central-coast | 36 | 6 | 30 | 10 | 21 |
+| steiermark | 12 | 9 | 3 | 1 | 4 |
+| napa-sonoma | 27 | 2 | 25 | 10 | 25 |
+| central-coast | 35 | 6 | 29 | 10 | 22 |
 | willamette-valley | 12 | 4 | 8 | 2 | 9 |
-| columbia-valley | 17 | 4 | 13 | 3 | 12 |
+| columbia-valley | 16 | 4 | 12 | 3 | 13 |
 | finger-lakes | 8 | 3 | 5 | 1 | 5 |
 | long-island | 11 | 6 | 5 | 0 | 3 |
-| virginia (mapless) | 5 | 0 | 5 | 2 | 9 |
+| virginia (mapless) | 4 | 0 | 4 | 2 | 10 |
 | salta | 11 | 4 | 7 | 1 | 3 |
 | la-rioja | 6 | 3 | 3 | 0 | 2 |
 | san-juan | 9 | 2 | 7 | 1 | 4 |
 | mendoza | 18 | 8 | 10 | 0 | 5 |
 | patagonia | 6 | 3 | 3 | 1 | 4 |
-| elqui-limari | 12 | 5 | 7 | 0 | 6 |
-| aconcagua-casablanca | 15 | 3 | 12 | 0 | 6 |
-| maipo-valley | 12 | 5 | 7 | 0 | 3 |
-| colchagua | 16 | 8 | 8 | 0 | 4 |
-| curico-maule | 18 | 6 | 12 | 1 | 4 |
-| itata-bio-bio | 16 | 6 | 10 | 2 | 5 |
+| elqui-limari | 10 | 5 | 5 | 0 | 8 |
+| aconcagua-casablanca | 13 | 3 | 10 | 0 | 8 |
+| maipo-valley | 11 | 5 | 6 | 0 | 4 |
+| colchagua | 13 | 8 | 5 | 0 | 7 |
+| curico-maule | 15 | 6 | 9 | 0 | 7 |
+| itata-bio-bio | 12 | 6 | 6 | 0 | 9 |
 | margaret-river | 8 | 5 | 3 | 0 | 6 |
 | barossa-eden | 10 | 6 | 4 | 2 | 4 |
 | clare-valley | 8 | 7 | 1 | 1 | 5 |
@@ -139,28 +139,28 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 | mantinia | 4 | 2 | 2 | 1 | 3 |
 | santorini | 10 | 6 | 4 | 0 | 4 |
 | crete | 8 | 6 | 2 | 1 | 3 |
-| kefalonia | 3 | 1 | 2 | 1 | 4 |
-| samos | 7 | 3 | 4 | 0 | 3 |
+| kefalonia | 2 | 1 | 1 | 1 | 5 |
+| samos | 6 | 3 | 3 | 0 | 4 |
 
 ## Left out
 
 - champagne: Montagne de Reims; Vallée de la Marne; Tauxières; Côte des Blancs; Côte de Sézanne; Côte des Bar; Massif de Saint-Thierry; Vitryat
 - loire: Pays Nantais; Muscadet Sèvre et Maine; Crus communaux; Muscadet Côtes de Grandlieu; Coteaux de la Loire; Gros Plant du Pays Nantais; Anjou-Saumur; Coteaux du Layon; Quarts de Chaume; Bonnezeaux; Coteaux de l'Aubance; Anjou-Villages; Rosé d'Anjou; Cabernet d'Anjou; Saumur-Champigny; Saumur Puy-Notre-Dame; Coteaux de Saumur; Touraine AOC; Jasnières; Coteaux du Loir; Pouilly-Fumé; Coteaux du Giennois; Orléans-Cléry; Crémant de Loire; Upstream; outlying appellations
 - burgundy: Petit Chablis; Chablis Premier Cru; Chablis Grand Cru; Côte de Nuits; Chambertin; Chambertin-Clos de Bèze; The seven other Chambertins; Clos Saint-Jacques; Romanée-Conti; La Tâche; La Romanée; Côte de Beaune; The hill of Corton; Montrachet; Maranges; Côte Chalonnaise; Mâcon-Villages; Viré-Clessé; Pouilly-Fuissé; Pouilly-Loché; Pouilly-Vinzelles; Saint-Véran
-- beaujolais: Southern Beaujolais; Pierres Dorées; Beaujolais-Villages; The ten crus; Moulin-à-Vent (several of this name); Morgon; Côte du Py; Côte de Brouilly
+- beaujolais: Southern Beaujolais; Pierres Dorées; Beaujolais-Villages; The ten crus; Moulin-à-Vent (several of this name); Morgon; Côte du Py; Côte de Brouilly; Givry (only a hamlet elsewhere of the same name)
 - rhone: Northern Rhône; Côte-Rôtie; Hermitage; Southern Rhône; Côtes du Rhône; Côtes du Rhône Villages; Luberon; Costières de Nîmes; Grignan-les-Adhémar
 - provence: Côtes de Provence; Sainte-Victoire; Notre-Dame des Anges; Le Plan du Castellet; Coteaux d'Aix-en-Provence; Alpilles; Coteaux Varois en Provence
 - bordeaux: Left Bank; Pessac-Léognan; Right Bank; The satellites; Canon-Fronsac; Francs Côtes de Bordeaux
 - languedoc-roussillon: Terrasses du Larzac; Grés de Montpellier; Picpoul de Pinet; La Clape; Cabardès; Malepère; The Muscats of the coast; Agly valley; Banyuls (several of this name)
 - jura: Côtes du Jura; Sud Revermont
-- savoie: Lake Geneva; Ripaille; Crépy; Marignan; Chautagne; Marestel; Monthoux; Combe de Savoie; Maurienne; Bugey; Cerdon; Montagnieu; Manicle
+- savoie: Lake Geneva; Ripaille; Crépy; Marignan; Chautagne; Marestel; Monthoux; Monterminod (only an alternative name on another town); Combe de Savoie; Maurienne; Bugey; Cerdon; Montagnieu; Manicle
 - south-west-france: Montravel; Côtes de Duras; Buzet (several of this name); Côtes du Marmandais; Entraygues-Le Fel; Côtes de Millau; Côtes de Gascogne; Tursan; Pacherenc du Vic-Bilh
 - corsica: Corse or Vin de Corse; Coteaux du Cap Corse; Muscat du Cap Corse; The eastern plain
 - piedmont: Roero; Nizza; Alto Piemonte; Colli Tortonesi; Alta Langa
-- lombardy: Inferno; Valgella; Lugana; Oltrepò Pavese; Valtènesi; Garda shore; Lambrusco Mantovano
-- veneto: Valpolicella; Valpolicella Classico; Valpolicella orientale; Soave Classico; Prosecco; Conegliano Valdobbiadene; Cartizze; Lugana; Lessini Durello
+- lombardy: Inferno; Valgella; Lugana; Oltrepò Pavese; Valtènesi; Garda shore; Lambrusco Mantovano; Sorbara (only a hamlet elsewhere of the same name)
+- veneto: Valpolicella; Valpolicella Classico; Valpolicella orientale; Soave Classico; Prosecco; Conegliano Valdobbiadene; Cartizze; Lugana; Lessini Durello; Isonzo (meant as a river or its zone; the only point is a locality)
 - friuli: Collio; Friuli Colli Orientali; Ramandolo; Friuli Isonzo; Friuli Grave; Carso; The lagoon plain; Lison-Pramaggiore
-- trentino-alto-adige: Alto Adige (several of this name); Südtirol (several of this name); Santa Maddalena (several of this name); Oltradige: Appiano; Caldaro; Überetsch; Bassa Atesina: Termeno; Cortaccia; Unterland; Trento DOC; Campo Rotaliano; Valle di Cembra; Vallagarina; Valle dei Laghi
+- trentino-alto-adige: Alto Adige (several of this name); Südtirol (several of this name); Santa Maddalena (several of this name); Oltradige: Appiano; Caldaro; Überetsch; Bassa Atesina: Termeno; Cortaccia; Unterland; Trento DOC; Campo Rotaliano; Valle di Cembra; Vallagarina; Valle dei Laghi; Verona (only a hamlet elsewhere of the same name); Isonzo (meant as a river or its zone; the only point is a locality)
 - tuscany: Chianti Classico; Chianti DOCG; its sub-zones; Chianti Rufina; Bolgheri Sassicaia
 - umbria: Lago di Corbara; Colli Martani; Colli del Trasimeno; neighbour to the south
 - abruzzo: Colline Teramane; Colline Pescaresi; Chieti province; L'Aquila province; Peligna valley; neighbour to the north; neighbour to the south; Casauria
@@ -171,7 +171,7 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 - emilia-romagna: Santa Croce (several of this name); Colli di Scandiano e di Canossa; Colli Piacentini; Gutturnio; Colli di Parma; Colli Bolognesi; The Romagna Sangiovese subzones; Bosco Eliceo
 - marche: Castelli di Jesi; Piceno; Bianchello del Metauro
 - liguria-valle-d-aosta: Rossese di Dolceacqua; Ormeasco di Pornassio; Colli di Luni; Golfo del Tigullio-Portofino; Colline di Levanto; Blanc de Morgex et de La Salle; Enfer d'Arvier; Arnad-Montjovet
-- lazio: Lake Bolsena; Orvieto in Lazio
+- lazio: Lake Bolsena; Orvieto in Lazio; Montefalco (only a hamlet elsewhere of the same name)
 - calabria-basilicata: Terre dell'Alta Val d'Agri; Grottino di Roccanova; Cirò Classico; Greco di Bianco; Terre di Cosenza
 - rias-baixas: Val do Salnés; Condado do Tea; Ribeira do Ulla; Miño; Vinho Verde
 - bierzo: Ribeira Sacra
@@ -188,41 +188,41 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 - ribeiro-ribeira-sacra: Ribeiro; Quiroga-Bibei; Ribeiras do Miño; Ribeiras do Sil; Valdeorras; O Barco de Valdeorras; Monterrei; Verín; Bierzo
 - vinho-verde: Monção e Melgaço; Lima; Cávado; Ave; Basto (several of this name); Paiva; Vinho Regional Minho
 - douro: Baixo Corgo; Cima Corgo; Douro Superior; Quinta de Vargellas
-- dao: Silgueiros (several of this name); Terras de Senhorim; Terras de Azurara; Besteiros
+- dao: Silgueiros (several of this name); Terras de Senhorim; Terras de Azurara; Besteiros; Porto (only a hamlet elsewhere of the same name)
 - lisboa: Encostas d'Aire
-- setubal: Sado estuary
+- setubal: Sado estuary; Porto (only a hamlet elsewhere of the same name)
 - alentejo: Granja-Amareleja
 - madeira: north coast; Porto Santo
 - mosel: Mittelmosel; Bereich Bernkastel; Bernkastel; Terrassenmosel; Bereich Burg Cochem; Obermosel; Moseltor
 - nahe: Upper Nahe; Middle Nahe; Lower Nahe
 - rheinhessen: Rheinterrasse; Roter Hang; Bereich Nierstein; Wonnegau; Bereich Bingen
 - pfalz: Mittelhaardt; Kirchenstück; Jesuitengarten; Ungeheuer; Pechstein; Hohenmorgen
-- franken: Maindreieck; Innere Leiste; Mainviereck
+- franken: Maindreieck; Innere Leiste; Mainviereck; Frankfurt (only a hamlet elsewhere of the same name)
 - wurttemberg: Remstal-Stuttgart; Remstal; Württembergisch Unterland; Kocher-Jagst-Tauber; Oberer Neckar; Württembergischer Bodensee; Bayerischer Bodensee
 - baden: Isteiner Klotz; Bodensee; Badische Bergstrasse; Tauberfranken
 - mittelrhein: Bereich Loreley; Wolfshöhle; Heylesen Werth; Steeg (several of this name); Loreley; Bopparder Hamm; Bereich Siebengebirge
 - wachau-kamptal-kremstal: Loiben; Spitzer Graben; Kremstal; Göttweig; Furth (several of this name); Kamptal; Heiligenstein; Traisental; Carnuntum; Thermenregion
 - weinviertel: western Weinviertel; southern Weinviertel; eastern Weinviertel
 - burgenland: Neusiedlersee; Leithaberg; Rosalia; Eisenberg (several of this name)
-- steiermark: Südsteiermark; Vulkanland Steiermark; Weststeiermark
-- napa-sonoma: North Coast; Mendocino County; Lake County; Solano counties; Los Carneros; Coombsville; Oak Knoll District; Stags Leap District; Crystal Springs of Napa Valley; Spring Mountain District; Diamond Mountain District; Pritchard Hill; Moon Mountain District; Russian River Valley; Green Valley of Russian River Valley; Sonoma Coast; Fort Ross-Seaview; West Sonoma Coast; Petaluma Gap; Dry Creek Valley; Rockpile; Northern Sonoma; Fountaingrove District; Pine Mountain-Cloverdale Peak
-- central-coast: San Francisco Bay; Contra Costa; Santa Lucia Highlands; Arroyo Seco (several of this name); Cienega Valley (several of this name); Adelaida District; Willow Creek District; Templeton Gap District; El Pomar District; Paso Robles Estrella District; Paso Robles Geneseo District; Creston District; Paso Robles Highlands District; San Miguel District; Santa Margarita Ranch; Edna Valley; San Luis Obispo Coast; Sta. Rita Hills; Los Olivos District; Happy Canyon of Santa Barbara; Alisos Canyon
+- steiermark: Südsteiermark; Vulkanland Steiermark; Weststeiermark; Krems (only a hamlet elsewhere of the same name)
+- napa-sonoma: North Coast; Mendocino County; Lake County; Solano counties; Los Carneros; Coombsville; Oak Knoll District; Stags Leap District; Crystal Springs of Napa Valley; Spring Mountain District; Diamond Mountain District; Pritchard Hill; Moon Mountain District; Russian River Valley; Green Valley of Russian River Valley; Sonoma Coast; Fort Ross-Seaview; West Sonoma Coast; Petaluma Gap; Dry Creek Valley; Rockpile; Northern Sonoma; Fountaingrove District; Pine Mountain-Cloverdale Peak; San Pablo (meant as San Pablo Bay, not the city)
+- central-coast: San Francisco Bay; Contra Costa; Santa Lucia Highlands; Arroyo Seco (several of this name); Chalone (the only point is a town on the valley floor of this former name); Cienega Valley (several of this name); Adelaida District; Willow Creek District; Templeton Gap District; El Pomar District; Paso Robles Estrella District; Paso Robles Geneseo District; Creston District; Paso Robles Highlands District; San Miguel District; Santa Margarita Ranch; Edna Valley; San Luis Obispo Coast; Sta. Rita Hills; Los Olivos District; Happy Canyon of Santa Barbara; Alisos Canyon
 - willamette-valley: Dundee Hills; Yamhill-Carlton; Eola-Amity Hills; Van Duzer Corridor; Laurelwood District; Tualatin Hills; Lower Long Tom; Mount Pisgah (several of this name); Oregon
-- columbia-valley: Red Mountain (several of this name); Snipes Mountain (several of this name); Goose Gap; The Rocks District of Milton-Freewater; Horse Heaven Hills (several of this name); Wahluke Slope; Ancient Lakes of Columbia Valley; Lake Chelan; Royal Slope; Burn; Rocky Reach; Woodinville
+- columbia-valley: Red Mountain (several of this name); Snipes Mountain (several of this name); Goose Gap; The Rocks District of Milton-Freewater; Horse Heaven Hills (several of this name); Wahluke Slope; Ancient Lakes of Columbia Valley; Lake Chelan; Royal Slope; Burn; Rocky Reach; Woodinville; Cascade Mountain (meant as the range; the only point is one peak)
 - finger-lakes: Seneca Lake; Keuka Lake; Cayuga Lake; Canandaigua Lake; eastern lakes
 - long-island: North Fork of Long Island; Hamptons; Peconic Bay
-- virginia: Monticello; Middleburg Virginia; The Coastal Plain; Virginia Peninsula; Northern Neck George Washington Birthplace; Virginia's Eastern Shore; The south-west; North Fork of Roanoke; Appalachian High Country
+- virginia: Monticello; Middleburg Virginia; The Coastal Plain; Virginia Peninsula; Northern Neck George Washington Birthplace; Virginia's Eastern Shore; The south-west; North Fork of Roanoke; Appalachian High Country; Shenandoah (the name of a valley; the only point is a locality of the same name)
 - salta: Yacochuya; Tucumán: Amaicha; Catamarca
 - la-rioja: Valle de Famatina; Valle del Bermejo
 - san-juan: Valle de Tulum; Valle del Zonda; Valle de Ullum; Valle de Pedernal
 - mendoza: Primera Zona; Valle de Uco; Paraje Altamira; East Mendoza; North Mendoza
 - patagonia: Alto Valle del Río Negro; Valle Medio; La Pampa; Chubut
-- elqui-limari: Elqui Valley; Alcohuaz; Limarí Valley; Talinay; Choapa Valley; Atacama region
-- aconcagua-casablanca: Aconcagua Valley; Aconcagua Costa; Casablanca Valley; Casablanca town; The eastern end; San Antonio Valley
-- maipo-valley: Alto Maipo; Maipo Medio; Maipo Bajo
-- colchagua: Cachapoal Valley; Millahue (several of this name); Colchagua Valley; Apalta
-- curico-maule: Curicó Valley; Maule Valley; Loncomilla; Claro
-- itata-bio-bio: Itata Valley; Ránquil (several of this name); Bío Bío Valley; Malleco Valley; Austral region
+- elqui-limari: Elqui Valley; Alcohuaz; Limarí Valley; Talinay; Choapa Valley; Atacama region; Choapa (the name of a valley; the only point is a locality of the same name); Rapel (only a hamlet elsewhere of the same name)
+- aconcagua-casablanca: Aconcagua Valley; Aconcagua Costa; Casablanca Valley; Casablanca town; The eastern end; San Antonio Valley; Maipo (meant as a river or its zone; the only point is a locality); Rapel (the name of a valley; the only point is a locality of the same name)
+- maipo-valley: Alto Maipo; Maipo Medio; Maipo Bajo; Maipo (the name of a valley; the only point is a locality of the same name)
+- colchagua: Cachapoal Valley; Millahue (several of this name); Colchagua Valley; Apalta; Rapel (the name of a valley; the only point is a locality of the same name); Colchagua (the name of a valley; the only point is a locality of the same name); Casablanca (only a hamlet elsewhere of the same name)
+- curico-maule: Curicó Valley; Maule Valley; Loncomilla; Claro; Casablanca (only a hamlet elsewhere of the same name); Colchagua (only a hamlet elsewhere of the same name); Santa Rita (meant as the producer)
+- itata-bio-bio: Itata Valley; Ránquil (several of this name); Bío Bío Valley; Malleco Valley; Austral region; Malleco (the name of a valley; the only point is a locality of the same name); Colchagua (only a hamlet elsewhere of the same name); Cachapoal (only a hamlet elsewhere of the same name); Maule (only a hamlet elsewhere of the same name)
 - margaret-river: Wallcliffe; Western Australia beyond the cape; Great Southern; Pemberton; Manjimup; Swan Valley
 - barossa-eden: Northern Grounds; Central Grounds; Southern Grounds; High Eden
 - clare-valley: The Mount Lofty Ranges zone beyond Clare; Adelaide Hills; Piccadilly Valley; Lenswood; Adelaide Plains
@@ -262,5 +262,5 @@ Built by must-show.cjs into must-show.json. Totals over 129 regions: 1482 must-s
 - mantinia: The plateau of Tripoli; Ancient Mantinea; Mount Mainalo
 - santorini: centre; The north; south; Emporio
 - crete: Handakas-Candia; Vathypetro; Malvasia Sitia
-- kefalonia: The Omala valley; Mount Ainos; Paliki; The Ionian Islands
-- samos: Mount Ampelos; west; Mount Kerkis
+- kefalonia: The Omala valley; Mount Ainos; Paliki; The Ionian Islands; Kefalonia (meant as the island; the only point is a village)
+- samos: Mount Ampelos; west; Mount Kerkis; Ampelos (meant as the mountain; the only point is a village)
