@@ -14,20 +14,19 @@
 
    1. THE SHEET CHOOSER on Burgundy's region page: Overview, Chablis, Cote
       d'Or, Chalonnaise and Maconnais, the overview first and pressed until
-      another is chosen, each redrawn in place (codex55's chooser), with a
-      door to the chosen sheet's field map. A district's mark always lands
-      on the overview: choosing it again first. The same row of sheets
-      stands on each sheet's field map screen.
-   2. UNDER EACH MAP, on the region page, the country page and the field
-      map screen: the areas named in italics without a number, and the
-      folded Other towns, the map's context places, kept in the data and
-      never drawn. Find reads both.
+      another is chosen, each redrawn in place (codex55's chooser). A
+      district's mark always lands on the overview: choosing it again
+      first. A sheet's own address (#/v/fieldmap/<id>, folded by codex56
+      into the region's page) opens Burgundy with that sheet chosen.
+   2. UNDER EACH MAP, on the region page and the country page: the areas
+      named in italics without a number, and the folded Other towns, the
+      map's context places, kept in the data and never drawn. The atlas
+      filter reads both.
    3. THE MAP QUIZ (codex56, #/v/v56mapquiz) deals the numbered places,
       the must-show places, of every kind but the context towns; codex63's
       rule that a crowded dot (within 24 px of another at 390) is asked by
       name stays. A context place is never dealt.
-   4. A sheet is named by its own title in the quiz and in its reading
-      door, which opens Burgundy.
+   4. A sheet is named by its own title in the quiz.
 
    THE STORE. Nothing is written: no address is minted beyond the new maps'
    own (#/v/fieldmap/<id>), the chosen sheet lives in codex55's in memory
@@ -41,9 +40,7 @@ var V82_WORDS = {
   otherOne: '1 town',
   otherLine: 'Towns nearby that the lessons do not name, kept for orientation. They are not drawn on the map.',
   sheetsAria: 'The sheets of {name}',
-  sheetsH: 'The sheets of {name}',
   overview: 'Overview',
-  sheetDoor: 'Open the field map of {title}',
   'burgundy-chablis': 'Chablis',
   'burgundy-cote-d-or': 'C\u00f4te d\'Or',
   'burgundy-chalonnaise-maconnais': 'Chalonnaise and M\u00e2connais'
@@ -56,7 +53,7 @@ function v82W(key, vars) {
 function v82Esc(s) { return String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 function v82List(a) { return Array.isArray(a) ? a : []; }
 function v82Str(s) { return typeof s === 'string' ? s.trim() : ''; }
-function v82Fold(s) { var x = String(s || '').toLowerCase(); try { x = x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { } return x; }
+function v82Fold(s) { var x = String(s || '').toLowerCase(); try { x = x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { } return x.replace(/[\u2018\u2019'`]/g, ''); }
 function v82Doc() { try { return (typeof document !== 'undefined' && document && typeof document.querySelector === 'function') ? document : null; } catch (e) { return null; } }
 function v82Maps() { try { return (typeof v45Maps === 'function') ? v82List(v45Maps()) : []; } catch (e) { return []; } }
 function v82Map(id) { var hit = null; v82Maps().some(function (m) { if (m && m.id === id) { hit = m; return true; } return false; }); return hit; }
@@ -116,9 +113,8 @@ function v82OthersHtml(m) {
   return '<details class="v82-others" data-v82-others="' + v82Esc(m.id) + '"><summary>' + v82Esc(v82W('otherH')) + ' <span class="v82-count">' + v82Esc(count) + '</span></summary>'
     + '<p class="v45-small">' + v82Esc(v82W('otherLine')) + '</p><ul class="v82-names">' + v82Names(ctx) + '</ul></details>';
 }
-function v82UnderHtml(m, door) {
+function v82UnderHtml(m) {
   var inner = v82AreasHtml(m) + v82OthersHtml(m);
-  if (door && m && typeof v45Button === 'function') inner = '<div class="v45-actions v82-door">' + v45Button(v82W('sheetDoor', { title: v82Str(m.title) }), 'map', m.id) + '</div>' + inner;
   return '<div class="v82-under" data-v82-under="' + v82Esc(m ? m.id : '') + '">' + inner + '</div>';
 }
 
@@ -138,7 +134,7 @@ if (typeof v55MapHtml === 'function') {
         if (at >= 0) s = s.slice(0, at) + v82ChipsHtml(m, sheets, chosen) + s.slice(at);
       }
       var end = s.lastIndexOf('</section>');
-      var under = v82UnderHtml(chosen, sheets.length > 0);
+      var under = v82UnderHtml(chosen);
       return end >= 0 ? s.slice(0, end) + under + s.slice(end) : s + under;
     } catch (e) { return html; }
   };
@@ -153,9 +149,8 @@ if (typeof v55Choose === 'function') {
       var under = page ? page.querySelector('.v82-under') : null;
       var m = v82Map(btn.getAttribute('data-map') || '');
       if (under && m) {
-        var nav = page.querySelector('.v82-sheets');
         var box = v82Doc().createElement('div');
-        box.innerHTML = v82UnderHtml(m, !!nav);
+        box.innerHTML = v82UnderHtml(m);
         if (box.firstChild) under.parentNode.replaceChild(box.firstChild, under);
       }
     } catch (e) { }
@@ -180,58 +175,18 @@ if (typeof v55PinShow === 'function') {
   };
 }
 
-/* ----- 1 and 2: the field map screen (#/v/fieldmap/<id>) ----- */
+/* ----- 1: a sheet's own address ----- */
 
-function v82SheetRowHtml(m) {
-  var sheets = v82Sheets(m);
-  if (!sheets.length || typeof v45Button !== 'function') return '';
-  var home = sheets[0], name = v82RegionName(home);
-  return '<nav class="v82-sheetrow" aria-label="' + v82Esc(v82W('sheetsAria', { name: name })) + '"><h3>' + v82Esc(v82W('sheetsH', { name: name })) + '</h3><div class="v45-actions">'
-    + sheets.map(function (s) {
-      var b = v45Button(v82SheetName(s), 'map', s.id, s.id === m.id);
-      return s.id === m.id ? b.replace('<button ', '<button aria-current="page" ') : b;
-    }).join('') + '</div></nav>';
-}
-function v82DecorateField(view) {
-  if (!view || typeof view.querySelector !== 'function') return;
-  var m = null;
-  try { m = (typeof S !== 'undefined' && S) ? v82Map(S._v45map) : null; } catch (e) { m = null; }
-  if (!m || view.querySelector('.v82-under')) return;
-  var doc = v82Doc();
-  if (!doc) return;
-  var key = view.querySelector('.v45-key');
-  if (key) {
-    var box = doc.createElement('div');
-    box.innerHTML = v82UnderHtml(m, false);
-    if (box.firstChild) key.appendChild(box.firstChild);
-  }
-  var row = v82SheetRowHtml(m);
-  var head = view.querySelector('.viewhead') || view.querySelector('h2');
-  if (row && head && head.parentNode) {
-    var r = doc.createElement('div');
-    r.innerHTML = row;
-    if (r.firstChild) head.parentNode.insertBefore(r.firstChild, head.nextSibling);
-  }
-}
-var _v82FieldView = (typeof V25_VIEWS !== 'undefined' && V25_VIEWS) ? V25_VIEWS.fieldmap : null;
-if (typeof _v82FieldView === 'function') {
-  V25_VIEWS.fieldmap = function () {
-    var view = _v82FieldView.apply(this, arguments);
-    try { v82DecorateField(view); } catch (e) { }
-    return view;
-  };
-}
-/* A sheet's reading door opens its region, named as the region. */
-if (typeof v45ReadingActions === 'function') {
-  var _v82ReadingActions = v45ReadingActions;
-  v45ReadingActions = function (m) {
+/* #/v/fieldmap/<id> folds into the region's page (codex56); a sheet's address opens Burgundy with that sheet chosen. */
+if (typeof v56FoldRoute === 'function') {
+  var _v82FoldRoute = v56FoldRoute;
+  v56FoldRoute = function (r) {
     try {
-      if (m && m.part) {
-        var home = v82Map(m.slug);
-        if (home) { var c = Object.create(m); c.title = v82RegionName(home); return _v82ReadingActions.call(this, c); }
-      }
+      var m = (r && r.view === 'fieldmap') ? v82Map(String(r.arg || '')) : null;
+      var sheets = m ? v82Sheets(m) : [];
+      if (sheets.length && typeof V55_CHOSEN !== 'undefined' && V55_CHOSEN) V55_CHOSEN[v82ChooseKey(sheets[0])] = m.id;
     } catch (e) { }
-    return _v82ReadingActions.apply(this, arguments);
+    return _v82FoldRoute.apply(this, arguments);
   };
 }
 /* Find reads a map's areas and its Other towns as well as its numbered places. */
@@ -280,7 +235,7 @@ if (typeof v56MapName === 'function') {
   var css = document.createElement('style');
   css.id = 'v82-style';
   css.textContent = [
-    '.wrap .v82-under,.wrap .v82-sheetrow{overflow-wrap:anywhere;max-width:100%}',
+    '.wrap .v82-under{overflow-wrap:anywhere;max-width:100%}',
     '.wrap .v82-under{margin:10px 0}',
     '.wrap .v82-areas h4{margin:12px 0 4px}',
     '.wrap .v82-names{columns:2;column-gap:16px;margin:4px 0;padding-left:18px}',
@@ -289,10 +244,7 @@ if (typeof v56MapName === 'function') {
     '.wrap .v82-others{border-top:1px solid var(--line,#5a4c38);margin:10px 0}',
     '.wrap .v82-others>summary{min-height:44px;display:flex;align-items:center;gap:8px;flex-wrap:wrap;cursor:pointer;font-weight:600}',
     '.wrap .v82-count{font-weight:400;opacity:.85}',
-    '.wrap .v82-door{margin:8px 0}',
-    '.wrap .v82-door .btn,.wrap .v82-sheetrow .btn{max-width:100%;white-space:normal}',
-    '.wrap .v82-sheetrow{margin:8px 0 12px}',
-    '.wrap .v82-sheetrow h3{margin:4px 0}'
+    '.wrap .v82-sheets{margin-top:8px}'
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
 })();

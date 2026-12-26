@@ -276,7 +276,7 @@ const MUTATIONS = [
   ['the tags left out of index.html', 'index.html', '<script src="js/codex78.js?v=1"></script>\n', '', 'index.html loads js/data-vintages.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex78.js',\n", '', 'sw.js lists ./js/data-vintages.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-vintages.js',\n", '', 'sw.js lists ./js/data-vintages.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v148';", "const CACHE = 'codex-v144';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v149';", "const CACHE = 'codex-v144';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  sources: 'Sources',", "  sources: 'Sources " + String.fromCharCode(0x2014) + " read',", 'codex78.js, its gate and its build', ['static']],
   ['a let in the layer', L, "var V78 = { ix: null, ixFor: null };", "let V78 = { ix: null, ixFor: null };", 'codex78.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof render === 'function') {\n  var _v78Render", "if (true) {\n  var _v78Render", 'codex78.js edits no earlier layer', ['static']],
