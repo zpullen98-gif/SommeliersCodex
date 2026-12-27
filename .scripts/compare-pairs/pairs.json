@@ -1,0 +1,506 @@
+{
+ "pairs": [
+  {
+   "a": "burgundy",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "climate",
+     "text": "Burgundy is continental, with spring frost and hail, so vintages differ sharply; Napa and Sonoma have dry summers, with fog deciding how cool each valley is.",
+     "refs": [
+      "burgundy.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Burgundy is limestone and marl throughout; Napa and Sonoma run from volcanic ash and tuff on the hills to gravelly fans and clay on the floor.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "napa-sonoma.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Burgundy ranks ground, from regional to village, premier cru and grand cru; an American viticultural area states origin only, with no rule on grape, yield or style.",
+     "refs": [
+      "burgundy.law.classification",
+      "napa-sonoma.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Burgundy gives Pinot Noir with earth and fine tannin and Chardonnay from steely to nutty; Sonoma Pinot Noir is silky and red fruited, and California Chardonnay is often barrel fermented.",
+     "refs": [
+      "burgundy.grapes",
+      "napa-sonoma.grapes",
+      "napa-sonoma.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "Burgundy labels name the place and leave the grape unsaid; Napa and Sonoma labels usually name the grape a guest already knows.",
+     "refs": [
+      "burgundy.law.classification",
+      "burgundy.wines",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes ripe California Pinot Noir: when do you pour Burgundy?",
+    "answer": "Pour a red Burgundy when the guest wants more earth and finer tannin with duck, lamb or mushrooms.",
+    "refs": [
+     "burgundy.wines",
+     "napa-sonoma.wines"
+    ]
+   }
+  },
+  {
+   "a": "bordeaux",
+   "b": "burgundy",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Red Bordeaux is a blend led by Merlot or Cabernet Sauvignon; red Burgundy from the Côte d'Or is Pinot Noir alone.",
+     "refs": [
+      "bordeaux.grapes",
+      "burgundy.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Bordeaux is maritime and moderate under the Atlantic; Burgundy is continental, with cold winters, spring frost and summer hail.",
+     "refs": [
+      "bordeaux.terroir.climate",
+      "burgundy.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Left Bank of Bordeaux sits on deep gravel that drains fast and holds warmth; Burgundy is limestone and marl.",
+     "refs": [
+      "bordeaux.terroir.soils",
+      "burgundy.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "A Médoc shows blackcurrant, cedar and firm tannin; a Côte de Nuits red shows cherry, rose, earth and fine tannin.",
+     "refs": [
+      "bordeaux.wines",
+      "burgundy.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "In Bordeaux a guest hears the commune or the château; in Burgundy the village and the vineyard, since the ground is what is ranked.",
+     "refs": [
+      "bordeaux.law.classification",
+      "burgundy.law.classification"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes firm Cabernet reds: when do you pour Burgundy?",
+    "answer": "Pour Burgundy when the dish is duck or mushrooms and the guest wants a lighter frame with finer tannin.",
+    "refs": [
+     "bordeaux.wines",
+     "burgundy.wines"
+    ]
+   }
+  },
+  {
+   "a": "bordeaux",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both lean on Cabernet Sauvignon and Merlot; Bordeaux is built on the blend, while Napa sells both the varietal Cabernet and blends under a house name.",
+     "refs": [
+      "bordeaux.grapes",
+      "napa-sonoma.grapes",
+      "napa-sonoma.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Bordeaux is maritime and moderate, never very hot; Napa has dry Mediterranean summers, cooled by fog that thins as you go north.",
+     "refs": [
+      "bordeaux.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Bordeaux appellations run from regional to district to commune; an American viticultural area rules only origin.",
+     "refs": [
+      "bordeaux.law.classification",
+      "napa-sonoma.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "A Médoc gives blackcurrant, cedar, pencil shavings and firm tannin; Napa Cabernet is full and ripe, with cassis, mocha and sweet oak.",
+     "refs": [
+      "bordeaux.wines",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Napa Cabernet: when do you pour Bordeaux?",
+    "answer": "Pour a Left Bank Bordeaux when the guest wants that cassis and cedar in a firmer, less sweet frame beside lamb or beef.",
+    "refs": [
+     "bordeaux.wines",
+     "napa-sonoma.wines"
+    ]
+   }
+  },
+  {
+   "a": "champagne",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both make traditional method sparkling from Chardonnay and Pinot Noir; Champagne also leans on Meunier.",
+     "refs": [
+      "champagne.grapes",
+      "napa-sonoma.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Champagne is cool, where frost and hail threaten; California's sparkling fruit comes from the fog cooled sites of Carneros and Anderson Valley.",
+     "refs": [
+      "champagne.terroir.climate",
+      "napa-sonoma.wines",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Champagne is one appellation for its whole sparkling vineyard; North Coast on a label states origin alone, with no rule on grape or method.",
+     "refs": [
+      "champagne.law.classification",
+      "napa-sonoma.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Brut NV Champagne shows apple, citrus and brioche; North Coast sparkling is dry and toasty, an oyster wine.",
+     "refs": [
+      "champagne.wines",
+      "napa-sonoma.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "A guest hears Champagne as a place in France and hears California sparkling as the same method made at home.",
+     "refs": [
+      "champagne.law.classification",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Champagne: when do you pour a California sparkling wine?",
+    "answer": "Pour the California bottle when the guest wants dry, toasty traditional method bubbles with oysters and is happy to drink American.",
+    "refs": [
+     "champagne.wines",
+     "napa-sonoma.wines"
+    ]
+   }
+  },
+  {
+   "a": "burgundy",
+   "b": "rhone",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Red Burgundy is Pinot Noir; the northern Rhône reds are Syrah and the southern blends are led by Grenache.",
+     "refs": [
+      "burgundy.grapes",
+      "rhone.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Burgundy is continental and cool; the northern Rhône is continental with warm summers, the south hot, dry and swept by the mistral.",
+     "refs": [
+      "burgundy.terroir.climate",
+      "rhone.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Burgundy stands on limestone and marl; the northern Rhône on granite, gneiss and schist terraces.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "rhone.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Burgundy red is cherry, rose and earth; northern Syrah is black pepper, violet and smoked meat, and Châteauneuf is warm with garrigue.",
+     "refs": [
+      "burgundy.wines",
+      "rhone.grapes",
+      "rhone.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Pinot Noir: when do you pour a Rhône red?",
+    "answer": "Pour a Rhône red when lamb, game or a strongly seasoned braise calls for more pepper, warmth and body.",
+    "refs": [
+     "burgundy.wines",
+     "rhone.wines"
+    ]
+   }
+  },
+  {
+   "a": "bordeaux",
+   "b": "rhone",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Bordeaux reds blend Merlot and the Cabernets; the Rhône turns to Syrah in the north and Grenache led blends in the south.",
+     "refs": [
+      "bordeaux.grapes",
+      "rhone.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Bordeaux is maritime and mild; the southern Rhône is Mediterranean, hot and dry, with the mistral blowing down the valley.",
+     "refs": [
+      "bordeaux.terroir.climate",
+      "rhone.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Left Bank Bordeaux is gravel; the northern Rhône is granite and schist.",
+     "refs": [
+      "bordeaux.terroir.soils",
+      "rhone.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "A Médoc is blackcurrant and cedar with firm tannin; Hermitage is dense and smoky, and Châteauneuf is spicy on softer tannin.",
+     "refs": [
+      "bordeaux.wines",
+      "rhone.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Bordeaux: when do you pour a Rhône red?",
+    "answer": "Pour Cornas or Hermitage when the guest wants the same structure with pepper and smoke, or Châteauneuf when they want it softer and warmer.",
+    "refs": [
+     "bordeaux.wines",
+     "rhone.wines"
+    ]
+   }
+  },
+  {
+   "a": "burgundy",
+   "b": "piedmont",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Burgundy's red grape is Pinot Noir; Piedmont's Barolo and Barbaresco are Nebbiolo.",
+     "refs": [
+      "burgundy.grapes",
+      "piedmont.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Both are continental; Piedmont is sheltered by the Alps and Apennines, with hot summers and long foggy autumns that Nebbiolo needs.",
+     "refs": [
+      "burgundy.terroir.climate",
+      "piedmont.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Burgundy is Jurassic limestone and marl; the Langhe is marl laid down as sea floor.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "piedmont.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Both can look pale, but Barolo brings tar, dried rose, high acid and grippy tannin where Burgundy brings cherry, earth and fine tannin.",
+     "refs": [
+      "burgundy.wines",
+      "piedmont.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes red Burgundy: when do you pour Barolo?",
+    "answer": "Pour Barolo when the guest enjoys perfume but the dish is rich enough to meet high acid and grippy tannin.",
+    "refs": [
+     "burgundy.wines",
+     "piedmont.wines"
+    ]
+   }
+  },
+  {
+   "a": "bordeaux",
+   "b": "tuscany",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Bordeaux blends Merlot and Cabernet; inland Tuscany is Sangiovese, while coastal Bolgheri uses the Bordeaux grapes.",
+     "refs": [
+      "bordeaux.grapes",
+      "tuscany.grapes",
+      "tuscany.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Bordeaux answers to the Atlantic; Tuscany is shaped by the Tyrrhenian, elevation and exposure.",
+     "refs": [
+      "bordeaux.terroir.climate",
+      "tuscany.terroir.climate"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Bordeaux names its ladder from region to commune; Tuscany holds separate DOCGs such as Chianti Classico and Brunello.",
+     "refs": [
+      "bordeaux.law.classification",
+      "tuscany.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "A Médoc shows blackcurrant, cedar and firm tannin; Chianti Classico shows cherry, savoury notes and bright acidity.",
+     "refs": [
+      "bordeaux.wines",
+      "tuscany.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Bordeaux: when do you pour a Tuscan red?",
+    "answer": "Pour a Bolgheri when they want the same grapes from Italy, and a Chianti Classico when beef, ragù or aged cheese wants more acidity.",
+    "refs": [
+     "tuscany.wines",
+     "bordeaux.wines"
+    ]
+   }
+  },
+  {
+   "a": "piedmont",
+   "b": "tuscany",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Piedmont's famous reds are Nebbiolo; Tuscany's are Sangiovese.",
+     "refs": [
+      "piedmont.grapes",
+      "tuscany.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Piedmont is continental, ringed by mountains, with foggy autumns; Tuscany has Mediterranean influence that changes with distance from the sea and height.",
+     "refs": [
+      "piedmont.terroir.climate",
+      "tuscany.terroir.climate"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Piedmont has no IGT category, so its wines are DOCG, DOC or plain wine; Tuscany has DOCGs and also wines informally called Super Tuscan.",
+     "refs": [
+      "piedmont.law.classification",
+      "tuscany.law.classification",
+      "tuscany.wines"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Barolo is pale garnet with tar, rose and grippy tannin; Chianti Classico is cherry and savoury with lively acid.",
+     "refs": [
+      "piedmont.wines",
+      "tuscany.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "A guest hears Barolo and Barbaresco as village names in Piedmont, and Chianti and Brunello di Montalcino in Tuscany.",
+     "refs": [
+      "piedmont.law.classification",
+      "tuscany.law.classification",
+      "piedmont.wines",
+      "tuscany.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Chianti: when do you pour a Piedmont red?",
+    "answer": "Pour Barbera d'Asti for a tomato sauce or salumi, and Barolo when the dish is rich and the guest wants firmer tannin.",
+    "refs": [
+     "piedmont.wines",
+     "tuscany.wines"
+    ]
+   }
+  },
+  {
+   "a": "burgundy",
+   "b": "central-coast",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both grow Pinot Noir and Chardonnay; the Central Coast adds Rhône grapes and Paso Robles Cabernet.",
+     "refs": [
+      "burgundy.grapes",
+      "central-coast.grapes",
+      "central-coast.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Burgundy is continental, with frost and hail; on the Central Coast cold ocean wind and morning fog through open valleys keep temperatures down.",
+     "refs": [
+      "burgundy.terroir.climate",
+      "central-coast.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Burgundy is limestone and marl; the Central Coast has marine sediment, calcareous shale and sandy marine deposits.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "central-coast.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Sta. Rita Hills Pinot Noir is cranberry and red cherry with a saline edge; Côte de Nuits red is cherry, rose and earth with fine tannin.",
+     "refs": [
+      "burgundy.wines",
+      "central-coast.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Sta. Rita Hills Pinot Noir: when do you pour Burgundy?",
+    "answer": "Pour a red Burgundy when the guest wants more earth and rose than fruit, with duck or mushrooms.",
+    "refs": [
+     "burgundy.wines",
+     "central-coast.wines"
+    ]
+   }
+  }
+ ]
+}
