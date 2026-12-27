@@ -22,7 +22,9 @@
          dealt on codex73's sheet;
       b. under The guest says (#v84-guest), every subject's in one round;
       c. in the chained session's question pool (codex73's The questions
-         due): the ones last missed, then three never asked, each once.
+         due): every one asked and not yet held, the ones last missed first,
+         each once; one never asked is not due, so a fresh device's pool
+         stays empty.
    2. ONE FRONT, ONE ANSWER: a question whose stem another question (a guest
       question, a Certified one or a region one) shares with a different
       right answer is never dealt.
@@ -64,7 +66,7 @@ function v84Try(fn, dflt) { try { var v = fn(); return v == null ? dflt : v; } c
 function v84Fold(s) { var x = String(s || '').toLowerCase(); try { x = x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { } return x.replace(/[\u2018\u2019'`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
 function v84Shuffle(a) { return (typeof shuffle === 'function') ? shuffle(a.slice()) : a.slice(); }
 var V84_CAT = 'Asked as a guest would';
-var V84_ROUND = 10, V84_NEW = 3;
+var V84_ROUND = 10;
 var V84_ID = /^gq-[a-z0-9]{8}$/;
 
 /* =========== the data =========== */
@@ -123,11 +125,12 @@ function v84Round(sid) {
   bands.forEach(function (b) { v84Shuffle(b).forEach(function (q) { if (out.length < V84_ROUND) out.push(q); }); });
   return out;
 }
-/* Due in the session: every one last missed, then three never asked. */
+/* Due in the session: every one in play and not yet held, the ones last missed first. One never asked is met on a
+   subject page or under The guest says, never here, so a fresh device's questions due stay empty (codex73's rule). */
 function v84Due() {
-  var list = v84Dealable(''), missed = [], fresh = [];
-  list.forEach(function (q) { if (v84Missed(q)) missed.push(q); else if (!v84Rec(q)) fresh.push(q); });
-  return v84Shuffle(missed).concat(v84Shuffle(fresh).slice(0, V84_NEW));
+  var missed = [], once = [];
+  v84Dealable('').forEach(function (q) { var r = v84Rec(q); if (!r || Number(r.s) >= 2) return; (v84Missed(q) ? missed : once).push(q); });
+  return v84Shuffle(missed).concat(v84Shuffle(once));
 }
 
 /* =========== the house drill rule, widened to the gq- keys =========== */

@@ -126,7 +126,8 @@ CSS is in `v84-style`. Its gate is `.scripts/check-codex84.js`; `check-people` r
 
 - **The guest's questions**: a deck on each syllabus subject page (`#v84-deck`, after the step), a round of every
   subject under The guest says (`#v84-guest`), both dealt on codex73's sheet, and in the chained session's question
-  pool every one last missed and three never asked, each once.
+  pool every one asked and not yet held, the ones last missed first, each once (one never asked is not due, so a
+  fresh device's questions due stay empty, as codex73 holds).
 - **One front, one answer**: a guest question whose stem a guest, Certified or region question shares with a different
   right answer is never dealt.
 - Answers are recorded under `gq-` ids, which codex27's house key test now reads as house drills: no level, no Theory

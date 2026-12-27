@@ -266,6 +266,7 @@ async function run(over, parts, shots) {
       ['q-a', 'q-b', 'q-c'].forEach((k, i) => { ST.q[k] = { c: i + 1, w: 1, s: 1 }; });
       ST.q[GUEST_COURT[0].id] = { c: 0, w: 1, s: 0 };
       ST.q[GUEST_COURT[1].id] = { c: 2, w: 0, s: 2 };
+      ST.q[GUEST_COURT[2].id] = { c: 1, w: 0, s: 1 };
       stSave();
     });
     await Q.reload();
@@ -278,7 +279,7 @@ async function run(over, parts, shots) {
       const r = V73.run, pi = r.parts.findIndex((p) => p.key === 'questions'), p = r.parts[pi] || { items: [] };
       const g = p.items.filter((i) => i.src === 'guest');
       const all = [].concat(...r.parts.map((x) => x.items)).filter((i) => i.t === 'q').map((i) => i.q.id);
-      return { pi, n: p.items.length, guest: g.map((i) => i.q.id), missed: g.some((i) => i.q.id === GUEST_COURT[0].id), held: g.some((i) => i.q.id === GUEST_COURT[1].id), once: new Set(all).size === all.length, fresh: g.filter((i) => !ST.q[i.q.id]).length };
+      return { pi, n: p.items.length, guest: g.map((i) => i.q.id), missed: g.length > 0 && g[0].q.id === GUEST_COURT[0].id, once: g.some((i) => i.q.id === GUEST_COURT[2].id), held: g.some((i) => i.q.id === GUEST_COURT[1].id), unique: new Set(all).size === all.length, fresh: g.filter((i) => !ST.q[i.q.id]).length };
     });
     await Q.evaluate((pi) => { const r = V73.run; if (pi < 0) return; r.pi = pi; r.ii = r.parts[pi].items.findIndex((i) => i.src === 'guest'); r.st = {}; v73Draw(); }, ses.pi);
     await wait(Q, 250);
@@ -288,8 +289,8 @@ async function run(over, parts, shots) {
     await wait(Q, 200);
     await shot(Q, 'v84-session-answered', '#v73-sheet');
     await wide(Q);
-    check('the session\'s question pool: on a seeded device the questions due hold the guest question last missed and three never asked, not one held, each question once',
-      ses.pi >= 0 && ses.missed && !ses.held && ses.fresh === 3 && ses.guest.length === 4 && ses.once, ok(ses));
+    check('the session\'s question pool: on a seeded device the questions due hold the guest question last missed first and the one right once, not one held and none never asked, each question once',
+      ses.pi >= 0 && ses.missed && ses.once && !ses.held && ses.fresh === 0 && ses.guest.length === 2 && ses.unique, ok(ses));
     b1 = await level(Q);
     await B.context.close();
     check('no sideways scroll at 390 on the quizzes, the subject page, The guest says and the sheet', wideMax.length >= 8 && wideMax.every((x) => x <= 390), ok(wideMax));
@@ -314,7 +315,7 @@ const MUTATIONS = [
   ['a dash in the build', BG, '/* build-guest-court: the guest framed Court questions.', '/* build-guest-court ' + String.fromCharCode(45, 45) + ' the guest framed Court questions.', 'no dash', ['static']],
   ['a dash in the guest data', DG, '"Fog rolling in from the Pacific"', '"Fog ' + String.fromCharCode(0x2013) + ' rolling in from the Pacific"', 'no dash', ['static']],
   ['a dash in the regions', DR, '"Régionale","Premier cru","Village","Grand cru"', '"Régionale ' + String.fromCharCode(45) + ' bourgogne","Premier cru","Village","Grand cru"', 'no dash', ['static']],
-  ['a let in the layer', L, 'var V84_ROUND = 10, V84_NEW = 3;', 'let V84_ROUND = 10, V84_NEW = 3;', 'codex84.js declares with var and function only', ['static']],
+  ['a let in the layer', L, 'var V84_ROUND = 10;', 'let V84_ROUND = 10;', 'codex84.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v74GuestHtml === 'function') {\n  var _v84GuestHtml", "if (true) {\n  var _v84GuestHtml", 'codex84.js edits no earlier layer', ['static']],
   ['codex73 edited', 'js/codex73.js', 'var V73_CAP = 30, V73_NEW = 5,', 'var V73_CAP = 40, V73_NEW = 5,', 'the published layers untouched', ['static']],
   ['the CMS bank edited', 'js/data-cms.js', 'e-ynpvoouj', 'e-ynpvoouk', 'the published layers untouched', ['static']],
@@ -335,7 +336,9 @@ const MUTATIONS = [
   ['the deck dealing every subject', L, "  v84Start(node.getAttribute('data-subject') || '');", "  v84Start('');", 'the subject page\'s deck', ['page']],
   ['the guest says part not drawn', L, "      if (add && at >= 0) html = html.slice(0, at) + add + html.slice(at);", "      if (false) html = html.slice(0, at) + add + html.slice(at);", 'The guest says', ['page']],
   ['the session without the guest', L, "      v84Due().forEach(function (q) {", "      [].forEach(function (q) {", 'the session\'s question pool', ['page']],
-  ['the session dealing a held one', L, "if (v84Missed(q)) missed.push(q); else if", "if (v84Rec(q)) missed.push(q); else if", 'the session\'s question pool', ['page']],
+  ['the session dealing a held one', L, "if (!r || Number(r.s) >= 2) return;", "if (!r) return;", 'the session\'s question pool', ['page']],
+  ['the session dealing one never asked', L, "if (!r || Number(r.s) >= 2) return;", "if (r && Number(r.s) >= 2) return;", 'the session\'s question pool', ['page']],
+  ['the missed ones not first', L, "  return v84Shuffle(missed).concat(v84Shuffle(once));", "  return v84Shuffle(once).concat(v84Shuffle(missed));", 'the session\'s question pool', ['page']],
   ['a guest question counted toward the Theory bar', L, "if (typeof v73SrcName === 'function') {", "if (typeof v70TheoryIds === 'function') {\n  var _v84TheoryIds = v70TheoryIds;\n  v70TheoryIds = function () { return _v84TheoryIds.apply(this, arguments).concat(v84All().map(function (q) { return q.id; })); };\n}\nif (typeof v73SrcName === 'function') {", 'a guest question counts toward no Theory bar', ['page']],
   ['the house drill rule not widened', L, "  v27IsHouseKey = function (k) { return v84IsHouseId(k) || _v84IsHouseKey.apply(this, arguments); };", "  v27IsHouseKey = function (k) { return _v84IsHouseKey.apply(this, arguments); };", 'a guest question counts toward no Theory bar', ['page']],
   ['a guest miss on the miss list', L, "      try { if (typeof statRecord === 'function') statRecord(q, !!ok); } catch (e) { }\n      return true;", "      return _v84GradeQ.apply(this, arguments);", 'a guest question counts toward no Theory bar', ['page']],
