@@ -124,7 +124,8 @@ async function run(over, parts, shots) {
         a.regions.forEach((r) => (r.questions || []).forEach((q) => { qs[q.id] = q; }));
         const kept = Object.keys(qs).every((id) => b.regions.some((r) => (r.questions || []).some((q) => q.id === id && q.q === qs[id].q && (q.ans || '') === (qs[id].ans || '')
           && (!q.opts || (q.opts[q.a] === qs[id].opts[qs[id].a] && q.opts.slice().sort().join('|') === qs[id].opts.slice().sort().join('|'))))));
-        const bare = (R) => JSON.stringify(Object.assign({}, R, { regions: R.regions.map((r) => Object.assign({}, r, { questions: null })) }));
+        /* REGIONS.parts, the reading files' stamps, moves with any reading file (codex86's two dates and recheck dates), so it is left out */
+        const bare = (R) => JSON.stringify(Object.assign({}, R, { parts: null, regions: R.regions.map((r) => Object.assign({}, r, { questions: null })) }));
         return kept && bare(a) === bare(b);
       } catch (e) { return false; }
     };
