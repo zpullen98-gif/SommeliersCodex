@@ -224,7 +224,7 @@ async function run(over, parts, shots) {
     };
     const tusSrc = await srcOf(region);
     await P.evaluate(() => { const d = document.querySelector('#v39-sec-sources'); if (d) d.open = true; });
-    await shot(P, 'v86-region-sources', '#v39-sec-sources', 80);
+    await shot(P, 'v86-region-sources', '#v39-sec-sources', 240);
     await wide(P);
     const plainSrc = plain ? await srcOf(plain) : [];
     const wantList = (rec) => (rec.sources || []).filter((s) => s && s.title).map((s) => s.title + ', ' + dates(s, false));
@@ -261,7 +261,7 @@ async function run(over, parts, shots) {
     const tusDate = recheckOf(tus), itDate = recheckOf(REC.italy || {}), techDate = recheckOf(T);
     const now0 = await lawLine({ view: 'region', arg: region }, '#v39-sec-law');
     await P.evaluate(() => { const d = document.querySelector('#v39-sec-law'); if (d) d.open = true; });
-    await shot(P, 'v86-law-recheck-by', '#v39-sec-law', 80);
+    await shot(P, 'v86-law-recheck-by', '#v39-sec-law', 240);
     await wide(P);
     const it0 = await lawLine({ view: 'country', arg: 'italy' }, '#v39-sec-law');
     const tech0 = await lawLine({ view: 'technique', arg: tech }, '[data-v46-section="law"]');
@@ -273,7 +273,7 @@ async function run(over, parts, shots) {
     await P.evaluate(CLOCK(dayAfter(tusDate)));
     const past = await lawLine({ view: 'region', arg: region }, '#v39-sec-law');
     await P.evaluate(() => { const d = document.querySelector('#v39-sec-law'); if (d) d.open = true; });
-    await shot(P, 'v86-law-due', '#v39-sec-law', 80);
+    await shot(P, 'v86-law-due', '#v39-sec-law', 240);
     await wide(P);
     await P.evaluate(UNCLOCK);
     check('Due a recheck once the device\'s date is past it: on the recheck date the section still says Recheck by, the day after it says Due a recheck, never worded as wrong',
