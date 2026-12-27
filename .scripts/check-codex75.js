@@ -108,8 +108,9 @@ async function run(over, parts, shots) {
     let run = 1, worst = 1, where = '';
     for (let i = 1; i < shapes.length; i++) { run = shapes[i][1] === shapes[i-1][1] ? run + 1 : 1; if (run > worst) { worst = run; where = shapes[i][0]; } }
     const shall = CH.houses.filter((h) => /\bShall I\b/.test(h.table.sale)).map((h) => h.key);
-    check('the Champagne closes: 23 houses, no close shape more than twice in a row, no "Shall I"',
-      CH.houses.length === 23 && worst <= 2 && shall.length === 0, ok({ worst, where, shall, shapes }));
+    /* 23 to 26 with the three houses codex87 adds after the sheet's (27 December 2026) */
+    check('the Champagne closes: 26 houses, no close shape more than twice in a row, no "Shall I"',
+      CH.houses.length === 26 && worst <= 2 && shall.length === 0, ok({ worst, where, shall, shapes }));
     /* the request roads */
     const RQ = load(read('js/data-requests.js'), 'CODEX_REQUESTS');
     const roadBad = [];
