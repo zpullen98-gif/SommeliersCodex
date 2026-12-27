@@ -400,7 +400,7 @@ const MUTATIONS = [
   ['a bury not lifted the next day', L, "  return idx[id].some(function (f) { var r = st[f]; return !!(r && r.day === day &&", "  return idx[id].some(function (f) { var r = st[f]; return !!(r &&", 'the bury lifted the next day', ['page']],
   ['the bury store missing from the backup', L, "if (typeof V63_STORE !== 'undefined' && V63_STORE && V63_STORE.carried && typeof V63_STORE.carried === 'object') V63_STORE.carried[V85_SLOT] = 'the twin facts answered today';", '', 'the bury\'s store carried in the backup', ['page']],
   ['a wide pair', L, "'.wrap .v85-pair,.wrap .v85-pairs,.wrap .v85-with,.wrap .v85-find{overflow-wrap:anywhere;max-width:100%}',", "'.wrap .v85-pair,.wrap .v85-pairs,.wrap .v85-with,.wrap .v85-find{overflow-wrap:anywhere;min-width:640px}',", 'no sideways scroll at 390', ['page']],
-  ['the stored level moved', L, "function v85PairsHtml(open) {\n", "function v85PairsHtml(open) {\n  if (typeof applyLevel === 'function') applyLevel('advanced', true);\n", 'over the walk the stored level never moved', ['page']],
+  ['the stored level moved', L, "  if (after.parentNode) after.parentNode.insertBefore(nav, after.nextSibling);", "  if (after.parentNode) after.parentNode.insertBefore(nav, after.nextSibling);\n  try { localStorage.setItem('codexLevel', 'advanced'); } catch (e) { }", 'over the walk the stored level never moved', ['page']],
   ['a page error', L, "function v85WithHtml(slug) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v85WithHtml(slug) {", 'no page error on the walk', ['page']]
 ];
 

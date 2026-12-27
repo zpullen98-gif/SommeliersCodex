@@ -44,7 +44,8 @@ const BODIES = [
   ['list drills', 'js/data-list-drills.js', 'LIST_DRILLS'],
   ['ladders', 'js/data-ladders.js', 'LADDERS'],
   ['grape tiers', 'js/data-grape-tiers.js', 'GRAPE_TIERS'],
-  ['guest questions', 'js/data-guest-court.js', 'GUEST_COURT']
+  ['guest questions', 'js/data-guest-court.js', 'GUEST_COURT'],
+  ['compare pairs', 'js/data-compare-pairs.js', 'COMPARE_PAIRS']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -224,6 +225,8 @@ const MUTATIONS = [
   ['a judging word in a grape tier', 'js/data-grape-tiers.js', '"term":"Kabinett"', '"term":"Kabinett, the finest of the list"', 'the grape tiers carry no judging', ['data']],
   ['a living person in a guest question', 'js/data-guest-court.js', '"subject":"viticulture"', '"subject":"viticulture","who":"as Jancis Robinson pours it"', 'the guest questions name no living', ['data']],
   ['a judging word in a guest question', 'js/data-guest-court.js', '"subject":"viticulture"', '"subject":"viticulture","who":"the finest of the list"', 'the guest questions carry no judging', ['data']],
+  ['a living person in a compare pair', 'js/data-compare-pairs.js', '"version": 1,', '"version": 1,"who":"as Jancis Robinson pours it",', 'the compare pairs name no living', ['data']],
+  ['a judging word in a compare pair', 'js/data-compare-pairs.js', '"version": 1,', '"version": 1,"who":"the finest of the list",', 'the compare pairs carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
