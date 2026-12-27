@@ -97,7 +97,10 @@ const SECTIONS = ['v59-s-cuvee', 'v59-s-also', 'v59-s-style', 'v59-s-story', 'v5
 /* the whole build pinned exact: the houses, the cards and the questions, the answers as the build deals them, the
    houses the library joins, those with a record in Producers and flagships and those with a second cuvée. Filled by
    the integrator in the commit of the whole build, 22 November 2026; a partial build is held without it. */
-const WHOLE = { houses: 23, cards: 69, questions: 69, deal: [18, 17, 17, 17], joined: 19, cuvees: 7, picks: 4, also: 4 };
+/* codex87 (27 December 2026): moved by name for the three houses the plan adds after the sheet's 23 (Charles
+   Heidsieck, Rare, Benoit Lahaye): houses 23 to 26, cards and questions 69 to 78, the deal 18, 17, 17, 17 to 20, 20,
+   19, 19, joined 19 to 21, also 4 to 6; cuvees and picks hold. */
+const WHOLE = { houses: 26, cards: 78, questions: 78, deal: [20, 20, 19, 19], joined: 21, cuvees: 7, picks: 4, also: 6 };
 
 let passed = 0, failed = 0;
 function check(what, ok, detail) {
@@ -366,7 +369,8 @@ async function main() {
       const p = ROSTER[at];
       if (r.house !== p.house || r.producerId !== p.producerId || r.cuveeId !== p.cuveeId || r.pick !== p.pick) rosterBad.push(r.key + ': house, producerId, cuveeId or pick not the plan\'s');
       if (!r.cuvee || String(r.cuvee.name || '').indexOf(p.cuvee) < 0) rosterBad.push(r.key + ': the cuvée does not hold the plan\'s words ' + p.cuvee);
-      if (!r.sheet || r.sheet.prints !== p.sheet) rosterBad.push(r.key + ': the sheet prints ' + JSON.stringify(r.sheet && r.sheet.prints) + ', the plan ' + JSON.stringify(p.sheet));
+      /* a house of the plan's more roster (codex87) has no class sheet entry, and holds none */
+      if (p.chunk === 'more' ? !!r.sheet : (!r.sheet || r.sheet.prints !== p.sheet)) rosterBad.push(r.key + ': the sheet prints ' + JSON.stringify(r.sheet && r.sheet.prints) + ', the plan ' + JSON.stringify(p.sheet));
       if (!!p.also !== !!r.also) rosterBad.push(r.key + ': a second cuvée ' + (p.also ? 'missing' : 'not in the plan'));
     });
     const metaOk = META.roster === ROSTER.length && META.built === REC.length && META.prefix === S.ID_PREFIX && META.edition === PLAN.edition
@@ -464,7 +468,7 @@ async function main() {
       const secs = attrs(h, /<section class="v59-sec[^"]*" aria-labelledby="(v59-s-[a-z]+)"/g);
       const chips = attrs(h.slice(chipsAt, h.indexOf('</nav>', chipsAt)), /data-to="(v59-s-[a-z]+)"/g);
       const listed = h.indexOf('aria-labelledby="v59-s-list"') > 0;
-      const want = SECTIONS.filter((s) => (s !== 'v59-s-also' || !!r.also) && (s !== 'v59-s-list' || listed));
+      const want = SECTIONS.filter((s) => (s !== 'v59-s-also' || !!r.also) && (s !== 'v59-s-list' || listed) && (s !== 'v59-s-sheet' || !!r.sheet));
       if (JSON.stringify(secs) !== JSON.stringify(want) || JSON.stringify(chips) !== JSON.stringify(want)) secBad.push(r.key + ': ' + secs.join(',') + ' / chips ' + chips.join(','));
       const c = r.cuvee, s = r.style || {};
       const cs = secOf(h, 'v59-s-cuvee');
@@ -478,7 +482,9 @@ async function main() {
       (r.guests || []).forEach((g, j) => { const gs = secOf(h, 'v59-s-guests'); if (gs.indexOf(esc(g.q)) < 0 || gs.indexOf(esc(g.a)) < 0) fieldBad.push(r.key + ' guests[' + j + ']'); });
       (r.traps || []).forEach((x, j) => { if (secOf(h, 'v59-s-traps').indexOf('<li>' + esc(x) + '</li>') < 0) fieldBad.push(r.key + ' traps[' + j + ']'); });
       const sh = secOf(h, 'v59-s-sheet');
-      if (sh.indexOf(esc(r.sheet.prints)) < 0 || sh.indexOf(esc(r.sheet.label)) < 0 || sh.indexOf(esc(r.sheet.note)) < 0 || sh.indexOf(esc(r.sheet.prints)) > sh.indexOf(esc(r.sheet.label) + '</p>')) fieldBad.push(r.key + ' sheet');
+      /* a house the plan adds after the sheet's 23 has no class sheet entry, and its page no sheet section (codex87) */
+      if (!r.sheet) { if (sh) fieldBad.push(r.key + ' a sheet section with no sheet'); }
+      else if (sh.indexOf(esc(r.sheet.prints)) < 0 || sh.indexOf(esc(r.sheet.label)) < 0 || sh.indexOf(esc(r.sheet.note)) < 0 || sh.indexOf(esc(r.sheet.prints)) > sh.indexOf(esc(r.sheet.label) + '</p>')) fieldBad.push(r.key + ' sheet');
       const fa = h.slice(factsAt, h.indexOf('</dl>', factsAt));
       if ((r.say && fa.indexOf(esc(r.say)) < 0) || fa.indexOf(esc(r.founded.what)) < 0 || fa.indexOf(esc(r.place)) < 0 || fa.indexOf(esc(r.kind.means)) < 0 || (r.kind.code && fa.indexOf(esc(r.kind.code + ', ' + WORDS['code_' + r.kind.code])) < 0)) fieldBad.push(r.key + ' facts');
       const srcAt = h.indexOf('<details class="v28-q v39-sec v59-sourcesbox" id="v59-s-sources"');
@@ -663,7 +669,7 @@ async function main() {
     const M = await bootDevice();
     const deals = M.J('(function () { var out = []; v59Houses().forEach(function (r) { ["house", "cuvee"].forEach(function (w) { for (var i = 0; i < 6; i++) { var d = v59DrillDeal(r.key, w); out.push({ key: r.key, way: w, prompt: d.prompt, opts: d.opts, a: d.a }); } }); }); return out; })()');
     const byKey = {}; REC.forEach((r) => { byKey[r.key] = r; });
-    const names = (r) => { const out = []; const add = (s) => { const f = fold(s); if (f && out.indexOf(f) < 0) out.push(f); }; add(r.cuvee.name); if (r.also) add(r.also.name); String(r.sheet.prints).split('/').concat(String(r.sheet.label).split(/[;/]/)).forEach((p) => { add(p); add(p.replace(/\([^)]*\)/g, ' ')); }); return out; };
+    const names = (r) => { const out = []; const add = (s) => { const f = fold(s); if (f && out.indexOf(f) < 0) out.push(f); }; add(r.cuvee.name); if (r.also) add(r.also.name); if (r.sheet) String(r.sheet.prints).split('/').concat(String(r.sheet.label).split(/[;/]/)).forEach((p) => { add(p); add(p.replace(/\([^)]*\)/g, ' ')); }); return out; };
     const near = (a, b) => { const x = ' ' + fold(a) + ' ', y = ' ' + fold(b) + ' '; return !!fold(a) && !!fold(b) && (x === y || x.indexOf(y) >= 0 || y.indexOf(x) >= 0); };
     const ansBad = [], wrongBad = [];
     deals.forEach((d) => {
@@ -792,6 +798,10 @@ async function main() {
     const above64 = {};
     const c64 = path.join(JS, 'codex64.js');
     if (FILES.indexOf('codex64.js') >= 0 && fs.existsSync(c64)) fs.readFileSync(c64, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v64\w+) = (\w+);$/.exec(l); if (m && !above64[m[2]]) above64[m[2]] = m[1]; });
+    /* codex87 wraps v32Arg, v32Apply, v32ParentRoute, v32DeckDef, v32Grade, v32CardFace and v32CardHtml above them all (the Champagne districts): its wrapper is peeled first (codex87, 27 December 2026) */
+    const above87 = {};
+    const c87 = path.join(JS, 'codex87.js');
+    if (FILES.indexOf('codex87.js') >= 0 && fs.existsSync(c87)) fs.readFileSync(c87, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v87\w+) = (\w+);$/.exec(l); if (m && !above87[m[2]]) above87[m[2]] = m[1]; });
     /* codex86 wraps v32Arg, v32Apply, v32ParentRoute, v32DeckDef, v32Grade, v32CardFace and v32CardHtml above them all (Rules that moved): its wrapper is peeled first (codex86, 27 December 2026) */
     const above86 = {};
     const c86 = path.join(JS, 'codex86.js');
@@ -812,7 +822,7 @@ async function main() {
     const above79 = {};
     const c79 = path.join(JS, 'codex79.js');
     if (FILES.indexOf('codex79.js') >= 0 && fs.existsSync(c79)) fs.readFileSync(c79, 'utf8').split('\n').forEach((l) => { const m = /^\s*var (_v79\w+) = (\w+);$/.exec(l); if (m && !above79[m[2]]) above79[m[2]] = m[1]; });
-    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; var A86 = ' + JSON.stringify(above86) + '; if (typeof f === "function" && A86[p[0]] && String(f).indexOf("_v86") >= 0) f = this[A86[p[0]]]; var A83 = ' + JSON.stringify(above83) + '; if (typeof f === "function" && A83[p[0]] && String(f).indexOf("_v83") >= 0) f = this[A83[p[0]]]; var A81 = ' + JSON.stringify(above81) + '; if (typeof f === "function" && A81[p[0]] && String(f).indexOf("_v81") >= 0) f = this[A81[p[0]]]; var A80 = ' + JSON.stringify(above80) + '; if (typeof f === "function" && A80[p[0]] && String(f).indexOf("_v80") >= 0) f = this[A80[p[0]]]; var A79 = ' + JSON.stringify(above79) + '; if (typeof f === "function" && A79[p[0]] && String(f).indexOf("_v79") >= 0) f = this[A79[p[0]]]; var A64 = ' + JSON.stringify(above64) + '; if (typeof f === "function" && A64[p[0]] && String(f).indexOf("_v64") >= 0) f = this[A64[p[0]]]; var A63 = ' + JSON.stringify(above63) + '; if (typeof f === "function" && A63[p[0]] && String(f).indexOf("_v63") >= 0) f = this[A63[p[0]]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
+    const outer = D.J('(function (pairs, above) { var out = []; pairs.forEach(function (p) { var f = this[p[0]]; var A87 = ' + JSON.stringify(above87) + '; if (typeof f === "function" && A87[p[0]] && String(f).indexOf("_v87") >= 0) f = this[A87[p[0]]]; var A86 = ' + JSON.stringify(above86) + '; if (typeof f === "function" && A86[p[0]] && String(f).indexOf("_v86") >= 0) f = this[A86[p[0]]]; var A83 = ' + JSON.stringify(above83) + '; if (typeof f === "function" && A83[p[0]] && String(f).indexOf("_v83") >= 0) f = this[A83[p[0]]]; var A81 = ' + JSON.stringify(above81) + '; if (typeof f === "function" && A81[p[0]] && String(f).indexOf("_v81") >= 0) f = this[A81[p[0]]]; var A80 = ' + JSON.stringify(above80) + '; if (typeof f === "function" && A80[p[0]] && String(f).indexOf("_v80") >= 0) f = this[A80[p[0]]]; var A79 = ' + JSON.stringify(above79) + '; if (typeof f === "function" && A79[p[0]] && String(f).indexOf("_v79") >= 0) f = this[A79[p[0]]]; var A64 = ' + JSON.stringify(above64) + '; if (typeof f === "function" && A64[p[0]] && String(f).indexOf("_v64") >= 0) f = this[A64[p[0]]]; var A63 = ' + JSON.stringify(above63) + '; if (typeof f === "function" && A63[p[0]] && String(f).indexOf("_v63") >= 0) f = this[A63[p[0]]]; if (typeof f === "function" && above[p[0]] && String(f).indexOf("_v62") >= 0) f = this[above[p[0]]]; if (typeof f !== "function" || typeof this[p[1]] !== "function" || f === this[p[1]] || String(f).indexOf("_v59") < 0) out.push(p[0]); }, this); return out; }).call(this, ' + JSON.stringify(pairs) + ', ' + JSON.stringify(above62) + ')');
     check('codex59.js edits no earlier layer: every wrapper (' + wrappers.length + ') is typeof guarded, the guard on the line above it, and the outermost of its function on the chain', wrappers.length >= 18 && unguarded.length === 0 && outer.length === 0, unguarded.concat(outer).join(' | '));
     const cssAt = SRC.indexOf('css.textContent = ['), cssEnd = SRC.indexOf("].join('\\n')", cssAt);
     const rules = [...SRC.slice(cssAt, cssEnd).matchAll(/^\s*'((?:[^'\\]|\\.)*)',?$/gm)].map((m) => m[1]);
