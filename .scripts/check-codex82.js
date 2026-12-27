@@ -185,8 +185,10 @@ async function run(over, parts, shots) {
     maps.forEach((m) => m.places.concat(m.areas || [], m.context || []).forEach((p) => { if (!inside(p, m.bounds)) outside.push(m.id + ': ' + p.name); }));
     check('every dot inside its window: each place, area and context town within its map\'s bounds', outside.length === 0, ok(outside.slice(0, 6)));
     const ov = byId.burgundy;
-    const ovOk = !!ov && sha256(JSON.stringify(ov)) === OVERVIEW_JSON && sha256(read('maps/regions-v1/burgundy.svg') || '') === OVERVIEW_SVG && maps.findIndex((m) => m.id === 'burgundy') < Math.min(...SHEETS.map((id) => maps.findIndex((m) => m.id === id)));
-    check('Burgundy\'s overview kept: its record and its SVG as master holds them, ahead of its three sheets', ovOk && SHEETS.every((id) => byId[id] && byId[id].part === true && byId[id].slug === 'burgundy'), ok({ json: ov && sha256(JSON.stringify(ov)).slice(0, 12) }));
+    /* the overview's sources carry codex86's two dates, which the build copies from the reading; the record is held without them */
+    const undated = (m) => m && Object.assign({}, m, { sources: (m.sources || []).map((x) => { const y = Object.assign({}, x); delete y.published; delete y.read; return y; }) });
+    const ovOk = !!ov && sha256(JSON.stringify(undated(ov))) === OVERVIEW_JSON && sha256(read('maps/regions-v1/burgundy.svg') || '') === OVERVIEW_SVG && maps.findIndex((m) => m.id === 'burgundy') < Math.min(...SHEETS.map((id) => maps.findIndex((m) => m.id === id)));
+    check('Burgundy\'s overview kept: its record and its SVG as master holds them, ahead of its three sheets', ovOk && SHEETS.every((id) => byId[id] && byId[id].part === true && byId[id].slug === 'burgundy'), ok({ json: ov && sha256(JSON.stringify(undated(ov))).slice(0, 12) }));
     const sw = read('sw.js') || '';
     const held = [];
     if (!/const FIELD_ROOT = new URL\('\.\/maps\/regions-v1\/', self\.location\.href\);/.test(sw)) held.push('FIELD_ROOT');
