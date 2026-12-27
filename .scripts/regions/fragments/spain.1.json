@@ -2429,7 +2429,8 @@
    "traps": [
     "Gran Reserva is five years with two in barrel and two in bottle under the current rules; the older teaching of three years in bottle is out of date, though the five-year total stands.",
     "Reserva is three years with one in barrel and, under the current rules, six months in bottle; Crianza is two years with one in barrel. Do not swap Reserva's and Gran Reserva's barrel minimums.",
-    "Rioja Baja no longer exists on labels; it is Rioja Oriental, since 2018.", "Do not teach Rioja as simply the first DO: its name was recognised in 1925 and its Consejo created in 1926, while Jerez's Consejo was established in 1935 under the Estatuto del Vino of 1932; the first DOCa, in 1991, is not in dispute.",
+    "Rioja Baja no longer exists on labels; it is Rioja Oriental, since 2018.",
+    "Do not teach Rioja as simply the first DO: its name was recognised in 1925 and its Consejo created in 1926, while Jerez's Consejo was established in 1935 under the Estatuto del Vino of 1932; the first DOCa, in 1991, is not in dispute.",
     "Mazuelo is Carignan, not Mourvèdre; Graciano is a native, not a synonym of anything.",
     "Rioja Alavesa is in the Basque Country, Álava, not in the region of La Rioja; the DOCa crosses three political regions.",
     "White Rioja may contain Chardonnay or Sauvignon Blanc but Viura and the natives must lead; the 2007 reform widened the list without changing the character.",
@@ -2646,6 +2647,139 @@
      "a": 0,
      "exp": "A red Reserva needs at least 36 months of ageing with 12 in barrel and, under the current rules, at least 6 in bottle. Twenty-four months in bottle is the Gran Reserva minimum.",
      "id": "r-c3brkt2v"
+    },
+    {
+     "cat": "Rioja",
+     "q": "What is the minimum total ageing for a red Rioja Crianza?",
+     "opts": [
+      "Twenty-four months",
+      "Twelve months",
+      "Thirty-six months",
+      "Sixty months"
+     ],
+     "a": 0,
+     "exp": "A red Crianza needs 24 months, at least 12 of them in barrel. Reserva needs 36 months and Gran Reserva 60.",
+     "id": "r-6r6pt0zh"
+    },
+    {
+     "cat": "Rioja",
+     "q": "What colour is the numbered back label on a Rioja Gran Reserva?",
+     "opts": [
+      "Blue",
+      "Green",
+      "Red",
+      "Burgundy"
+     ],
+     "a": 0,
+     "exp": "Blue marks Gran Reserva. Green is a young wine, red is Crianza and burgundy is Reserva.",
+     "id": "r-e9klx4uk"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which of these is the main white grape of Rioja?",
+     "opts": [
+      "Viura",
+      "Verdejo",
+      "Albariño",
+      "Godello"
+     ],
+     "a": 0,
+     "exp": "Viura, the Rioja name for Macabeo, is the backbone of white Rioja. Verdejo was admitted in 2007 but may not lead a blend.",
+     "id": "r-wqzlilhg"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which Rioja zone lies north of the Ebro in the Basque province of Álava?",
+     "opts": [
+      "Rioja Alavesa",
+      "Rioja Alta",
+      "Rioja Oriental",
+      "Ribera Alta"
+     ],
+     "a": 0,
+     "exp": "Rioja Alavesa is the smallest zone, on calcareous clay terraces under the Sierra de Cantabria.",
+     "id": "r-8ka54md1"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which grape is traditionally at home in the hot, low vineyards of Rioja Oriental?",
+     "opts": [
+      "Garnacha",
+      "Tempranillo Blanco",
+      "Graciano",
+      "Maturana Tinta"
+     ],
+     "a": 0,
+     "exp": "Garnacha suits the hotter, drier east, giving flesh, warmth and alcohol, though Tempranillo now leads there too.",
+     "id": "r-97768mlv"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which mountain range shields the western Rioja vineyards from Atlantic storms?",
+     "opts": [
+      "Sierra de Cantabria",
+      "Sierra Nevada",
+      "Sierra de Gredos",
+      "Sierra Morena"
+     ],
+     "a": 0,
+     "exp": "The Sierra de Cantabria stands to the north against weather from the Bay of Biscay. The Sierra de la Demanda closes the valley to the south.",
+     "id": "r-123t9zh3"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which oak is traditionally associated with the casks of long aged Rioja?",
+     "opts": [
+      "American",
+      "French",
+      "Slavonian",
+      "Hungarian"
+     ],
+     "a": 0,
+     "exp": "Bordeaux merchants brought the 225 litre barrel and the Rioja houses filled the style with American oak, giving coconut, vanilla and dill. Modern houses often use French oak.",
+     "depth": "advanced",
+     "id": "r-irzctuju"
+    },
+    {
+     "cat": "Rioja",
+     "q": "Which method gives the young red wines that growers make in Rioja Alavesa?",
+     "opts": [
+      "Carbonic maceration",
+      "Appassimento",
+      "Solera ageing",
+      "Cryomaceration"
+     ],
+     "a": 0,
+     "exp": "Whole bunches ferment in an open stone lago, giving a bright, grapey cosechero red for drinking young.",
+     "id": "r-woy4i0i6"
+    },
+    {
+     "cat": "Rioja",
+     "q": "What does the Rioja term Viñedo Singular refer to?",
+     "opts": [
+      "A named single vineyard",
+      "A minimum ageing term",
+      "A village blend",
+      "A zonal blend"
+     ],
+     "a": 0,
+     "exp": "Introduced in the 2017 reform, it is a claim of origin for one named vineyard, with hand harvest, reduced yields and a tasting panel. It is not an ageing term.",
+     "depth": "advanced",
+     "id": "r-cpfv2wqp"
+    },
+    {
+     "cat": "Rioja",
+     "q": "What is the minimum time on lees for the plain category of Espumoso de Calidad de Rioja?",
+     "opts": [
+      "15 months",
+      "9 months",
+      "24 months",
+      "36 months"
+     ],
+     "a": 0,
+     "exp": "The plain category needs 15 months, Reserva 24 and the vintage Gran Añada 36.",
+     "depth": "master",
+     "id": "r-7lrsdspm"
     }
    ],
    "sources": [
