@@ -106,11 +106,11 @@ const DEEPER_SECS = {
 };
 const DEEPER_KEYS = ['sec', 'depth', 'head', 'text', 'src'];
 const VIDEO_KEYS = ['url', 'id', 'label', 'channel', 'channelKind', 'watchFor', 'verifiedBy', 'checkedOn'];
-const TECHNIQUE_KEYS = ['slug', 'name', 'group', 'asked', 'aka', 'cats', 'summary', 'how', 'steps', 'why', 'law', 'where', 'deeper', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'related', 'videos', 'watchSearch'];
+const TECHNIQUE_KEYS = ['slug', 'name', 'group', 'asked', 'aka', 'cats', 'summary', 'how', 'steps', 'why', 'law', 'where', 'deeper', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'related', 'videos', 'watchSearch', 'recheck'];
 /* The fields an article and a country may carry (23 October 2026): a record is deepened by the presence of deeper, so a
    misspelt field ("deep", "technique") would leave it silently first edition; every other field is refused by name. */
-const REGION_KEYS = ['slug', 'name', 'sheet', 'index', 'mapless', 'asked', 'summary', 'terroir', 'grapes', 'wines', 'made', 'law', 'places', 'producers', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'deeper', 'techniques', 'videos', 'watchSearch'];
-const COUNTRY_FIELDS = ['key', 'name', 'sheet', 'mapless', 'summary', 'overview', 'ladder', 'labels', 'regionsOrder', 'places', 'grapes', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'deeper', 'techniques', 'videos', 'watchSearch'];
+const REGION_KEYS = ['slug', 'name', 'sheet', 'index', 'mapless', 'asked', 'summary', 'terroir', 'grapes', 'wines', 'made', 'law', 'places', 'producers', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'deeper', 'techniques', 'videos', 'watchSearch', 'recheck'];
+const COUNTRY_FIELDS = ['key', 'name', 'sheet', 'mapless', 'summary', 'overview', 'ladder', 'labels', 'regionsOrder', 'places', 'grapes', 'exam', 'traps', 'say', 'cards', 'questions', 'sources', 'deeper', 'techniques', 'videos', 'watchSearch', 'recheck'];
 function unknownFields(rec, allowed, w, out, what) {
   Object.keys(rec).forEach((k) => { if (allowed.indexOf(k) < 0) out.push(w + '.' + k + ': no field of ' + what + ' (' + allowed.join(', ') + ')'); });
 }

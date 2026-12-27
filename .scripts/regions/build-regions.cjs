@@ -65,6 +65,7 @@ const path = require('path');
 const CF = require(path.join(__dirname, 'check-fragment.cjs'));
 const JOIN = require(path.join(__dirname, 'regions-join.cjs'));
 const ROSTER = require(path.join(__dirname, 'roster.cjs'));
+const LAW = require(path.join(__dirname, 'law-sections.cjs'));
 
 /* The first line names what built the file (check-regions reads it); the rest says what the index holds. A build with
    neither articles off the map nor techniques keeps the first edition's words (HEADER) byte for byte; one with either
@@ -455,6 +456,22 @@ function build(opts) {
   let closedT = 0;
   techList.forEach((t) => { const c = closeAsked(t.asked); if (c.join() !== (t.asked || []).join()) closedT++; t.asked = c; });
   if (closedT) notes.push(closedT + ' technique(s) asked at a level and not at every level above it; the build asks them upwards');
+
+  /* the recheck dates (codex86): every law section law-sections.json names falls due a year after the latest read date
+     of its sources, written as recheck: { section: date } on the record (it travels to the reading file). A fixture's
+     records (--fragments) are dated from their own sections; the real fragments must agree with the named file. */
+  const own = path.resolve(dir) === path.join(__dirname, 'fragments');
+  const lawNamed = own && fs.existsSync(LAW.FILE) ? JSON.parse(fs.readFileSync(LAW.FILE, 'utf8')) : {};
+  const dated = regions.map((r) => [r.slug, r]).concat(Object.keys(countries).map((k) => [k, countries[k]]), techList.map((t) => ['technique:' + t.slug, t]));
+  dated.forEach(([key, rec]) => {
+    if (rec.recheck !== undefined) { problems.push(key + ': recheck is written by the build, never in a fragment'); return; }
+    const found = LAW.sectionsOf(rec);
+    const sections = own ? lawNamed[key] || {} : found;
+    if (own && JSON.stringify(sections) !== JSON.stringify(found)) { problems.push(key + ': law-sections.json is out of step with the fragments (run law-sections.cjs)'); return; }
+    const recheck = LAW.recheckOf(rec, sections);
+    if (own && Object.keys(recheck).length !== Object.keys(sections).length) problems.push(key + ': a law section rests on sources with no read date (run source-dates.cjs)');
+    if (Object.keys(recheck).length) rec.recheck = recheck;
+  });
 
   /* usedBy, before the split: the sorted slugs and keys of every article and country whose techniques list names it */
   if (techList.length) {
