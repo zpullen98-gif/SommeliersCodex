@@ -434,7 +434,7 @@ function v88FindHtml(q) {
   var f = v88Fold(q);
   if (!f || !V88_FIND.test(f) || !v88Courses().length) return '';
   var list = v88Courses().slice();
-  if (/(^| )aroma wheel( |$)/.test(f)) list.sort(function (a, b) { return (b.id === V88_DOORS.hub ? 1 : 0) - (a.id === V88_DOORS.hub ? 1 : 0); });
+  if (/(^| )aroma wheel( |$)/.test(f)) list = list.filter(function (c) { return c.id === V88_DOORS.hub; }).concat(list.filter(function (c) { return c.id !== V88_DOORS.hub; }));
   var rows = list.map(function (c) {
     return '<li><button type="button" class="secbtn" data-v88="open" data-arg="' + v88Esc(c.id) + '"><span>' + v88Esc(v88W('pageH') + ': ' + c.title) + '</span><span class="n">' + v88Esc(v88W('courseRow', { n: v88Done(c), m: v88Notes(c).length })) + '</span></button></li>';
   }).join('') + '<li><button type="button" class="secbtn" data-v88="open" data-arg=""><span>' + v88Esc(v88W('findAll')) + '</span></button></li>';

@@ -32,7 +32,7 @@ const fixed = notesFile ? new Map(read(notesFile).entries.map((e) => [e.title, e
 
 const bad = [];
 const fold = (s) => ' ' + String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim() + ' ';
-const DASH = /[\u2012-\u2015\u2212]|--|\s-\s/;
+const DASH = /[\u2012-\u2015\u2212]|-{2}|\s-\s/;
 const SELL = /\b(best|finest|great|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|renowned|famous|lovely)\b/i;
 const PRICE = /[$£€]\s?\d/;
 const AMERICAN = /\b(color|flavor|savory|neighbor|liter|hectoliter)s?\b/i;
