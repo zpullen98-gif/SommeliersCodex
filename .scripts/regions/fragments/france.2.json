@@ -805,6 +805,178 @@
      "ans": "Pouilly-Fuissé",
      "exp": "The INAO recognised twenty-two premier cru climats for Pouilly-Fuissé on 3 September 2020, a mention added to the appellation rather than a separate one.",
      "id": "r-qcnpx0yb"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "On a red or white Burgundy label, which tier stands under the climat name alone, with no village?",
+     "opts": [
+      "Grand cru",
+      "Premier cru",
+      "Village",
+      "Régionale"
+     ],
+     "a": 0,
+     "exp": "Chambertin, Musigny and Montrachet need no village name. A premier cru carries both village and climat, and a village wine carries the commune.",
+     "id": "r-2xzzbbu9"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "A label reads Beaune Premier Cru with no climat named. What may the wine be?",
+     "opts": [
+      "A blend of several premier cru climats",
+      "A blend of village and grand cru fruit",
+      "A single grand cru, declassified twice",
+      "A regional wine from around Beaune"
+     ],
+     "a": 0,
+     "exp": "A premier cru from one climat may name it; a blend of several climats is sold as village Premier Cru, with no single vineyard on the label.",
+     "id": "r-0iv1l8y8"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "How many grand crus does the Côte de Nuits hold?",
+     "opts": [
+      "Twenty-four",
+      "Eight",
+      "Thirty-three",
+      "Seventeen"
+     ],
+     "a": 0,
+     "exp": "Burgundy has thirty-three: twenty-four on the Côte de Nuits, eight on the Côte de Beaune and the single Chablis Grand Cru.",
+     "depth": "advanced",
+     "id": "r-6fyb1y8y"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which village is home to nine grand crus that all carry the name Chambertin?",
+     "opts": [
+      "Gevrey-Chambertin",
+      "Morey-Saint-Denis",
+      "Vosne-Romanée",
+      "Chambolle-Musigny"
+     ],
+     "a": 0,
+     "exp": "Gevrey is the largest village of the Côte de Nuits, known for deep, powerful Pinot Noir. Morey, Vosne and Chambolle have their own grand crus under other names.",
+     "id": "r-mwo6swxg"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which grand cru is the large walled vineyard enclosed by Cistercian monks and now split among scores of owners?",
+     "opts": [
+      "Clos de Vougeot",
+      "Clos de Tart",
+      "Clos de la Roche",
+      "Clos Saint-Denis"
+     ],
+     "a": 0,
+     "exp": "Because so many owners share Clos de Vougeot, the grower matters as much as the name. Clos de Tart is a monopole and the other two lie in Morey-Saint-Denis.",
+     "id": "r-ybvlslkq"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "A guest wants a Côte de Nuits village wine from the commune that holds the Échezeaux grand crus. Under which village name is that commune's village wine sold?",
+     "opts": [
+      "Vosne-Romanée",
+      "Chambolle-Musigny",
+      "Vougeot",
+      "Nuits-Saint-Georges"
+     ],
+     "a": 0,
+     "exp": "Flagey-Échezeaux holds Échezeaux and Grands Échezeaux, but its village wine is sold as Vosne-Romanée.",
+     "depth": "advanced",
+     "id": "r-et41ovmy"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which hill carries the Côte de Beaune's only red grand cru?",
+     "opts": [
+      "The hill of Corton",
+      "The slope of Montrachet",
+      "The hill of Les Rugiens",
+      "The slope of Les Caillerets"
+     ],
+     "a": 0,
+     "exp": "Corton, shared by Aloxe-Corton, Ladoix-Serrigny and Pernand-Vergelesses, is red with a little white. Corton-Charlemagne is the white of its upper slopes.",
+     "id": "r-l1amgfmr"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "A guest wants a sturdy, tannic Côte de Beaune red. Which village fits?",
+     "opts": [
+      "Pommard",
+      "Volnay",
+      "Meursault",
+      "Puligny-Montrachet"
+     ],
+     "a": 0,
+     "exp": "Pommard is the sturdiest red of the Côte de Beaune. Volnay is silky and perfumed, while Meursault and Puligny are known for white wine.",
+     "id": "r-ns8jr6z5"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which village of the Côte de Beaune is the largest for white wine yet has no grand cru?",
+     "opts": [
+      "Meursault",
+      "Puligny-Montrachet",
+      "Chassagne-Montrachet",
+      "Aloxe-Corton"
+     ],
+     "a": 0,
+     "exp": "Meursault gives rich, nutty Chardonnay from premier crus such as Perrières, Genevrières and Charmes. Puligny, Chassagne and Aloxe all hold grand cru ground.",
+     "id": "r-xpzrld82"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which two villages share the grand cru Montrachet?",
+     "opts": [
+      "Puligny and Chassagne",
+      "Meursault and Puligny",
+      "Chassagne and Santenay",
+      "Aloxe and Pernand"
+     ],
+     "a": 0,
+     "exp": "Montrachet straddles the boundary of Puligny and Chassagne, and both villages added its name to their own.",
+     "id": "r-zh1opmnr"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which plateau soil, rather than Kimmeridgian marl, carries most Petit Chablis?",
+     "opts": [
+      "Portlandian",
+      "Granite sand",
+      "Blue schist",
+      "Volcanic basalt"
+     ],
+     "a": 0,
+     "exp": "Petit Chablis comes from the Portlandian limestone on the plateau and is light and for early drinking; the crus lie on Kimmeridgian marl.",
+     "id": "r-hh0yd50i"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "What is the capacity of the pièce, the Burgundy barrel?",
+     "opts": [
+      "228 litres",
+      "225 litres",
+      "300 litres",
+      "500 litres"
+     ],
+     "a": 0,
+     "exp": "Burgundy ages in the 228 litre pièce; the 225 litre barrique belongs to Bordeaux. The share of new oak generally rises with the tier.",
+     "id": "r-dxrbbcno"
+    },
+    {
+     "cat": "Burgundy",
+     "q": "Which grape makes the white wine of the Saint-Bris appellation near Auxerre?",
+     "opts": [
+      "Sauvignon Blanc",
+      "Aligoté",
+      "Chardonnay",
+      "Melon de Bourgogne"
+     ],
+     "a": 0,
+     "exp": "Saint-Bris, an appellation since 2003, is Burgundy's one home for Sauvignon Blanc. Aligoté's village appellation is Bouzeron.",
+     "depth": "advanced",
+     "id": "r-jnquuvml"
     }
    ],
    "sources": [
