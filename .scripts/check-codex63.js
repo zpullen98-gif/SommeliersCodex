@@ -86,6 +86,12 @@ async function run(over, onlyStatic, shots) {
       for (const m of l.matchAll(/'((?:oot[-.]|codex)[\w.-]*)'/g)) declared[m[1]] = f;
     });
   });
+  /* a later layer that carries its own slot names it into V63_STORE.carried by its declared constant (codex85, 27 December 2026) */
+  chainFiles.forEach((f) => {
+    const t = read(path.join('js', f));
+    if (t == null || f === 'codex63.js') return;
+    for (const m of t.matchAll(/^\s*var ([A-Z0-9_]+_SLOT) = '((?:oot[-.]|codex)[\w.-]*)';/gm)) if (t.indexOf('V63_STORE.carried[' + m[1] + '] = ') >= 0) known[m[2]] = 'carried by ' + f;
+  });
   const unknown = Object.keys(declared).filter((k) => !Object.prototype.hasOwnProperty.call(known, k));
   check('every storage key the Codex declares or writes by name (' + Object.keys(declared).length + ') is in V63_STORE, carried, device, house, session or the stats', !!store && Object.keys(declared).length >= 15 && unknown.length === 0, unknown.join(', '));
   if (onlyStatic) return results;

@@ -231,8 +231,8 @@ function v85RegionPage(root) {
   var box = doc.createElement('div');
   box.innerHTML = v85WithHtml(slug);
   var nav = box.firstChild;
-  var after = page.querySelector('#v69-chips') || head;
-  if (after.parentNode) after.parentNode.insertBefore(nav, after.nextSibling);
+  /* in the head, under codex69's "n on our list", so codex69's sticky chips never cover it */
+  head.appendChild(nav);
 }
 
 /* Find: "compare" and "versus" */
