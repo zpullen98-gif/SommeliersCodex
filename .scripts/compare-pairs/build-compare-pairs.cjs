@@ -2,6 +2,7 @@
 /* build-compare-pairs: js/data-compare-pairs.js (var COMPARE_PAIRS) from .scripts/compare-pairs/pairs.json.
      node .scripts/compare-pairs/build-compare-pairs.cjs           lint everything, then write
      node .scripts/compare-pairs/build-compare-pairs.cjs --check   exit 1 when the data is stale or short of the chosen pairs
+     --against <file> with --check compares that file instead (a gate's scratch copy)
    Every line and guest answer cites the Codex's records in refs ("<slug>.<field path>" of js/regions, or an r- or e-
    question id), or carries two sources by different publishers. Pairs are written in measure.json's order, busiest
    first. The house rules are .scripts/grapes/schema.cjs's voice checks, with the few of this brief added below.
@@ -120,7 +121,8 @@ const problems = lint(pairs, chosen);
 if (problems.length) { console.error(problems.join('\n')); console.error(problems.length + ' problems'); process.exit(1); }
 const text = build(pairs);
 if (process.argv.includes('--check')) {
-  const now = fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '';
+  const at = process.argv.indexOf('--against') > 0 ? path.resolve(process.argv[process.argv.indexOf('--against') + 1] || '') : OUT;
+  const now = fs.existsSync(at) ? fs.readFileSync(at, 'utf8') : '';
   if (now !== text) { console.error('stale: js/data-compare-pairs.js'); process.exit(1); }
   if (pairs.length !== chosen.length) { console.error(pairs.length + ' of ' + chosen.length + ' pairs written'); process.exit(1); }
   console.log('fresh: ' + pairs.length + ' pairs');

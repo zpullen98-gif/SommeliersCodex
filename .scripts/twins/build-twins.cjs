@@ -2,6 +2,7 @@
 
    node .scripts/twins/build-twins.cjs           writes js/data-twins.js
    node .scripts/twins/build-twins.cjs --check   exits 1 when that file is stale
+   --against <file> with --check compares that file instead (a gate's scratch copy)
 
    Reads .scripts/twins/facts.json, lints every fact (a tw- id, one line under the house rules, at least two member ids
    that exist in a bank, no question in two facts) and writes var TWINS in a fixed order: facts by id, members by id.
@@ -47,8 +48,9 @@ const text = '/* The twin facts: built by .scripts/twins/build-twins.cjs from .s
   '   Each entry is one fact asked by more than one question across the banks: id, fact (one line) and members (question\n' +
   '   ids). Once one member is answered the others are held back until tomorrow. */\n' +
   'var TWINS = [\n' + out.map((f) => ' ' + JSON.stringify(f)).join(',\n') + '\n];\n';
+const AGAINST = process.argv.indexOf('--against') > 0 ? path.resolve(process.argv[process.argv.indexOf('--against') + 1] || '') : OUT;
 if (process.argv.includes('--check')) {
-  if ((fs.existsSync(OUT) ? fs.readFileSync(OUT, 'utf8') : '') !== text) { console.error('js/data-twins.js is stale'); process.exit(1); }
+  if ((fs.existsSync(AGAINST) ? fs.readFileSync(AGAINST, 'utf8') : '') !== text) { console.error('js/data-twins.js is stale'); process.exit(1); }
   console.log('js/data-twins.js is current: ' + out.length + ' facts, ' + used.size + ' questions');
 } else {
   fs.writeFileSync(OUT, text);
