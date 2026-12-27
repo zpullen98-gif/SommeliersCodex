@@ -50,7 +50,7 @@ function sourcesOf(v, out = []) {
 
 function firstAdded(rel) {
   const first = new Map();
-  git(['log', '--reverse', '--format=%H %as', '--', rel]).split('\n').filter(Boolean).forEach((line) => {
+  git(['log', '--reverse', '--format=%H %as', String.fromCharCode(45, 45), rel]).split('\n').filter(Boolean).forEach((line) => {
     const [hash, date] = line.split(' ');
     let frag;
     try { frag = JSON.parse(git(['show', hash + ':' + rel])); } catch (_) { return; }
