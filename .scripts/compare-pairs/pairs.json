@@ -976,6 +976,487 @@
      "alsace.wines"
     ]
    }
+  },
+  {
+   "a": "provence",
+   "b": "rhone",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both use Grenache; Provence rosé leans on Cinsault, Bandol red on Mourvèdre, and the northern Rhône on Syrah.",
+     "refs": [
+      "provence.grapes",
+      "rhone.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Both feel the mistral; Provence is Mediterranean with long sunny summers, while the Rhône turns continental in its north.",
+     "refs": [
+      "provence.terroir.climate",
+      "rhone.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Western Provence is limestone country; the northern Rhône is granite, gneiss and schist.",
+     "refs": [
+      "provence.terroir.soils",
+      "rhone.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Côtes de Provence rosé is pale, light and crisp; Tavel is darker, fuller and dry, a Rhône appellation for rosé alone.",
+     "refs": [
+      "provence.wines",
+      "rhone.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Provence rosé: when do you pour Tavel?",
+    "answer": "Pour Tavel when charcuterie or grilled fish wants a fuller, darker dry rosé.",
+    "refs": [
+     "provence.wines",
+     "rhone.wines"
+    ]
+   }
+  },
+  {
+   "a": "beaujolais",
+   "b": "burgundy",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Beaujolais red is Gamay; red Burgundy from the Côte d'Or is Pinot Noir.",
+     "refs": [
+      "beaujolais.grapes",
+      "burgundy.grapes"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The northern Beaujolais crus grow on pink granite and schist; Burgundy to the north is limestone and marl.",
+     "refs": [
+      "beaujolais.terroir.soils",
+      "burgundy.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Many Beaujolais cru labels name the village alone, as Morgon or Fleurie; Burgundy adds premier and grand cru above its villages.",
+     "refs": [
+      "beaujolais.law.classification",
+      "beaujolais.wines",
+      "burgundy.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Beaujolais is cherry, raspberry and violet with light tannin, often made by carbonic maceration; Côte de Nuits brings earth, rose and firmer length.",
+     "refs": [
+      "beaujolais.grapes",
+      "beaujolais.made.winemaking",
+      "burgundy.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Pinot Noir: when do you pour Beaujolais?",
+    "answer": "Pour a cru Beaujolais when the guest wants a bright, silky or sturdy red with duck, pork or mushrooms without much tannin.",
+    "refs": [
+     "beaujolais.wines",
+     "burgundy.grapes"
+    ]
+   }
+  },
+  {
+   "a": "alsace",
+   "b": "mosel",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both prize Riesling; Alsace also offers Gewurztraminer and Pinot Gris.",
+     "refs": [
+      "alsace.grapes",
+      "mosel.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Alsace is dry and sunny behind the Vosges; the Mosel is cool, with slate slopes and river light helping the grapes ripen.",
+     "refs": [
+      "alsace.terroir.climate",
+      "mosel.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Alsace is a mosaic of rocks; most of the middle Mosel is blue grey Devonian slate.",
+     "refs": [
+      "alsace.terroir.soils",
+      "mosel.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "A German label may add a ripeness word such as Kabinett or Spätlese; Alsace names the grape and, for a single site, Grand Cru.",
+     "refs": [
+      "alsace.law.classification",
+      "mosel.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Alsace Riesling is classically dry and firm; Mosel Kabinett is light in alcohol, with sweetness and acid in balance.",
+     "refs": [
+      "alsace.grapes",
+      "alsace.wines",
+      "mosel.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes dry Riesling: when do you pour from the Mosel?",
+    "answer": "Pour a Mosel trocken when the guest wants a lean, stony, lime edged dry wine, and say so, since a Kabinett may taste gently sweet.",
+    "refs": [
+     "mosel.wines"
+    ]
+   }
+  },
+  {
+   "a": "mosel",
+   "b": "wachau-kamptal-kremstal",
+   "lines": [
+    {
+     "about": "climate",
+     "text": "The Mosel is cool, with long autumns; the Austrian Danube valleys have warmer summers and cold nights.",
+     "refs": [
+      "mosel.terroir.climate",
+      "wachau-kamptal-kremstal.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Mosel is slate; the Austrian Riesling terraces are gneiss and other primary rock.",
+     "refs": [
+      "mosel.terroir.soils",
+      "wachau-kamptal-kremstal.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "The Mosel names ripeness levels such as Kabinett and Spätlese; the Wachau uses Steinfeder, Federspiel and Smaragd for dry wines.",
+     "refs": [
+      "mosel.law.classification",
+      "wachau-kamptal-kremstal.wines"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Mosel Riesling is light, with green apple, lime and slate; a Smaragd Riesling is full, dry and apricot toned.",
+     "refs": [
+      "mosel.wines",
+      "wachau-kamptal-kremstal.wines",
+      "wachau-kamptal-kremstal.grapes"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Mosel Riesling: when do you pour Austrian?",
+    "answer": "Pour an Austrian Riesling when the dish wants a fuller body and a dry finish.",
+    "refs": [
+     "mosel.wines",
+     "wachau-kamptal-kremstal.wines"
+    ]
+   }
+  },
+  {
+   "a": "bordeaux",
+   "b": "rioja",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Bordeaux blends Merlot and Cabernet; Rioja is led by Tempranillo, with Garnacha adding flesh.",
+     "refs": [
+      "bordeaux.grapes",
+      "rioja.grapes"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Bordeaux ranks by place and château; Rioja labels state ageing, from Joven through Crianza and Reserva to Gran Reserva.",
+     "refs": [
+      "bordeaux.law.classification",
+      "rioja.wines"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Bordeaux spends its time in French barriques and shows cedar and firm tannin; traditional Rioja uses American oak and shows vanilla, spice and leather.",
+     "refs": [
+      "bordeaux.made.winemaking",
+      "rioja.made.winemaking",
+      "rioja.wines",
+      "bordeaux.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Bordeaux is maritime; the cooler western Rioja is continental with an Atlantic touch, shielded by the Sierra de Cantabria.",
+     "refs": [
+      "bordeaux.terroir.climate",
+      "rioja.terroir.climate"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Bordeaux: when do you pour Rioja?",
+    "answer": "Pour a Rioja Reserva with roast lamb when the guest wants a mellow, savoury, oak aged red that is ready to drink.",
+    "refs": [
+     "rioja.wines"
+    ]
+   }
+  },
+  {
+   "a": "rioja",
+   "b": "tuscany",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Rioja is Tempranillo at heart; Tuscany's is Sangiovese.",
+     "refs": [
+      "rioja.grapes",
+      "tuscany.grapes"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Rioja is built on stated ageing minimums; Chianti Classico and Brunello are built on place and Sangiovese.",
+     "refs": [
+      "rioja.wines",
+      "tuscany.law.classification",
+      "tuscany.made.winemaking"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Rioja Reserva is red fruit turning to leather, with vanilla from oak; Chianti Classico is cherry and savoury with more acid bite.",
+     "refs": [
+      "rioja.wines",
+      "tuscany.wines"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Rioja Alavesa is pale calcareous clay; Chianti Classico has limestone, marl and crumbly galestro.",
+     "refs": [
+      "rioja.terroir.soils",
+      "tuscany.terroir.soils"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Rioja: when do you pour Chianti Classico?",
+    "answer": "Pour Chianti Classico when tomato, ragù or aged cheese calls for brighter acid than Rioja gives.",
+    "refs": [
+     "rioja.wines",
+     "tuscany.wines"
+    ]
+   }
+  },
+  {
+   "a": "mendoza",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Mendoza is known for Malbec, often blended with Cabernet Sauvignon; Napa leads with Cabernet.",
+     "refs": [
+      "mendoza.grapes",
+      "napa-sonoma.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Mendoza is high desert with hot days, cold nights and hail; Napa is Mediterranean and cooled by fog.",
+     "refs": [
+      "mendoza.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Mendoza grows on alluvial soils washed from the Andes; Napa mixes volcanic hillsides with gravelly fans.",
+     "refs": [
+      "mendoza.terroir.soils",
+      "napa-sonoma.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Luján de Cuyo Malbec is dark plum and violet with velvet tannin; Napa Cabernet is cassis and cedar with dusty tannin.",
+     "refs": [
+      "mendoza.wines",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Napa Cabernet: when do you pour Malbec?",
+    "answer": "Pour a Mendoza Malbec with steak when the guest wants a softer, plush tannin and violet and plum fruit.",
+    "refs": [
+     "mendoza.wines",
+     "napa-sonoma.wines"
+    ]
+   }
+  },
+  {
+   "a": "mosel",
+   "b": "rheingau",
+   "lines": [
+    {
+     "about": "climate",
+     "text": "Both are cool; the Rheingau is sheltered by the Taunus on a south facing bank of the Rhine.",
+     "refs": [
+      "mosel.terroir.climate",
+      "rheingau.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Mosel is slate; the Rheingau has slate and quartzite in the west and deep loess and loam through its centre.",
+     "refs": [
+      "mosel.terroir.soils",
+      "rheingau.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Both use the German ripeness terms, and the Rheingau sets higher minimum must weights than the Mosel for Riesling.",
+     "refs": [
+      "mosel.law.classification",
+      "rheingau.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Mosel Kabinett is very light, with apple and lime; Rheingau Riesling is fuller and often dry, with peach and quince.",
+     "refs": [
+      "mosel.wines",
+      "rheingau.wines",
+      "rheingau.made.winemaking"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Mosel Riesling: when do you pour Rheingau?",
+    "answer": "Pour a Rheingau trocken with pork or chicken when the guest wants a dry Riesling with more body.",
+    "refs": [
+     "rheingau.wines"
+    ]
+   }
+  },
+  {
+   "a": "barossa-eden",
+   "b": "rhone",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Shiraz in the Barossa and Syrah in the northern Rhône are the same grape.",
+     "refs": [
+      "barossa-eden.grapes",
+      "rhone.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "The Barossa Valley is warm with hot dry summers; the northern Rhône is continental, with cold winters and vintage swings.",
+     "refs": [
+      "barossa-eden.terroir.climate",
+      "rhone.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Barossa floor is a patchwork of red brown earths, clay loams and sands; the northern Rhône is granite and schist terraces.",
+     "refs": [
+      "barossa-eden.terroir.soils",
+      "rhone.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Barossa Shiraz is plush, with blackberry, chocolate and sweet vanilla oak; northern Syrah is peppery, violet and smoky.",
+     "refs": [
+      "barossa-eden.wines",
+      "rhone.grapes"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "An Australian label says Shiraz; a northern Rhône label names a place such as Cornas and leaves Syrah unsaid.",
+     "refs": [
+      "barossa-eden.wines",
+      "rhone.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Barossa Shiraz: when do you pour a northern Rhône?",
+    "answer": "Pour Côte-Rôtie or Cornas when the guest wants the same grape with more pepper and savour and less sweet fruit.",
+    "refs": [
+     "barossa-eden.wines",
+     "rhone.wines"
+    ]
+   }
+  },
+  {
+   "a": "columbia-valley",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both rest on Cabernet Sauvignon and Merlot; Washington is also strong in Syrah and Riesling.",
+     "refs": [
+      "columbia-valley.grapes",
+      "napa-sonoma.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "The Columbia Valley is a semi desert behind the Cascades that must irrigate; Napa has dry summers governed by coastal fog.",
+     "refs": [
+      "columbia-valley.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Washington's vines sit on basalt covered by flood sands and windblown loess; Napa has volcanic ash and gravelly fans.",
+     "refs": [
+      "columbia-valley.terroir.soils",
+      "napa-sonoma.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Columbia Valley Cabernet is cassis and cocoa with firm tannin and bright acid; Napa Cabernet is riper, with sweet oak.",
+     "refs": [
+      "columbia-valley.wines",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Napa Cabernet: when do you pour one from Washington?",
+    "answer": "Pour a Columbia Valley Cabernet when the guest wants the same grape with brighter acid and a firmer grip beside red meat.",
+    "refs": [
+     "columbia-valley.wines",
+     "napa-sonoma.wines"
+    ]
+   }
   }
  ]
 }
