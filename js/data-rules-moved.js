@@ -4,7 +4,6 @@ var RULES_MOVED = [
 {"id":"rm-chile-2025","year":2025,"region":"itata-bio-bio","was":"The Austral region did not include Chiloé.","now":"The Austral region includes Chiloé.","record":"itata-bio-bio"},
 {"id":"rm-jerez-2025","year":2025,"region":"jerez","was":"A dry Sherry had to be fortified.","now":"Unfortified dry styles are permitted.","record":"jerez"},
 {"id":"rm-languedoc-2024","year":2024,"region":"languedoc-roussillon","was":"La Livinière was labelled with the name Minervois, and Boutenac with the name Corbières.","now":"La Livinière and Boutenac are labelled under their own names.","record":"languedoc-roussillon"},
-{"id":"rm-alto-adige-2024","year":2024,"region":"trentino-alto-adige","was":"Alto Adige DOC had no official list of named sites.","now":"Alto Adige DOC has eighty-six named sites with lower yields.","record":"trentino-alto-adige"},
 {"id":"rm-abruzzo-2023","year":2023,"region":"abruzzo","was":"The regional DOCs of Abruzzo did not reserve Superiore and Riserva to provincial sub-zones.","now":"Superiore and Riserva are reserved to wines of a named provincial sub-zone.","record":"abruzzo"},
 {"id":"rm-bordeaux-2023","year":2023,"region":"bordeaux","was":"The Entre-Deux-Mers appellation was for dry white wine.","now":"Entre-Deux-Mers permits red wine as well as dry white.","record":"bordeaux"},
 {"id":"rm-canelli-2023","year":2023,"region":"piedmont","was":"Canelli was not a DOCG in its own name.","now":"Canelli is a Moscato DOCG in its own name.","record":"piedmont"},
@@ -24,10 +23,8 @@ var RULES_MOVED = [
 {"id":"rm-prosecco-2020","year":2020,"region":"veneto","was":"Prosecco DOC had no rosé.","now":"Prosecco DOC Rosé is a category: Glera with 10 to 15 per cent Pinot Nero, vintage dated.","record":"veneto"},
 {"id":"rm-wachau-2020","year":2020,"region":"wachau-kamptal-kremstal","was":"The Wachau was not a DAC.","now":"Wachau DAC applies, with regional, village and single vineyard wines.","record":"wachau-kamptal-kremstal"},
 {"id":"rm-priorat-2019","year":2019,"region":"priorat","was":"Priorat had village wine, but not the whole ladder of named sites and classified vineyards.","now":"The ladder runs from DOQ through village and named site to Vinya Classificada and Gran Vinya Classificada.","record":"priorat"},
-{"id":"rm-soave-2019","year":2019,"region":"veneto","was":"Soave had no official list of named sites.","now":"Soave has 33 unità geografiche aggiuntive.","record":"veneto"},
 {"id":"rm-chile-2018","year":2018,"region":"colchagua","was":"Apalta and Los Lingues were not areas of their own in law.","now":"Apalta and Los Lingues are areas, each needing 85 per cent from the named ground.","record":"colchagua"},
 {"id":"rm-rioja-2018","year":2018,"region":"rioja","was":"The eastern zone of Rioja was called Rioja Baja.","now":"The eastern zone is called Rioja Oriental.","record":"rioja"},
-{"id":"rm-steiermark-2018","year":2018,"region":"steiermark","was":"Steiermark had no DAC.","now":"Südsteiermark, Vulkanland Steiermark and Weststeiermark are DACs.","record":"steiermark"},
 {"id":"rm-burgundy-2017","year":2017,"region":"burgundy","was":"The regional tier had no Bourgogne Côte d'Or name.","now":"Bourgogne Côte d'Or may be used on the regional tier.","record":"burgundy"},
 {"id":"rm-languedoc-2017","year":2017,"region":"languedoc-roussillon","was":"Pic Saint-Loup was not an appellation of its own.","now":"Pic Saint-Loup is its own appellation for red and rosé.","record":"languedoc-roussillon"},
 {"id":"rm-rioja-2017","year":2017,"region":"rioja","was":"Rioja had no claim of origin for a single vineyard, a village or a zone.","now":"Viñedo Singular, Vino de Municipio and Vino de Zona may be claimed.","record":"rioja"},
@@ -42,6 +39,5 @@ var RULES_MOVED = [
 {"id":"rm-loire-2011","year":2011,"region":"loire","was":"The Loire valley had no Grand Cru appellation.","now":"Quarts de Chaume is a Grand Cru, with Chaume as Premier Cru.","record":"loire"},
 {"id":"rm-puglia-2011","year":2011,"region":"puglia","was":"Puglia had no DOCG.","now":"Puglia has four DOCGs, three under Castel del Monte and one for sweet Primitivo di Manduria.","record":"puglia"},
 {"id":"rm-australia-2010","year":2010,"region":"australia","was":"Australian fortified wine used the names Sherry, Tokay and Port.","now":"The names are Apera, Topaque and Tawny.","record":"australia"},
-{"id":"rm-marche-2010","year":2010,"region":"marche","was":"Verdicchio Riserva from Jesi and Matelica was not DOCG.","now":"Castelli di Jesi Verdicchio Riserva and Verdicchio di Matelica Riserva are DOCG.","record":"marche"},
 {"id":"rm-rhone-2010","year":2010,"region":"rhone","was":"Rasteau's own cru appellation did not cover dry red wine.","now":"Rasteau is a cru for dry red wine.","record":"rhone"}
 ];
