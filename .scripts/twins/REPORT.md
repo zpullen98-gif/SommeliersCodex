@@ -29,7 +29,7 @@ data-flagships.js). No fact takes that id.
 ## Same fact, left for a later batch (the set is held at 50)
 
 - Guest and CMS twins: decanting young Bordeaux (e-erod1ba4), Provence rosé and bouillabaisse, Barbera d'Asti,
-  Lambrusco Dolce, Rías Baixas mussels, Verdejo (guest side only), Priorat lamb, Txakoli prickle, trout and Trocken,
+  Lambrusco Dolce, Rías Baixas mussels, Priorat lamb, Txakoli prickle, trout and Trocken,
   asparagus and Grüner, Wachau Federspiel, mango salsa, Willamette squash, icewine foie gras, sweet wine pour,
   Madeira once opened, weizen glass, yamahai, mezcal Blanco, the toast for 80, Taurasi decanting.
 - Cross bank pairs: Hanepoot, Strohwein, Rutherglen Rare, Vin Santo, Pedro Ximénez, solera, Sherry towns,
