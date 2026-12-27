@@ -36,14 +36,14 @@
    "what": "The first vintage, of a year of extreme drought, made under Piper-Heidsieck."
   },
   "kind": "vintage",
-  "rhythm": "Declared only in some years: among them 1976, 1979, 1985, 1988, 1990, 1998, 1999, 2002, 2006, 2008, 2012 and 2013.",
+  "rhythm": "Declared only in some years: among them 1976, 1985, 2008, 2012 and 2013.",
   "blend": "About seven parts Chardonnay to three of Pinot Noir; the split is not a fixed formula.",
   "sites": "Eleven crus for the 2013: Chardonnay from Villers-Marmery, Vaudemange, Verzy, Ambonnay, Avize, Chouilly, Oger and Montgueux; Pinot Noir from Verzy, Verzenay, Ambonnay, Bouzy and Tauxières.",
   "making": "Only the first pressing, the cuvée, is used. The wine ferments in stainless steel and goes through full malolactic conversion without meeting a barrel. It takes its second fermentation in the bottle, rests at least eight years on its lees and at least a year more under cork.",
   "lees": "At least eight years for the 2013, longer for some other vintages.",
   "bottle": "A dark bottle with uneven shoulders, after an eighteenth century shape, wrapped in a gold openwork tiara designed by the jeweller Arthus Bertrand.",
-  "young": "Lime blossom, black tea, lemon peel, kiwi and kumquat, with greengage plum, chestnut honey, marzipan and a smoky, saline finish.",
-  "aged": "The house expects the 2013 to hold to 2040 and beyond, the pastry, vanilla and honey deepening as the kiwi and plum soften.",
+  "young": "Lime blossom, black tea, citrus peel, kiwi and kumquat, with greengage plum, chestnut honey, marzipan and a smoky, saline finish.",
+  "aged": "The house expects the 2013 to dazzle until 2040 and to stay splendid after that.",
   "forms": [
    {
     "name": "Rare Rosé Millésime",
@@ -55,10 +55,10 @@
  "table": {
   "house45": "Rare is a Champagne house of Reims that began life as one wine. In 1976, a year of fierce drought, Piper-Heidsieck made a prestige cuvée and gave it this name. It was shown at Versailles in 1985, dressed in jewels. In 2018 Rare became a house of its own, in the same family group as Piper-Heidsieck and Charles Heidsieck. It makes only vintage wine, a white and a rosé, and only in years it believes in. Chardonnay leads, much of it from the Montagne de Reims. You will know the bottle by its gold lace tiara.",
   "house10": "Rare is a vintage only house, born from Piper-Heidsieck's prestige cuvée and independent since 2018.",
-  "cuvee45": "Rare Millésime is a single harvest Champagne, made only in chosen years since 1976. Chardonnay leads at about seven parts in ten, with Pinot Noir beside it. Much of the Chardonnay comes from the Montagne de Reims, which gives it a saline, smoky edge. The wine never sees a barrel and rests at least eight years on its lees. Expect lime blossom, black tea and lemon peel, then honey, marzipan and mango. It is bright and full at once. The gold tiara around the bottle makes it easy to spot across a room.",
+  "cuvee45": "Rare Millésime is a single harvest Champagne, made only in chosen years since 1976. Chardonnay leads at about seven parts in ten, with Pinot Noir beside it. Much of the Chardonnay comes from the Montagne de Reims, which gives it a saline, smoky edge. The wine never sees a barrel and rests at least eight years on its lees. Expect lime blossom, black tea and candied citrus peel, then honey, marzipan and mango. It is bright and full at once. The gold tiara around the bottle makes it easy to spot across a room.",
   "sale": "Rare Millésime comes only from chosen harvests and waits many years before it leaves the cellar. For a night worth marking, may I bring the vintage in the gold tiara?",
   "cuvee10": "Rare Millésime is a vintage Champagne led by Chardonnay, saline and tropical, in a gold laced bottle.",
-  "cuvee20": "Rare Millésime is a vintage only Champagne, mostly Chardonnay with Pinot Noir, held at least eight years on its lees. It gives black tea, lemon peel and mango over a smoky, salty line."
+  "cuvee20": "Rare Millésime is a vintage only Champagne, mostly Chardonnay with Pinot Noir, held at least eight years on its lees. It gives black tea, candied citrus peel and mango over a smoky, salty line."
  },
  "guests": [
   {
@@ -170,17 +170,38 @@
    "url": "https://www.remy-cointreau.com/en/finance-en/corporate-communications/the-remy-cointreau-and-epi-groups-announce-today-the-execution-of-the-sale-of-all-the-shares-in-piper-heidsieck-compagnie-champenoise-to-the-epi-group/",
    "kind": "primary",
    "read": "search"
+  },
+  {
+   "title": "Decanter: First taste, Rare 2013",
+   "url": "https://www.decanter.com/premium/first-taste-champagne-rare-2013-505468/",
+   "kind": "secondary",
+   "read": "search"
   }
  ],
  "report": [
   "Independence is told as 2018 (library, the Piper-Heidsieck record, the owner); Liberty says 2019.",
   "Agrees with the Piper-Heidsieck record, and with the library's p-rare-champagne.",
-  "The vintage list is given as among them: the house itself counts eleven on one line and fourteen on another.",
+  "The vintage list is cut to the years two publishers name: the house counts eleven on one line and fourteen on another.",
   "The 1885 label and Fabergé design follow the house; one merchant calls it a bottle.",
   "style.reserve is empty: the wine is a single harvest.",
   "Rosé vintages 2007, 2008, 2012 and 2014 rest on the trade press and merchants; the 18 per cent of Les Riceys red is one merchant's and left out.",
   "NM was not read on a label.",
   "The serving temperature is the Codex's service reference."
  ],
- "checked": null
+ "checked": {
+  "date": "2026-12-27",
+  "by": "refuter",
+  "verdict": "changed",
+  "changed": [
+   "cuvee.rhythm: cut to the vintages two publishers name.",
+   "cuvee.young and the table lines: lemon peel is citrus peel, as the technical sheet says.",
+   "cuvee.aged: the guessed development of flavours is cut to the house's 2040.",
+   "sources: Decanter's 2013 tasting added."
+  ],
+  "open": [
+   "NM was not read on a label.",
+   "Independence is dated 2018 by the Codex's records and 2019 by the importer.",
+   "Rosé vintages 2007 and 2008 rest on search summaries."
+  ]
+ }
 }
