@@ -312,10 +312,6 @@ var CHAMPAGNE_DISTRICTS = {
      "grandCru": false
     },
     {
-     "name": "Tauxières",
-     "grandCru": false
-    },
-    {
      "name": "Pierry",
      "grandCru": false
     },

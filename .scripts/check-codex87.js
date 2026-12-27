@@ -151,7 +151,7 @@ async function run(over, parts, shots) {
     const houseWrong = [];
     DIST.districts.forEach((d) => (d.houses || []).forEach((h) => { const r = HOUSES.houses.find((x) => x.key === h.key); if (!r || placeOf[h.village] !== d.name || r.place.indexOf(h.village) < 0) houseWrong.push(h.key + ' ' + h.village); }));
     check('every village under its own district: the four districts\' villages each the region record\'s for that district and once, each house at a village of its district its record names',
-      DIST.districts.length === 4 && Object.keys(seen).length === 35 && wrong.length === 0 && houseWrong.length === 0 && DIST.districts.reduce((n, d) => n + d.houses.length, 0) === 26, ok({ wrong, houseWrong, n: Object.keys(seen).length }));
+      DIST.districts.length === 4 && Object.keys(seen).length === 34 /* 34: Tauxieres left out, its district unsettled between sources */ && wrong.length === 0 && houseWrong.length === 0 && DIST.districts.reduce((n, d) => n + d.houses.length, 0) === 26, ok({ wrong, houseWrong, n: Object.keys(seen).length }));
     /* no past row counted in the districts file */
     const badRows = [];
     DIST.districts.forEach((d) => {
@@ -342,7 +342,7 @@ async function run(over, parts, shots) {
       return { ship: ship.length, planted: planted.length, held: planted.indexOf(twin) >= 0, back: v87Cards('chd:all').length };
     });
     check('a front with two right answers never dealt: every shipped card is dealt, and a village planted under a second district holds both back',
-      fronts.ship === 39 && fronts.planted === 38 && !fronts.held && fronts.back === 39, ok(fronts));
+      fronts.ship === 38 && fronts.planted === 37 && !fronts.held && fronts.back === 38 /* 38: Tauxieres left out */, ok(fronts));
     await go(P, { view: 'home', arg: '' });
     after0 = await level(P);
     await A.context.close();
