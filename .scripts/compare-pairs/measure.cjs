@@ -12,7 +12,6 @@ const root = path.join(__dirname, '..', '..');
 const ctx = {}; vm.createContext(ctx);
 vm.runInContext(fs.readFileSync(path.join(root, 'js/data-regions.js'), 'utf8'), ctx);
 const index = J.joinIndex(ctx.REGIONS);
-const list = JSON.parse(fs.readFileSync(process.argv[2], 'utf8'));
 const COUNTRY = { france: 'france', fr: 'france', italy: 'italy', it: 'italy', spain: 'spain', es: 'spain', germany: 'germany', german: 'germany', de: 'germany', austria: 'austria', at: 'austria', portugal: 'portugal', hungary: 'hungary', greece: 'greece', australia: 'australia', au: 'australia', 'new zealand': 'new-zealand', nz: 'new-zealand', 'south africa': 'south-africa', argentina: 'argentina', chile: 'chile', 'united states': 'usa', us: 'usa', ca: 'usa', california: 'usa', 'oregon washington state': 'usa' };
 const last = s => J.fold(s).split(' ').pop();
 function countryOf(segs, name) {
@@ -54,14 +53,21 @@ function resolve(e) {
   const h = HOUSES.find(x => x[0].test(e[1]) && x[1].test(e[3]));
   return h ? h[2] : null;
 }
-const counts = {}, unjoined = [], sample = {};
-for (const e of list.entries) {
-  const slug = resolve(e);
-  if (slug) { counts[slug] = (counts[slug] || 0) + 1; (sample[slug] = sample[slug] || []).push(e[1] + ' / ' + e[3]); }
-  else unjoined.push({ s: e[1], n: e[3] });
+/* every current row of the list file at listPath: the counts per region, the row numbers (entries' first field) per
+   region, and the rows that reach none. The past is never read. */
+function measure(listPath) {
+  const list = JSON.parse(fs.readFileSync(listPath, 'utf8'));
+  const counts = {}, rows = {}, unjoined = [], sample = {};
+  for (const e of list.entries) {
+    const slug = resolve(e);
+    if (slug) { counts[slug] = (counts[slug] || 0) + 1; (rows[slug] = rows[slug] || []).push(e[0]); (sample[slug] = sample[slug] || []).push(e[1] + ' / ' + e[3]); }
+    else unjoined.push({ s: e[1], n: e[3] });
+  }
+  return { list, counts, rows, unjoined, sample };
 }
-module.exports = { counts, unjoined, sample };
-if (process.argv[3] !== '--dry') {
+module.exports = { measure, resolve };
+if (require.main === module && process.argv[3] !== '--dry') {
+  const { list, counts, unjoined } = measure(process.argv[2]);
   let pairs = [];
   try { pairs = JSON.parse(fs.readFileSync(path.join(__dirname, 'pairs.json'), 'utf8')).pairs; } catch (e) { }
   let chosen;
