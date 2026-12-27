@@ -109,6 +109,40 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## The Champagne houses and districts (codex87, 27 December 2026)
+
+The review's wave 7j. Three houses join the houses room after the class sheet's 23, the three with no page and the
+most current rows on the list (the owner's "List count"): Charles Heidsieck, Rare (list key `rare-champagne`) and
+Benoît Lahaye, a grower at Bouzy. They are `plan.json`'s `more` roster, each a fragment refuted and built by
+`build-champagne.cjs` into `js/data-champagne.js` (26 houses, 78 cards, 78 questions) with no class sheet entry, and
+joined by `build-join.cjs`. `js/data-champagne-districts.js` (`CHAMPAGNE_DISTRICTS`, built by
+`.scripts/champagne-districts/build-districts.cjs` from `districts.json`, reading the pack from `OOT_SHARED`; never
+edited by hand; `--check` exits 1 when stale) holds the four districts the region record gives villages (Montagne de
+Reims, Vallée de la Marne, Côte des Blancs, Côte des Bar), ids `chd-<key>`: villages with their Grand Cru flags, soils,
+the lie of the land, the grape each leans to and its style, every fact on the region record or two sources by
+different publishers; the houses whose record places them there; and the list's current rows (entries, never past) by
+the village the pack or a house record gives, else under elsewhere.
+
+`js/codex87.js` is loaded after the data file, both after codex86 and before boot (`?v=1`); the worker is
+`codex-v154`. The layer edits no earlier layer and no data body; its wrappers (`V59_VIEWS.champagne.draw`,
+`v32Apply`, `v32Arg`, `v32CardFace`, `v32CardHtml`, `v32DeckDef`, `v32Grade`, `v32ParentRoute`, `v27IsHouseKey`,
+`v27IsHouseQ`, `v78AfterDraw`, `v32SearchResults`) are typeof guarded; every shown string is in `V87_WORDS`; its CSS is
+in `v87-style`. Its gate is `.scripts/check-codex87.js`; `check-people` reads the districts as a body, and
+check-champagne peels codex87's wrappers as it peels codex79 to 86.
+
+- **The houses room**: the sheet's 23 in the sheet's order under the sheet's heading, then the three under "On our
+  list, not on the class sheet", then the four districts. A house page says "n on our list" (the join's current rows
+  of the house's keys) and In the Codex holds a door to its district.
+- **A district page** (`#/v/champdistrict/<id>`): villages and grand crus, soils, the lie of the land, the grape it
+  leans to, style, the houses there (doors), and On our list by village, each producer's rows folded, a row a door to
+  its card where the floor holds a current wine. Doors: the Champagne region page (`#v87-region`, after codex69's
+  chapter), the houses room, each house page in it and Find (a district's name, or "district").
+- **The drill** (`chd:all`, `chd:<key>`) on codex32's card screen: a village to its district, a district to its grape;
+  a front with two right answers is never dealt. Answers are recorded under their `chd-` ids, a house drill, so no
+  level, Court bar or sitting card counts them. The stored level never moves.
+- **Open**: the list counts all current entries, so Rare reads 13 (its glass row among them) and Benoît Lahaye 9 (one
+  red still wine), where the owner's question counted 12 and 8.
+
 ## The sources' dates and Rules that moved (codex86, 27 December 2026)
 
 The review's wave 7i. Every source of the region readings (941) keeps its `asOf` as it was and now carries two dates,

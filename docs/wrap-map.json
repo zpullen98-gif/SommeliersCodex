@@ -59,7 +59,7 @@
    ]
   },
   "v32ParentRoute": {
-   "depth": 27,
+   "depth": 28,
    "layers": [
     "codex38",
     "codex39",
@@ -87,11 +87,12 @@
     "codex64",
     "codex80",
     "codex81",
-    "codex86"
+    "codex86",
+    "codex87"
    ]
   },
   "v32Apply": {
-   "depth": 19,
+   "depth": 20,
    "layers": [
     "codex36",
     "codex37",
@@ -111,11 +112,12 @@
     "codex64",
     "codex79",
     "codex81",
-    "codex86"
+    "codex86",
+    "codex87"
    ]
   },
   "v32CardFace": {
-   "depth": 17,
+   "depth": 18,
    "layers": [
     "codex35",
     "codex36",
@@ -133,11 +135,12 @@
     "codex80",
     "codex81",
     "codex83",
-    "codex86"
+    "codex86",
+    "codex87"
    ]
   },
   "v32DeckDef": {
-   "depth": 17,
+   "depth": 18,
    "layers": [
     "codex35",
     "codex38",
@@ -155,7 +158,8 @@
     "codex80",
     "codex81",
     "codex83",
-    "codex86"
+    "codex86",
+    "codex87"
    ]
   },
   "v25MainName": {
@@ -179,6 +183,27 @@
     "codex59"
    ]
   },
+  "v32Arg": {
+   "depth": 16,
+   "layers": [
+    "codex36",
+    "codex37",
+    "codex39",
+    "codex40",
+    "codex45",
+    "codex46",
+    "codex53",
+    "codex56",
+    "codex57",
+    "codex58",
+    "codex59",
+    "codex64",
+    "codex79",
+    "codex81",
+    "codex86",
+    "codex87"
+   ]
+  },
   "v28CardHtml": {
    "depth": 15,
    "layers": [
@@ -197,26 +222,6 @@
     "codex67",
     "codex74",
     "codex75"
-   ]
-  },
-  "v32Arg": {
-   "depth": 15,
-   "layers": [
-    "codex36",
-    "codex37",
-    "codex39",
-    "codex40",
-    "codex45",
-    "codex46",
-    "codex53",
-    "codex56",
-    "codex57",
-    "codex58",
-    "codex59",
-    "codex64",
-    "codex79",
-    "codex81",
-    "codex86"
    ]
   },
   "mergeStats": {
@@ -256,7 +261,7 @@
    ]
   },
   "v32SearchResults": {
-   "depth": 10,
+   "depth": 11,
    "layers": [
     "codex44",
     "codex53",
@@ -267,7 +272,38 @@
     "codex81",
     "codex83",
     "codex85",
-    "codex86"
+    "codex86",
+    "codex87"
+   ]
+  },
+  "v32CardHtml": {
+   "depth": 10,
+   "layers": [
+    "codex43",
+    "codex51",
+    "codex57",
+    "codex58",
+    "codex59",
+    "codex80",
+    "codex81",
+    "codex83",
+    "codex86",
+    "codex87"
+   ]
+  },
+  "v32Grade": {
+   "depth": 10,
+   "layers": [
+    "codex35",
+    "codex38",
+    "codex39",
+    "codex56",
+    "codex57",
+    "codex58",
+    "codex59",
+    "codex62",
+    "codex86",
+    "codex87"
    ]
   },
   "decorateHome": {
@@ -284,20 +320,6 @@
     "codex16"
    ]
   },
-  "v32CardHtml": {
-   "depth": 9,
-   "layers": [
-    "codex43",
-    "codex51",
-    "codex57",
-    "codex58",
-    "codex59",
-    "codex80",
-    "codex81",
-    "codex83",
-    "codex86"
-   ]
-  },
   "v32FlashcardsHtml": {
    "depth": 9,
    "layers": [
@@ -310,20 +332,6 @@
     "codex53",
     "codex54",
     "codex62"
-   ]
-  },
-  "v32Grade": {
-   "depth": 9,
-   "layers": [
-    "codex35",
-    "codex38",
-    "codex39",
-    "codex56",
-    "codex57",
-    "codex58",
-    "codex59",
-    "codex62",
-    "codex86"
    ]
   },
   "v32LibraryView": {
@@ -425,6 +433,28 @@
     "codex59"
    ]
   },
+  "v27IsHouseKey": {
+   "depth": 6,
+   "layers": [
+    "codex80",
+    "codex81",
+    "codex83",
+    "codex84",
+    "codex86",
+    "codex87"
+   ]
+  },
+  "v27IsHouseQ": {
+   "depth": 6,
+   "layers": [
+    "codex80",
+    "codex81",
+    "codex83",
+    "codex84",
+    "codex86",
+    "codex87"
+   ]
+  },
   "v29DetailHtml": {
    "depth": 6,
    "layers": [
@@ -519,26 +549,6 @@
     "codex52"
    ]
   },
-  "v27IsHouseKey": {
-   "depth": 5,
-   "layers": [
-    "codex80",
-    "codex81",
-    "codex83",
-    "codex84",
-    "codex86"
-   ]
-  },
-  "v27IsHouseQ": {
-   "depth": 5,
-   "layers": [
-    "codex80",
-    "codex81",
-    "codex83",
-    "codex84",
-    "codex86"
-   ]
-  },
   "v27Redraw": {
    "depth": 5,
    "layers": [
@@ -577,6 +587,16 @@
     "codex54",
     "codex63",
     "codex65"
+   ]
+  },
+  "v78AfterDraw": {
+   "depth": 5,
+   "layers": [
+    "codex79",
+    "codex80",
+    "codex81",
+    "codex86",
+    "codex87"
    ]
   },
   "applyLevel": {
@@ -730,15 +750,6 @@
     "codex56",
     "codex56",
     "codex58"
-   ]
-  },
-  "v78AfterDraw": {
-   "depth": 4,
-   "layers": [
-    "codex79",
-    "codex80",
-    "codex81",
-    "codex86"
    ]
   },
   "exportPayload": {
