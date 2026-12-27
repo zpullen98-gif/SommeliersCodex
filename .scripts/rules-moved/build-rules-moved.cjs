@@ -2,11 +2,12 @@
 /* build-rules-moved: reads .scripts/rules-moved/rules.json, lints it and writes js/data-rules-moved.js (var RULES_MOVED),
    newest first. Never edit the built file by hand.
 
-   Usage: node .scripts/rules-moved/build-rules-moved.cjs [--check]
+   Usage: node .scripts/rules-moved/build-rules-moved.cjs [--check [--against <file>]]
 
    A change is { id, year, region, was, now } with either record (a key in js/regions/ whose text carries the year) or
    sources ([{ title, publisher, url }], two or more publishers). region is a region slug or a country key of REGIONS.
-   --check writes nothing and exits 1 when the built file is stale. Exits 1 with every problem named. */
+   --check writes nothing and exits 1 when the built file is stale; --against names another copy to hold to the build
+   (a gate's own). Exits 1 with every problem named. */
 'use strict';
 const fs = require('fs');
 const path = require('path');
@@ -81,7 +82,9 @@ const rows = sorted.map(c => {
 const text = '/* Rules that moved: built by .scripts/rules-moved/build-rules-moved.cjs from rules.json, never edited by hand. */\n'
   + 'var RULES_MOVED = [\n' + rows.join(',\n') + '\n];\n';
 if (process.argv.includes('--check')) {
-  if (!fs.existsSync(OUT) || fs.readFileSync(OUT, 'utf8') !== text) { console.error('js/data-rules-moved.js is stale'); process.exit(1); }
+  const ai = process.argv.indexOf('--against');
+  const against = ai > 0 && process.argv[ai + 1] ? path.resolve(process.argv[ai + 1]) : OUT;
+  if (!fs.existsSync(against) || fs.readFileSync(against, 'utf8') !== text) { console.error('js/data-rules-moved.js is stale'); process.exit(1); }
   console.log('rules moved: up to date, ' + sorted.length + ' changes');
 } else {
   fs.writeFileSync(OUT, text);

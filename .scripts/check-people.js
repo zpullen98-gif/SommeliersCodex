@@ -7,7 +7,7 @@
 
    Every served Codex body is read string by string: the Library's producers, the four question banks (Introductory,
    Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships, the CMS
-   questions, the vintage table (codex78), the verticals (codex79), the list drills (codex80), the ladders (codex81), the grape tiers (codex83) and the guest questions (codex84). A body fails on a living person named (WorldTable's list where living and not a house's name, the
+   questions, the vintage table (codex78), the verticals (codex79), the list drills (codex80), the ladders (codex81), the grape tiers (codex83), the guest questions (codex84), the compare pairs (codex85) and the rules that moved (codex86). A body fails on a living person named (WorldTable's list where living and not a house's name, the
    flagship and Champagne lists the Codex keeps, and .scripts/people-codex.json for the names only the Codex carries),
    unless the name is a house's own (a Library producer, a flagship producer or wine, a Champagne house, or a name
    WorldTable marks houseName); and on a judging superlative by the WorldTable lint, less the plain uses ALLOW names.
@@ -45,7 +45,8 @@ const BODIES = [
   ['ladders', 'js/data-ladders.js', 'LADDERS'],
   ['grape tiers', 'js/data-grape-tiers.js', 'GRAPE_TIERS'],
   ['guest questions', 'js/data-guest-court.js', 'GUEST_COURT'],
-  ['compare pairs', 'js/data-compare-pairs.js', 'COMPARE_PAIRS']
+  ['compare pairs', 'js/data-compare-pairs.js', 'COMPARE_PAIRS'],
+  ['rules that moved', 'js/data-rules-moved.js', 'RULES_MOVED']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -227,6 +228,9 @@ const MUTATIONS = [
   ['a judging word in a guest question', 'js/data-guest-court.js', '"subject":"viticulture"', '"subject":"viticulture","who":"the finest of the list"', 'the guest questions carry no judging', ['data']],
   ['a living person in a compare pair', 'js/data-compare-pairs.js', '"version": 1,', '"version": 1,"who":"as Jancis Robinson pours it",', 'the compare pairs name no living', ['data']],
   ['a judging word in a compare pair', 'js/data-compare-pairs.js', '"version": 1,', '"version": 1,"who":"the finest of the list",', 'the compare pairs carry no judging', ['data']],
+  /* the planted name is read from the Codex's own people list, so this file names nobody itself (codex86) */
+  ['a living person in a rule that moved', 'js/data-rules-moved.js', 'var RULES_MOVED = [\n', 'var RULES_MOVED = [\n{"id":"rm-x","who":"as ' + require(path.join(__dirname, 'people-codex.json')).people.find((x) => x.living).name + ' wrote it"},\n', 'the rules that moved name no living', ['data']],
+  ['a judging word in a rule that moved', 'js/data-rules-moved.js', 'var RULES_MOVED = [\n', 'var RULES_MOVED = [\n{"id":"rm-x","who":"the finest of the rules"},\n', 'the rules that moved carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 

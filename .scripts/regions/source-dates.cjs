@@ -118,5 +118,5 @@ function main() {
   if (problems.length) { problems.forEach((p) => console.error(p)); process.exit(1); }
 }
 
-module.exports = { sourcesOf };
+module.exports = { sourcesOf, compute, firstAdded, HAND, WRITING_FROM };
 if (require.main === module) main();
