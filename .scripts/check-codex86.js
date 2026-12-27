@@ -386,7 +386,7 @@ const MUTATIONS = [
   ['codex39 edited', 'js/codex39.js', "function v39Sources(list) {", "function v39Sources(list) { ", 'the published layers untouched', ['static']],
   ['the core edited', 'js/core.js', 'function startReview(){', 'function startReview(){ ', 'the published layers untouched', ['static']],
   ['a selling word in the words', L, "  pageH: 'Rules that moved',", "  pageH: 'The great rules that moved',", 'every word codex86 shows', ['static']],
-  ['the due line worded as wrong in the words', L, "  due: 'Due a recheck',", "  due: 'Due a recheck: this may be wrong',", 'every word codex86 shows', ['static']],
+  ['the due line worded as wrong in the words', L, "  due: 'Due a recheck.',", "  due: 'Due a recheck: this may be wrong',", 'every word codex86 shows', ['static']],
   ['a wrapper added without the map', L, "if (typeof v46Sources === 'function') {\n  var _v86TechSources", "if (typeof v29Close === 'function') {\n  var _v86Close = v29Close;\n  v29Close = function () { return _v86Close.apply(this, arguments); };\n}\nif (typeof v46Sources === 'function') {\n  var _v86TechSources", 'the wrap map', ['static']],
   ['the edition left undocumented', 'CLAUDE.md', "## The sources' dates and Rules that moved (codex86", "## The dates (codex86", 'the edition is documented', ['static']],
   ['asOf lost from a source', IT, CHIANTI, '{"published":"2023","read":"2026-10-11","title":"Consorzio Vino Chianti Classico', 'asOf kept on every source', ['data']],

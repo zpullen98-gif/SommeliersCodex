@@ -8,7 +8,7 @@ var RULES_MOVED = [
 {"id":"rm-bordeaux-2023","year":2023,"region":"bordeaux","was":"The Entre-Deux-Mers appellation was for dry white wine.","now":"Entre-Deux-Mers permits red wine as well as dry white.","record":"bordeaux"},
 {"id":"rm-canelli-2023","year":2023,"region":"piedmont","was":"Canelli was not a DOCG in its own name.","now":"Canelli is a Moscato DOCG in its own name.","record":"piedmont"},
 {"id":"rm-willamette-2023","year":2023,"region":"willamette-valley","was":"A nested AVA could stand on the label without the words Willamette Valley.","now":"A label naming a nested AVA must also say Willamette Valley.","record":"willamette-valley"},
-{"id":"rm-alsace-2022","year":2022,"region":"alsace","was":"Pinot Noir could not be Alsace Grand Cru.","now":"Pinot Noir may be Grand Cru at Hengst and Kirchberg de Barr.","record":"alsace"},
+{"id":"rm-alsace-2022","year":2022,"region":"alsace","was":"Pinot Noir could not be Alsace Grand Cru.","now":"Pinot Noir may be Grand Cru at Hengst and Kirchberg de Barr from the 2022 vintage, and at Vorbourg from 2024.","record":"alsace"},
 {"id":"rm-bordeaux-2022","year":2022,"region":"bordeaux","was":"The Saint-Émilion classification stood as last rewritten about ten years earlier.","now":"A new Saint-Émilion classification list took effect.","record":"bordeaux"},
 {"id":"rm-port-2022","year":2022,"region":"douro","was":"Tawny with an indication of age stopped at 40 Years.","now":"A 50 Years category is permitted.","record":"douro"},
 {"id":"rm-sussex-2022","year":2022,"region":"england","was":"Sussex had no PDO of its own.","now":"Sussex is a PDO for wine from East or West Sussex.","record":"england"},
