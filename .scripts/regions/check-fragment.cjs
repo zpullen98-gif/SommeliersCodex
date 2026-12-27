@@ -76,7 +76,7 @@ const CAPS = {
   countryDeeper: [150, 1400],
   lines: [3, 10], /* exam and traps */
   cards: [6, 14],
-  questions: [6, 12],
+  questions: [6, 25], /* 25 since wave 7g: the twelve regions of twelve-7g.json hold 15 to 25 */
   deepCards: { min: 8, tagged: 2, untagged: 6 },
   deepQuestions: { min: 8, tagged: 2, untagged: 5 },
   mc: 3,
