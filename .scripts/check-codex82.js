@@ -114,8 +114,22 @@ async function run(over, parts, shots) {
       if (!id && !new RegExp("^\\s*if \\(typeof " + m[1] + " === 'function'\\) \\{\\s*$").test(lines[i+1] || '')) unguarded.push(m[1]);
     });
     check('codex82.js edits no earlier layer: every wrapper (' + wraps.length + ') typeof guarded', wraps.length >= 7 && unguarded.length === 0, ok({ wraps, unguarded }));
-    const changed = PUBLISHED.filter((f) => { const was = git(f); return was === null || was !== read(f); });
-    check('the published layers untouched: codex45, codex55, codex56, codex63, codex69 and the regions index as master holds them', changed.length === 0, ok(changed));
+    /* codex84 rebuilt the regions index with the twelve regions' new questions, and the build deals answer positions
+       across records, so an old question's options may stand in another order: the index is held whole but for its
+       questions, and every old question to its id, stem, answer and options (codex84, 27 December 2026) */
+    const regionsOf = (text) => { const box = {}; new Function('box', String(text).replace(/^var REGIONS ?=/m, 'box.R =') + '\n;return box;')(box); return box.R; };
+    const sameIndex = (was, now) => {
+      try {
+        const a = regionsOf(was), b = regionsOf(now), qs = {};
+        a.regions.forEach((r) => (r.questions || []).forEach((q) => { qs[q.id] = q; }));
+        const kept = Object.keys(qs).every((id) => b.regions.some((r) => (r.questions || []).some((q) => q.id === id && q.q === qs[id].q && (q.ans || '') === (qs[id].ans || '')
+          && (!q.opts || (q.opts[q.a] === qs[id].opts[qs[id].a] && q.opts.slice().sort().join('|') === qs[id].opts.slice().sort().join('|'))))));
+        const bare = (R) => JSON.stringify(Object.assign({}, R, { regions: R.regions.map((r) => Object.assign({}, r, { questions: null })) }));
+        return kept && bare(a) === bare(b);
+      } catch (e) { return false; }
+    };
+    const changed = PUBLISHED.filter((f) => { const was = git(f); if (was !== null && f === 'js/data-regions.js') return !sameIndex(was, read(f)); return was === null || was !== read(f); });
+    check('the published layers untouched: codex45, codex55, codex56, codex63, codex69 and the regions index as master holds them (its old questions kept, codex84\'s added)', changed.length === 0, ok(changed));
     const w = (function () { const m = /var V82_WORDS = \{([\s\S]*?)\n\};/.exec(src); return m ? m[1] : ''; })();
     const wp = w.split('\n').map(D.voiceProblems).filter((p) => p.length).map((p) => p.join(', '));
     check('every word codex82 shows is V82_WORDS\'s, with no ranking word and no score',
@@ -374,6 +388,7 @@ const MUTATIONS = [
   ['a let in the layer', L, "var V82_CONTEXT_KIND = 'town / city context';", "let V82_CONTEXT_KIND = 'town / city context';", 'codex82.js declares with var and function only', ['static']],
   ['an unguarded wrapper', L, "if (typeof v56MapName === 'function') {\n  var _v82MapName", "if (true) {\n  var _v82MapName", 'codex82.js edits no earlier layer', ['static']],
   ['an earlier layer edited', 'js/codex45.js', "function v45Images(view) {", "function v45Images(view) { /* moved */", 'the published layers untouched', ['static']],
+  ['an old region question lost from the index', 'js/data-regions.js', '"id":"r-xvjs1lqo"', '"id":"r-xvjs1lqq"', 'the published layers untouched', ['static']],
   ['an earlier layer edited in place', 'js/codex56.js', "  if (m.type === 'region') { var a = v39Find(m.slug || m.id); if (a) return v56Str(a.name); }", "  if (m.type === 'region' && !m.part) { var a = v39Find(m.slug || m.id); if (a) return v56Str(a.name); }", 'the published layers untouched', ['static']],
   ['a ranking word in the words', L, "  otherH: 'Other towns',", "  otherH: 'Other elegant towns',", 'every word codex82 shows', ['static']],
   ['a score in the words', L, "  areasH: 'Areas',", "  areasH: 'Areas, rated',", 'every word codex82 shows', ['static']],
