@@ -35,7 +35,8 @@ const money = (n) => '$' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ',');
 const ORDER = ['Kabinett', 'Sp\u00e4tlese', 'Auslese', 'Beerenauslese', 'Trockenbeerenauslese', 'Eiswein'];
 /* The three keys files of earlier layers, pinned as they stood at codex79. */
 const KEYS = {
-  '.scripts/champagne/keys.v1.json': '7802ab7be8d10b016aaaa4f4fd44ffa1a592aca7ed2cea0f91222eef0e838c77',
+  /* moved by codex87 (27 December 2026): the three new houses' ids added after the 23, none of the 23's moved (check-codex87 holds them to master) */
+  '.scripts/champagne/keys.v1.json': 'e49056c0156e510209d6f3192adfa6a314180537f6a392817d62355969e80b2c',
   '.scripts/flagships/keys.v1.json': 'c36a7eaee4dbc4e3aa79ecfebf1a8a3b5720856328607f1913895a8d291c330b',
   '.scripts/grapes/keys.v1.json': '843ba1d4c17aa5b817b97b807fd6f0b3884d38bc6ca2e313305f57f32976232b'
 };
