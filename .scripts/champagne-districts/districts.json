@@ -1,0 +1,529 @@
+{
+ "about": "The four district pages under the Champagne region page. Facts rest on the region record (record:champagne); a house's village is the one its house record gives; a producer's village is the one the wine list pack or its house record gives. Rows are counted from the pack's current entries, never its past.",
+ "districts": [
+  {
+   "key": "montagne-de-reims",
+   "name": "Montagne de Reims",
+   "villages": [
+    {
+     "name": "Reims",
+     "grandCru": false
+    },
+    {
+     "name": "Verzenay",
+     "grandCru": true
+    },
+    {
+     "name": "Verzy",
+     "grandCru": true
+    },
+    {
+     "name": "Bouzy",
+     "grandCru": true
+    },
+    {
+     "name": "Ambonnay",
+     "grandCru": true
+    },
+    {
+     "name": "Mailly-Champagne",
+     "grandCru": true
+    },
+    {
+     "name": "Sillery",
+     "grandCru": true
+    },
+    {
+     "name": "Beaumont-sur-Vesle",
+     "grandCru": true
+    },
+    {
+     "name": "Puisieulx",
+     "grandCru": true
+    },
+    {
+     "name": "Louvois",
+     "grandCru": true
+    },
+    {
+     "name": "Chigny-les-Roses",
+     "grandCru": false
+    },
+    {
+     "name": "Rilly-la-Montagne",
+     "grandCru": false
+    }
+   ],
+   "soils": {
+    "text": "Chalk lies beneath the slopes, where it stores water and holds the cellars.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "slope": {
+    "text": "A wooded plateau south of Reims, with vines on flanks that face north, east and south.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "grape": {
+    "text": "Pinot Noir leads, for the structure and body of a blend, on north facing Verzenay as on south facing Bouzy.",
+    "refs": [
+     "record:champagne"
+    ],
+    "name": "Pinot Noir"
+   },
+   "style": {
+    "text": "Pinot Noir here brings body, red fruit and structure to the glass.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "houses": [
+    {
+     "key": "henriot",
+     "village": "Reims"
+    },
+    {
+     "key": "krug",
+     "village": "Reims"
+    },
+    {
+     "key": "louis-roederer",
+     "village": "Reims"
+    },
+    {
+     "key": "piper-heidsieck",
+     "village": "Reims"
+    },
+    {
+     "key": "ruinart",
+     "village": "Reims"
+    },
+    {
+     "key": "taittinger",
+     "village": "Reims"
+    },
+    {
+     "key": "veuve-clicquot",
+     "village": "Reims"
+    },
+    {
+     "key": "charles-heidsieck",
+     "village": "Reims"
+    },
+    {
+     "key": "rare",
+     "village": "Reims"
+    },
+    {
+     "key": "armand-de-brignac",
+     "village": "Chigny-les-Roses"
+    },
+    {
+     "key": "benoit-lahaye",
+     "village": "Bouzy"
+    }
+   ],
+   "list": {
+    "byVillage": {
+     "Reims": [
+      "charles-heidsieck",
+      "rare-champagne",
+      "henriot",
+      "piper-heidsieck",
+      "krug",
+      "taittinger",
+      "louis-roederer",
+      "veuve-clicquot",
+      "ruinart"
+     ],
+     "Bouzy": [
+      "benoit-lahaye",
+      "paul-bara",
+      "pierre-paillard",
+      "barnaut"
+     ],
+     "Ambonnay": [
+      "egly-ouriet",
+      "eric-rodez",
+      "marie-noelle-ledru"
+     ],
+     "Louvois": [
+      "guy-mea"
+     ],
+     "Chigny-les-Roses": [
+      "armand-de-brignac",
+      "j-dumangin",
+      "j-lassalle"
+     ]
+    },
+    "elsewhere": [
+     "david-leclapart",
+     "aubry",
+     "hure-freres",
+     "lelarge-pugeot",
+     "ployez-jacquemart"
+    ]
+   }
+  },
+  {
+   "key": "vallee-de-la-marne",
+   "name": "Vallée de la Marne",
+   "villages": [
+    {
+     "name": "Épernay",
+     "grandCru": false
+    },
+    {
+     "name": "Aÿ",
+     "grandCru": true
+    },
+    {
+     "name": "Mareuil-sur-Aÿ",
+     "grandCru": false
+    },
+    {
+     "name": "Tours-sur-Marne",
+     "grandCru": true
+    },
+    {
+     "name": "Hautvillers",
+     "grandCru": false
+    },
+    {
+     "name": "Dizy",
+     "grandCru": false
+    },
+    {
+     "name": "Cumières",
+     "grandCru": false
+    },
+    {
+     "name": "Tauxières",
+     "grandCru": false
+    },
+    {
+     "name": "Pierry",
+     "grandCru": false
+    },
+    {
+     "name": "Romery",
+     "grandCru": false
+    }
+   ],
+   "soils": {
+    "text": "Clay, marl and sandy ground.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "slope": {
+    "text": "A river valley west of Épernay, with vines on both banks of the Marne; the river tempers the frost prone slopes.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "grape": {
+    "text": "Meunier, which buds late and helps in frost prone sites, is prominent in the west; the eastern valley around Aÿ is strongly associated with Pinot Noir.",
+    "refs": [
+     "record:champagne"
+    ],
+    "name": "Meunier"
+   },
+   "style": {
+    "text": "Meunier often adds fruit and roundness; around Aÿ, Pinot Noir adds body and structure.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "houses": [
+    {
+     "key": "ayala",
+     "village": "Aÿ"
+    },
+    {
+     "key": "bollinger",
+     "village": "Aÿ"
+    },
+    {
+     "key": "deutz",
+     "village": "Aÿ"
+    },
+    {
+     "key": "billecart-salmon",
+     "village": "Mareuil-sur-Aÿ"
+    },
+    {
+     "key": "philipponnat",
+     "village": "Mareuil-sur-Aÿ"
+    },
+    {
+     "key": "gosset",
+     "village": "Épernay"
+    },
+    {
+     "key": "moet-chandon",
+     "village": "Épernay"
+    },
+    {
+     "key": "perrier-jouet",
+     "village": "Épernay"
+    },
+    {
+     "key": "pol-roger",
+     "village": "Épernay"
+    },
+    {
+     "key": "laurent-perrier",
+     "village": "Tours-sur-Marne"
+    }
+   ],
+   "list": {
+    "byVillage": {
+     "Épernay": [
+      "gosset",
+      "leclerc-briant",
+      "pol-roger",
+      "moet-chandon",
+      "perrier-jouet",
+      "charles-mignon",
+      "dom-perignon"
+     ],
+     "Aÿ": [
+      "bollinger",
+      "henri-giraud",
+      "lallier",
+      "ayala",
+      "deutz"
+     ],
+     "Mareuil-sur-Aÿ": [
+      "billecart-salmon",
+      "philipponnat",
+      "marc-hebrart"
+     ],
+     "Tours-sur-Marne": [
+      "laurent-perrier"
+     ],
+     "Dizy": [
+      "gaston-chiquet"
+     ],
+     "Pierry": [
+      "jm-seleque"
+     ],
+     "Romery": [
+      "tribaut-schloesser"
+     ]
+    },
+    "elsewhere": [
+     "caillez-lemaire",
+     "francoise-bedel",
+     "rene-geoffroy",
+     "gamet",
+     "goutorbe-bouillot",
+     "famille-mousse"
+    ]
+   }
+  },
+  {
+   "key": "cote-des-blancs",
+   "name": "Côte des Blancs",
+   "villages": [
+    {
+     "name": "Chouilly",
+     "grandCru": true
+    },
+    {
+     "name": "Cramant",
+     "grandCru": true
+    },
+    {
+     "name": "Avize",
+     "grandCru": true
+    },
+    {
+     "name": "Oger",
+     "grandCru": true
+    },
+    {
+     "name": "Oiry",
+     "grandCru": true
+    },
+    {
+     "name": "Le Mesnil-sur-Oger",
+     "grandCru": true
+    },
+    {
+     "name": "Vertus",
+     "grandCru": false
+    }
+   ],
+   "soils": {
+    "text": "Chalk, porous enough both to drain and to store water.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "slope": {
+    "text": "A single chalk escarpment south of Épernay that faces east.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "grape": {
+    "text": "Chardonnay, the grape the district is strongly associated with, and Blanc de Blancs with it.",
+    "refs": [
+     "record:champagne"
+    ],
+    "name": "Chardonnay"
+   },
+   "style": {
+    "text": "Chardonnay often brings freshness, citrus and floral notes.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "houses": [
+    {
+     "key": "delamotte",
+     "village": "Le Mesnil-sur-Oger"
+    },
+    {
+     "key": "salon",
+     "village": "Le Mesnil-sur-Oger"
+    },
+    {
+     "key": "duval-leroy",
+     "village": "Vertus"
+    },
+    {
+     "key": "nicolas-feuillatte",
+     "village": "Chouilly"
+    }
+   ],
+   "list": {
+    "byVillage": {
+     "Chouilly": [
+      "nicolas-feuillatte",
+      "legras-haas",
+      "roland-champion"
+     ],
+     "Cramant": [
+      "diebolt-vallois"
+     ],
+     "Avize": [
+      "jacques-selosse",
+      "agrapart",
+      "brigitte-fallon",
+      "varnier-fanniere",
+      "guillaume-selosse"
+     ],
+     "Le Mesnil-sur-Oger": [
+      "delamotte",
+      "salon",
+      "philippe-gonet",
+      "pierre-peters",
+      "jl-vergnon",
+      "pierre-cellier"
+     ],
+     "Vertus": [
+      "veuve-fourny",
+      "larmandier-bernier",
+      "doyard",
+      "duval-leroy"
+     ]
+    },
+    "elsewhere": [
+     "dhondt-grellet",
+     "stephane-coquillette",
+     "waris-larmandier"
+    ]
+   }
+  },
+  {
+   "key": "cote-des-bar",
+   "name": "Côte des Bar",
+   "villages": [
+    {
+     "name": "Urville",
+     "grandCru": false
+    },
+    {
+     "name": "Les Riceys",
+     "grandCru": false
+    },
+    {
+     "name": "Bar-sur-Aube",
+     "grandCru": false
+    },
+    {
+     "name": "Bar-sur-Seine",
+     "grandCru": false
+    },
+    {
+     "name": "Celles-sur-Ource",
+     "grandCru": false
+    },
+    {
+     "name": "Montgueux",
+     "grandCru": false
+    }
+   ],
+   "soils": {
+    "text": "Kimmeridgian marl, with Jurassic limestone, near Chablis.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "slope": {
+    "text": "The vineyard of the Aube, about 100 kilometres south east of Reims, marked by the Aube and the Seine.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "grape": {
+    "text": "Pinot Noir country; Montgueux, a lone hill west of Troyes, is the Chardonnay exception.",
+    "refs": [
+     "record:champagne"
+    ],
+    "name": "Pinot Noir"
+   },
+   "style": {
+    "text": "Pinot Noir here brings body, red fruit and structure to the glass.",
+    "refs": [
+     "record:champagne"
+    ]
+   },
+   "houses": [
+    {
+     "key": "drappier",
+     "village": "Urville"
+    }
+   ],
+   "list": {
+    "byVillage": {
+     "Urville": [
+      "drappier"
+     ]
+    },
+    "elsewhere": [
+     "jean-laurent",
+     "clandestin",
+     "brocard-pierre"
+    ]
+   }
+  }
+ ],
+ "noPage": [
+  "chartogne-taillet"
+ ],
+ "noDistrict": [
+  "gonet-medeville"
+ ],
+ "leftOut": [
+  "Côte des Bar: no slope or aspect is settled, so only its setting is given.",
+  "Montagne de Reims: the record gives no soil of its own, so only the chalk beneath the slopes is given.",
+  "Gonet-Médeville (Bisseuil): no district is settled, so its rows are on no page.",
+  "Sézanne, Saint-Thierry and the Vitryat have no page; Chartogne-Taillet (Merfy) is therefore on none."
+ ]
+}
