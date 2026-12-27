@@ -109,6 +109,37 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## The Wine class (codex88, 27 December 2026)
+
+The review's wave 7k. The 38 Wine class must knows of the Brennan's pack (the owner's three class sheets of 15
+November 2026) become three short courses (the owner's "Read, then questions"): the aroma wheel (15 notes), Burgundy
+(12) and the vocabulary (11). `js/data-class-courses.js` (`CLASS_COURSES`, built by
+`.scripts/class-courses/build-class-courses.cjs` from `courses.json`, reading the pack from `OOT_SHARED`; never edited
+by hand; `--check` exits 1 when stale) holds each course's notes by must know id and title, in the sheets' order, and
+two questions a note, four options each, ids `wcq-<10 hex>`, every answer said in its note. A note's body is never
+copied into the file: the page reads it from the house pack as the pack holds it. Notes that disagreed with the
+Codex's records were fixed in the pack (WorldTable wave7k), each old wording kept under `was`.
+
+`js/codex88.js` is loaded after the data file, both after codex87 and before boot (`?v=1`); the worker is
+`codex-v155`. The layer edits no earlier layer and no data body; its wrappers (`v32Apply`, `v32Arg`,
+`v32ParentRoute`, `v27IsHouseKey`, `v27IsHouseQ`, `v78AfterDraw`, `v72MenuHtml`, `v32SearchResults`) are typeof
+guarded; every shown string is in `V88_WORDS`; its CSS is in `v88-style`. Its gate is `.scripts/check-codex88.js`;
+`check-people` reads the courses as a body.
+
+- **The Wine class** (`#/v/wineclass`): the three courses, each "n of m done". A course
+  (`#/v/wineclass/<course>`) lists its notes, ticked or not yet, with a Continue to the first note not ticked. A note
+  (`#/v/wineclass/<course>~<note>`) shows the pack's title and body, then its two questions; it is read when drawn and
+  ticked when read and both questions answered. A question whose front another shares with a different answer, or
+  whose options say its answer twice, is never dealt.
+- **The store**: `oot-codex-wineclass-v1`, one of codex63's carried slots (`{ notes: { <id>: { read: 1, a: { <qid>:
+  1 } } } }`), so the backup holds the ticks. Answers are recorded with statRecord under their `wcq-` ids as house
+  questions, so no level, Court bar or sitting card counts them. The stored level never moves; no wine or dish is
+  drawn.
+- **The doors**: Burgundy from the Burgundy region page (`#v88-region`, after codex69's chapter, whichever sheet is
+  chosen); the aroma wheel from the tasting hub (`#v88-hub`, after `#v71-hub`); the vocabulary from the service
+  practical's menu (`#v88-sheet`); all three from Brennan's Rehearse (`#v88-rehearse`) and Find ("wine class", "class
+  notes", "aroma wheel").
+
 ## The Champagne houses and districts (codex87, 27 December 2026)
 
 The review's wave 7j. Three houses join the houses room after the class sheet's 23, the three with no page and the

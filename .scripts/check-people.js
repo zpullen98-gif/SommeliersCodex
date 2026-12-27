@@ -47,7 +47,8 @@ const BODIES = [
   ['guest questions', 'js/data-guest-court.js', 'GUEST_COURT'],
   ['compare pairs', 'js/data-compare-pairs.js', 'COMPARE_PAIRS'],
   ['rules that moved', 'js/data-rules-moved.js', 'RULES_MOVED'],
-  ['champagne districts', 'js/data-champagne-districts.js', 'CHAMPAGNE_DISTRICTS']
+  ['champagne districts', 'js/data-champagne-districts.js', 'CHAMPAGNE_DISTRICTS'],
+  ['class courses', 'js/data-class-courses.js', 'CLASS_COURSES']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -234,6 +235,8 @@ const MUTATIONS = [
   ['a judging word in a rule that moved', 'js/data-rules-moved.js', 'var RULES_MOVED = [\n', 'var RULES_MOVED = [\n{"id":"rm-x","who":"the finest of the rules"},\n', 'the rules that moved carry no judging', ['data']],
   ['a living person in a Champagne district', 'js/data-champagne-districts.js', '"readOn": ', '"who": "as ' + require(path.join(__dirname, 'people-codex.json')).people.find((x) => x.living).name + ' wrote it",\n "readOn": ', 'the champagne districts name no living', ['data']],
   ['a judging word in a Champagne district', 'js/data-champagne-districts.js', '"readOn": ', '"who": "the finest of the districts",\n "readOn": ', 'the champagne districts carry no judging', ['data']],
+  ['a living person in a class course', 'js/data-class-courses.js', '"pack": "brennans-new-orleans",', '"pack": "brennans-new-orleans",\n "who": "as ' + require(path.join(__dirname, 'people-codex.json')).people.find((x) => x.living).name + ' taught it",', 'the class courses name no living', ['data']],
+  ['a judging word in a class course', 'js/data-class-courses.js', '"pack": "brennans-new-orleans",', '"pack": "brennans-new-orleans",\n "who": "the finest of the courses",', 'the class courses carry no judging', ['data']],
   ['the word list emptied', '.scripts/people-codex.json', '"people"', '"peopleNot"', 'the lists', ['data']]
 ];
 
