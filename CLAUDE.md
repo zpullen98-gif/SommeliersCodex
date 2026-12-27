@@ -109,6 +109,39 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## The sources' dates and Rules that moved (codex86, 27 December 2026)
+
+The review's wave 7i. Every source of the region readings (941) keeps its `asOf` as it was and now carries two dates,
+written into the fragments by `.scripts/regions/source-dates.cjs` (`--check` exits 1 when one disagrees) and built into
+`js/regions/<sheet>.json`: `published`, the edition or publication date, empty where none is known (306), and `read`,
+the date it was read (a full `asOf` from October 2026 on, else the author date of the first commit whose copy of the
+fragment holds that title; the whole history is needed). Titles settled by hand are in `source-dates-hand.json`, each
+with its reason. `.scripts/regions/law-sections.cjs` names each record's law sections (an article's or a technique's
+`law`, a country's `ladder` and `labels`, and `deeper.law`) and the sources each rests on, in `law-sections.json`;
+`build-regions.cjs` gives each a `recheck` date a year after the latest read date of its sources (the owner's "A year
+after read"). `js/data-rules-moved.js` (`RULES_MOVED`, built by `.scripts/rules-moved/build-rules-moved.cjs` from
+`rules.json`, newest first; `--check`, with `--against <file>` for a gate's copy) holds forty rule changes, each resting
+on a record whose text carries the year or on two sources by different publishers.
+
+`js/codex86.js` is loaded after the data file, both after codex85 and before boot (`?v=1`); the worker is
+`codex-v153`. The layer edits no earlier layer and no data body; its wrappers (`v39Sources`, `v45CourseSources`,
+`v46Sources`, `v39Details`, `v46Section`, `v32Apply`, `v32Arg`, `v32CardFace`, `v32CardHtml`, `v32DeckDef`,
+`v32Grade`, `v32ParentRoute`, `v27IsHouseKey`, `v27IsHouseQ`, `v78AfterDraw`, `v32SearchResults`) are typeof guarded;
+every shown string is in `V86_WORDS`; its CSS is in `v86-style`. Its gate is `.scripts/check-codex86.js`;
+`check-people` reads the rules as a body.
+
+- **The two dates**: codex39's source lists, codex45's references from the regional reading and codex46's technique
+  sources say "published {date} · read {date}" in place of the asOf wording; an empty published is left out.
+- **The recheck**: a law section says "Recheck by {date}" (the earliest of its sections' dates), and "Due a recheck"
+  once the device's date is past it, never worded as wrong.
+- **Rules that moved** (`#/v/rulesmoved`, arg a region slug or country key for that place's changes): each change a
+  card with its year, what it was, what it is now, a door to its region and its sources where no record holds it. A
+  drill (`rm:all`, `rm:<slug>`) on codex32's card screen: the front the region, the year and what it was, the back what
+  it is now; a front two changes share with different answers is never dealt. Answers are recorded under their `rm-`
+  ids, a house drill (codex27's house key test widened), so no level, Court bar or sitting card counts them. Doors: the
+  Atlas, Find ("rules", "changed", "moved") and each region or country page with a change (`#v86-door`). The stored
+  level never moves.
+
 ## Compare pairs and twins (codex85, 27 December 2026)
 
 The review's wave 7h. `js/data-compare-pairs.js` (`COMPARE_PAIRS`, built by `.scripts/compare-pairs/build-compare-pairs.cjs`
