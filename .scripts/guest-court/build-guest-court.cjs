@@ -21,7 +21,7 @@ box.CMS.subjects.forEach((s) => s.questions.forEach((q) => court.add(q.id)));
 const fold = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const has = (text, part) => (' ' + fold(text) + ' ').includes(' ' + fold(part) + ' ');
 const producers = box.CODEX_SYLLABUS.subjects.flatMap((s) => s.producers.map((p) => p[0]));
-const DASH = /[\u2012-\u2015\u2212]|(^|\s)-|-(\s|$)|--|&[mn]dash;/;
+const DASH = /[\u2012-\u2015\u2212]|(^|\s)-|-(\s|$)|-{2}|&[mn]dash;/;
 const BARRED = /\b(best|finest|greatest|great|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|elegance|renowned)\b/i;
 const SIGNS = /[\u00b0%\u00a3\u20ac]|\$\s?\d/;
 

@@ -76,10 +76,11 @@ function v84Subjects() {
 }
 function v84Raw() { return (typeof GUEST_COURT !== 'undefined' && Array.isArray(GUEST_COURT)) ? GUEST_COURT : []; }
 /* one question object per entry, kept, so its key stays its own */
-var V84_QS = { src: null, n: -1, list: [] };
+var V84_QS = { src: null, sig: '', list: [] };
+function v84Sig(raw) { return raw.length + '|' + raw.map(function (x) { return x ? String(x.id) + ':' + x.a + ':' + String(x.q || '').length : ''; }).join(','); }
 function v84All() {
-  var raw = v84Raw();
-  if (V84_QS.src === raw && V84_QS.n === raw.length) return V84_QS.list;
+  var raw = v84Raw(), sig = v84Sig(raw);
+  if (V84_QS.src === raw && V84_QS.sig === sig) return V84_QS.list;
   var subs = v84Subjects(), list = [];
   raw.forEach(function (x) {
     if (!x || !V84_ID.test(String(x.id)) || !v84Str(x.q) || !v84Own(subs, x.subject)) return;
@@ -87,7 +88,7 @@ function v84All() {
     if (opts.length !== 4 || opts.some(function (o) { return !o; }) || !(x.a >= 0 && x.a < 4) || Math.floor(x.a) !== x.a) return;
     list.push({ id: x.id, cat: V84_CAT, q: v84Str(x.q), opts: opts, a: x.a, exp: v84Str(x.exp), subject: x.subject, guest: 1 });
   });
-  V84_QS = { src: raw, n: raw.length, list: list, shared: null };
+  V84_QS = { src: raw, sig: sig, list: list, shared: null };
   return list;
 }
 /* A stem shared with a different right answer, by any question the reader can meet, is never dealt. */

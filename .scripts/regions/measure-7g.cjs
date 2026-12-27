@@ -34,7 +34,7 @@ const all = R.regions.map((r) => {
 });
 const mr = Math.max(...all.map((x) => x.listRows)), mw = Math.max(...all.map((x) => x.syllabusWeight));
 all.forEach((x) => { x.score = Math.round(1000 * (0.5 * x.listRows / mr + 0.5 * x.syllabusWeight / mw)) / 1000; });
-all.sort((a, b) => b.score - a.score || b.listRows - a.listRows || a.slug.localeCompare(b.slug));
+all.sort((a, b) => b.score-a.score || b.listRows-a.listRows || a.slug.localeCompare(b.slug));
 console.log(how, qs.length);
 all.slice(0, 22).forEach((x, i) => console.log(i + 1, x.slug, x.listRows, x.certifiedQuestions, x.subjects.length, x.score, x.held));
 if (process.argv.indexOf('--write') >= 0) {
