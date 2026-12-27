@@ -714,16 +714,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10-20",
+          "published": "",
+          "read": "2026-10-20",
           "title": "CIVA, Alsace Pinot Blanc and the Auxerrois blending exception",
           "url": "https://www.vinsalsace.com/en/gouts-et-couleurs/cepages/pinot-blanc-dalsace/pinot-blanc-dalsace/"
         },
         {
           "asOf": "2021-06-29",
+          "published": "2021-06-29",
+          "read": "2026-10-20",
           "title": "DREETS Grand Est, mandatory sweetness indication for AOC Alsace whites from the 2021 vintage",
           "url": "https://www.ava-aoc.fr/sites/default/files/bevs_alsace_-_mention_de_la_sucrosite_v2.pdf"
         },
         {
           "asOf": "2021-05-28",
+          "published": "2021-05-28",
+          "read": "2026-10-20",
           "title": "French ministerial order of 28 May 2021, Alsace specification amendment, Article 7",
           "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043576207"
         },
@@ -1061,11 +1067,15 @@ var FIELD_ATLAS = {
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-10-31",
           "title": "INAO, avis de consultation publique on three dénominations géographiques complémentaires for Muscadet: Champtoceaux, La Haie-Fouassière and Vallet, 25 August to 25 October 2025",
           "url": "https://www.inao.gouv.fr/sites/default/files/2025-08/Presse_avis_ConsPub_3DGC_Muscadet.pdf"
         },
         {
           "asOf": "2026",
+          "published": "2026-02",
+          "read": "2026-10-31",
           "title": "The Wine Doctor, Muscadet crus communaux tasting report, February 2026 (seven crus ratified)",
           "url": "https://www.thewinedoctor.com/tastingsformal/muscadet2026_02_crucommunal.shtml"
         },
@@ -1299,11 +1309,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
           "url": "https://www.bourgogne-wines.com/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
           "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
         },
@@ -1484,6 +1498,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Inter Beaujolais, the appellations and the crus",
           "url": "https://www.beaujolais.com/"
         },
@@ -1792,16 +1808,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Inter Rhône, Rhône Valley Vineyards appellation pages",
           "url": "https://vins-rhone.com/"
         },
         {
           "asOf": "2024-09",
+          "published": "2024-09",
+          "read": "2026-10-11",
           "title": "Decanter, Laudun becomes the 18th cru of the Rhône Valley",
           "url": "https://www.decanter.com/wine/laudun-becomes-the-18th-cru-of-the-rhone-valley-539015/"
         },
         {
           "asOf": "2022-09",
+          "published": "2022-09",
+          "read": "2026-10-11",
           "title": "The Drinks Business, Gigondas AOC extended to white wines from the 2023 vintage",
           "url": "https://www.thedrinksbusiness.com/2022/09/gigondas-aoc-extended-to-white-wines-from-2023-vintage/"
         },
@@ -2074,6 +2096,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Conseil Interprofessionnel des Vins de Provence, appellation and sub-zone pages",
           "url": "https://www.vinsdeprovence.com/"
         },
@@ -2399,16 +2423,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Conseil Interprofessionnel du Vin de Bordeaux, appellation and classification pages",
           "url": "https://www.bordeaux.com/"
         },
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Decanter, Bordeaux winemakers allow new grapes to fight climate change",
           "url": "https://www.decanter.com/wine-news/bordeaux-new-wine-grapes-419730/"
         },
         {
           "asOf": "2026-10-20",
+          "published": "",
+          "read": "2026-10-20",
           "title": "Entre-deux-Mers winegrowers, recognition of red wines in 2023",
           "url": "https://vinsentredeuxmers.com/en/red/"
         },
@@ -2751,16 +2781,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025-06-12",
+          "published": "2025-06-12",
+          "read": "2026-10-11",
           "title": "INAO, Comité national des appellations d'origine relatives aux vins, session of 12 June 2025 (Montpeyroux)",
           "url": "https://www.inao.gouv.fr/en/cnaov-12-06-2025"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Conseil Interprofessionnel des Vins du Languedoc, appellation pages",
           "url": "https://www.languedoc-wines.com/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Conseil Interprofessionnel des Vins du Roussillon, appellation pages",
           "url": "https://www.vinsduroussillon.com/"
         },
@@ -2931,6 +2967,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Comité Interprofessionnel des Vins du Jura, the appellations and grapes",
           "url": "https://www.jura-vins.com/"
         },
@@ -3301,11 +3339,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Union Interprofessionnelle du Vin de Cahors, the Cahors vineyard",
           "url": "https://vindecahors.fr/en/cahors-vineyard"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Vins de Fronton, the appellation",
           "url": "https://vins-de-fronton.com/en/laop/"
         },
@@ -3460,6 +3502,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Agence du Tourisme de la Corse, a renowned terroir and wines with a strong identity",
           "url": "https://www.visit-corsica.com/en/Explore-Corsica/Our-inspirations/Wine-inspirations/A-renowned-terroir-and-wines-which-have-a-strong-identity"
         },
@@ -3717,16 +3761,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio di Tutela Barolo Barbaresco Alba Langhe e Dogliani: disciplinari of Barolo and Barbaresco",
           "url": "https://www.langhevini.it"
         },
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Regione Piemonte: disciplinare di produzione Canelli DOCG",
           "url": "https://www.regione.piemonte.it"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Italian Wine Central: Terre Alfieri DOCG and Canelli DOCG",
           "url": "https://italianwinecentral.com"
         },
@@ -4004,16 +4054,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Franciacorta: disciplinare di produzione",
           "url": "https://www.franciacorta.wine"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Lugana DOC",
           "url": "https://www.consorziolugana.it"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Italian Wine Central: Lombardy denominations",
           "url": "https://italianwinecentral.com"
         },
@@ -4312,21 +4368,29 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini Valpolicella: disciplinari of Valpolicella, Ripasso, Amarone and Recioto",
           "url": "https://www.consorziovalpolicella.it"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela del Soave: disciplinare and the 33 UGA",
           "url": "https://www.ilsoave.com"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio di Tutela della DOC Prosecco: disciplinare including Prosecco DOC Rosé",
           "url": "https://www.prosecco.wine"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Conegliano Valdobbiadene Prosecco Superiore DOCG",
           "url": "https://www.prosecco.it"
         },
@@ -4562,11 +4626,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini Collio: disciplinare Collio DOC",
           "url": "https://www.collio.it"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini Friuli Colli Orientali e Ramandolo",
           "url": "https://www.colliorientali.com"
         },
@@ -4778,11 +4846,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Vini Alto Adige: Alto Adige DOC rules and the UGA site concept",
           "url": "https://www.suedtirolwein.com"
         },
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Federdoc, Italian wine denominations booklet",
           "url": "https://www.federdoc.com/new/wp-content/uploads/2023/11/booklet-2023.pdf"
         },
@@ -5412,6 +5484,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini Montefalco: Montefalco Sagrantino DOCG and Montefalco DOC rules",
           "url": "https://www.consorziomontefalco.it"
         },
@@ -5581,26 +5655,36 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini d'Abruzzo: the regional DOC rules and the 2023 sub-zone reform",
           "url": "https://www.vinidabruzzo.it"
         },
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Regione Abruzzo, disciplinare Montepulciano d'Abruzzo DOC",
           "url": "https://www.regione.abruzzo.it/system/files/agricoltura/vitivinicolo/albi-disciplinari/montepulciano_d_abruzzo_doc_disciplinare.pdf"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Consorzio Tutela Vini d'Abruzzo: Montepulciano d'Abruzzo DOC, sottozona Terre di Chieti (ministerial decree of 19 January 2023)",
           "url": "https://www.vinidabruzzo.it/wp-content/uploads/2024/04/MONTEPULCIANO-DABRUZZO-DOC-sottozona-TERRE-DI-CHIETI.pdf"
         },
         {
           "asOf": "2026-10-20",
+          "published": "2025-11-22",
+          "read": "2026-10-20",
           "title": "Italian Official Gazette: registration of Casauria as a DOP with the traditional term DOCG, 22 November 2025",
           "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaDettaglioAtto/originario?atto.codiceRedazionale=25A06247&atto.dataPubblicazioneGazzetta=2025-11-22&elenco30giorni=true"
         },
         {
           "asOf": "2026-10-20",
+          "published": "",
+          "read": "2026-10-20",
           "title": "Italian agriculture ministry: consolidated Casauria specification, grapes, area and maturation",
           "url": "https://www.masaf.gov.it/flex/cm/pages/ServeAttachment.php/L/IT/D/1%252F5%252F7%252FD.c05ba8c5327d359dec79/P/BLOB%3AID%3D19827/E/pdf?mode=download"
         },
@@ -6010,6 +6094,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Consorzio di Tutela del Primitivo di Manduria: Primitivo di Manduria DOC and Dolce Naturale DOCG rules",
           "url": "https://www.consorziotutelaprimitivo.com"
         },
@@ -6235,6 +6321,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-10-11",
           "title": "Decanter: Sicily's Etna region gears up for DOCG status",
           "url": "https://www.decanter.com/wine-news/etna-docg-status-sicily-517085/"
         },
@@ -6539,16 +6627,22 @@ var FIELD_ATLAS = {
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Disciplinari di produzione dei vini DOP e IGP dell'Emilia-Romagna: Lambrusco di Sorbara, Gutturnio, Colli Bolognesi Pignoletto and Romagna (Regione Emilia-Romagna, Agricoltura)",
           "url": "https://agricoltura.regione.emilia-romagna.it/dop-igp/temi/vini-dop-e-igp-emilia-romagna"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Enoteca Regionale Emilia-Romagna, the DOP wines",
           "url": "https://www.enotecaemiliaromagna.it/en/wines-and-wineries/dop-wines"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Italian Wine Central, the denominations (Italian Wine Central)",
           "url": "https://italianwinecentral.com/"
         },
@@ -6698,16 +6792,22 @@ var FIELD_ATLAS = {
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Disciplinari di produzione: Castelli di Jesi Verdicchio Riserva DOCG and Verdicchio di Matelica Riserva DOCG (2010), Conero DOCG, Offida DOCG (Ministero dell'agricoltura, as published by the Associazione Italiana Sommelier)",
           "url": "https://aisitalia.it/Disciplinari/Marche/DOCG/Offida.pdf"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-11-02",
           "title": "Federdoc, the DOC and DOCG wines of the Marche (Federdoc, 2024)",
           "url": "https://www.federdoc.com/new/regioni/en/Marches.pdf"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Italian Wine Central, the denominations (Italian Wine Central)",
           "url": "https://italianwinecentral.com/"
         },
@@ -6808,27 +6908,37 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Le Cinque Terre, the wines of the Cinque Terre and Sciacchetrà (DOC of 29 May 1973)",
           "url": "https://www.lecinqueterre.org/eng/cinqueterrewines.php"
         },
         {
           "asOf": "2022",
+          "published": "2022",
+          "read": "2026-11-02",
           "title": "Linkiesta, fifty years of the Rossese DOC, Liguria's first",
           "url": "https://www.linkiesta.it/2022/08/rossese-prima-doc-ligure/"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Disciplinare di produzione della DOC Rossese di Dolceacqua o Dolceacqua (DPR 28 January 1972)",
           "url": "https://aisitalia.it/Disciplinari/Liguria/Rossese%20di%20Dolceacqua%20o%20Dolceacqua.pdf"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Italian Wine Central, Valle d'Aosta or Vallée d'Aoste DOC",
           "url": "https://italianwinecentral.com/denomination/valle-daosta-vallee-daoste-doc/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Regione Autonoma Valle d'Aosta, lovevda: Blanc de Morgex et de La Salle DOC",
           "url": "https://www.lovevda.it/en/food-and-wine/wines/blanc-de-morgex-et-de-la-salle-doc"
         },
@@ -7004,16 +7114,22 @@ var FIELD_ATLAS = {
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Disciplinari di produzione: Frascati DOC (DPR 3 March 1966), Frascati Superiore DOCG and Cannellino di Frascati DOCG (DM 20 September 2011), Cesanese del Piglio DOCG, Est! Est!! Est!!! di Montefiascone DOC, Roma DOC (DM 2 August 2011) and Cesanese di Olevano Romano DOC (Ministero dell'agricoltura, as published by the Associazione Italiana Sommelier)",
           "url": "https://aisitalia.it/Disciplinari/Lazio/DOC/Roma.pdf"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-11-02",
           "title": "Federdoc, the DOC and DOCG wines of Lazio (Federdoc)",
           "url": "https://www.federdoc.com/new/regioni/en/Latium.pdf"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Italian Wine Central, the denominations (Italian Wine Central)",
           "url": "https://italianwinecentral.com/"
         },
@@ -7178,38 +7294,52 @@ var FIELD_ATLAS = {
         {
           "asOf": "2014",
           "primary": 1,
+          "published": "2014",
+          "read": "2026-11-02",
           "title": "Disciplinare di produzione della DOCG Aglianico del Vulture Superiore (DM 2 August 2010, modified 3 July 2014)",
           "url": "https://aisitalia.it/Disciplinari/Basilicata/DOCG/Aglianico%20del%20Vulture%20Superiore.pdf"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Camera di commercio della Basilicata, disciplinare della DOC Aglianico del Vulture (DPR 18 February 1971)",
           "url": "https://www.basilicata.camcom.it/sites/default/files/contenuto_redazione/pagina_base/allegati/disciplinare_doc_aglianico_del_vulture_1.pdf"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Italian Wine Central, Aglianico del Vulture Superiore DOCG",
           "url": "https://italianwinecentral.com/denomination/aglianico-del-vulture-superiore-docg/"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Disciplinare di produzione della DOC Cirò",
           "url": "https://aisitalia.it/Disciplinari/Calabria/Ciro.pdf"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Decanter, what is Cirò: a regional profile",
           "url": "https://www.decanter.com/learn/what-is-ciro-a-regional-profile-532273/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Gambero Rosso, DOCG Cirò Classico",
           "url": "https://www.gamberorosso.it/notizie/vino/docg-ciro-classico/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "DoctorWine, Cirò now has its own DOCG, Cirò Classico",
           "url": "https://www.doctorwine.wine/pot-pourri-en/wine-world-news/ciro-now-has-its-own-docg-ciro-classico/?lang=en"
         },
@@ -7354,6 +7484,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Rías Baixas, terroir and subzones",
           "url": "https://doriasbaixas.com/en/terroir-rias-baixas-a-natural-paradise/"
         },
@@ -7546,6 +7678,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Bierzo, the denomination and its classification by origin",
           "url": "https://www.crdobierzo.es/"
         },
@@ -7733,11 +7867,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2020-09",
+          "published": "2020-09",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Ribera del Duero, regulations and the white wine press kit",
           "url": "https://riberadelduero.es/"
         },
         {
           "asOf": "2019-10",
+          "published": "2019-10",
+          "read": "2026-10-11",
           "title": "The Drinks Business, Ribera del Duero council approves DO status for white wine",
           "url": "https://www.thedrinksbusiness.com/2019/10/ribera-del-duero-council-approves-do-status-for-white-wine/"
         },
@@ -7935,16 +8073,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Rueda, Gran Vino de Rueda announcement",
           "url": "https://dorueda.com/en/"
         },
         {
           "asOf": "2021-05",
+          "published": "2021-05",
+          "read": "2026-10-11",
           "title": "The Drinks Business, Gran Vino de Rueda classification launches",
           "url": "https://www.thedrinksbusiness.com/2021/05/gran-vino-de-rueda-classification-launches/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Toro",
           "url": "https://www.dotoro.com/"
         },
@@ -8181,6 +8325,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DOCa Rioja, ageing categories and the 2017 reform",
           "url": "https://www.riojawine.com/"
         },
@@ -8356,6 +8502,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Navarra, subzones and permitted varieties",
           "url": "https://www.navarrawine.com/"
         },
@@ -8505,16 +8653,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021-06-15",
+          "published": "2021-06-15",
+          "read": "2026-10-11",
           "title": "Consejo Regulador del Cava, zoning and segmentation rules published in the BOE on 15 June 2021",
           "url": "https://www.cava.wine/en/news-articles/the-boe-certifies-the-strict-new-zoning-and-segmentation-of-the-cava-do/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "DO Cava, the four zones and the production of Cava de Guarda Superior",
           "url": "https://www.cava.wine/en/origin-cava/4-zones/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "DO Penedès, Clàssic Penedès rules",
           "url": "https://www.dopenedes.cat/"
         },
@@ -8738,11 +8892,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "DOQ Priorat, the classification of village, site and vineyard wines",
           "url": "https://www.doqpriorat.org/"
         },
         {
           "asOf": "2019-05-17",
+          "published": "2019-05-17",
+          "read": "2026-10-11",
           "title": "Diari de Tarragona, presentation of the new Priorat classification at Scala Dei, 17 May 2019",
           "url": "https://www.diaridetarragona.com/reus/La-DOQ-Priorat-estrena-una-nova-classificacio-dels-seus-vins-20190517-0056.html"
         },
@@ -8937,6 +9095,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO La Mancha, denomination history and permitted varieties",
           "url": "https://lamanchawines.com/"
         },
@@ -9066,11 +9226,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Jumilla, denomination history and boundaries",
           "url": "https://vinosdejumilla.org/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Consejo Regulador DO Yecla, subzones Campo Arriba and Campo Abajo",
           "url": "https://yeclavino.com/"
         },
@@ -9255,17 +9419,23 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Consejo Regulador de las Denominaciones de Origen Jerez-Xérès-Sherry, Manzanilla-Sanlúcar de Barrameda y Vinagre de Jerez, styles, ageing and recent regulatory changes",
           "url": "https://www.sherry.wine/recent-regulatory-changes"
         },
         {
           "asOf": "2023-06",
+          "published": "2023-06",
+          "read": "2026-10-11",
           "title": "Pliego de condiciones DO Jerez-Xérès-Sherry, modification published by the Junta de Andalucía",
           "url": "https://www.juntadeandalucia.es/sites/default/files/inline-files/2023/06/Pliego_Jerez_modif_UE.pdf"
         },
         {
           "asOf": "2026-10-23",
           "primary": 1,
+          "published": "2026-05-13",
+          "read": "2026-10-23",
           "title": "Jerez-Xérès-Sherry consolidated specification, Order of 13 May 2026: B.1, B.2, C.2, C.3, D.1 and F",
           "url": "https://www.sherry.wine/documents/597/21052026_Pliego_Jerez_1wBQg8y.pdf"
         },
@@ -9385,39 +9555,53 @@ var FIELD_ATLAS = {
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Consejo Regulador de la DOP Islas Canarias (Canary Wine), información institucional",
           "url": "https://www.canarywine.com/descargas/transparencia/informacion_institucional.pdf"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Ministerio de Agricultura, Pesca y Alimentación, certificate of registration of the DOP Islas Canarias",
           "url": "https://www.mapa.gob.es/es/dam/jcr:b5c85d1b-4337-4f48-b2dc-78a183b90a5c/can_islascanarias_certificateofregistration-ao-1252_es.pdf"
         },
         {
           "asOf": "2015",
           "primary": 1,
+          "published": "2015",
+          "read": "2026-11-02",
           "title": "Consejo Regulador de la DO La Palma, pliego de condiciones",
           "url": "https://www.vinoslapalma.com/ficheros/pliego-de-condiciones-mayo-2015.pdf"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Consejo Regulador de la DO Valle de la Orotava, cultivation",
           "url": "https://dovalleorotava.com/en/cultivation/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Ayuntamiento de La Orotava, cordón trenzado tradicional o cordón trenzado múltiple",
           "url": "https://www.laorotava.es/sites/default/files/documentos/cordon_trenzado_tradicional_o_cordon_trenzado_multiple.pdf"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Foods and Wines from Spain (ICEX), La Palma DO",
           "url": "https://www.foodswinesfromspain.com/en/wine/regions/the-islands/la-palma-do"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Decanter, Spain's exciting island wines: Canaries and Balearics",
           "url": "https://www.decanter.com/premium/spains-exciting-island-wines-canaries-and-balearics-438851"
         },
@@ -9541,46 +9725,62 @@ var FIELD_ATLAS = {
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Gobierno Vasco, Departamento de Alimentación, Desarrollo Rural, Agricultura y Pesca, DOP Getariako Txakolina",
           "url": "https://www.euskadi.eus/web01-a2elikal/es/contenidos/informacion/dop_txakoli_getaria/es_dapa/index.shtml"
         },
         {
           "asOf": "2011",
           "primary": 1,
+          "published": "2011",
+          "read": "2026-11-02",
           "title": "Pliego de condiciones de la DOP Getariako Txakolina (Gobierno Vasco, 29 June 2011)",
           "url": "https://euskadi.eus/contenidos/informacion/dop_txakoli_getaria/eu_dapa/adjuntos/PLIEGO-CR-GT_29-06-2011.pdf"
         },
         {
           "asOf": "2010",
           "primary": 1,
+          "published": "2010",
+          "read": "2026-11-02",
           "title": "Boletín Oficial del Estado, the regulation of the DO Getariako Txakolina with the order of 27 April 2007 (2 January 2010)",
           "url": "https://boe.gob.es/boe/dias/2010/01/02/pdfs/BOE-A-2010-124.pdf"
         },
         {
           "asOf": "2024",
           "primary": 1,
+          "published": "2024",
+          "read": "2026-11-02",
           "title": "Pliego de condiciones de la DOP Bizkaiko Txakolina, consolidated text (Gobierno Vasco, 28 November 2024)",
           "url": "https://www.euskadi.eus/contenidos/informacion/dop_txakoli_bizkaia/es_dapa/adjuntos/BIZKAIKO-TXAKOLINAren-pliegoak-20241128-consolidado.pdf"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Documento único de la DOP Arabako Txakolina (Gobierno Vasco)",
           "url": "https://www.euskadi.eus/contenidos/informacion/dop_txakoli_araba/es_dapa/adjuntos/documento_unico_txakolialava.pdf"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Consejo Regulador de la DO Getariako Txakolina, designation of origin and press dossier",
           "url": "https://www.getariakotxakolina.eus/en/designation-of-origin/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Foods and Wines from Spain (ICEX), Arabako Txakolina DO",
           "url": "https://www.foodswinesfromspain.com/en/wine/regions/green-spain/chacoli-de-alava-arabako-txakolina-txakoli-de-alava-do"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Decanter, a fresh look at txakoli",
           "url": "https://www.decanter.com/magazine/a-fresh-look-at-txakoli-466446/"
         },
@@ -9703,46 +9903,62 @@ var FIELD_ATLAS = {
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Ribeira Sacra 2025",
           "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Ribeira%20Sacra%202025.pdf"
         },
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Consello Regulador DO Ribeira Sacra, pliego de condiciones (18 February 2025)",
           "url": "https://ribeirasacra.org/media/documentos/25%2002%2018%20Pliego%20de%20Condiciones.pdf"
         },
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), pliego de condiciones de la DOP Ribeiro (April 2025)",
           "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Pliego_Condiciones_DOP_Ribeiro_abril_2025_ES.pdf"
         },
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Ribeiro 2025",
           "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Ribeiro%202025.pdf"
         },
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), ficha técnica DO Valdeorras 2025",
           "url": "https://agacal.xunta.gal/sites/default/files/Ficha%20t%C3%A9cnica%20DO%20Valdeorras%202025.pdf"
         },
         {
           "asOf": "2025",
           "primary": 1,
+          "published": "2025",
+          "read": "2026-11-02",
           "title": "Axencia Galega da Calidade Alimentaria (Xunta de Galicia), documento único da DOP Monterrei (July 2025)",
           "url": "https://agacal.xunta.gal/sites/default/files/calidade-alimentaria/vinos/Documento-unico-Monterrei-xullo-2025_GAL.pdf"
         },
         {
           "asOf": "2023",
+          "published": "2023",
+          "read": "2026-11-02",
           "title": "Interprofesional del Vino de España, Zona Atlántica DO",
           "url": "https://interprofesionaldelvino.es/wp-content/uploads/2023/11/Zona-Atlantica-DO.pdf"
         },
         {
           "asOf": "2020",
+          "published": "2020",
+          "read": "2026-11-02",
           "title": "Foods and Wines from Spain (ICEX), Ribeira Sacra: the heroic wine region",
           "url": "https://www.foodswinesfromspain.com/en/wine/articles/2020/may/ribeira-sacra-the-heroic-wine-region"
         },
@@ -9939,11 +10155,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão de Viticultura da Região dos Vinhos Verdes (CVRVV): the region, the sub-regions and the rules",
           "url": "https://www.vinhoverde.pt/"
         },
         {
           "asOf": "2015",
+          "published": "2015",
+          "read": "2026-10-11",
           "title": "Portaria 152/2015, Diário da República: the Alvarinho labelling ordinance",
           "url": "https://diariodarepublica.pt/dr/detalhe/portaria/152-2015-67289947"
         },
@@ -10151,11 +10371,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto dos Vinhos do Douro e do Porto (IVDP): the categories of Port and the Douro's rules",
           "url": "https://www.ivdp.pt/"
         },
         {
           "asOf": "2022-08-08",
+          "published": "2022-08-08",
+          "read": "2026-10-11",
           "title": "Trade reports on the IVDP's 50 Years and Very Very Old tawny categories",
           "url": "https://wineindustryadvisor.com/2022/08/08/kopke-releases-rare-50-year-old-aged-white-and-tawny-ports/"
         },
@@ -10325,11 +10549,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola Regional do Dão (CVR Dão): the region, its sub-regions and grapes",
           "url": "https://www.cvrdao.pt/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho (IVV): designations of origin",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -10597,11 +10825,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola da Bairrada (CVB): the region and its rules",
           "url": "https://www.cvbairrada.pt/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho (IVV): designations of origin",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -10827,11 +11059,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola da Região de Lisboa (CVR Lisboa): the region and its DOCs",
           "url": "https://www.vinhosdelisboa.com/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho (IVV): designations of origin",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -11010,16 +11246,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola Regional do Tejo: the DOC, the sub-regions and the regional wine",
           "url": "https://www.cvrtejo.pt/"
         },
         {
           "asOf": "2000",
+          "published": "2000",
+          "read": "2026-10-11",
           "title": "Decreto-Lei 45/2000, Diário da República: the statute of the DO Ribatejo, its six sub-regions and their grape lists",
           "url": "https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2000-515387"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho: the wine regions of Portugal",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -11202,11 +11444,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola Regional da Península de Setúbal: the DOCs Setúbal and Palmela, the Moscatel thresholds and the regional wine",
           "url": "https://www.vinhosdapeninsuladesetubal.pt/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho: the wine regions of Portugal",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -11423,11 +11669,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Comissão Vitivinícola Regional Alentejana (CVRA): the DOC, its eight sub-regions, the regional wine and Vinho de Talha",
           "url": "https://www.vinhosdoalentejo.pt/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho: the wine regions of Portugal",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -11616,16 +11866,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "IVBAM, Instituto do Vinho, do Bordado e do Artesanato da Madeira: the categories, the age statements and the grapes",
           "url": "https://www.ivbam.gov-madeira.pt/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Portugal (ViniPortugal): Vinho da Madeira, the styles and the law",
           "url": "https://winesofportugal.com/en/portuguese-wines/wine-styles/vinho-da-madeira/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Instituto da Vinha e do Vinho: the wine regions of Portugal",
           "url": "https://www.ivv.gov.pt/"
         },
@@ -11843,6 +12099,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, the Ahr region",
           "url": "https://www.winesofgermany.com"
         },
@@ -12147,6 +12405,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, the Mosel region",
           "url": "https://www.winesofgermany.com"
         },
@@ -12428,6 +12688,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, the Rheingau region",
           "url": "https://www.winesofgermany.com"
         },
@@ -12652,6 +12914,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, the Nahe region",
           "url": "https://www.winesofgermany.com"
         },
@@ -12889,6 +13153,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, the Rheinhessen region",
           "url": "https://www.winesofgermany.com"
         },
@@ -13170,6 +13436,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, Pfalz region profile",
           "url": "https://www.winesofgermany.com"
         },
@@ -13406,6 +13674,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, Franken region profile",
           "url": "https://www.winesofgermany.com"
         },
@@ -13642,6 +13912,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, Württemberg region profile",
           "url": "https://www.winesofgermany.com"
         },
@@ -13899,6 +14171,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Deutsches Weininstitut, Baden region profile",
           "url": "https://www.winesofgermany.com"
         },
@@ -14133,28 +14407,38 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Deutsches Weininstitut, Wines of Germany: the Mittelrhein growing area",
           "url": "https://www.winesofgermany.com/our-regions/growing-area/71/mittelrhein/"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "VDP. Die Prädikatsweingüter, vineyard online: Im Hahn, Bacharach, VDP.Grosse Lage",
           "url": "https://www.vdp.de/en/the-wines/vineyardonline/lage/3070-im-hahn"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Mittelrhein-Wein, the regional wine body: the Bacharacher Wolfshöhle site",
           "url": "https://www.mittelrhein-wein.com/en/a-weinbergslage-bacharacher-wolfshoehle"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "UNESCO World Heritage Centre, Upper Middle Rhine Valley (inscribed 29 June 2002)",
           "url": "https://whc.unesco.org/en/list/1066"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "wein.plus glossary (wein.plus): Loreley and Siebengebirge",
           "url": "https://glossary.wein.plus/loreley"
         },
@@ -14372,6 +14656,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Austrian Wine Marketing Board, the Wachau, Kremstal and Kamptal DAC regulations",
           "url": "https://www.austrianwine.com"
         },
@@ -14555,6 +14841,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Austrian Wine Marketing Board, Wien and the Wiener Gemischter Satz DAC regulation",
           "url": "https://www.austrianwine.com"
         },
@@ -14766,6 +15054,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Austrian Wine Marketing Board, the Weinviertel and the Weinviertel DAC regulation",
           "url": "https://www.austrianwine.com"
         },
@@ -15017,6 +15307,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Austrian Wine Marketing Board, Burgenland and the DAC regulations of Mittelburgenland, Leithaberg, Eisenberg, Neusiedlersee, Rosalia and Ruster Ausbruch",
           "url": "https://www.austrianwine.com"
         },
@@ -15276,6 +15568,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Austrian Wine Marketing Board, Steiermark and the Südsteiermark, Vulkanland Steiermark, Weststeiermark and Schilcherland DAC regulations",
           "url": "https://www.austrianwine.com"
         },
@@ -15526,21 +15820,29 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "TTB: Established American Viticultural Areas, Title 27 Part 9, California entries",
           "url": "https://www.ttb.gov/wine/established-avas"
         },
         {
           "asOf": "2024-10-16",
+          "published": "2024-10-16",
+          "read": "2026-10-11",
           "title": "Federal Register, 89 FR 83431: Crystal Springs of Napa Valley AVA, effective 15 November 2024",
           "url": "https://www.govinfo.gov/content/pkg/FR-2024-10-16/pdf/2024-23655.pdf"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Napa Valley Vintners: the Napa Valley AVA and its nested AVAs",
           "url": "https://napavintners.com"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Sonoma County Winegrowers: the county's AVAs",
           "url": "https://sonomawinegrape.org"
         },
@@ -15947,26 +16249,36 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "TTB: Established American Viticultural Areas, Title 27 Part 9, California entries",
           "url": "https://www.ttb.gov/wine/established-avas"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Contra Costa Winegrowers Association: TTB establishes the Contra Costa AVA, effective 15 April 2024",
           "url": "https://ccwinegrowers.com/wp-content/uploads/2024/07/Press-Release-TTB-Establishes-Contra-Costa-AVA.pdf"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "California Business and Professions Code section 25244: Paso Robles conjunctive labelling",
           "url": "https://california.public.law/codes/business_and_professions_code_section_25244"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Paso Robles Wine Country Alliance: the eleven districts of 2014",
           "url": "https://pasowine.com"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Santa Barbara Vintners: the county's AVAs",
           "url": "https://sbcountywines.com"
         },
@@ -16256,11 +16568,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Willamette Valley Wineries Association, the nested AVAs",
           "url": "https://www.willamettewines.com/about-the-valley/ava-overviews/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Oregon Wine Board, Regions",
           "url": "https://www.oregonwine.org/regions/"
         },
@@ -16570,6 +16886,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Washington State Wine Commission, Regions and AVAs",
           "url": "https://www.washingtonwine.org/regions-and-avas/"
         },
@@ -16769,6 +17087,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New York Wine and Grape Foundation, New York wine guide",
           "url": "https://newyorkwines.org/"
         },
@@ -17012,6 +17332,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New York Wine and Grape Foundation, New York wine guide",
           "url": "https://newyorkwines.org/"
         },
@@ -17134,34 +17456,46 @@ var FIELD_ATLAS = {
         {
           "asOf": "2012",
           "primary": 1,
+          "published": "2012",
+          "read": "2026-11-02",
           "title": "Alcohol and Tobacco Tax and Trade Bureau, Establishment of the Middleburg Virginia Viticultural Area (Federal Register, 13 September 2012)",
           "url": "https://www.govinfo.gov/content/pkg/FR-2012-09-13/html/2012-22596.htm"
         },
         {
           "asOf": "2021",
           "primary": 1,
+          "published": "2021",
+          "read": "2026-11-02",
           "title": "Alcohol and Tobacco Tax and Trade Bureau, Establishment of the Virginia Peninsula Viticultural Area (Federal Register, 25 August 2021)",
           "url": "https://regulations.justia.com/regulations/fedreg/2021/08/25/2021-18209.html"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Code of Federal Regulations, title 27, parts 4 and 9: labelling and the American Viticultural Areas",
           "url": "https://www.law.cornell.edu/cfr/text/27/9.279"
         },
         {
           "asOf": "2026",
           "primary": 1,
+          "published": "",
+          "read": "2026-11-02",
           "title": "Laws enacted by the First General Assembly of Virginia, 1619 (Online Library of Liberty, Liberty Fund)",
           "url": "https://oll.libertyfund.org/pages/1619-laws-enacted-by-the-first-general-assembly-of-virginia"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "Virginia Vineyards Association, Viognier: Virginia's signature grape",
           "url": "https://virginiavineyardsassociation.org/viognier-virginias-signature-grape/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-11-02",
           "title": "WineAmerica, State profile: Virginia wine country",
           "url": "https://wineamerica.org/news/state-profile-virginia-wine-country/"
         },
@@ -17360,6 +17694,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Wines of Argentina, Argentine wine regions map: the North",
           "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf"
         },
@@ -17536,6 +17872,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Wines of Argentina, Argentine wine regions map: Cuyo",
           "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf"
         },
@@ -17708,6 +18046,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Wines of Argentina, Argentine wine regions map: Cuyo",
           "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf"
         },
@@ -17980,11 +18320,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2023-01",
+          "published": "2023-01",
+          "read": "2026-10-11",
           "title": "INV resolutions recognising the Uco Valley IGs: Paraje Altamira (2013), Los Chacayes (Boletín Oficial, November 2017), San Pablo (Resolución 10/2019, Boletín Oficial, September 2019), El Peral (Resolución 1/2022, gazetted January 2023)",
           "url": "https://www.argentina.gob.ar/normativa/nacional/norma-329062"
         },
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Wines of Argentina, Argentine wine regions map: Mendoza",
           "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf"
         },
@@ -18170,6 +18514,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2021",
+          "published": "2021",
+          "read": "2026-10-11",
           "title": "Wines of Argentina, Argentine wine regions map: Patagonia",
           "url": "https://api.winesofargentina.org/uploads/2021/07/F6odkpjYXf_WOFA_Argentine_Wine_Regions_2021.pdf"
         },
@@ -18368,6 +18714,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Elqui and Limarí",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
@@ -18569,11 +18917,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Aconcagua, Casablanca and San Antonio",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
         {
           "asOf": "2018",
+          "published": "2018",
+          "read": "2026-10-11",
           "title": "SevenFifty Daily and the drinks business, reports on Chile's four new denominations of origin",
           "url": "https://www.thedrinksbusiness.com/2018/07/chile-breaks-ground-with-signing-of-four-new-dos/"
         },
@@ -18801,6 +19153,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Maipo",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
@@ -19058,11 +19412,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Cachapoal and Colchagua",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
         {
           "asOf": "2018-07",
+          "published": "2018-07",
+          "read": "2026-10-11",
           "title": "The drinks business, Chile breaks ground with signing of four new DOs",
           "url": "https://www.thedrinksbusiness.com/2018/07/chile-breaks-ground-with-signing-of-four-new-dos/"
         },
@@ -19308,6 +19666,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Curicó and Maule",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
@@ -19511,6 +19871,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Chile, wine growing regions: Itata, Bío Bío and Malleco",
           "url": "https://www.winesofchile.org/winegrowing-regions/"
         },
@@ -19700,16 +20062,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms"
         },
         {
           "asOf": "2020-08",
+          "published": "2020-08",
+          "read": "2026-10-11",
           "title": "Wine Australia: Geographical Indications Committee, interim determination of Wilyabrup (December 2019) and no final determination (August 2020)",
           "url": "https://www.wineaustralia.com/news/media-releases/no-final-determination-of-wilyabrup-as-a-gi"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Margaret River Wine Association: the region and its districts",
           "url": "https://www.margaretriver.wine"
         },
@@ -19904,11 +20272,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms"
         },
         {
           "asOf": "2009",
+          "published": "2009",
+          "read": "2026-10-11",
           "title": "Barossa Grape and Wine Association: Barossa Old Vine Charter and the Barossa Grounds",
           "url": "https://www.barossawine.com"
         },
@@ -20089,11 +20461,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Clare Valley Wine and Grape Association: the region, its sub-districts and the screwcap initiative of 2000",
           "url": "https://www.clarevalley.com.au"
         },
@@ -20271,11 +20647,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms"
         },
         {
           "asOf": "2010",
+          "published": "2010",
+          "read": "2026-10-11",
           "title": "McLaren Vale Grape Wine and Tourism Association: the geology map of McLaren Vale and the Scarce Earth programme",
           "url": "https://mclarenvale.info"
         },
@@ -20413,11 +20793,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Coonawarra Vignerons Association: the region, terra rossa and its history",
           "url": "https://www.coonawarra.org"
         },
@@ -20593,6 +20977,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10-11",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms, Hunter Valley zone, Hunter region and its subregions",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
         },
@@ -20821,6 +21207,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10-11",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms, Port Phillip zone and Yarra Valley region",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
         },
@@ -20955,6 +21343,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10-11",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms, North East Victoria zone and Rutherglen region",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
         },
@@ -21144,6 +21534,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10-11",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wine Australia: Register of Protected GIs and Other Terms, Tasmania",
           "url": "https://www.wineaustralia.com/labelling/register-of-protected-gis-and-other-terms/geographical-indications"
         },
@@ -21340,11 +21732,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Gisborne region",
           "url": "https://www.nzwine.com/en/regions/gisborne/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entry for Gisborne",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -21544,16 +21940,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Hawke's Bay region",
           "url": "https://www.nzwine.com/en/regions/hawkesbay/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Gimblett Gravels Winegrowers Association, the district and its trademark",
           "url": "https://www.gimblettgravels.com/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entry for Hawke's Bay",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -21726,11 +22128,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Wairarapa region",
           "url": "https://www.nzwine.com/en/regions/wairarapa/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entries for Wairarapa, Martinborough and Gladstone",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -21974,16 +22380,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Marlborough region",
           "url": "https://www.nzwine.com/en/regions/marlborough/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Appellation Marlborough Wine, the certification standard",
           "url": "https://www.appellationmarlboroughwine.co.nz/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entry for Marlborough",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -22183,11 +22595,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Nelson region",
           "url": "https://www.nzwine.com/en/regions/nelson/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entry for Nelson",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -22364,11 +22780,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the North Canterbury region",
           "url": "https://www.nzwine.com/en/regions/northcanterbury/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entries for Canterbury, North Canterbury and Waipara Valley",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/"
         },
@@ -22596,11 +23016,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "New Zealand Winegrowers, the Central Otago region",
           "url": "https://www.nzwine.com/en/regions/centralotago/"
         },
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Intellectual Property Office of New Zealand, the GI register entries for Central Otago and Bannockburn",
           "url": "https://www.iponz.govt.nz/get-ip/geographical-indications/register/bannockburn/"
         },
@@ -22817,6 +23241,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Swartland district and its wards",
           "url": "https://www.wosa.co.za/"
         },
@@ -23021,6 +23447,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Stellenbosch district and its wards",
           "url": "https://www.wosa.co.za/"
         },
@@ -23181,6 +23609,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Paarl district and its wards",
           "url": "https://www.wosa.co.za/"
         },
@@ -23314,6 +23744,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Franschhoek Valley district",
           "url": "https://www.wosa.co.za/"
         },
@@ -23467,16 +23899,22 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): Constantia and the Cape Town district",
           "url": "https://www.wosa.co.za/"
         },
         {
           "asOf": "2017",
+          "published": "2017",
+          "read": "2026-10-11",
           "title": "Wine Spectator, South Africa gains new appellation with a familiar name: Cape Town",
           "url": "https://www.winespectator.com/articles/new-south-africa-cape-town-wo-appellation"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Klein Constantia, the estate's account of Vin de Constance",
           "url": "https://www.kleinconstantia.com/"
         },
@@ -23616,6 +24054,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Elgin district and the Cape South Coast",
           "url": "https://www.wosa.co.za/"
         },
@@ -23849,11 +24289,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): Walker Bay and its wards",
           "url": "https://www.wosa.co.za/"
         },
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Hamilton Russell Vineyards, the estate's history",
           "url": "https://www.hamiltonrussellvineyards.com/"
         },
@@ -24027,6 +24471,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of South Africa (WOSA): the Robertson district and the Breede River Valley",
           "url": "https://www.wosa.co.za/"
         },
@@ -24277,11 +24723,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Tokaj, Tokaj Wine Region Council (Tokaji Borvidék Hegyközségi Tanácsa), the region and its wines",
           "url": "https://www.winesoftokaj.hu/en"
         },
         {
           "asOf": "2002",
+          "published": "2002",
+          "read": "2026-10-11",
           "title": "UNESCO World Heritage List, Tokaj Wine Region Historic Cultural Landscape",
           "url": "https://whc.unesco.org/en/list/1063/"
         },
@@ -24496,6 +24946,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, Eger wine district",
           "url": "https://winesofhungary.hu/wine-regions"
         },
@@ -24680,6 +25132,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, Mátra wine district and the Upper Hungary wine region",
           "url": "https://winesofhungary.hu/wine-regions"
         },
@@ -24808,11 +25262,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, Sopron wine district and the Upper Pannon wine region",
           "url": "https://winesofhungary.hu/wine-regions"
         },
         {
           "asOf": "2001",
+          "published": "2001",
+          "read": "2026-10-11",
           "title": "UNESCO World Heritage List, Fertö / Neusiedlersee Cultural Landscape",
           "url": "https://whc.unesco.org/en/list/772/"
         },
@@ -25015,6 +25473,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026-10",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, Balaton wine region and its six districts",
           "url": "https://winesofhungary.hu/wine-regions"
         },
@@ -25177,6 +25637,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, wine regions and districts (bor.hu)",
           "url": "https://bor.hu/en/wine-regions/"
         },
@@ -25337,11 +25799,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, wine regions and districts (bor.hu)",
           "url": "https://bor.hu/en/wine-regions/"
         },
         {
           "asOf": "2022",
+          "published": "2022",
+          "read": "2026-10-11",
           "title": "Decanter, Bikavér: getting to know Hungary's Bull's Blood",
           "url": "https://www.decanter.com/premium/bikaver-getting-to-know-hungarys-bulls-blood-wine-480872/"
         },
@@ -25527,11 +25993,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, wine regions and districts (bor.hu)",
           "url": "https://bor.hu/en/wine-regions/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "Hungarianwines.eu, Villányi Franc rules and tier summaries",
           "url": "https://hungarianwines.eu/"
         },
@@ -25708,6 +26178,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Wines of Hungary, wine regions and districts (bor.hu)",
           "url": "https://bor.hu/en/wine-regions/"
         },
@@ -25869,6 +26341,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Naoussa: the zone, the grape and the style",
           "url": "https://winesofgreece.org/"
         },
@@ -26026,6 +26500,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Amyndeon: the plateau, the lakes, the grape and the permitted styles",
           "url": "https://winesofgreece.org/"
         },
@@ -26159,6 +26635,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Goumenissa: the zone, the two grapes and the 20% rule",
           "url": "https://winesofgreece.org/"
         },
@@ -26283,6 +26761,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Rapsani: the zone, the three grapes and the Olympus terraces",
           "url": "https://winesofgreece.org/"
         },
@@ -26519,6 +26999,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Nemea: the zone, the grape, the sweet wine and the altitude bands",
           "url": "https://winesofgreece.org/"
         },
@@ -26640,6 +27122,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, the wine-growing regions and PDO Mantinia",
           "url": "https://winesofgreece.org/"
         },
@@ -26886,11 +27370,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, the wine-growing regions and PDO Santorini",
           "url": "https://winesofgreece.org/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wine With Seth, wine wiki entries on PDO Santorini, Nykteri and Vinsanto, consulted for the current grape and ageing rules",
           "url": "https://www.winewithseth.com/winewiki/santorini-pdo/"
         },
@@ -27069,11 +27557,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, the wine-growing regions of Crete and their PDO and PGI wines",
           "url": "https://winesofgreece.org/"
         },
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Visit Heraklion, Wine with a long history, the list of Cretan appellations",
           "url": "https://visitheraklion.eu/en/wine-with-a-long-history/"
         },
@@ -27180,6 +27672,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, the wine-growing regions of the Ionian Islands and the Kefalonia PDO wines",
           "url": "https://winesofgreece.org/"
         },
@@ -27342,6 +27836,8 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2026",
+          "published": "",
+          "read": "2026-10-11",
           "title": "Wines of Greece, PDO Samos",
           "url": "https://winesofgreece.org/?p=1093"
         },
@@ -27443,11 +27939,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
           "url": "https://www.bourgogne-wines.com/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
           "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
         },
@@ -27715,11 +28215,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
           "url": "https://www.bourgogne-wines.com/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
           "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
         },
@@ -27889,11 +28393,15 @@ var FIELD_ATLAS = {
       "sources": [
         {
           "asOf": "2025",
+          "published": "2025",
+          "read": "2026-10-11",
           "title": "Bureau Interprofessionnel des Vins de Bourgogne, appellation and climat pages",
           "url": "https://www.bourgogne-wines.com/"
         },
         {
           "asOf": "2024",
+          "published": "2024",
+          "read": "2026-10-11",
           "title": "World of Fine Wine, Pouilly-Loché and Pouilly-Vinzelles premiers crus",
           "url": "https://worldoffinewine.com/news-features/pouilly-loche-and-pouilly-vinzelles-premiers-crus"
         },
