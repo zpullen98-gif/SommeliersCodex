@@ -41,15 +41,15 @@ var CLASS_COURSES = {
      "title": "Wine class, the aroma wheel: Floral",
      "questions": [
       {
-       "id": "wcq-d574ac7f7a",
-       "q": "In reds, which grape does the note link to rose alone among the flower scents it names?",
+       "id": "wcq-3eb4f1f51d",
+       "q": "In reds, which grape does the note link to rose as well as violet?",
        "o": [
-        "Syrah",
-        "Nebbiolo",
         "Gewurztraminer",
-        "Malbec"
+        "Syrah",
+        "Malbec",
+        "Nebbiolo"
        ],
-       "a": 1
+       "a": 3
       },
       {
        "id": "wcq-4daee60604",
@@ -296,12 +296,12 @@ var CLASS_COURSES = {
        "id": "wcq-9256afdfcf",
        "q": "Barnyard, horse and manure come from what?",
        "o": [
+        "Sulphur",
         "Noble rot",
         "Brettanomyces",
-        "Malolactic conversion",
-        "Sulfur"
+        "Malolactic conversion"
        ],
-       "a": 1
+       "a": 2
       },
       {
        "id": "wcq-8d810c4bb5",
@@ -310,7 +310,7 @@ var CLASS_COURSES = {
         "Chenin Blanc",
         "Pinot Noir",
         "Riesling",
-        "Cured meat reds from Syrah"
+        "Gewurztraminer"
        ],
        "a": 2
       }
@@ -852,11 +852,11 @@ var CLASS_COURSES = {
        "q": "What is the study of wine and winemaking called?",
        "o": [
         "vinification",
+        "viticulture",
         "autolysis",
-        "oenology",
-        "viticulture by the lieu-dit"
+        "oenology"
        ],
-       "a": 2
+       "a": 3
       }
      ]
     },
@@ -879,12 +879,12 @@ var CLASS_COURSES = {
        "id": "wcq-be085a568a",
        "q": "What is adding oxygen on purpose to soften and open a wine called?",
        "o": [
-        "Aging",
         "Aeration",
+        "Ageing",
         "Oxidation",
         "Elevage"
        ],
-       "a": 1
+       "a": 0
       }
      ]
     },
@@ -964,7 +964,7 @@ var CLASS_COURSES = {
        "q": "When is grape spirit added to make Port, so that sugar is left?",
        "o": [
         "after the wine is dry",
-        "during bottle aging",
+        "during bottle ageing",
         "before the grapes are picked",
         "during fermentation"
        ],
@@ -1037,8 +1037,8 @@ var CLASS_COURSES = {
        "q": "How may rosé Champagne also be made?",
        "o": [
         "by adding grape spirit during fermentation",
-        "by aging white wine in new oak",
         "by carbonic maceration of white grapes",
+        "by ageing white wine in new oak",
         "by blending in a little red wine"
        ],
        "a": 3
