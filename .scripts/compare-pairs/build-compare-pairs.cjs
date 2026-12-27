@@ -18,7 +18,7 @@ const M = require('./measure.cjs');
 const DIR = __dirname;
 const OUT = path.join(S.JS_DIR, 'data-compare-pairs.js');
 const SELLING = /\b(?:best|finest|great|greater|greatest|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|elegance|renowned)\b/i;
-const DASH = /[\u2012-\u2015\u2212]|\s-\s|--/;
+const DASH = /[\u2012-\u2015\u2212]|\s-\s|-{2}/;
 const SIGNS = /[\u00b0%$\u00a3\u20ac]/;
 const ABOUT = ['grape', 'climate', 'soil', 'law', 'style', 'guest hears'];
 const read = (f) => JSON.parse(fs.readFileSync(path.join(DIR, f), 'utf8'));
@@ -105,7 +105,7 @@ function lint(pairs, chosen) {
 
 function build(pairs) {
   const order = read('measure.json').pairs.map((p) => p.a + '~' + p.b);
-  const list = pairs.slice().sort((x, y) => order.indexOf(x.a + '~' + x.b) - order.indexOf(y.a + '~' + y.b))
+  const list = pairs.slice().sort((x, y) => order.indexOf(x.a + '~' + x.b)-order.indexOf(y.a + '~' + y.b))
     .map((p) => ({ key: p.a + '~' + p.b, a: p.a, b: p.b, lines: p.lines, guest: p.guest }));
   const slugs = [...new Set(list.flatMap((p) => [p.a, p.b]))].sort();
   const rows = slugs.map((s) => JSON.stringify(s) + ':' + JSON.stringify((LISTED && LISTED.rows[s]) || []));

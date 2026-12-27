@@ -39,7 +39,7 @@ function inWords(text, where) {
 const HOUSES = [[/^Fortified Wines ~ Spain/, /./, 'jerez'], [/^Fortified Wines ~ Portugal/, /./, 'douro']];
 function resolve(e) {
   const segs = String(e[1]).split(/\s*[~\u2022]\s*|\s+-\s+/).map(s => J.fold(s.replace(/ (Premier|Grand) Cru$/, ''))).reverse();
-  const name = String(e[3]).replace(/^[^a-z]+ - /, '');
+  const name = String(e[3]).replace(/^[^a-z]+\x20-\x20/, '');
   const where = countryOf(segs, name);
   for (const s of segs) {
     if (s === 'galicia' || (COUNTRY[s] && !index.article[s])) continue;
@@ -73,10 +73,10 @@ if (require.main === module && process.argv[3] !== '--dry') {
   let chosen;
   try { chosen = JSON.parse(fs.readFileSync(path.join(__dirname, 'chosen.json'), 'utf8')); } catch (e) { chosen = []; }
   const rows = chosen.map(c => ({ a: c[0], b: c[1], aRows: counts[c[0]] || 0, bRows: counts[c[1]] || 0, smaller: Math.min(counts[c[0]] || 0, counts[c[1]] || 0), reason: c[2] }))
-    .sort((x, y) => y.smaller - x.smaller || (y.aRows + y.bRows) - (x.aRows + x.bRows) || x.a.localeCompare(y.a));
+    .sort((x, y) => y.smaller-x.smaller || (y.aRows + y.bRows)-(x.aRows + x.bRows) || x.a.localeCompare(y.a));
   const byRegion = {};
-  ctx.REGIONS.regions.map(r => r.slug).sort((a, b) => (counts[b] || 0) - (counts[a] || 0) || a.localeCompare(b)).forEach(s => { byRegion[s] = counts[s] || 0; });
+  ctx.REGIONS.regions.map(r => r.slug).sort((a, b) => (counts[b] || 0)-(counts[a] || 0) || a.localeCompare(b)).forEach(s => { byRegion[s] = counts[s] || 0; });
   const out = { readOn: list.readOn, join: 'Current rows of the list only. Each row is matched against the region names and aliases of js/data-regions.js (the tables .scripts/regions/regions-join.cjs builds): a section of its path exactly, deepest first, then the last region named in the wine, then one named inside a section; a fortified row naming no region is Jerez under Spain and the Douro (Port) under Portugal; rows reaching no region are unjoined.',
-    rows: list.entries.length, joined: list.entries.length - unjoined.length, unjoined: unjoined.length, byRegion, pairs: rows };
+    rows: list.entries.length, joined: list.entries.length-unjoined.length, unjoined: unjoined.length, byRegion, pairs: rows };
   fs.writeFileSync(path.join(__dirname, 'measure.json'), JSON.stringify(out, null, 1) + '\n');
 }

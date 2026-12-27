@@ -87,7 +87,7 @@ function v85Doc() { try { return (typeof document !== 'undefined' && document &&
 function v85Try(fn, dflt) { try { var v = fn(); return v == null ? dflt : v; } catch (e) { return dflt; } }
 function v85Fold(s) { var x = String(s || '').toLowerCase(); try { x = x.normalize('NFD').replace(/[\u0300-\u036f]/g, ''); } catch (e) { } return x.replace(/[\u2018\u2019'`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim(); }
 var V85_ROWS = 40;
-var V85 = { next: '', dealing: 0, shown: {}, idx: null, idxOf: null };
+var V85 = { next: '', dealing: 0, shown: {}, idx: null, idxOf: null, cards: null };
 
 /* =========== 1. the pairs =========== */
 
@@ -132,15 +132,21 @@ function v85Rows(slug) {
   v85Numbers(slug).forEach(function (n) { want[n] = 1; });
   return v85List(L.rows).filter(function (r) { return r && v85Own(want, r.n); });
 }
+/* the floor's current wines by id, read once per house */
 function v85Wine(id) {
   if (!id) return null;
-  return v85Try(function () {
-    var hit = null;
-    v28Wines(v28House()).forEach(function (w) { if (!hit && w && w.id === id) hit = w; });
-    if (hit && typeof v60IsPast === 'function' && v60IsPast(hit)) return null;
-    if (hit && /^\s*Past /.test(String(hit.section || ''))) return null;
-    return hit;
-  }, null);
+  var h = v85Try(function () { return v28House(); }, null);
+  var ws = v85Try(function () { return v28Wines(h); }, []);
+  if (!V85.cards || V85.cards.h !== h || V85.cards.n !== ws.length) {
+    var map = {};
+    ws.forEach(function (w) {
+      if (!w || !w.id) return;
+      var past = v85Try(function () { return (typeof v60IsPast === 'function') ? !!v60IsPast(w) : /^\s*Past /.test(String(w.section || '')); }, false);
+      if (!past) map[w.id] = w;
+    });
+    V85.cards = { h: h, n: ws.length, map: map };
+  }
+  return v85Own(V85.cards.map, id) ? V85.cards.map[id] : null;
 }
 function v85RowHtml(r) {
   var name = v85Str(r.name) + (v85Str(r.vintage) ? ' ' + v85Str(r.vintage) : '');
@@ -152,7 +158,7 @@ function v85RowHtml(r) {
 function v85RowsHtml(slug, rows) {
   var shown = Math.max(V85_ROWS, Number(V85.shown[slug]) || 0);
   var html = '<ul class="v25rows v32rows v85-rows">' + rows.slice(0, shown).map(v85RowHtml).join('') + '</ul>';
-  if (rows.length > shown) html += '<div class="v28-btnrow"><button type="button" class="btn ghost" data-v85="more" data-slug="' + v85Esc(slug) + '">' + v85Esc(v85W('more', { n: Math.min(V85_ROWS, rows.length - shown) })) + '</button></div>';
+  if (rows.length > shown) html += '<div class="v28-btnrow"><button type="button" class="btn ghost" data-v85="more" data-slug="' + v85Esc(slug) + '">' + v85Esc(v85W('more', { n: Math.min(V85_ROWS, rows.length-shown) })) + '</button></div>';
   return html;
 }
 function v85SideHtml(slug, side) {
@@ -162,6 +168,8 @@ function v85SideHtml(slug, side) {
     return '<p class="v85-side v85-wait" id="v85-side-' + side + '" data-slug="' + v85Esc(slug) + '">' + v85Esc(v85W(key, { name: name })) + '</p>';
   }
   var n = rows.length;
+  /* the rows with a floor card first, each a door to it; then the rest in the list's order */
+  rows = rows.filter(function (r) { return !!v85Wine(r.card); }).concat(rows.filter(function (r) { return !v85Wine(r.card); }));
   return '<details class="v28-q v85-side" id="v85-side-' + side + '" data-slug="' + v85Esc(slug) + '" data-n="' + n + '"' + (V85.shown[slug] ? ' open' : '') + '><summary>' + v85Esc(n === 1 ? v85W('sideN1', { name: name }) : v85W('sideN', { name: name, n: n })) + '</summary>'
     + v85RowsHtml(slug, rows) + '</details>';
 }
@@ -239,7 +247,7 @@ function v85FindHtml(q) {
   };
   var scored = v85Pairs().map(function (p, i) { return { p: p, i: i, s: (named(p.a) ? 1 : 0) + (named(p.b) ? 1 : 0) }; });
   var top = scored.reduce(function (m, x) { return Math.max(m, x.s); }, 0);
-  var list = scored.filter(function (x) { return x.s === top || (top === 2 && x.s === 1); }).sort(function (x, y) { return y.s - x.s || x.i - y.i; });
+  var list = scored.filter(function (x) { return x.s === top || (top === 2 && x.s === 1); }).sort(function (x, y) { return y.s-x.s || x.i-y.i; });
   if (!list.length) return '';
   var hits = list.map(function (x) {
     return '<li><button type="button" class="secbtn" data-v85="pair" data-key="' + v85Esc(x.p.a + '~' + x.p.b) + '"><span>' + v85Esc(v85W('pairRow', { a: v85Name(x.p.a), b: v85Name(x.p.b) })) + '</span><span class="n">' + v85Esc(v85W('findLine')) + '</span></button></li>';
@@ -328,12 +336,12 @@ function v85Deal(pool, from, kind) {
     if (q && v85Buried(q) && !(pool.v85m && pool.v85m[v85Bare(q.id)])) held.push(q); else keep.push(q);
   }
   if (!held.length) return;
-  if (kind === 'hold' && keep.length) { pool.splice.apply(pool, [from, pool.length - from].concat(keep)); return; }
+  if (kind === 'hold' && keep.length) { pool.splice.apply(pool, [from, pool.length-from].concat(keep)); return; }
   pool.v85m = pool.v85m || {};
   held.forEach(function (q) { pool.v85m[v85Bare(q.id)] = 1; });
   var marked = keep.filter(function (q) { return q && pool.v85m[v85Bare(q.id)]; });
   keep = keep.filter(function (q) { return !(q && pool.v85m[v85Bare(q.id)]); });
-  pool.splice.apply(pool, [from, pool.length - from].concat(keep, marked, held));
+  pool.splice.apply(pool, [from, pool.length-from].concat(keep, marked, held));
 }
 function v85Fresh() {
   if (typeof S === 'undefined' || !S || S.view !== 'quiz' || !Array.isArray(S.pool) || S.pool.v85k) return;

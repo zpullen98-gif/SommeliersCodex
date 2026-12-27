@@ -34,7 +34,7 @@ for (const list of at.values()) {
     if (a >= 0.6 && s >= 0.3) pairs.push({ x, y, score: a + 2 * s });
   }
 }
-pairs.sort((p, q) => q.score - p.score || (p.x.id + p.y.id).localeCompare(q.x.id + q.y.id));
+pairs.sort((p, q) => q.score-p.score || (p.x.id + p.y.id).localeCompare(q.x.id + q.y.id));
 module.exports = { bank, pairs };
 if (require.main === module) {
   const by = new Map(bank.map((r) => [r.id, r]));

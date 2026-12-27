@@ -109,6 +109,38 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## Compare pairs and twins (codex85, 27 December 2026)
+
+The review's wave 7h. `js/data-compare-pairs.js` (`COMPARE_PAIRS`, built by `.scripts/compare-pairs/build-compare-pairs.cjs`
+from `pairs.json`, `chosen.json` and the wine list read on 28 November 2026 through `measure.cjs`; never edited by hand;
+`--check` exits 1 when stale) holds thirty region pairs, the ones a guest is likeliest to ask about from the list's
+busiest sections (the owner's "List first"), each with 3 to 5 lines on what separates the two, one guest line, and each
+side's current rows on the list by row number (the list file's entries, never its past). `js/data-twins.js` (`TWINS`,
+built by `.scripts/twins/build-twins.cjs` from `facts.json`; `--check` exits 1 when stale) holds fifty facts, each asked
+by two or more questions across the banks. Both builds take `--against <file>` with `--check`, for a gate's copy.
+`js/codex85.js` is loaded after both, all three after codex84 and before boot (`?v=1`); the worker is `codex-v152`. The
+layer edits no earlier layer and no data body; its wrappers (`v56CmpHtml`, `v32SearchResults`, `render`, `statRecord`,
+`v39StartDrill`, `v70StartThread`, `v56StartDueDrill`, `v63StartCourtDue`, `v58StartQuiz`, `v25FirstTen`,
+`v53StartDrill`, `v73QuestionItems`, `v73VillageQs`, `v73Quick`, `v73Skip`, `v84Dealable`, `v84Round`) are typeof
+guarded; every shown string is in `V85_WORDS`; its CSS is in `v85-style`. Its gate is `.scripts/check-codex85.js`;
+`check-people` reads the pairs as a body.
+
+- **Compare**: a Pairs list of the thirty (`#v85-pairs`, each a door to `#/v/v56compare/a~b`) after the free chooser,
+  which stays; a curated pair, either way round, draws its lines, its guest line and each side's "n on our list"
+  (`#v85-pair`, the count codex29's read of the list file, a fold that opens the rows, those with a floor card first,
+  each a door to its card) above codex56's side by side, which stays. A region page carries Compare with (`#v85-with`):
+  its pairs and the free chooser. Find answers "compare" and "versus" with the pairs, those naming the regions asked
+  for first.
+- **The bury, the whole day** (the owner's answer): answering any member of a fact (`statRecord`, wherever) writes the
+  fact's day (the device's local date) and the member in `oot-codex-twins-v1`, one of codex63's carried slots, so the
+  backup carries it and an import joins it. For the rest of that day the other members are held back from every deal
+  that draws from a pool larger than it deals: the chained session (questions due, something new, and in the run), the
+  quick quiz, Review, the daily round, endless and the other core rounds, The guest says and the subject deck, Test me
+  and the three before a chapter, the Atlas and Court rounds due, the thread drill and a drill of several regions. A
+  fixed whole set (a region drill of one region, a mock, an exam, a whole section or subject) keeps its size, the
+  twin moved to the end and marked Asked today. No grade changes; the next day the twin is dealt as before. The
+  stored level never moves.
+
 ## The region questions (codex84, 27 December 2026)
 
 The review's wave 7g. Twelve regions, the twelve with the most current wines on the house list weighted toward what the
@@ -132,7 +164,7 @@ CSS is in `v84-style`. Its gate is `.scripts/check-codex84.js`; `check-people` r
   right answer is never dealt.
 - Answers are recorded under `gq-` ids, which codex27's house key test now reads as house drills: no level, no Theory
   bar, no sitting card and no spaced review counts them, and a miss goes to no miss list. The stored level never moves.
-- The compare pairs and the fact tags are the next edition, not this one.
+- The compare pairs and the fact tags are the next edition, not this one (codex85).
 
 ## The grape tiers (codex83, 26 December 2026)
 
