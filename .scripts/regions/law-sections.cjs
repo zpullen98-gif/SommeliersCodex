@@ -38,7 +38,7 @@ function sectionsOf(rec) {
   const src = new Set();
   let deeper = false;
   (rec.deeper || []).forEach((d) => { if (d.sec === 'law') { deeper = true; (d.src || []).forEach((i) => src.add(i)); } });
-  if (deeper) out['deeper.law'] = src.size ? Array.from(src).sort((a, b) => a - b) : all;
+  if (deeper) out['deeper.law'] = src.size ? Array.from(src).sort((a, b) => a-b) : all;
   return out;
 }
 
@@ -57,7 +57,7 @@ function recheckOf(rec, sections) {
       if (!rec.sources || !rec.sources[i]) throw new Error(k + ': ' + i + ' is no source of the record');
       return rec.sources[i].read || '';
     }).filter(Boolean).sort();
-    if (reads.length) out[k] = yearAfter(reads[reads.length - 1]);
+    if (reads.length) out[k] = yearAfter(reads.pop());
   });
   return out;
 }
