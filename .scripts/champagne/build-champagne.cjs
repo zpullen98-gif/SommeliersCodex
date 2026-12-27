@@ -334,7 +334,7 @@ if (require.main === module) {
       if (problems.length) { problems.forEach((p) => console.log(name + ': ' + p)); bad++; console.log(name + ': ' + problems.length + ' problem(s)'); }
       else console.log(name + ': sound (' + S.readingWords(rf.rec) + ' reading words, ' + (rf.rec.checked ? 'refuted' : 'not yet refuted') + ')');
     });
-    console.log('build-champagne --lint: ' + houses.length + ' fragment(s), ' + (houses.length - bad) + ' sound, ' + bad + ' not; nothing written');
+    console.log('build-champagne --lint: ' + houses.length + ' fragment(s), ' + (houses.length + (-bad)) + ' sound, ' + bad + ' not; nothing written');
     process.exit(bad ? 1 : 0);
   }
 

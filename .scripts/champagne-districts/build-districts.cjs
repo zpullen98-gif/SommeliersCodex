@@ -32,7 +32,7 @@ if (!region || !region.places) { console.error('no Champagne record in js/region
 
 const problems = [], pending = [];
 const bad = (at, what) => problems.push(at + ': ' + what);
-const DASH = /[\u2012\u2013\u2014\u2015\u2212]| -{1,2} |--|&[mn]dash;/;
+const DASH = /[\u2012\u2013\u2014\u2015\u2212]| -{1,2} |-{2}|&[mn]dash;/;
 const SELL = /\b(best|finest|great|greatest|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|renowned|prestigious)\b/i;
 const PRICE = /[$£€]|\b(dollars?|euros?|pounds? sterling)\b/i;
 (function strings(o, at) {
@@ -85,7 +85,7 @@ const out = src.districts.map((d) => {
     if (!village && !says.includes(d.name) && !villages.some((v) => says.includes(v))) bad(at, key + ' is not placed in the district by the pack');
     return { key: key, name: p.name, rows: current[key] };
   };
-  const order = (a, b) => b.rows - a.rows || a.name.localeCompare(b.name, 'en');
+  const order = (a, b) => (b.rows > a.rows ? 1 : b.rows < a.rows ? -1 : 0) || a.name.localeCompare(b.name, 'en');
   Object.keys(d.list.byVillage).forEach((v) => { if (!villages.includes(v)) bad(at, 'rows under an unlisted village: ' + v); });
   const rows = villages.filter((v) => d.list.byVillage[v]).map((v) => ({ village: v, producers: d.list.byVillage[v].map((k) => producer(k, v)).filter(Boolean).sort(order) }));
   const elsewhere = d.list.elsewhere.map((k) => producer(k, '')).filter(Boolean).sort(order);
