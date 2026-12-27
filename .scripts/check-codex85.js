@@ -289,6 +289,19 @@ async function run(over, parts, shots) {
     check('the bury holds a twin back for the day: once its fellow is answered in the session it is dealt in no quick quiz and no Review, and the guest round deals no held twin',
       s0.indexOf(TW_G) >= 0 && store['tw-eszencia'] && store['tw-eszencia'].by.indexOf(TW_G) >= 0 && held.quick.length >= 4 && held.quick.indexOf(TW_I) < 0 && held.review.length === 2 && held.review.indexOf(TW_I) < 0 && held.miss === 3 && guest0 > 0 && guest === 0,
       ok({ s0: s0.indexOf(TW_G), store, held, guest0, guest }));
+    /* the random CMS drill draws ten from a larger pool, so it holds a twin back */
+    const cms = await Q.evaluate(() => {
+      const f = TWINS.find((t) => t.members.some((m) => v53CmsById(m)) && t.members.some((m) => !v53CmsById(m) && window.__q(m)));
+      if (!f) return { none: true };
+      const held = f.members.filter((m) => v53CmsById(m));
+      statRecord(window.__q(f.members.find((m) => !v53CmsById(m) && window.__q(m))), true);
+      let dealt = 0, kinds = 0;
+      for (let i = 0; i < 200; i++) { V25_GO.cmsdrill('all'); if (S.pool.some((q) => held.indexOf(q.id) >= 0)) dealt++; if (S.pool.length + held.length >= 10) kinds++; }
+      home();
+      return { fact: f.id, held, dealt, kinds };
+    });
+    check('the random CMS drill holds a twin back: ten drawn from every Court question deal no held twin',
+      !cms.none && cms.dealt === 0 && cms.kinds === 200, ok(cms));
     /* the session holds a twin answered elsewhere */
     const s1 = await deal(Q);
     await Q.evaluate((e) => { statRecord(v53CmsById(e), true); }, TW_C);
@@ -394,6 +407,7 @@ const MUTATIONS = [
   ['the bury not written', L, "  v85Write(out);\n  return true;", "  return true;", 'the bury holds a twin back for the day', ['page']],
   ['the guest round dealing a twin', L, "    if (!V85.dealing) return out;", "    return out;", 'the bury holds a twin back for the day', ['page']],
   ['the session dealing a twin the same day', L, "    try { return v85Clean(out, function (it) { return it && it.t === 'q' ? it.q : null; }); } catch (e) { return out; }", "    return out;", 'the session holds a twin answered elsewhere', ['page']],
+  ['the random CMS drill taken as a fixed set', L, "var one = !!id && String(id) !== 'all';", "var one = !!id;", 'the random CMS drill holds a twin back', ['page']],
   ['a fixed drill shortened by a bury', L, "  if (kind === 'hold' && keep.length) {", "  if (keep.length) {", 'a fixed drill kept whole', ['page']],
   ['a fixed drill with no mark', L, "  p.textContent = v85W('asked');", "  p.textContent = '';", 'a fixed drill kept whole', ['page']],
   ['a grade changed by a bury', L, "    var out = _v85StatRecord.apply(this, arguments);", "    var out = v85Buried(q) ? undefined : _v85StatRecord.apply(this, arguments);", 'no grade changed by a bury', ['page']],

@@ -415,7 +415,7 @@ if (typeof v25FirstTen === 'function') {
 }
 if (typeof v53StartDrill === 'function') {
   var _v85StartCmsDrill = v53StartDrill;
-  v53StartDrill = function (id) { return v85As(id ? 'fixed' : 'hold', _v85StartCmsDrill, this, arguments); };
+  v53StartDrill = function (id) { var one = !!id && String(id) !== 'all'; return v85As(one ? 'fixed' : 'hold', _v85StartCmsDrill, this, arguments); };
 }
 /* the chained session and codex73's sheet */
 function v85Clean(list, pick) { return v85List(list).filter(function (x) { var q = pick ? pick(x) : x; return !(q && v85Buried(q)); }); }
