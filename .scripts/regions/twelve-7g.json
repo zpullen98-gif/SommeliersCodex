@@ -1,0 +1,2350 @@
+{
+ "method": {
+  "rows": "Current rows (entries, not past) of brennans-new-orleans.winelist.v1.json read on 2026-11-28. Each row is joined by its producer's region and country through regions-join.slugFor; a row whose producer names no article is joined by its own name and section path through the same resolver.",
+  "syllabus": "certifiedQuestions counts the questions of js/data-cms.js whose stem, right answer or explanation names the region or one of its join aliases as whole words; subjects are the syllabus subjects whose map names the region; syllabusWeight = certifiedQuestions + 5 per subject.",
+  "score": "Half listRows over the largest listRows, half syllabusWeight over the largest syllabusWeight."
+ },
+ "joined": {
+  "producer": 3508,
+  "name": 25,
+  "none": 27
+ },
+ "twelve": [
+  "burgundy",
+  "bordeaux",
+  "champagne",
+  "napa-sonoma",
+  "rhone",
+  "alsace",
+  "rioja",
+  "piedmont",
+  "veneto",
+  "loire",
+  "douro",
+  "tuscany"
+ ],
+ "regions": [
+  {
+   "slug": "burgundy",
+   "name": "Burgundy",
+   "listRows": 1109,
+   "certifiedQuestions": 18,
+   "subjects": [
+    "viticulture",
+    "burgundy"
+   ],
+   "syllabusWeight": 28,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.859
+  },
+  {
+   "slug": "bordeaux",
+   "name": "Bordeaux",
+   "listRows": 322,
+   "certifiedQuestions": 24,
+   "subjects": [
+    "viticulture",
+    "bordeaux",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 39,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.645
+  },
+  {
+   "slug": "champagne",
+   "name": "Champagne",
+   "listRows": 318,
+   "certifiedQuestions": 20,
+   "subjects": [
+    "viticulture",
+    "champagne",
+    "world-sparkling-wines"
+   ],
+   "syllabusWeight": 35,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.592
+  },
+  {
+   "slug": "napa-sonoma",
+   "name": "Napa & Sonoma (CA)",
+   "listRows": 483,
+   "certifiedQuestions": 14,
+   "subjects": [
+    "viticulture",
+    "california-north-coast"
+   ],
+   "syllabusWeight": 24,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.525
+  },
+  {
+   "slug": "rhone",
+   "name": "Rhône Valley",
+   "listRows": 210,
+   "certifiedQuestions": 10,
+   "subjects": [
+    "viticulture",
+    "rhone",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 25,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.415
+  },
+  {
+   "slug": "alsace",
+   "name": "Alsace",
+   "listRows": 76,
+   "certifiedQuestions": 11,
+   "subjects": [
+    "viticulture",
+    "alsace",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 26,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.368
+  },
+  {
+   "slug": "rioja",
+   "name": "Rioja",
+   "listRows": 21,
+   "certifiedQuestions": 17,
+   "subjects": [
+    "vinification",
+    "rioja"
+   ],
+   "syllabusWeight": 27,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.356
+  },
+  {
+   "slug": "piedmont",
+   "name": "Piedmont",
+   "listRows": 120,
+   "certifiedQuestions": 13,
+   "subjects": [
+    "vinification",
+    "piedmont"
+   ],
+   "syllabusWeight": 23,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.349
+  },
+  {
+   "slug": "veneto",
+   "name": "Veneto",
+   "listRows": 45,
+   "certifiedQuestions": 10,
+   "subjects": [
+    "trentino-friuli-veneto",
+    "world-sparkling-wines",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 25,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.341
+  },
+  {
+   "slug": "loire",
+   "name": "Loire Valley",
+   "listRows": 92,
+   "certifiedQuestions": 12,
+   "subjects": [
+    "loire",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 22,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.324
+  },
+  {
+   "slug": "douro",
+   "name": "Douro / Port",
+   "listRows": 19,
+   "certifiedQuestions": 13,
+   "subjects": [
+    "portugal",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 23,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.303
+  },
+  {
+   "slug": "tuscany",
+   "name": "Tuscany",
+   "listRows": 99,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "tuscany",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 18,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.275
+  },
+  {
+   "slug": "lombardy",
+   "name": "Lombardy",
+   "listRows": 6,
+   "certifiedQuestions": 11,
+   "subjects": [
+    "lombardy-emilia-romagna",
+    "world-sparkling-wines"
+   ],
+   "syllabusWeight": 21,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.272
+  },
+  {
+   "slug": "central-coast",
+   "name": "Central Coast (CA)",
+   "listRows": 101,
+   "certifiedQuestions": 12,
+   "subjects": [
+    "california-central-coast"
+   ],
+   "syllabusWeight": 17,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.263
+  },
+  {
+   "slug": "mendoza",
+   "name": "Mendoza (Uco, Luján de Cuyo)",
+   "listRows": 15,
+   "certifiedQuestions": 9,
+   "subjects": [
+    "viticulture",
+    "argentina"
+   ],
+   "syllabusWeight": 19,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.25
+  },
+  {
+   "slug": "mosel",
+   "name": "Mosel",
+   "listRows": 30,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "viticulture",
+    "germany",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 18,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.244
+  },
+  {
+   "slug": "sicily",
+   "name": "Sicily",
+   "listRows": 19,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "sicily-sardinia",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 18,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.239
+  },
+  {
+   "slug": "penedes",
+   "name": "Penedès (Cava)",
+   "listRows": 9,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "catalonia",
+    "world-sparkling-wines"
+   ],
+   "syllabusWeight": 18,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.235
+  },
+  {
+   "slug": "tokaj",
+   "name": "Tokaj",
+   "listRows": 1,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "hungary",
+    "sweet-wines"
+   ],
+   "syllabusWeight": 18,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.231
+  },
+  {
+   "slug": "columbia-valley",
+   "name": "Columbia Valley (WA)",
+   "listRows": 10,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "viticulture",
+    "pacific-northwest"
+   ],
+   "syllabusWeight": 17,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.222
+  },
+  {
+   "slug": "emilia-romagna",
+   "name": "Emilia-Romagna",
+   "listRows": 1,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "lombardy-emilia-romagna",
+    "world-sparkling-wines"
+   ],
+   "syllabusWeight": 17,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.218
+  },
+  {
+   "slug": "rias-baixas",
+   "name": "Rías Baixas",
+   "listRows": 6,
+   "certifiedQuestions": 11,
+   "subjects": [
+    "galicia"
+   ],
+   "syllabusWeight": 16,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.208
+  },
+  {
+   "slug": "priorat",
+   "name": "Priorat",
+   "listRows": 5,
+   "certifiedQuestions": 11,
+   "subjects": [
+    "catalonia"
+   ],
+   "syllabusWeight": 16,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.207
+  },
+  {
+   "slug": "languedoc-roussillon",
+   "name": "Languedoc-Roussillon",
+   "listRows": 13,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "south-france",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 15,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.198
+  },
+  {
+   "slug": "bierzo",
+   "name": "Bierzo",
+   "listRows": 5,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "galicia",
+    "castilla-y-leon"
+   ],
+   "syllabusWeight": 15,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.195
+  },
+  {
+   "slug": "willamette-valley",
+   "name": "Willamette Valley (OR)",
+   "listRows": 59,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "pacific-northwest"
+   ],
+   "syllabusWeight": 13,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.193
+  },
+  {
+   "slug": "ribera-del-duero",
+   "name": "Ribera del Duero",
+   "listRows": 6,
+   "certifiedQuestions": 9,
+   "subjects": [
+    "castilla-y-leon"
+   ],
+   "syllabusWeight": 14,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.182
+  },
+  {
+   "slug": "madeira",
+   "name": "Madeira",
+   "listRows": 3,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "portugal",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 14,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.181
+  },
+  {
+   "slug": "provence",
+   "name": "Provence",
+   "listRows": 33,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "south-france"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.169
+  },
+  {
+   "slug": "jerez",
+   "name": "Jerez (Sherry)",
+   "listRows": 3,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "fortified-wines"
+   ],
+   "syllabusWeight": 13,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.168
+  },
+  {
+   "slug": "finger-lakes",
+   "name": "Finger Lakes (NY)",
+   "listRows": 2,
+   "certifiedQuestions": 8,
+   "subjects": [
+    "new-york"
+   ],
+   "syllabusWeight": 13,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.168
+  },
+  {
+   "slug": "hawkes-bay",
+   "name": "Hawke's Bay",
+   "listRows": 2,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "viticulture",
+    "new-zealand"
+   ],
+   "syllabusWeight": 13,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.168
+  },
+  {
+   "slug": "coonawarra",
+   "name": "Coonawarra (SA)",
+   "listRows": 0,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "viticulture",
+    "australia"
+   ],
+   "syllabusWeight": 13,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.167
+  },
+  {
+   "slug": "wachau-kamptal-kremstal",
+   "name": "Wachau / Kamptal / Kremstal",
+   "listRows": 42,
+   "certifiedQuestions": 6,
+   "subjects": [
+    "austria"
+   ],
+   "syllabusWeight": 11,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.16
+  },
+  {
+   "slug": "friuli",
+   "name": "Friuli",
+   "listRows": 6,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "trentino-friuli-veneto"
+   ],
+   "syllabusWeight": 12,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.157
+  },
+  {
+   "slug": "ribeiro-ribeira-sacra",
+   "name": "Ribeiro, Ribeira Sacra and Valdeorras",
+   "listRows": 5,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "galicia"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.156
+  },
+  {
+   "slug": "rueda-toro",
+   "name": "Rueda / Toro",
+   "listRows": 2,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "castilla-y-leon"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.155
+  },
+  {
+   "slug": "rutherglen",
+   "name": "Rutherglen (VIC)",
+   "listRows": 1,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "australia",
+    "fortified-wines"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.154
+  },
+  {
+   "slug": "santorini",
+   "name": "Santorini",
+   "listRows": 1,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.154
+  },
+  {
+   "slug": "txakoli",
+   "name": "Txakoli and the Basque Country",
+   "listRows": 0,
+   "certifiedQuestions": 7,
+   "subjects": [
+    "spain-other-dos"
+   ],
+   "syllabusWeight": 12,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.154
+  },
+  {
+   "slug": "trentino-alto-adige",
+   "name": "Trentino-Alto Adige",
+   "listRows": 15,
+   "certifiedQuestions": 6,
+   "subjects": [
+    "trentino-friuli-veneto"
+   ],
+   "syllabusWeight": 11,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.148
+  },
+  {
+   "slug": "barossa-eden",
+   "name": "Barossa / Eden Valley (SA)",
+   "listRows": 13,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 10,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.134
+  },
+  {
+   "slug": "colchagua",
+   "name": "Rapel / Colchagua",
+   "listRows": 2,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 10,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.129
+  },
+  {
+   "slug": "marlborough",
+   "name": "Marlborough",
+   "listRows": 1,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 10,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.129
+  },
+  {
+   "slug": "robertson",
+   "name": "Robertson",
+   "listRows": 0,
+   "certifiedQuestions": 5,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 10,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.128
+  },
+  {
+   "slug": "south-west-france",
+   "name": "South West France",
+   "listRows": 3,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "south-france"
+   ],
+   "syllabusWeight": 9,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.117
+  },
+  {
+   "slug": "central-otago",
+   "name": "Central Otago",
+   "listRows": 2,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 9,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.116
+  },
+  {
+   "slug": "walker-bay",
+   "name": "Walker Bay / Hemel-en-Aarde",
+   "listRows": 2,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 9,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.116
+  },
+  {
+   "slug": "maipo-valley",
+   "name": "Maipo Valley",
+   "listRows": 1,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 9,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.116
+  },
+  {
+   "slug": "jumilla-yecla",
+   "name": "Jumilla / Yecla",
+   "listRows": 0,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "spain-other-dos"
+   ],
+   "syllabusWeight": 9,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.115
+  },
+  {
+   "slug": "sardinia",
+   "name": "Sardinia",
+   "listRows": 0,
+   "certifiedQuestions": 4,
+   "subjects": [
+    "sicily-sardinia"
+   ],
+   "syllabusWeight": 9,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.115
+  },
+  {
+   "slug": "abruzzo",
+   "name": "Abruzzo",
+   "listRows": 6,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 8,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.105
+  },
+  {
+   "slug": "campania",
+   "name": "Campania",
+   "listRows": 5,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 8,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.105
+  },
+  {
+   "slug": "marche",
+   "name": "Marche",
+   "listRows": 2,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 8,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "naoussa",
+   "name": "Naoussa",
+   "listRows": 1,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 8,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "curico-maule",
+   "name": "Curicó / Maule",
+   "listRows": 0,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 8,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "gisborne",
+   "name": "Gisborne",
+   "listRows": 0,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 8,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "long-island",
+   "name": "Long Island (NY)",
+   "listRows": 0,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "new-york"
+   ],
+   "syllabusWeight": 8,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "martinborough",
+   "name": "Martinborough (Wairarapa)",
+   "listRows": 0,
+   "certifiedQuestions": 3,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 8,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.103
+  },
+  {
+   "slug": "nahe",
+   "name": "Nahe",
+   "listRows": 16,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.097
+  },
+  {
+   "slug": "rheingau",
+   "name": "Rheingau",
+   "listRows": 13,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.096
+  },
+  {
+   "slug": "rheinhessen",
+   "name": "Rheinhessen",
+   "listRows": 13,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.096
+  },
+  {
+   "slug": "bairrada",
+   "name": "Bairrada",
+   "listRows": 11,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.095
+  },
+  {
+   "slug": "umbria",
+   "name": "Umbria",
+   "listRows": 8,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.093
+  },
+  {
+   "slug": "swartland",
+   "name": "Swartland",
+   "listRows": 7,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.093
+  },
+  {
+   "slug": "burgenland",
+   "name": "Burgenland",
+   "listRows": 5,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "austria"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.092
+  },
+  {
+   "slug": "clare-valley",
+   "name": "Clare Valley (SA)",
+   "listRows": 4,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.092
+  },
+  {
+   "slug": "hunter-valley",
+   "name": "Hunter Valley (NSW)",
+   "listRows": 2,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.091
+  },
+  {
+   "slug": "yarra-valley",
+   "name": "Yarra Valley (VIC)",
+   "listRows": 2,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.091
+  },
+  {
+   "slug": "beaujolais",
+   "name": "Beaujolais",
+   "listRows": 29,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "burgundy"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "alentejo",
+   "name": "Alentejo",
+   "listRows": 1,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "corsica",
+   "name": "Corsica",
+   "listRows": 1,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "south-france"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "elgin",
+   "name": "Elgin",
+   "listRows": 1,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "la-mancha",
+   "name": "La Mancha",
+   "listRows": 1,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "spain-other-dos"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "kefalonia",
+   "name": "Kefalonia",
+   "listRows": 0,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "kunsag",
+   "name": "Kunság",
+   "listRows": 0,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "la-rioja",
+   "name": "La Rioja",
+   "listRows": 0,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "argentina"
+   ],
+   "syllabusWeight": 7,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "lazio",
+   "name": "Lazio",
+   "listRows": 0,
+   "certifiedQuestions": 2,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 7,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.09
+  },
+  {
+   "slug": "pfalz",
+   "name": "Pfalz",
+   "listRows": 11,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.082
+  },
+  {
+   "slug": "liguria-valle-d-aosta",
+   "name": "Liguria and Valle d'Aosta",
+   "listRows": 4,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.079
+  },
+  {
+   "slug": "mclaren-vale",
+   "name": "McLaren Vale (SA)",
+   "listRows": 4,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.079
+  },
+  {
+   "slug": "stellenbosch",
+   "name": "Stellenbosch",
+   "listRows": 2,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.078
+  },
+  {
+   "slug": "tasmania",
+   "name": "Tasmania",
+   "listRows": 2,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.078
+  },
+  {
+   "slug": "franken",
+   "name": "Franken",
+   "listRows": 1,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "lisboa",
+   "name": "Lisboa",
+   "listRows": 1,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "rapsani",
+   "name": "Rapsani",
+   "listRows": 1,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "savoie",
+   "name": "Savoie and Bugey",
+   "listRows": 1,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "south-france"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "wurttemberg",
+   "name": "Württemberg",
+   "listRows": 1,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "aconcagua-casablanca",
+   "name": "Aconcagua / Casablanca",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "amyndeon",
+   "name": "Amyndeon",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "baden",
+   "name": "Baden",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "calabria-basilicata",
+   "name": "Calabria and Basilicata",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "canterbury-waipara",
+   "name": "Canterbury / Waipara",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "constantia",
+   "name": "Constantia",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "crete",
+   "name": "Crete",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "dao",
+   "name": "Dão",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "margaret-river",
+   "name": "Margaret River (WA)",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "australia"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "navarra",
+   "name": "Navarra",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "spain-other-dos"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "nelson",
+   "name": "Nelson",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "new-zealand"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "nemea",
+   "name": "Nemea",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "puglia",
+   "name": "Puglia",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "central-southern-italy"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "salta",
+   "name": "Salta / Cafayate",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "argentina"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "samos",
+   "name": "Samos",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 6,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "san-juan",
+   "name": "San Juan",
+   "listRows": 0,
+   "certifiedQuestions": 1,
+   "subjects": [
+    "argentina"
+   ],
+   "syllabusWeight": 6,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.077
+  },
+  {
+   "slug": "canary-islands",
+   "name": "Canary Islands",
+   "listRows": 17,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "spain-other-dos"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.072
+  },
+  {
+   "slug": "jura",
+   "name": "Jura",
+   "listRows": 16,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "south-france"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.071
+  },
+  {
+   "slug": "elqui-limari",
+   "name": "Elqui / Limarí",
+   "listRows": 2,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.065
+  },
+  {
+   "slug": "patagonia",
+   "name": "Patagonia (Río Negro/Neuquén)",
+   "listRows": 2,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "argentina"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.065
+  },
+  {
+   "slug": "itata-bio-bio",
+   "name": "Itata / Bío Bío",
+   "listRows": 1,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "chile"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.065
+  },
+  {
+   "slug": "ahr",
+   "name": "Ahr",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "badacsony",
+   "name": "Badacsony (Balaton)",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "eger",
+   "name": "Eger",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "franschhoek",
+   "name": "Franschhoek",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "goumenissa",
+   "name": "Goumenissa",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "mantinia",
+   "name": "Mantinia",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "greece"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "matra",
+   "name": "Mátra",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "mittelrhein",
+   "name": "Mittelrhein",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "germany"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "paarl",
+   "name": "Paarl",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "south-africa"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "setubal",
+   "name": "Setúbal",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "somlo",
+   "name": "Somló",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "sopron",
+   "name": "Sopron",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "steiermark",
+   "name": "Steiermark (Styria)",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "austria"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "szekszard",
+   "name": "Szekszárd",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "tejo",
+   "name": "Tejo",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "villany",
+   "name": "Villány",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "hungary"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "vinho-verde",
+   "name": "Vinho Verde",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "portugal"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "virginia",
+   "name": "Virginia",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "new-york"
+   ],
+   "syllabusWeight": 5,
+   "held": 8,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "weinviertel",
+   "name": "Weinviertel",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "austria"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  },
+  {
+   "slug": "wien",
+   "name": "Wien (Vienna)",
+   "listRows": 0,
+   "certifiedQuestions": 0,
+   "subjects": [
+    "austria"
+   ],
+   "syllabusWeight": 5,
+   "held": 7,
+   "asked": [
+    "intro",
+    "certified",
+    "advanced",
+    "master"
+   ],
+   "score": 0.064
+  }
+ ]
+}
