@@ -370,7 +370,7 @@ const MUTATIONS = [
   ['the districts left out of index.html', 'index.html', '<script src="js/data-champagne-districts.js?v=1"></script>\n', '', 'index.html loads js/data-champagne-districts.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex87.js',\n", '', 'sw.js lists the layer', ['static']],
   ['the districts not listed in sw.js', 'sw.js', "  './js/data-champagne-districts.js',\n", '', 'sw.js lists the layer', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v154';", "const CACHE = 'codex-v153';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v155';", "const CACHE = 'codex-v153';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  districtsH: 'The districts',", "  districtsH: 'The " + String.fromCharCode(0x2014) + " districts',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any\n   spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any\n   spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BD, '/* build-districts: the four', '/* build-districts ' + String.fromCharCode(45, 45) + ' the four', 'no dash', ['static']],
