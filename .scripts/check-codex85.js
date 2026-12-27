@@ -109,7 +109,9 @@ async function run(over, parts, shots) {
       if (!new RegExp("^\\s*if \\(typeof " + m[2] + " === 'function'\\) \\{\\s*$").test(lines[i-1] || '')) unguarded.push(m[1]);
     });
     check('codex85.js edits no earlier layer: every wrapper (' + wraps.length + ') typeof guarded, the guard just above', wraps.length >= 15 && unguarded.length === 0, ok({ wraps, unguarded }));
-    const changed = PUBLISHED.filter((f) => { const was = git(f); return was === null || was !== read(f); });
+    /* the index's parts line, the reading files' stamps, moves with any reading file (codex86's two dates and recheck dates), so it is left out */
+    const unstamped = (f, t) => (f === 'js/data-regions.js' && typeof t === 'string') ? t.replace(/^"parts": \{[^\n]*\},?$/m, '') : t;
+    const changed = PUBLISHED.filter((f) => { const was = git(f); return was === null || unstamped(f, was) !== unstamped(f, read(f)); });
     check('the published layers untouched: the core, the layers codex85 wraps or reads and the banks as master holds them', changed.length === 0, ok(changed));
     const w = (function () { const m = /var V85_WORDS = \{([\s\S]*?)\n\};/.exec(src); return m ? m[1] : ''; })();
     const wp = w.split('\n').map(D.voiceProblems).filter((p) => p.length).map((p) => p.join(', '));
