@@ -49,15 +49,18 @@ const SHEET = [
   ['Pol Roger', 'Sir Winston Churchill'], ['Ruinart', 'Dom Ruinart'], ['Taittinger', 'Comtes de Chamoagne'], ['Veuve Clicquot', 'La Grande Dame']
 ];
 const HOUSES = SHEET.length;
+/* The second roster, plan.more (27 December 2026): houses on our list and not on the class sheet. They stand after
+   the sheet's houses, carry no sheet field, and the sheet's order and words above are untouched by them. */
 /* the chunks, and the keys each holds, in the plan's order within a chunk */
-const CHUNKS = ['pilots', 'h1', 'h2', 'h3', 'h4', 'h5'];
+const CHUNKS = ['pilots', 'h1', 'h2', 'h3', 'h4', 'h5', 'more'];
 const CHUNK_OF = {
   pilots: ['ayala', 'bollinger'],
   h1: ['armand-de-brignac', 'billecart-salmon', 'delamotte', 'salon'],
   h2: ['deutz', 'duval-leroy', 'drappier', 'gosset'],
   h3: ['henriot', 'krug', 'laurent-perrier', 'louis-roederer'],
   h4: ['moet-chandon', 'nicolas-feuillatte', 'perrier-jouet', 'philipponnat'],
-  h5: ['piper-heidsieck', 'pol-roger', 'ruinart', 'taittinger', 'veuve-clicquot']
+  h5: ['piper-heidsieck', 'pol-roger', 'ruinart', 'taittinger', 'veuve-clicquot'],
+  more: ['charles-heidsieck', 'rare', 'benoit-lahaye']
 };
 const PICK_FIELDS = ['key', 'house', 'cuvee', 'sheet', 'also', 'producerId', 'cuveeId', 'pick', 'chunk', 'why', 'note'];
 const PICK_NEEDS = PICK_FIELDS.filter((k) => k !== 'also');
@@ -145,11 +148,11 @@ function hasPhrase(text, term) { return FS.hasPhrase(text, term); }
 function sentenceList(s) { return GS.sentenceList(s); }
 function firstWords(s, n) { return String(s || '').trim().split(/\s+/).slice(0, n).join(' '); }
 function loadPlan(file) { return JSON.parse(fs.readFileSync(file || path.join(DIR, 'plan.json'), 'utf8')); }
-function roster(plan) { return (plan && isList(plan.houses) ? plan.houses : []).filter(isObj); }
+function roster(plan) { return (plan && isList(plan.houses) ? plan.houses : []).concat(plan && isList(plan.more) ? plan.more : []).filter(isObj); }
 function pickOf(plan, key) { return roster(plan).find((p) => p.key === key) || null; }
 function indexOf(plan, key) { return roster(plan).findIndex((p) => p.key === key); }
 /* the sheet and the label differ: a spelling, a word more or fewer, a second name */
-function sheetDiffers(pick) { return !!pick && fold(pick.sheet) !== fold(pick.cuvee); }
+function sheetDiffers(pick) { return !!pick && !!pick.sheet && fold(pick.sheet) !== fold(pick.cuvee); }
 
 /* a rule of the Flagships tab that its schema keeps private, read from its source as it reads the Grapes tab's */
 const FS_SRC = fs.readFileSync(path.join(__dirname, '..', 'flagships', 'schema.cjs'), 'utf8');
@@ -655,7 +658,7 @@ function validateRecord(rec, plan, opts) {
   if (!pick) return out.concat(['key: ' + JSON.stringify(rec.key) + ' is no house of plan.json']);
   if (o.key && rec.key !== o.key) out.push('key: the fragment ' + o.key + '.json holds the record of ' + o.key + ' (found ' + rec.key + ')');
   const f = o.facts || facts(o.jsDir);
-  const needed = FIELDS.filter((k) => k !== 'also' || isObj(pick.also));
+  const needed = FIELDS.filter((k) => (k !== 'also' || isObj(pick.also)) && (k !== 'sheet' || isStr(pick.sheet)));
   missing(out, rec, needed, '');
   unknown(out, rec, FIELDS.concat(PROVENANCE), '', 'a record');
   COPIED.forEach((k) => { if (k in rec && rec[k] !== pick[k]) out.push(k + ': copied from plan.json exactly, ' + JSON.stringify(pick[k])); });
@@ -675,7 +678,7 @@ function validateRecord(rec, plan, opts) {
   if ('table' in rec) tableProblems(rec, pick).forEach((p) => out.push(p));
   if ('guests' in rec) guestsProblems(rec).forEach((p) => out.push(p));
   if ('traps' in rec) trapsProblems(rec).forEach((p) => out.push(p));
-  if ('sheet' in rec) sheetProblems(rec, pick).forEach((p) => out.push(p));
+  if ('sheet' in rec) (isStr(pick.sheet) ? sheetProblems(rec, pick) : ['sheet: ' + pick.house + ' is not on the class sheet: the record carries no sheet field']).forEach((p) => out.push(p));
   if ('cards' in rec) cardsProblems(rec, pick).forEach((p) => out.push(p));
   if ('questions' in rec) questionsProblems(rec).forEach((p) => out.push(p));
   if ('sources' in rec) sourcesProblems(rec).forEach((p) => out.push(p));
@@ -728,15 +731,19 @@ function planProblems(plan, f) {
   if (JSON.stringify(plan.chunks) !== JSON.stringify(CHUNKS)) out.push('plan.chunks: ' + CHUNKS.join(', '));
   if (!isStr(plan.edition) || !/^\d{4}-\d{2}-\d{2}$/.test(plan.edition)) out.push('plan.edition: a date, YYYY-MM-DD');
   if (plan.houses.length !== HOUSES) out.push('plan.houses: the sheet\'s ' + HOUSES + ' houses, never more or fewer (' + plan.houses.length + ')');
+  if (!isList(plan.more) || plan.more.length !== CHUNK_OF.more.length) out.push('plan.more: the ' + CHUNK_OF.more.length + ' houses on our list and not on the class sheet');
   const keys = {}; const ids = {};
-  plan.houses.forEach((p, i) => {
-    const at = 'plan.houses[' + i + '] ' + JSON.stringify(p && p.key);
+  plan.houses.concat(isList(plan.more) ? plan.more : []).forEach((p, i) => {
+    const off = i >= plan.houses.length;
+    const at = (off ? 'plan.more[' + (i - plan.houses.length) : 'plan.houses[' + i) + '] ' + JSON.stringify(p && p.key);
     if (!isObj(p)) { out.push(at + ': an object'); return; }
     unknown(out, p, PICK_FIELDS, at, 'a house');
-    PICK_NEEDS.filter((k) => !(k in p)).forEach((k) => out.push(at + '.' + k + ': missing'));
+    PICK_NEEDS.filter((k) => !(k in p) && !(off && k === 'sheet')).forEach((k) => out.push(at + '.' + k + ': missing'));
     if (!isStr(p.key) || !KEY_RE.test(p.key)) out.push(at + '.key: lower case words and hyphens');
     if (keys[p.key]) out.push(at + '.key: twice in the plan (a key seeds the record\'s frozen id)'); keys[p.key] = 1;
-    const row = SHEET[i];
+    const row = off ? null : SHEET[i];
+    if (off && 'sheet' in p) out.push(at + '.sheet: a house of plan.more is not on the class sheet');
+    if (off && p.chunk !== 'more') out.push(at + '.chunk: more');
     if (row) {
       if (p.house !== row[0]) out.push(at + '.house: the sheet\'s row ' + (i + 1) + ' is ' + JSON.stringify(row[0]) + ' (the sheet\'s order is the plan\'s)');
       if (p.sheet !== row[1]) out.push(at + '.sheet: the sheet prints ' + JSON.stringify(row[1]) + ' for ' + row[0] + ', spellings kept');
@@ -760,7 +767,9 @@ function planProblems(plan, f) {
     ['producerId', 'cuveeId'].forEach((k) => {
       if (!isStr(p[k])) { out.push(at + '.' + k + ': a WINE_PRODUCERS id, or ""'); return; }
       if (!p[k]) return;
-      if (ids[p[k]]) out.push(at + '.' + k + ': ' + p[k] + ' is ' + ids[p[k]] + '\'s too'); ids[p[k]] = p.key;
+      /* a house of plan.more may be the library page a sheet house holds as its cuvée (Rare, Piper-Heidsieck's) */
+      const own = off && k === 'producerId' && plan.houses.some((h) => isObj(h) && h.cuveeId === p[k]);
+      if (ids[p[k]] && !own) out.push(at + '.' + k + ': ' + p[k] + ' is ' + ids[p[k]] + '\'s too'); ids[p[k]] = p.key;
       if (f && Object.keys(f.producers).length && !f.producers[p[k]]) out.push(at + '.' + k + ': ' + p[k] + ' is no record of WINE_PRODUCERS');
     });
     if (!isStr(p.pick)) out.push(at + '.pick: the key of the house\'s record in Producers and flagships, or ""');

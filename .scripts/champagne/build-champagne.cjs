@@ -1,12 +1,13 @@
 #!/usr/bin/env node
 /* build-champagne: builds js/data-champagne.js, the data of the Champagne houses tab of Brennan's (codex59), from the
-   plan (.scripts/champagne/plan.json, the class sheet's 23 houses in the sheet's order) and one fragment a house
+   plan (.scripts/champagne/plan.json, the class sheet's 23 houses in the sheet's order, then plan.more, the
+   houses on our list and not on the sheet) and one fragment a house
    (.scripts/champagne/fragments/<key>.json, the house's one record). BRIEF.md is the authors' and refuters' contract
    and schema.cjs the one validator; the data file is GENERATED here and never edited by hand.
 
    Usage:
      node .scripts/champagne/build-champagne.cjs --lint <house> [<house> ...]   validate the named fragments; WRITES NOTHING
-     node .scripts/champagne/build-champagne.cjs --lint --chunk <pilots|h1..h5>  the same, for a chunk of the plan
+     node .scripts/champagne/build-champagne.cjs --lint --chunk <pilots|h1..h5|more>  the same, for a chunk of the plan
      node .scripts/champagne/build-champagne.cjs --lint --all                    the same, for every fragment on disk
      node .scripts/champagne/build-champagne.cjs [--partial]                     the writing build: the data file and keys.v1.json
      node .scripts/champagne/build-champagne.cjs --check                         prove the shipped file and the keys are the build; writes nothing
@@ -111,7 +112,7 @@ function copy(v) { return JSON.parse(JSON.stringify(v)); }
 function ship(rec, id, index) {
   const out = { id };
   S.FIELDS.forEach((k) => {
-    if (k === 'also') { if (rec.also) out.also = copy(rec.also); return; }
+    if (k === 'also' || k === 'sheet') { if (rec[k]) out[k] = copy(rec[k]); return; }
     if (k === 'cards') out.cards = rec.cards.map((c) => ({ id: itemId(id, c.front), kind: c.kind, front: c.front, back: c.back }));
     else if (k === 'questions') out.questions = rec.questions.map((q) => ({ id: itemId(id, q.q), q: q.q, opts: copy(q.opts), a: q.a, exp: q.exp, tag: q.tag }));
     else if (k === 'sources') out.sources = rec.sources.map((s) => ({ title: s.title, url: s.url, kind: s.kind }));
@@ -123,7 +124,8 @@ function ship(rec, id, index) {
 
 function header(from, stats) {
   return '/* The Champagne houses tab of the house tab (codex59): built by .scripts/champagne/build-champagne.cjs from ' + from + ', never edited by hand.\n'
-    + '   CHAMPAGNE_HOUSES.houses holds one record a house, in the order of the class sheet of 22 November 2026, each\n'
+    + '   CHAMPAGNE_HOUSES.houses holds one record a house, in the order of the class sheet of 22 November 2026, then\n'
+    + '   the houses on our list and not on the sheet (plan.more, with no sheet field), each\n'
     + '   with its id (hc- and eight base36 digits, minted once from the plan\'s key and kept in\n'
     + '   .scripts/champagne/keys.v1.json): the house (its WINE_PRODUCERS id or "", the id of the library\'s own record of\n'
     + '   the cuvée or "", the key of its record in Producers and flagships or "", how to say it, the year it dates from\n'
@@ -298,7 +300,7 @@ if (require.main === module) {
     try { r = provePlan(opts.jsDir, opts.out); } catch (e) { console.error('build-champagne --plan: ' + e.message); process.exit(1); }
     if (r.problems.length) { r.problems.forEach((p) => console.log('build-champagne --plan: ' + p)); console.log('\nbuild-champagne --plan: ' + r.problems.length + ' problem(s)'); process.exit(1); }
     const picks = S.roster(r.plan);
-    console.log('build-champagne --plan: plan.json is proved against the sheet and the app: ' + picks.length + ' houses in the sheet\'s order, each with the sheet\'s own wording ('
+    console.log('build-champagne --plan: plan.json is proved against the sheet and the app: ' + picks.length + ' houses, the sheet\'s in the sheet\'s order with its own wording, then ' + r.plan.more.length + ' of our list ('
       + picks.filter((p) => S.sheetDiffers(p)).length + ' where the sheet and the label differ, ' + picks.filter((p) => p.also).length + ' with a second cuvée), '
       + picks.filter((p) => p.producerId).length + ' producerIds and ' + picks.filter((p) => p.cuveeId).length + ' cuveeIds each a record of WINE_PRODUCERS, ' + picks.filter((p) => !p.producerId).length + ' houses not in the library, '
       + picks.filter((p) => p.pick).length + ' with a record in Producers and flagships; ' + r.plan.chunks.map((c) => c + ' ' + picks.filter((p) => p.chunk === c).length).join(', ')

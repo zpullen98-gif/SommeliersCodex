@@ -2,7 +2,7 @@
  "about": "The roster of the Champagne houses tab of Brennan's (codex59): the 23 houses of the class sheet the owner photographed on 22 November 2026, in the sheet's order, each with its prestige cuvée. For each house: key (it seeds the record's frozen id), house (as the house writes itself), cuvee (the words the LABEL prints for the prestige cuvée: a record's cuvee.name must hold them), sheet (what the class sheet prints for the row, spellings kept, never corrected here), also (the second cuvée, where the sheet prints two or the row cannot be taught without it: name as the label prints it, sheet as the sheet prints it or \"\", standing beside, before or after), producerId (the library's WINE_PRODUCERS id or \"\"), cuveeId (the library's own record of the cuvée or \"\"), pick (the key of the house's record in Producers and flagships, codex58, or \"\"), chunk, why (what a planner knows, to be confirmed like any fact) and note (what the author must settle). Changed only by the spec engineer or a chunk's read together agent, never by two agents at once.",
  "edition": "2026-11-22",
  "prefix": "hc-",
- "chunks": ["pilots", "h1", "h2", "h3", "h4", "h5"],
+ "chunks": ["pilots", "h1", "h2", "h3", "h4", "h5", "more"],
  "houses": [
   {
    "key": "armand-de-brignac", "house": "Armand de Brignac", "cuvee": "Brut Gold", "sheet": "Brut Gold NV",
@@ -146,5 +146,10 @@
    "why": "The house of Reims founded in 1772; La Grande Dame is its vintage prestige cuvée, Pinot Noir led, named for Barbe-Nicole Clicquot Ponsardin, the widow who ran the house from 1805.",
    "note": "The sheet prints this one as the label does. Barbe-Nicole Clicquot Ponsardin (1777 to 1866) is named with her dates; the riddling table of 1816 and the first known blended rosé of 1818 are the house's story. Confirm the first vintage of La Grande Dame (1962, released in 1972 for the house's bicentenary, by memory) and the share of Pinot Noir in recent vintages as the house states it, in words. Yellow Label is the non vintage wine a guest knows."
   }
+ ],
+ "more": [
+  {"key": "charles-heidsieck", "house": "Charles Heidsieck", "cuvee": "Blanc des Millénaires", "also": {"name": "Champagne Charlie", "sheet": "", "standing": "beside"}, "producerId": "p-charles-heidsieck", "cuveeId": "", "pick": "", "chunk": "more", "why": "A Reims house dating itself from 1851, on our list with fifteen rows, known for a large share of reserve wine in its Brut Réserve.", "note": "Not on the class sheet. Teach the Brut Réserve and Blanc des Millénaires as the label prints them, and keep the three Heidsieck names apart."},
+  {"key": "rare", "house": "Rare", "cuvee": "Rare Millésime", "producerId": "p-rare-champagne", "cuveeId": "", "pick": "", "chunk": "more", "why": "Piper-Heidsieck's prestige cuvée until it became a house of its own in 2018, on our list with twelve rows.", "note": "Not on the class sheet. Tell it as its own house since 2018, in one group with Piper-Heidsieck and Charles Heidsieck, and agree with the Piper-Heidsieck record."},
+  {"key": "benoit-lahaye", "house": "Benoît Lahaye", "cuvee": "Le Jardin de la Grosse Pierre", "producerId": "", "cuveeId": "", "pick": "", "chunk": "more", "why": "A grower at Bouzy in the Montagne de Reims, on our list with eight rows of Champagne and one of red still wine.", "note": "Not on the class sheet. A grower's bottle: teach the farming and the wines on our list; settle from two sources which wine stands at the head."}
  ]
 }
