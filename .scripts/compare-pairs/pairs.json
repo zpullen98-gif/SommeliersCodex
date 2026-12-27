@@ -501,6 +501,481 @@
      "central-coast.wines"
     ]
    }
+  },
+  {
+   "a": "central-coast",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "climate",
+     "text": "Both are cooled by fog from the sea; Central Coast valleys that open to the cold California Current stay cool late, while Napa warms as you go north.",
+     "refs": [
+      "central-coast.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Central Coast has marine shale, limestone and sand; Napa is known for volcanic ash and gravelly fans.",
+     "refs": [
+      "central-coast.terroir.soils",
+      "napa-sonoma.terroir.soils"
+     ]
+    },
+    {
+     "about": "grape",
+     "text": "The Central Coast is a ground for Pinot Noir, Chardonnay and Rhône grapes; Napa is led by Cabernet Sauvignon, with Zinfandel a Sonoma inheritance.",
+     "refs": [
+      "central-coast.grapes",
+      "napa-sonoma.grapes"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Santa Cruz Mountains Cabernet is firm and graphite edged from a cool ridge; Napa Valley Cabernet is riper, with mocha and sweet oak.",
+     "refs": [
+      "central-coast.wines",
+      "napa-sonoma.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Napa Cabernet: when do you pour a Central Coast red?",
+    "answer": "Pour a Santa Cruz Mountains Cabernet when they want firmer and cooler, or a Paso Robles Rhône blend when they want warm spice.",
+    "refs": [
+     "central-coast.wines",
+     "napa-sonoma.wines"
+    ]
+   }
+  },
+  {
+   "a": "burgundy",
+   "b": "loire",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "White Burgundy is mostly Chardonnay; Sancerre is Sauvignon Blanc and Vouvray is Chenin Blanc.",
+     "refs": [
+      "burgundy.grapes",
+      "loire.grapes",
+      "loire.law.classification"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Chablis lies on Kimmeridgian limestone marl full of fossil oysters; the Loire runs from old hard rock in the west to soft tuffeau limestone eastwards.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "loire.terroir.soils"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Both name places and leave the grape implied; Burgundy adds a ladder to premier and grand cru, while rank above village level is rare in the Loire.",
+     "refs": [
+      "burgundy.law.classification",
+      "loire.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Chablis is steely and saline with green apple; Sancerre is bone dry with citrus, gooseberry and flint.",
+     "refs": [
+      "burgundy.wines",
+      "loire.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Sancerre: when do you pour Chablis?",
+    "answer": "Pour Chablis with oysters or raw shellfish when the guest wants a dry white that is stony without the gooseberry sharpness.",
+    "refs": [
+     "burgundy.wines",
+     "loire.wines"
+    ]
+   }
+  },
+  {
+   "a": "loire",
+   "b": "napa-sonoma",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Sauvignon Blanc is the white grape of Sancerre and Pouilly-Fumé; in Napa it plays a smaller part, sometimes oaked and sold as Fumé Blanc.",
+     "refs": [
+      "loire.grapes",
+      "napa-sonoma.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Sancerre has hard winters, hot summers and April frost risk; Napa and Sonoma have dry summers governed by fog.",
+     "refs": [
+      "loire.terroir.climate",
+      "napa-sonoma.terroir.climate"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Sancerre is bone dry, citrus and flint; in California the grape runs from oaked Fumé Blanc to grassy, crisp Dry Creek Valley wine.",
+     "refs": [
+      "loire.wines",
+      "napa-sonoma.grapes"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "Sancerre is a village name that means Sauvignon Blanc when white; a Californian label prints the grape.",
+     "refs": [
+      "loire.law.classification",
+      "napa-sonoma.law.classification",
+      "napa-sonoma.grapes"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Sauvignon Blanc from California: when do you pour Sancerre?",
+    "answer": "Pour Sancerre when the plate is goat cheese or shellfish and calls for a bone dry, unoaked style of white.",
+    "refs": [
+     "loire.wines",
+     "napa-sonoma.grapes"
+    ]
+   }
+  },
+  {
+   "a": "champagne",
+   "b": "loire",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Champagne rests on Chardonnay, Pinot Noir and Meunier; Crémant de Loire is led by Chenin Blanc, with Chardonnay and Cabernet Franc.",
+     "refs": [
+      "champagne.grapes",
+      "loire.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Champagne is cool, with spring frost and hail; the Loire softens from damp Atlantic weather to continental inland.",
+     "refs": [
+      "champagne.terroir.climate",
+      "loire.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Champagne is known for chalk; around Saumur the cellars where Crémant ages are cut in tuffeau limestone.",
+     "refs": [
+      "champagne.terroir.soils",
+      "loire.terroir.soils",
+      "loire.wines"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Both use the traditional method, but Loire sparkling wine sold as Crémant may never be called Champagne.",
+     "refs": [
+      "champagne.law.classification",
+      "loire.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Champagne: when do you pour a Crémant de Loire?",
+    "answer": "Pour the Crémant when the guest wants traditional method bubbles for a toast or an aperitif and likes the sound of Chenin from the Loire.",
+    "refs": [
+     "champagne.wines",
+     "loire.wines"
+    ]
+   }
+  },
+  {
+   "a": "alsace",
+   "b": "loire",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Alsace names its grapes, Riesling, Gewurztraminer and Pinot Gris; Loire labels name places, with Chenin and Sauvignon implied.",
+     "refs": [
+      "alsace.grapes",
+      "alsace.law.classification",
+      "loire.law.classification"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Alsace is dry and sunny behind the Vosges; the Loire is maritime near Nantes and continental upstream.",
+     "refs": [
+      "alsace.terroir.climate",
+      "loire.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Alsace is a mosaic of granite, schist, sandstone, limestone and more; the Loire splits between old hard rock and soft tuffeau.",
+     "refs": [
+      "alsace.terroir.soils",
+      "loire.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Alsace Riesling is dry, taut and stony; Sancerre is citrus and flint, and Vouvray can be anything from sec to sweet.",
+     "refs": [
+      "alsace.wines",
+      "loire.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Riesling: when do you pour a Loire white?",
+    "answer": "Pour a sec Vouvray or a Savennières when the guest wants acid and age in a dry white, with river fish or roast chicken.",
+    "refs": [
+     "loire.wines"
+    ]
+   }
+  },
+  {
+   "a": "burgundy",
+   "b": "willamette-valley",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both make Pinot Noir and Chardonnay their pair; Oregon also leans on Pinot Gris.",
+     "refs": [
+      "burgundy.grapes",
+      "willamette-valley.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Burgundy is continental, with frost and hail; the Willamette Valley is cool and maritime, at a slightly lower latitude.",
+     "refs": [
+      "burgundy.terroir.climate",
+      "willamette-valley.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Burgundy is limestone and marl; the Willamette has red basalt clay in the Dundee Hills and marine sediment at Yamhill-Carlton.",
+     "refs": [
+      "burgundy.terroir.soils",
+      "willamette-valley.terroir.soils",
+      "willamette-valley.wines"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Burgundy ranks ground from village to grand cru; the Willamette Valley name states origin only.",
+     "refs": [
+      "burgundy.law.classification",
+      "willamette-valley.law.classification"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Willamette Pinot Noir gives red cherry, cranberry and damp earth with silky tannin; Côte de Nuits adds rose and fine tannin.",
+     "refs": [
+      "burgundy.wines",
+      "willamette-valley.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Oregon Pinot Noir: when do you pour red Burgundy?",
+    "answer": "Pour a red Burgundy when the guest wants to taste a single village or vineyard name and more earth beside duck or mushrooms.",
+    "refs": [
+     "burgundy.law.classification",
+     "burgundy.wines",
+     "willamette-valley.wines"
+    ]
+   }
+  },
+  {
+   "a": "central-coast",
+   "b": "willamette-valley",
+   "lines": [
+    {
+     "about": "climate",
+     "text": "The Central Coast is cooled by ocean wind and fog through open valleys; the Willamette is cool and maritime.",
+     "refs": [
+      "central-coast.terroir.climate",
+      "willamette-valley.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "The Central Coast has calcareous shale and marine sand; the Willamette has red volcanic clay and marine sediment.",
+     "refs": [
+      "central-coast.terroir.soils",
+      "willamette-valley.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Sta. Rita Hills Pinot Noir is taut, with cranberry, dried herbs and salt; Dundee Hills shows red fruit, perfume and a fine, open texture.",
+     "refs": [
+      "central-coast.wines",
+      "willamette-valley.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "A guest hears California or Oregon first; in both, the valley or hill name tells more than the state.",
+     "refs": [
+      "central-coast.law.classification",
+      "willamette-valley.law.classification",
+      "central-coast.wines",
+      "willamette-valley.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes California Pinot Noir: when do you pour Oregon?",
+    "answer": "Pour a Willamette Valley Pinot Noir when the guest wants silky tannin, bright acid and a note of damp earth with salmon or duck.",
+    "refs": [
+     "willamette-valley.wines"
+    ]
+   }
+  },
+  {
+   "a": "piedmont",
+   "b": "veneto",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Barolo is Nebbiolo; Amarone is made chiefly from Corvina with its partners.",
+     "refs": [
+      "piedmont.grapes",
+      "veneto.grapes"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Barolo is defined by its grape and its villages; Amarone is defined by drying the bunches before fermentation.",
+     "refs": [
+      "piedmont.law.classification",
+      "veneto.made.winemaking"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Barolo is pale with tar, rose, high acid and grippy tannin; Amarone is dark with fig, chocolate, velvet tannin and high alcohol.",
+     "refs": [
+      "piedmont.wines",
+      "veneto.wines"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Piedmont is cut off by mountains, with cold winters and foggy autumns; Veneto is warm continental, tempered by Lake Garda and the Adriatic.",
+     "refs": [
+      "piedmont.terroir.climate",
+      "veneto.terroir.climate"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Amarone: when do you pour Barolo?",
+    "answer": "Pour Barolo when the guest wants a long, firm red that is lighter in colour and alcohol, with a rich meat dish.",
+    "refs": [
+     "piedmont.wines",
+     "veneto.wines"
+    ]
+   }
+  },
+  {
+   "a": "tuscany",
+   "b": "veneto",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Tuscany's red grape is Sangiovese; Valpolicella and Amarone are led by Corvina.",
+     "refs": [
+      "tuscany.grapes",
+      "veneto.grapes"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Chianti Classico has limestone, marl and sandstone; Valpolicella's hills are limestone and marl with volcanic patches.",
+     "refs": [
+      "tuscany.terroir.soils",
+      "veneto.terroir.soils"
+     ]
+    },
+    {
+     "about": "style",
+     "text": "Chianti Classico is cherry and savoury with bright acid; Amarone is dried fruit, chocolate and high alcohol.",
+     "refs": [
+      "tuscany.wines",
+      "veneto.wines"
+     ]
+    },
+    {
+     "about": "guest hears",
+     "text": "Valpolicella on a label is the fresh, light red; Amarone is the dried grape wine from the same country.",
+     "refs": [
+      "veneto.wines",
+      "veneto.made.winemaking"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Amarone: when do you pour a Tuscan red?",
+    "answer": "Pour Brunello or Chianti Classico when the food has delicacy or tomato in it and Amarone would be too big.",
+    "refs": [
+     "tuscany.wines",
+     "veneto.wines"
+    ]
+   }
+  },
+  {
+   "a": "alsace",
+   "b": "wachau-kamptal-kremstal",
+   "lines": [
+    {
+     "about": "grape",
+     "text": "Both make dry Riesling; the Austrian valleys plant still more Grüner Veltliner, and Alsace adds Gewurztraminer and Pinot Gris.",
+     "refs": [
+      "alsace.grapes",
+      "wachau-kamptal-kremstal.grapes"
+     ]
+    },
+    {
+     "about": "climate",
+     "text": "Alsace is dry and sunny in the lee of the Vosges; the Danube valleys swing from warm days to cold nights as Pannonian and forest air meet.",
+     "refs": [
+      "alsace.terroir.climate",
+      "wachau-kamptal-kremstal.terroir.climate"
+     ]
+    },
+    {
+     "about": "soil",
+     "text": "Alsace is a mosaic of rocks; the Austrian Riesling terraces are primary rock, gneiss and its kin, with Grüner Veltliner on loess.",
+     "refs": [
+      "alsace.terroir.soils",
+      "wachau-kamptal-kremstal.terroir.soils",
+      "wachau-kamptal-kremstal.grapes"
+     ]
+    },
+    {
+     "about": "law",
+     "text": "Alsace has Grand Cru appellations for single sites; the Wachau sorts its dry wines into Steinfeder, Federspiel and Smaragd by ripeness.",
+     "refs": [
+      "alsace.law.classification",
+      "wachau-kamptal-kremstal.wines"
+     ]
+    }
+   ],
+   "guest": {
+    "ask": "A guest likes Alsace Riesling: when do you pour an Austrian one?",
+    "answer": "Pour a Wachau Federspiel for a taut lighter glass, or a Smaragd when the dish wants a full dry white.",
+    "refs": [
+     "wachau-kamptal-kremstal.wines",
+     "alsace.wines"
+    ]
+   }
   }
  ]
 }
