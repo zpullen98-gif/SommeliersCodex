@@ -257,6 +257,23 @@ async function run(over, parts, shots) {
       else await shot(P, 'v87-district-' + d.key, '', 0);
       await wide(P);
     }
+    /* a past wine planted on the floor and given as a current row's card is never drawn as a door */
+    const planted = await P.evaluate(() => {
+      const h = v28House(), row = V29_LIST.rows.find((r) => r.pk === 'krug');
+      const w = { id: 'w-v87past', name: 'Planted past wine', section: (typeof V60_PREFIX === 'string' ? V60_PREFIX : 'Past ') + ' Champagne', list: 'bottle' };
+      if (!h || !row) return { ok: false };
+      const was = row.card;
+      /* codex60 keeps a past wine off the floor's list; the plant puts one back, so the layer's own guard is what holds */
+      const floor = v28Wines;
+      v28Wines = function () { return floor.apply(this, arguments).concat([w]); };
+      row.card = w.id;
+      const past = v60IsPast(w);
+      const html = String(v87PageHtml('chd-montagne-de-reims'));
+      const drawn = html.indexOf('data-v39="wine" data-id="w-v87past"') >= 0 || html.indexOf('data-v87row') < 0;
+      v28Wines = floor; row.card = was;
+      return { ok: true, past, drawn };
+    });
+    if (!planted.ok || !planted.past || planted.drawn) distBad.push('a past wine drawn ' + ok(planted));
     check('each district page: its villages with their Grand Cru marks, soils, the lie of the land, its grape, style, its houses as doors, and On our list by village, each producer\'s current rows drawn as the build counted them, a card door only to a current wine',
       distBad.length === 0, ok(distBad));
 
@@ -391,7 +408,7 @@ const MUTATIONS = [
   ['a drill counted toward a bar', L, "  v27IsHouseKey = function (k) { return v87IsHouseId(k) || _v87IsHouseKey.apply(this, arguments); };", "  v27IsHouseKey = function (k) { return _v87IsHouseKey.apply(this, arguments); };", 'a drill counts toward no Court bar', ['page']],
   ['a two answer front dealt', L, "    if (Object.keys(ans).length > 1) by[k].forEach(function (c) { ids[c.id] = 1; });", "", 'a front with two right answers never dealt', ['page']],
   ['a wide district page', L, "'.wrap .v87-page,.wrap .v87-face,.wrap .v87-find,.wrap .v87-regiondoor,.wrap .v87-room,.wrap .v87-more{overflow-wrap:anywhere;max-width:100%}',", "'.wrap .v87-page,.wrap .v87-face,.wrap .v87-find,.wrap .v87-regiondoor,.wrap .v87-room,.wrap .v87-more{overflow-wrap:anywhere;min-width:640px}',", 'no sideways scroll at 390', ['page']],
-  ['the stored level moved', L, "function v87AfterDraw() {\n  var doc = v87Doc();", "function v87AfterDraw() {\n  try { localStorage.setItem('codexLevel', 'advanced'); } catch (e) { }\n  var doc = v87Doc();", 'over the walk the stored level never moved', ['page']],
+  ['the stored level moved', L, "function v87Start(deckId) {\n", "function v87Start(deckId) {\n  try { localStorage.setItem('codexLevel', localStorage.getItem('codexLevel') === 'master' ? 'intro' : 'master'); } catch (e) { }\n", 'over the walk the stored level never moved', ['page']],
   ['a page error', L, "function v87PageHtml(arg) {", "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v87PageHtml(arg) {", 'no page error on the walk', ['page']]
 ];
 
