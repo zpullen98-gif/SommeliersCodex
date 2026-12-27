@@ -58,7 +58,7 @@ var CHAMPAGNE_DISTRICTS = {
      "grandCru": false
     }
    ],
-   "soils": "Chalk lies beneath the slopes, where it stores water and holds the cellars.",
+   "soils": "Chalk matters here as across much of Champagne: it drains and stores water, and under Reims it holds the crayères cellars.",
    "slope": "A wooded plateau south of Reims, with vines on flanks that face north, east and south.",
    "grape": {
     "name": "Pinot Noir",
@@ -102,9 +102,24 @@ var CHAMPAGNE_DISTRICTS = {
      "village": "Reims"
     },
     {
+     "key": "charles-heidsieck",
+     "house": "Charles Heidsieck",
+     "village": "Reims"
+    },
+    {
+     "key": "rare",
+     "house": "Rare",
+     "village": "Reims"
+    },
+    {
      "key": "armand-de-brignac",
      "house": "Armand de Brignac",
      "village": "Chigny-les-Roses"
+    },
+    {
+     "key": "benoit-lahaye",
+     "house": "Benoît Lahaye",
+     "village": "Bouzy"
     }
    ],
    "rows": [
