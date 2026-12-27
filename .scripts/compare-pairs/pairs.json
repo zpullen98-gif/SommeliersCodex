@@ -150,7 +150,7 @@
    ],
    "guest": {
     "ask": "A guest likes Napa Cabernet: when do you pour Bordeaux?",
-    "answer": "Pour a Left Bank Bordeaux when the guest wants that cassis and cedar in a firmer, less sweet frame beside lamb or beef.",
+    "answer": "Pour a Left Bank Bordeaux when the guest wants that cassis and cedar in a firmer frame with less sweet oak beside lamb or beef.",
     "refs": [
      "bordeaux.wines",
      "napa-sonoma.wines"
@@ -171,7 +171,7 @@
     },
     {
      "about": "climate",
-     "text": "Champagne is cool, where frost and hail threaten; California's sparkling fruit comes from the fog cooled sites of Carneros and Anderson Valley.",
+     "text": "Champagne is cool, where frost and hail threaten; North Coast sparkling wine draws on fog cooled sites in Carneros and Anderson Valley.",
      "refs": [
       "champagne.terroir.climate",
       "napa-sonoma.wines",
@@ -335,7 +335,7 @@
     },
     {
      "about": "style",
-     "text": "Both can look pale, but Barolo brings tar, dried rose, high acid and grippy tannin where Burgundy brings cherry, earth and fine tannin.",
+     "text": "Barolo looks pale for its strength and brings tar, dried rose, high acid and grippy tannin, where Côte de Nuits red brings cherry, earth and fine tannin.",
      "refs": [
       "burgundy.wines",
       "piedmont.wines"
@@ -437,7 +437,7 @@
     },
     {
      "about": "guest hears",
-     "text": "A guest hears Barolo and Barbaresco as village names in Piedmont, and Chianti and Brunello di Montalcino in Tuscany.",
+     "text": "Barolo and Barbaresco take village names; in Tuscany, Brunello di Montalcino names a hill town and Chianti a stretch of hill country.",
      "refs": [
       "piedmont.law.classification",
       "tuscany.law.classification",
@@ -554,7 +554,7 @@
    "lines": [
     {
      "about": "grape",
-     "text": "White Burgundy is mostly Chardonnay; Sancerre is Sauvignon Blanc and Vouvray is Chenin Blanc.",
+     "text": "White Burgundy is mostly Chardonnay; white Sancerre is Sauvignon Blanc and Vouvray is Chenin Blanc.",
      "refs": [
       "burgundy.grapes",
       "loire.grapes",
@@ -635,7 +635,7 @@
    ],
    "guest": {
     "ask": "A guest likes Sauvignon Blanc from California: when do you pour Sancerre?",
-    "answer": "Pour Sancerre when the plate is goat cheese or shellfish and calls for a bone dry, unoaked style of white.",
+    "answer": "Pour Sancerre when the plate is goat cheese or shellfish and calls for a bone dry white with a flinty edge.",
     "refs": [
      "loire.wines",
      "napa-sonoma.grapes"
@@ -681,8 +681,8 @@
     }
    ],
    "guest": {
-    "ask": "A guest likes Champagne: when do you pour a Crémant de Loire?",
-    "answer": "Pour the Crémant when the guest wants traditional method bubbles for a toast or an aperitif and likes the sound of Chenin from the Loire.",
+    "ask": "A guest likes Champagne: when do you pour a sparkling Vouvray?",
+    "answer": "Pour a sparkling Vouvray when the guest wants bubbles from Chenin Blanc for a toast or an aperitif.",
     "refs": [
      "champagne.wines",
      "loire.wines"
@@ -783,7 +783,7 @@
    ],
    "guest": {
     "ask": "A guest likes Oregon Pinot Noir: when do you pour red Burgundy?",
-    "answer": "Pour a red Burgundy when the guest wants to taste a single village or vineyard name and more earth beside duck or mushrooms.",
+    "answer": "Pour a red Burgundy when the guest wants more earth and fine tannin beside duck or mushrooms.",
     "refs": [
      "burgundy.law.classification",
      "burgundy.wines",
@@ -914,7 +914,7 @@
     },
     {
      "about": "guest hears",
-     "text": "Valpolicella on a label is the fresh, light red; Amarone is the dried grape wine from the same country.",
+     "text": "Valpolicella on a label is the fresh, light red; Amarone is the dried grape wine from the same hills.",
      "refs": [
       "veneto.wines",
       "veneto.made.winemaking"
@@ -936,7 +936,7 @@
    "lines": [
     {
      "about": "grape",
-     "text": "Both make dry Riesling; the Austrian valleys plant still more Grüner Veltliner, and Alsace adds Gewurztraminer and Pinot Gris.",
+     "text": "Both make dry Riesling; the Austrian valleys plant more Grüner Veltliner than Riesling, and Alsace adds Gewurztraminer and Pinot Gris.",
      "refs": [
       "alsace.grapes",
       "wachau-kamptal-kremstal.grapes"
@@ -1015,8 +1015,8 @@
     }
    ],
    "guest": {
-    "ask": "A guest likes Provence rosé: when do you pour Tavel?",
-    "answer": "Pour Tavel when charcuterie or grilled fish wants a fuller, darker dry rosé.",
+    "ask": "A guest likes Provence rosé: when do you pour a Rhône red?",
+    "answer": "Pour a Rhône red when the plate moves from fish to lamb and calls for more warmth and body than a pale rosé gives.",
     "refs": [
      "provence.wines",
      "rhone.wines"
@@ -1119,7 +1119,7 @@
    ],
    "guest": {
     "ask": "A guest likes dry Riesling: when do you pour from the Mosel?",
-    "answer": "Pour a Mosel trocken when the guest wants a lean, stony, lime edged dry wine, and say so, since a Kabinett may taste gently sweet.",
+    "answer": "Pour a Mosel trocken when the guest wants a lean, stony, lime edged dry wine, and check the label, since a Kabinett may taste gently sweet.",
     "refs": [
      "mosel.wines"
     ]
@@ -1155,7 +1155,7 @@
     },
     {
      "about": "style",
-     "text": "Mosel Riesling is light, with green apple, lime and slate; a Smaragd Riesling is full, dry and apricot toned.",
+     "text": "A Mosel Kabinett is light, with green apple, lime and slate; a Smaragd Riesling is full, dry and apricot toned.",
      "refs": [
       "mosel.wines",
       "wachau-kamptal-kremstal.wines",
@@ -1194,7 +1194,7 @@
     },
     {
      "about": "style",
-     "text": "Bordeaux spends its time in French barriques and shows cedar and firm tannin; traditional Rioja uses American oak and shows vanilla, spice and leather.",
+     "text": "Bordeaux ages in small barriques and shows cedar and firm tannin; traditional Rioja uses American oak and shows vanilla, spice and leather.",
      "refs": [
       "bordeaux.made.winemaking",
       "rioja.made.winemaking",
@@ -1272,7 +1272,7 @@
    "lines": [
     {
      "about": "grape",
-     "text": "Mendoza is known for Malbec, often blended with Cabernet Sauvignon; Napa leads with Cabernet.",
+     "text": "Mendoza is known for Malbec, with Cabernet Sauvignon often beside it in a blend; Napa leads with Cabernet.",
      "refs": [
       "mendoza.grapes",
       "napa-sonoma.grapes"
