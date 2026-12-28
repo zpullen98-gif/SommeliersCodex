@@ -370,7 +370,7 @@ const MUTATIONS = [
   ['the layer left out of index.html', 'index.html', '<script src="js/codex89.js?v=1"></script>\n', '', 'index.html loads js/codex89.js', ['static']],
   ['the layer not in sw.js', 'sw.js', "  './js/codex89.js',\n", '', 'sw.js lists the layer', ['static']],
   ['a group file missing from sw.js ASSETS', 'sw.js', "  './js/flagships/champagne.js',\n", '', 'every group file in sw.js ASSETS', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v156';", "const CACHE = 'codex-v155';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v157';", "const CACHE = 'codex-v155';", 'sw.js CACHE moved', ['static']],
   ['a dash in the layer', L, "  loading: 'Loading',", "  loading: 'Loading " + String.fromCharCode(0x2014) + "',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BF_FILE, '/* The split (codex89, Weight).', '/* The split ' + String.fromCharCode(45, 45) + ' codex89, Weight.', 'no dash', ['static']],

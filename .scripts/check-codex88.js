@@ -339,7 +339,7 @@ const MUTATIONS = [
   ['the courses left out of index.html', 'index.html', '<script src="js/data-class-courses.js?v=1"></script>\n', '', 'index.html loads js/data-class-courses.js', ['static']],
   ['the layer not in sw.js', 'sw.js', "  './js/codex88.js',\n", '', 'sw.js lists the layer', ['static']],
   ['the courses not in sw.js', 'sw.js', "  './js/data-class-courses.js',\n", '', 'sw.js lists the layer', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v156';", "const CACHE = 'codex-v154';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v157';", "const CACHE = 'codex-v154';", 'sw.js CACHE moved', ['static']],
   ['a dash in the layer', L, "  pageH: 'The Wine class',", "  pageH: 'The " + String.fromCharCode(0x2014) + " Wine class',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BC, '/* build-class-courses: the three', '/* build-class-courses ' + String.fromCharCode(45, 45) + ' the three', 'no dash', ['static']],
