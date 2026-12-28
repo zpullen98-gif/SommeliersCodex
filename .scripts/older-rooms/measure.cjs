@@ -25,8 +25,9 @@ function cover(fields, hay) {
   const ws = [];
   fields.forEach((f) => words(f).forEach((w) => ws.push(w)));
   const h = ' ' + fold(hay) + ' ';
-  const missing = ws.filter((w) => h.indexOf(' ' + w + ' ') < 0 && h.indexOf(' ' + w) < 0);
-  return { n: ws.length, missing, cover: ws.length ? (ws.length - missing.length) / ws.length : 1 };
+  const found = (w) => h.indexOf(' ' + w) >= 0;
+  const missing = ws.filter((w) => !found(w)), held = ws.filter(found);
+  return { n: ws.length, missing, cover: ws.length ? held.length / ws.length : 1 };
 }
 
 async function measure(page) {
