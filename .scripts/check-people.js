@@ -6,7 +6,7 @@
    both from there and keeps no copy of either.
 
    Every served Codex body is read string by string: the Library's producers, the four question banks (Introductory,
-   Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships, the CMS
+   Certified, Advanced and Master), the regions, the grape table, the Champagne houses, the flagships (read whole since codex89, the boot file and its group files through .scripts/flagships/rejoin.cjs), the CMS
    questions, the vintage table (codex78), the verticals (codex79), the list drills (codex80), the ladders (codex81), the grape tiers (codex83), the guest questions (codex84), the compare pairs (codex85) and the rules that moved (codex86). A body fails on a living person named (WorldTable's list where living and not a house's name, the
    flagship and Champagne lists the Codex keeps, and .scripts/people-codex.json for the names only the Codex carries),
    unless the name is a house's own (a Library producer, a flagship producer or wine, a Champagne house, or a name
@@ -30,7 +30,8 @@ const BODIES = [
   ['regions', 'js/data-regions.js', 'REGIONS'],
   ['grapes', 'js/data-grapes-table.js', 'GRAPE_TABLE'],
   ['champagne', 'js/data-champagne.js', 'CHAMPAGNE_HOUSES'],
-  ['flagships', 'js/data-flagships.js', 'FLAGSHIPS'],
+  /* the flagships read whole (codex89): the boot file and every group file under js/flagships/, through the rejoin */
+  ['flagships', 'js/data-flagships.js', 'FLAGSHIPS', 'js/flagships/'],
   ['cms', 'js/data-cms.js', 'CMS'],
   ['primers', 'js/data-primers.js', 'PRIMERS'],
   ['intro primers', 'js/data-primers-intro.js', 'INTRO_PRIMERS'],
@@ -101,7 +102,7 @@ async function lists(over) {
   const people = JSON.parse(read.call(null, '.scripts/people-codex.json'));
   const wtPeople = JSON.parse(fs.readFileSync(path.join(wt, 'tools', 'house', 'people.json'), 'utf8')).people;
   const fl = JSON.parse(read('.scripts/flagships/people.json')).names, ch = JSON.parse(read('.scripts/champagne/people.json')).names;
-  const W = KV(read('js/data-producers.js'), 'WINE_PRODUCERS'), F = KV(read('js/data-flagships.js'), 'FLAGSHIPS'), C = KV(read('js/data-champagne.js'), 'CHAMPAGNE_HOUSES');
+  const W = KV(read('js/data-producers.js'), 'WINE_PRODUCERS'), F = whole({ read }).FLAGSHIPS, C = KV(read('js/data-champagne.js'), 'CHAMPAGNE_HOUSES');
   const houses = [].concat(W.map((w) => w.p), [].concat.apply([], W.map((w) => (w.wines || []).map((x) => x.n))), Object.keys(F).map((k) => F[k].producer), Object.keys(F).map((k) => F[k].wine && F[k].wine.name), [].concat.apply([], Object.keys(F).map((k) => (F[k].others || []).map((o) => o.name))), C.houses.map((h) => h.house)).filter(Boolean).map(fold);
   const houseNamed = new Set(wtPeople.filter((p) => p.houseName).map((p) => fold(p.name)));
   const all = new Set([].concat(wtPeople.filter((p) => p.living && !p.houseName).map((p) => p.name), people.people.map((p) => p.name), fl, ch).map(fold));
@@ -113,8 +114,10 @@ async function lists(over) {
   return { praiseFaults: lint.praiseFaults, words: lint.PRAISE_WORDS, re, living, read, bodies, gate, lint };
 }
 
+const RJ = require(path.join(__dirname, 'flagships', 'rejoin.cjs'));
+const whole = (L) => RJ.load(path.join(root, 'js'), (rel) => { try { return L.read(rel); } catch (e) { return null; } });
 function findings(L, body, file, name) {
-  const data = KV(L.read(file), name);
+  const data = name === 'FLAGSHIPS' ? whole(L).FLAGSHIPS : KV(L.read(file), name);
   const strings = []; walk(data, body, strings);
   const praise = [], people = [];
   for (const [p, t] of strings) {
@@ -190,6 +193,8 @@ const MUTATIONS = [
   ['a living person in a Champagne house', 'js/data-champagne.js', '"house":"', '"note2":"as Olivier Krug says","house":"', 'the champagne name no living', ['data']],
   ['a judging word in a flagship', 'js/data-flagships.js', '"producer":"', '"note2":"an iconic wine","producer":"', 'the flagships carry no judging', ['data']],
   ['a living person in a flagship', 'js/data-flagships.js', '"producer":"', '"note2":"Jean-Baptiste Lecaillon makes it","producer":"', 'the flagships name no living', ['data']],
+  ['a living person in a flagship\'s story, in its group file', 'js/flagships/champagne.js', '"story":"', '"story":"Jean-Baptiste Lecaillon makes it. ', 'the flagships name no living', ['data']],
+  ['a judging word in a flagship\'s traps, in its group file', 'js/flagships/burgundy-nuits.js', '"traps":["', '"traps":["An iconic wine. ', 'the flagships carry no judging', ['data']],
   ['a judging word in a CMS question', 'js/data-cms.js', '"exp": "Each day', '"exp": "The finest site. Each day', 'the cms carry no judging', ['data']],
   ['a living person in a CMS question', 'js/data-cms.js', '"exp": "Each day', '"exp": "Michel Rolland says so. Each day', 'the cms name no living', ['data']],
   ['a retired Master question dealt again', 'js/data-master.js', 'var MASTER_QUESTIONS=[', 'var MASTER_QUESTIONS=[{"id":"m-web6mt5j","cat":"x","q":"x","sa":1,"accept":["x"],"ans":"x","exp":"x"},', 'the retired master', ['data']],

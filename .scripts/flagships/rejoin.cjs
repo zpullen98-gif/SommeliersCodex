@@ -8,7 +8,7 @@
    merge(boot, long, split): one record whole, its fields in the shipped order (split.order, and split.wine for the
    wine), each from the boot record where it stands there, else from the long one.
    load(jsDir, over): runs the boot file and every group file it names in a sandbox (over maps a path under the Codex
-   root to a scratch text) and returns { FLAGSHIPS (whole), BOOT, LONG, GROUPS, META, SPLIT, missing }.
+   root to a scratch text, or is a function giving a file's text by that path, null when it is missing) and returns { FLAGSHIPS (whole), BOOT, LONG, GROUPS, META, SPLIT, missing }.
    sha(o): sha256 of JSON.stringify(o).
    WHOLE_SHA: the sha of FLAGSHIPS as master held it at 223bd40, before the split, computed from that file; the build
    and the gate prove the rejoined whole against it. A later edition that changes a record's text moves it on purpose. */
@@ -42,7 +42,7 @@ function sha(o) { return crypto.createHash('sha256').update(JSON.stringify(o)).d
 function load(jsDir, over) {
   const root = path.resolve(jsDir, '..');
   const o = over || {};
-  const text = (rel) => own(o, rel) ? o[rel] : (fs.existsSync(path.join(root, rel)) ? fs.readFileSync(path.join(root, rel), 'utf8') : null);
+  const text = typeof over === 'function' ? over : (rel) => own(o, rel) ? o[rel] : (fs.existsSync(path.join(root, rel)) ? fs.readFileSync(path.join(root, rel), 'utf8') : null);
   const ctx = {};
   vm.createContext(ctx);
   const bootRel = path.relative(root, path.join(jsDir, 'data-flagships.js')).split(path.sep).join('/');

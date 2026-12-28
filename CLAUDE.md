@@ -109,6 +109,30 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## Weight: the flagships split (codex89, 28 December 2026)
+
+The review's Wave 8, its engineering half (engineering-03 and 04). Nothing the owner sees changes: every flagship's
+content, ids and addresses are as they were. `.scripts/flagships/build-flagships.cjs` now writes
+`js/data-flagships.js` as a boot file (about 1.1 MB, was 4.0 MB): `FLAGSHIPS` with each record's boot fields only
+(id, key, group, region, producer, producerId, place, the wine's name and appellation, the two cards and the two
+questions), `FLAGSHIP_GROUPS`, `FLAGSHIP_META` and `FLAGSHIP_SPLIT` (the shipped order of the fields and each group
+file with a stamp). The rest of each record (say, founded, the wine in full, table, story, others, traps, sources)
+stands in `js/flagships/<group>.js`, one file a group, setting `FLAGSHIP_LONG[group]`. The measure of which reader
+needs which field is `.scripts/flagships/SPLIT.md`; cards and questions stay at boot because the due counts, decks,
+drills and the engine's qidAudit, findByKey and srsRecord read them at once. `--check` holds every file to the build;
+the rejoin (`.scripts/flagships/rejoin.cjs`, `WHOLE_SHA`) proves boot and group files together are the whole master
+held at 223bd40, key for key. Every tool that reads the flagships' text (check-people, the gates) reads them through
+the rejoin, never the boot file alone.
+
+`js/codex89.js` is loaded after codex88 and before boot (`?v=1`; the data is `?v=7`); the worker is `codex-v156`.
+`v89Long(group)` loads a group once by a script tag and makes its records whole in `FLAGSHIPS` (`v89Whole(id)`); a
+house page and a group page (the views `flagship` and `flaggroup`, the only published draws of a long field) wait
+for their group with a Loading line and then draw unchanged; a failure says "Could not load; try again" with a
+retry. `v89Settle()` folds groups whose files a sandbox has already run. Every shown string is in `V89_WORDS`.
+The worker installs `ASSETS` (now with the 137 group files and codex89) with `cache: 'no-cache'` in batches of six,
+writes nothing until every answer is in and ok, and fails the install otherwise, so no half cache is kept. Its gate
+is `.scripts/check-codex89.js`.
+
 ## The Wine class (codex88, 27 December 2026)
 
 The review's wave 7k. The 38 Wine class must knows of the Brennan's pack (the owner's three class sheets of 15
