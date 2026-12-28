@@ -49,7 +49,9 @@ const BODIES = [
   ['compare pairs', 'js/data-compare-pairs.js', 'COMPARE_PAIRS'],
   ['rules that moved', 'js/data-rules-moved.js', 'RULES_MOVED'],
   ['champagne districts', 'js/data-champagne-districts.js', 'CHAMPAGNE_DISTRICTS'],
-  ['class courses', 'js/data-class-courses.js', 'CLASS_COURSES']
+  ['class courses', 'js/data-class-courses.js', 'CLASS_COURSES'],
+  /* the typed founding facts of the house's producers (codex90), built by .scripts/founding/build-founding.cjs */
+  ['founding', 'js/data-founding.js', 'FOUNDING']
 ];
 /* The house pack and the bottle list, every string WorldTable's bodies read (the producer histories and the house
    history among them, as the Codex house producer page draws them), from the shared folder the Codex reads. */
@@ -174,7 +176,16 @@ async function run(over) {
   return out;
 }
 
+/* a judging word and a living person for the founding's mutations, read from the build's word list and the
+   flagships' people list rather than written here */
+const PRAISE0 = (/\(([a-z]+)\|/.exec(fs.readFileSync(path.join(__dirname, 'founding', 'build-founding.cjs'), 'utf8').split('const WORDS = ')[1] || '') || [])[1] || 'x';
+const LIVING0 = (function () {
+  const prod = fs.readFileSync(path.join(root, 'js', 'data-producers.js'), 'utf8');
+  return (JSON.parse(fs.readFileSync(path.join(__dirname, 'flagships', 'people.json'), 'utf8')).names || []).filter((n) => / /.test(n) && prod.indexOf(n) < 0)[0] || 'x';
+})();
 const MUTATIONS = [
+  ['a judging word in a founding fact', 'js/data-founding.js', '"note":"The year of the first sale of wine."', '"note":"The year of the first sale of wine, the ' + PRAISE0 + ' house."', 'the founding carry no judging', ['data']],
+  ['a living person in a founding fact', 'js/data-founding.js', '"foundedBy":"the Jadot family"', '"foundedBy":"' + LIVING0 + '"', 'the founding name no living', ['data']],
   ['a judging word in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'the finest Barsac'", 'the producers carry no judging', ['data']],
   ['a living person in a producer', 'js/data-producers.js', "p: 'Château Coutet'", "p: 'Château Coutet', why2: 'made by Christian Moueix'", 'the producers name no living', ['data']],
   ['a judging word in an Intro question', 'js/data-intro.js', 'var INTRO_QUESTIONS=[', 'var INTRO_QUESTIONS=[{"id":"i-x","cat":"x","q":"Which is the most celebrated site?","opts":["a","b"],"a":0,"exp":"x"},', 'the intro carry no judging', ['data']],
