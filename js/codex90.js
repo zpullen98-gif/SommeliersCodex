@@ -66,11 +66,12 @@ var V90_ROOMS = [
 /* the views a door to a folded room is taken off */
 var V90_MAIN = ['home', 'library', 'more', 'worldmap', 'brennans', 'cms', 'grapes'];
 var V90_DOORS = ['[data-go="terroir"]', '[data-go="oldproducers"]', '#m-terroir'];
-/* exact replacements of shown strings held in published layers: [global, old, new] */
+/* exact replacements of shown strings held in published layers: [holder, old, new]. {who} in an old string stands
+   for a living person's name (capitalised words, joined by and), matched and never written here. */
 var V90_VOICE = [
   ['V39_WORDS', 'Faults, glassware, bottle sizes, temperatures, decanting, aperitifs, digestifs, spirits and the classic cocktails', 'Faults, glassware, bottle sizes, temperatures, decanting, aperitifs, digestifs, spirits and the cocktails'],
   ['CMP_SECTIONS', 'The famous rocks and everything that grows best in them', 'The rocks and everything that grows in them'],
-  ['VIDEOS', 'Konstantin Baum\'s format shows honest reasoning, including wrong turns.', 'The format shows honest reasoning, including wrong turns.'],
+  ['VIDEOS', '{who}\'s format shows honest reasoning, including wrong turns.', 'The format shows honest reasoning, including wrong turns.'],
   ['VIDEOS', 'See riddling, disgorgement, and dosage instead of memorizing them.', 'See riddling, disgorgement, and dosage instead of memorising them.'],
   ['VIDEOS', 'Muscadet and sur lie aging', 'Muscadet and sur lie ageing'],
   ['VIDEOS', 'Rioja\'s aging categories', 'Rioja\'s ageing categories'],
@@ -80,7 +81,7 @@ var V90_VOICE = [
   ['VIDEOS', 'Bag, number, randomize: how to practice honestly solo or with friends.', 'Bag, number, randomise: how to practise honestly solo or with friends.'],
   ['VIDEOS', 'Classic blind-tasting traps', 'Blind-tasting traps'],
   ['VIDEOS', 'Watch the Nebbiolo comparison come alive: pale color, firm tannin, tomato leaf.', 'Watch the Nebbiolo comparison come alive: pale colour, firm tannin, tomato leaf.'],
-  ['vidView', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, Jancis Robinson and Konstantin Baum MW for regions and tasting. Search their names alongside any topic above.', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, and two Masters of Wine for regions and tasting. Search the channels alongside any topic above.']
+  ['vidView', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, {who} for regions and tasting. Search their names alongside any topic above.', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, and two Masters of Wine for regions and tasting. Search the channels\' names alongside any topic above.']
 ];
 
 function v90W(key, vars) {
@@ -366,21 +367,19 @@ if (typeof v67RowHtml === 'function') {
 
 /* =========== 5. the Library's voice =========== */
 
-function v90Swap(o, from, to, depth) {
-  var n = 0;
-  if (!o || typeof o !== 'object' || depth > 6) return 0;
-  Object.keys(o).forEach(function (k) {
-    if (o[k] === from) { o[k] = to; n++; }
-    else if (o[k] && typeof o[k] === 'object') n += v90Swap(o[k], from, to, depth + 1);
-  });
-  return n;
+var V90_WHO = '[A-Z][A-Za-z\\u00c0-\\u024f.]*(?: (?:and )?[A-Z][A-Za-z\\u00c0-\\u024f.]*){1,6}';
+function v90Pattern(old) {
+  var parts = String(old).split('{who}').map(function (p) { return p.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); });
+  return new RegExp('^' + parts.join(V90_WHO) + '$');
 }
-/* each change applied only where its old string stands exactly once */
-function v90Count(o, s, depth) {
-  var n = 0;
-  if (!o || typeof o !== 'object' || depth > 6) return 0;
-  Object.keys(o).forEach(function (k) { if (o[k] === s) n++; else if (o[k] && typeof o[k] === 'object') n += v90Count(o[k], s, depth + 1); });
-  return n;
+/* every string under a holder that the old string matches, with where it stands */
+function v90Hits(o, re, depth, out) {
+  if (!o || typeof o !== 'object' || depth > 6) return out;
+  Object.keys(o).forEach(function (k) {
+    if (typeof o[k] === 'string' && re.test(o[k])) out.push([o, k]);
+    else if (o[k] && typeof o[k] === 'object') v90Hits(o[k], re, depth + 1, out);
+  });
+  return out;
 }
 (function () {
   var holders = {};
@@ -389,8 +388,8 @@ function v90Count(o, s, depth) {
   try { if (typeof VIDEOS !== 'undefined') holders.VIDEOS = VIDEOS; } catch (e) { }
   V90_VOICE.forEach(function (c) {
     if (c[0] === 'vidView') return;
-    var o = holders[c[0]];
-    if (o && v90Count(o, c[1], 0) === 1 && v90Swap(o, c[1], c[2], 0) === 1) V90.voiced.push(c[1]);
+    var hits = holders[c[0]] ? v90Hits(holders[c[0]], v90Pattern(c[1]), 0, []) : [];
+    if (hits.length === 1) { V90.voiced.push({ was: hits[0][0][hits[0][1]], now: c[2] }); hits[0][0][hits[0][1]] = c[2]; }
     else V90.missed.push(c[1]);
   });
 })();
@@ -402,8 +401,12 @@ if (typeof vidView === 'function') {
     try {
       V90_VOICE.forEach(function (c) {
         if (c[0] !== 'vidView' || !v || typeof v.querySelectorAll !== 'function') return;
-        var hit = Array.prototype.filter.call(v.querySelectorAll('.fmtnote'), function (n) { return n.textContent === c[1]; });
-        if (hit.length === 1) { hit[0].textContent = c[2]; if (V90.voiced.indexOf(c[1]) < 0) V90.voiced.push(c[1]); }
+        var re = v90Pattern(c[1]);
+        var hit = Array.prototype.filter.call(v.querySelectorAll('.fmtnote'), function (n) { return re.test(n.textContent); });
+        if (hit.length !== 1) return;
+        var was = hit[0].textContent;
+        hit[0].textContent = c[2];
+        if (!V90.voiced.some(function (x) { return x.now === c[2]; })) V90.voiced.push({ was: was, now: c[2] });
       });
     } catch (e) { }
     return v;
