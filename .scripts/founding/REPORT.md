@@ -24,3 +24,37 @@ Veuve Fourny (vines 1856, Champagne 1930), Dom Pérignon (first vintage), Seloss
 
 Most outside pages were fetched and the year found in their text. A few refuse automated reading
 (Inniskillin, Paul Hobbs, Piedrasassi, Bellegrave, Fèlsina); those rest on the search tool's account of the page.
+
+# Founding facts, part B (house producers 102 to 202)
+
+research/05.json to 08.json cover the second half, so no producer is pending.
+
+## Left empty because records or outside sources differ
+
+- Biondi Santi: outside pages give 1825, 1840 or 1865.
+- Opus One: the partnership is dated 1978, the pack dates the first vintage 1979.
+- Domaine Henri Gouges: 1919, 1920 (the estate's page) or 1925 (the library).
+- Domaine Tollot-Beaut: 1880 or the late 1880s.
+- André Perret: took over in 1982 or 1985.
+- Raúl Pérez: 2003 or 2005.
+- Domaine Raspail-Ay: 1850 or 1854.
+- Domaine Roulot: 1830 or about 1930.
+- Gainey: 1962 (the land) or 1984 (the winery).
+- Sandhi: 2009, 2010 or 2011.
+- Pommery: 1836 or the library's 1858.
+- Domaine des Baumard: the library holds 1955, outside pages 1634.
+- Domaine Leflaive: family roots 1717, the modern estate about 1905 to 1930.
+- Marcel Lapierre: 1909 or 1920.
+- Domaine de Durban: bought by the Leydiers in 1960, 1967 or 1969.
+
+## Year used, with a variant noted
+
+Bartolo Mascarello 1919 (some 1918), Coche-Dury 1923 (some 1920), Ridge 1962 (Decanter 1959),
+Ridgeview 1995 (Decanter 1994), Pierre Sparr 1680 (one guide 1634), Ken Wright 1994 (one listing 1993).
+
+## Not settled or thin
+
+- Famille Durand: the estate is not identified, so the record is empty.
+- No founding year found: the rest of the empty years (for example Masseto, Mas de Valériole, C.H. Berres, Chapel Down).
+- Several outside pages refuse automated reading (Wikipedia was rate limited); those rest on the search tool's account.
+  Single readable confirmation of the year: Frog's Leap, Kosta Browne, Broadbent, La Cigarrera, Paul Pillot, Dr. Hermann, Stein.
