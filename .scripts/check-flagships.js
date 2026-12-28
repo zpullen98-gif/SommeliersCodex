@@ -54,7 +54,7 @@
  *      (and V58_WORDS in the strictest voice); this gate dash free
  *
  *   node .scripts/check-flagships.js [jsDir] [--partial]               every check above
- *   node .scripts/check-flagships.js [jsDir] [--partial] --mutations   then seeds 43 faults in a scratch copy (29 with
+ *   node .scripts/check-flagships.js [jsDir] [--partial] --mutations   then seeds 44 faults in a scratch copy (29 with
  *                                                                       --partial, where no count, no grape, no
  *                                                                       house and no built set is pinned; a group of
  *                                                                       an unbuilt batch is not run once every batch
@@ -105,6 +105,7 @@ for (const f of [ENGINE, UI_FILE, PACK_FILE]) {
 }
 const CH = require(path.join(__dirname, 'cms', 'chain.cjs'));
 const S = require(path.join(__dirname, 'flagships', 'schema.cjs'));
+const RJ = require(path.join(__dirname, 'flagships', 'rejoin.cjs'));
 const BUILD_FILE = path.resolve(process.env.FLAGSHIPS_BUILD || path.join(__dirname, 'flagships', 'build-flagships.cjs'));
 const BF = require(BUILD_FILE);
 const GATES = path.resolve(process.env.FLAGSHIPS_GATES || __dirname);
@@ -362,6 +363,13 @@ async function bootDevice(opts) {
     try { vm.runInContext(fs.readFileSync(path.join(JS, f), 'utf8'), D.ctx, { filename: f }); }
     catch (e) { console.error('check-flagships: js/' + f + ' failed to load: ' + e.message); process.exit(1); }
   }
+  /* codex89: the long fields of every group run as the page's loader would run them, and folded whole */
+  const LONG_DIR = path.join(JS, 'flagships');
+  if (fs.existsSync(LONG_DIR)) fs.readdirSync(LONG_DIR).filter((x) => /\.js$/.test(x)).sort().forEach((x) => {
+    try { vm.runInContext(fs.readFileSync(path.join(LONG_DIR, x), 'utf8'), D.ctx, { filename: 'flagships/' + x }); }
+    catch (e) { console.error('check-flagships: js/flagships/' + x + ' failed to load: ' + e.message); process.exit(1); }
+  });
+  try { D.G('typeof v89Settle === "function" ? v89Settle() : 0'); } catch (e) { }
   try { await D.G('typeof V27_LAST !== "undefined" ? V27_LAST : null'); } catch (e) { }
   try { await D.G('typeof V27_BOOT_PACK !== "undefined" ? V27_BOOT_PACK : null'); } catch (e) { }
   await tick(30);
@@ -460,8 +468,19 @@ function buildNow(groups) {
   return b;
 }
 
+/* codex89: the group files the build writes beside the data, each against its file under js/flagships/ */
+function longStale(b) {
+  return (b.files || []).map((f) => 'flagships/' + path.basename(f.file)).filter((rel, i) => {
+    const p = path.join(JS, rel);
+    return !fs.existsSync(p) || fs.readFileSync(p, 'utf8') !== b.files[i].text;
+  });
+}
 async function main() {
   const TEXT = fs.readFileSync(path.join(JS, 'data-flagships.js'), 'utf8');
+  /* the records and groups as the whole file held them before codex89 split it, one line each, from the rejoin */
+  const lineOf = (v) => JSON.stringify(v).split(String.fromCharCode(0x2028)).join('\\u2028').split(String.fromCharCode(0x2029)).join('\\u2029');
+  const RJW = RJ.load(JS);
+  const WHOLE_TEXT = Object.keys(RJW.FLAGSHIPS).map((id) => JSON.stringify(id) + ': ' + lineOf(RJW.FLAGSHIPS[id])).join(',\n') + '\n' + (RJW.GROUPS || []).map(lineOf).join(',\n') + '\n';
   const D = await bootDevice();
   console.log('check-flagships: ' + FILES.length + ' scripts from ' + path.join(ROOT, 'index.html') + ', codex58 at ' + (FILES.indexOf('codex58.js') + 1) + (PARTIAL ? ', the data held as a partial build' : ''));
   let DATA = {}, GROUPS = [], META = {}, IDS = [], REC = [], WORDS = {};
@@ -553,7 +572,7 @@ async function main() {
     });
     check('every shipped record through schema.cjs (' + REC.length + ' records, the minted ids taken off)', REC.length > 0 && schemaBad.length === 0, few(schemaBad, 4));
     const built = buildNow(GROUPS.map((g) => g.key));
-    check('the data is the build: js/data-flagships.js equals the ' + (PARTIAL ? 'partial build of the ' + GROUPS.length + ' groups it holds' : 'whole build of the ' + BUILT_GROUPS.length + ' fragments of the built set ' + BUILT_KEY) + ', byte for byte', built.problems.length === 0 && built.text === TEXT, built.problems.length ? few(built.problems, 3) : 'the file differs from the build (' + TEXT.length + ' against ' + String(built.text).length + ' bytes)');
+    check('the data is the build: js/data-flagships.js and its group files (codex89) equal the ' + (PARTIAL ? 'partial build of the ' + GROUPS.length + ' groups it holds' : 'whole build of the ' + BUILT_GROUPS.length + ' fragments of the built set ' + BUILT_KEY) + ', byte for byte', built.problems.length === 0 && built.text === TEXT && longStale(built).length === 0, built.problems.length ? few(built.problems, 3) : 'the file differs from the build (' + TEXT.length + ' against ' + String(built.text).length + ' bytes)');
     const KEYS = BF.readKeys(KEYS_FILE);
     const idsBad = [];
     const seen = {};
@@ -597,7 +616,7 @@ async function main() {
     const pubBad = [];
     Object.keys(PUBLISHED).forEach((b) => {
       if (BUILT.indexOf(b) < 0) { pubBad.push('batch ' + b + ' is published, and plan.built (' + BUILT_KEY + ') does not name it'); return; }
-      const pr = setPrints(TEXT, KEYS, b);
+      const pr = setPrints(WHOLE_TEXT, KEYS, b);
       if (pr.keys !== PUBLISHED[b].keys) pubBad.push('batch ' + b + ': its ' + pr.picks + ' picks\' entries of keys.v1.json are not as published (sha256 ' + pr.keys.slice(0, 12) + ' for ' + PUBLISHED[b].keys.slice(0, 12) + '): a frozen key renamed, dropped or edited');
       if (pr.missing.length && PARTIAL) note('batch ' + b + ' is not whole in this partial data (' + pr.missing.length + ' missing), so its records are not held to their published print');
       else if (pr.records !== PUBLISHED[b].records) pubBad.push('batch ' + b + ': its records and groups are not as published (sha256 ' + pr.records.slice(0, 12) + ' for ' + PUBLISHED[b].records.slice(0, 12) + (pr.missing.length ? '; missing ' + few(pr.missing, 3) : '') + '): only the integrator changes a published record, moving its line here and reporting it');
@@ -1095,16 +1114,15 @@ async function main() {
    Each mutation breaks one rule in a scratch copy of the shipped tree (index.html, sw.js, js/, every file copied, never
    linked) or, for the chain rule, of the gates; this gate, run on it, must fail, and fail by the check that names the
    rule. */
-function firstId(re) {
-  const t = fs.readFileSync(path.join(JS, 'data-flagships.js'), 'utf8');
+function firstId(re, file) {
+  const t = fs.readFileSync(path.join(JS, file || 'data-flagships.js'), 'utf8');
   const m = re.exec(t);
   return m ? m[1] : 'none';
 }
-/* the shipped data read again, as the device reads it */
+/* the shipped data read again, as the device reads it: since codex89 the boot file and its group files, rejoined */
 function shippedData() {
-  const ctx = {}; vm.createContext(ctx);
-  vm.runInContext(fs.readFileSync(path.join(JS, 'data-flagships.js'), 'utf8') + '\n;this.__d = { r: FLAGSHIPS, g: FLAGSHIP_GROUPS, m: FLAGSHIP_META };', ctx);
-  return JSON.parse(JSON.stringify(ctx.__d));
+  const w = RJ.load(JS);
+  return JSON.parse(JSON.stringify({ r: w.FLAGSHIPS, g: w.GROUPS, m: w.META }));
 }
 /* the data with one more line in a declaration: before the line that closes it (\n}; or \n];) */
 function addLines(text, closing, lines) {
@@ -1207,6 +1225,7 @@ function publishedRebuilt(dir, env) {
   const shownDir = path.relative(S.ROOT, frag);
   const as = (!shownDir.startsWith('..') && !path.isAbsolute(shownDir) ? shownDir : frag).split(path.sep).join('/');
   fs.writeFileSync(path.join(dir, 'js', 'data-flagships.js'), String(b.text).split(as).join('.scripts/flagships/fragments'));
+  (b.files || []).forEach((x) => fs.writeFileSync(path.join(dir, 'js', 'flagships', path.basename(x.file)), x.text));
   env.FLAGSHIPS_FRAGMENTS = frag;
   return '';
 }
@@ -1223,7 +1242,9 @@ function copyTree(from, to) {
 }
 function mutations() {
   const card = firstId(/"cards":\[\{"id":"(fl-[0-9a-z]{8})"/);
-  const table = firstId(/"table":"([^"]{20,60})/);
+  /* codex89: the line for the table stands in its group's file, the first group's */
+  const LONG1 = 'flagships/' + ((shippedData().g[0] || {}).key || 'none') + '.js';
+  const table = firstId(/"table":"([^"]{20,60})/, LONG1);
   const house = firstId(/"producer":"([^"]+)"/);
   const living = S.people().names.find((n) => S.nameWords(house).every((w) => fold(n).split(' ').indexOf(w) < 0)) || S.people().names[0];
   const wave = firstId(/"wave":(\d+)/);
@@ -1232,7 +1253,8 @@ function mutations() {
   const MUT = [
     ['the data file edited by hand', 'js/data-flagships.js', '"wave":' + wave, '"wave":9', 'the data is the build'],
     ['a card id moved in the data', 'js/data-flagships.js', '{"id":"' + card + '"', '{"id":"fl-00000000"', 'ids frozen against keys.v1.json'],
-    ['a living name in a table line', 'js/data-flagships.js', '"table":"' + table, '"table":"' + living + ' says ' + table, 'nobody living of people.json'],
+    ['a group file edited by hand', 'js/' + LONG1, '"table":"' + table, '"table":"' + table + ' ', 'the data is the build'],
+    ['a living name in a table line', 'js/' + LONG1, '"table":"' + table, '"table":"' + living + ' says ' + table, 'nobody living of people.json'],
     ['At the table set after the chips', 'js/codex58.js', "  var secs = v58Sections(r);\n", "  var secs = v58Sections(r);\n  html = html.replace(/<section class=\"v58-table\"[\\s\\S]*?<\\/section>/, '');\n", 'At the table first'],
     ['the story left out of a page', 'js/codex58.js', "    ['v58-s-story', v58W('storyChip'), v58P('v58-story', r.story), 'v58-storysec', v58W('storyH')],\n", '', 'the sections in their order'],
     ['a group card opening no house', 'js/codex58.js', 'class="v58-card-open" data-go="flagship" data-arg="\' + v58Esc(r.id) + \'"', 'class="v58-card-open" data-go="flagship" data-arg="\' + v58Esc(r.id + \'x\') + \'"', 'every group'],

@@ -247,11 +247,11 @@ async function run(over, parts, shots) {
       await go(P, { view: 'flaggroup', arg: 'champagne' });
       await P.evaluate(() => { if (typeof v58StartCards === 'function') v58StartCards('flagcards:champagne'); });
       await wait(P, 500);
-      const deck = await P.evaluate((fronts) => { const t = (document.querySelector('main') || document.body).innerText; return { view: S.view, front: fronts.some((f) => t.indexOf(f.slice(0, 30)) >= 0) }; }, krug ? R.GROUPS.find((g) => g.key === 'champagne').ids.map((id) => R.FLAGSHIPS[id].cards.map((c) => c.front)).flat() : []);
+      const deck = await P.evaluate((fronts) => { const t = (document.querySelector('main') || document.body).innerText; return { view: S.view, front: fronts.some((f) => t.indexOf(f.slice(0, 30)) >= 0) }; }, krug ? R.GROUPS.find((g) => g.key === 'champagne').ids.map((id) => (R.FLAGSHIPS[id].cards || []).map((c) => c.front)).flat() : []);
       await shot(P, 'deck-champagne');
       await P.evaluate(() => { if (typeof v58StartQuiz === 'function') v58StartQuiz('champagne'); });
       await wait(P, 500);
-      const drill = await P.evaluate((stems) => { const t = (document.querySelector('main') || document.body).innerText; return { view: S.view, stem: stems.some((s) => t.indexOf(s.slice(0, 30)) >= 0) }; }, krug ? R.GROUPS.find((g) => g.key === 'champagne').ids.map((id) => R.FLAGSHIPS[id].questions.map((q) => q.q)).flat() : []);
+      const drill = await P.evaluate((stems) => { const t = (document.querySelector('main') || document.body).innerText; return { view: S.view, stem: stems.some((s) => t.indexOf(s.slice(0, 30)) >= 0) }; }, krug ? R.GROUPS.find((g) => g.key === 'champagne').ids.map((id) => (R.FLAGSHIPS[id].questions || []).map((q) => q.q)).flat() : []);
       await shot(P, 'drill-champagne');
       const decks = await P.evaluate(() => ({ cards: typeof v58CardsOfGroup === 'function' ? v58CardsOfGroup('champagne').length : 0, qs: typeof v58QsOfGroup === 'function' ? v58QsOfGroup('champagne').length : 0, all: typeof v58CardBook === 'function' ? v58CardBook().list.length : 0 }));
       check('the decks and the drills draw from boot: Champagne\'s ten cards and ten questions, every flagship card in the book, a card and a question shown with the group file refused',
@@ -396,7 +396,7 @@ const MUTATIONS = [
   ['cards left out of the boot records', BOOT, '"cards":[', '"cardz":[', 'the decks and the drills draw from boot', ['page']],
   ['the page record not rejoined in order', L, '    if (v89Own(b, k)) out[k] = b[k];\n    else if (v89Own(l, k)) out[k] = l[k];', '    if (v89Own(l, k)) out[k] = l[k];\n    else if (v89Own(b, k)) out[k] = b[k];\n    if (k === \'sources\') out.extra = 1;', 'Krug\'s page whole after its group', ['page']],
   ['offline failing to open a flagship page', 'sw.js', "  './js/flagships/champagne.js',\n", '', 'offline after the install', ['offline']],
-  ['the stored level moved', L, 'function v89Long(group) {\n', "function v89Long(group) {\n  try { localStorage.setItem('codexLevel', localStorage.getItem('codexLevel') === 'master' ? 'intro' : 'master'); } catch (e) { }\n", 'over the walk the stored level never moved', ['page']],
+  ['the stored level moved', L, 'function v89Long(group) {\n', "function v89Long(group) {\n  try { localStorage.setItem('codexLevel', 'planted'); } catch (e) { }\n", 'over the walk the stored level never moved', ['page']],
   ['a page error', L, 'function v89Redraw() {', "setTimeout(function () { throw new Error('planted'); }, 0);\nfunction v89Redraw() {", 'no page error on the walk', ['page']]
 ];
 
