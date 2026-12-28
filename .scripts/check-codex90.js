@@ -172,7 +172,7 @@ async function run(over, parts, shots) {
   };
   const level = (page) => page.evaluate(() => ({ lv: activeLevel, stored: localStorage.getItem('codexLevel') }));
   const wide = (page) => page.evaluate(() => document.documentElement.scrollWidth);
-  let before0 = null, after0 = null;
+  let before0 = null, after0 = null, beforeCold = null;
   try {
     const A = await D.device(browser, { root, shared, over, errors });
     const P = A.page;
@@ -214,6 +214,20 @@ async function run(over, parts, shots) {
       }
       check('every old address opens its room whole: #/v/terroir with its 61 rows and #/v/oldproducers with its 75, each with "An older room, kept whole. Its newer home: ..." and a door that opens the newer home',
         !addr.terroir.bad && !addr.oldproducers.bad && addr.terroir.home === 'worldmap' && addr.oldproducers.home === 'producers', ok(addr));
+
+      /* a reload or bookmark of the two new addresses opens them, not Home */
+      const cold = {};
+      /* the level is read before the reloads, so a boot that tidies the stored level cannot hide a move made on the walk so far */
+      beforeCold = await level(P);
+      const base = P.url().split('#')[0];
+      for (const [h, key] of [['#/v/olderrooms', 'olderrooms'], ['#/v/oldproducers', 'oldproducers']]) {
+        await P.goto(base + h);
+        await P.reload();
+        await wait(P, 2500);
+        cold[key] = await P.evaluate(() => ({ view: S.view, hash: location.hash }));
+      }
+      check('a cold load of #/v/olderrooms and #/v/oldproducers opens each room, never Home',
+        cold.olderrooms.view === 'olderrooms' && cold.oldproducers.view === 'oldproducers', ok(cold));
 
       /* a door to each folded room planted on the main menus: gone after the draw */
       /* the published draw wrapped in the page, under codex90's own render wrapper, so the planted doors stand
@@ -322,7 +336,7 @@ async function run(over, parts, shots) {
   } finally {
     await browser.close();
   }
-  check('over the walk the stored level never moved', before0 && after0 && after0.stored === before0.stored && after0.lv === before0.lv, ok({ before0, after0 }));
+  check('over the walk the stored level never moved', before0 && after0 && after0.stored === before0.stored && after0.lv === before0.lv && (!beforeCold || (beforeCold.stored === before0.stored && beforeCold.lv === before0.lv)), ok({ before0, beforeCold, after0 }));
   check('no page error on the walk', errors.length === 0, errors.slice(0, 3).join(' | '));
   return results;
 }
@@ -350,6 +364,7 @@ const MUTATIONS = [
   ['a voice change that drops a fact', L, "'The rocks and everything that grows in them'", "'The rocks'", 'every voice change keeps its facts', ['data']],
   ['a voice change not applied to reference.js', 'js/reference.js', 'Sherry-kissed, vinous, polarising', 'Sherry-kissed, vinous, polarizing', 'every voice change keeps its facts', ['data']],
   ['the Older rooms door missing from More', L, "if (typeof v32MoreHtml === 'function') {", "if (false && typeof v32MoreHtml === 'function') {", 'the Older rooms door in More', ['page']],
+  ['the cold address block dropped', L, "/* =========== the cold address =========== */", "/* =========== the cold address =========== */\nif (false)", 'a cold load of #/v/olderrooms', ['page']],
   ['an old address not opening', L, "V32_PARENT.olderrooms = 'more'; V32_PARENT.oldproducers = 'olderrooms';", "V32_PARENT.olderrooms = 'more';", 'every old address opens its room whole', ['page']],
   ['an older room without its line', L, "  refView = function () { return v90Mark(_v90RefView.apply(this, arguments), 'terroir'); };", '  refView = function () { return _v90RefView.apply(this, arguments); };', 'every old address opens its room whole', ['page']],
   ['a folded door still on a main menu', L, "var V90_DOORS = ['[data-go=\"terroir\"]', '[data-go=\"oldproducers\"]', '#m-terroir'];", "var V90_DOORS = ['#m-terroir'];", 'no folded door on a main menu', ['page']],

@@ -81,7 +81,7 @@ var V90_VOICE = [
   ['VIDEOS', 'Bag, number, randomize: how to practice honestly solo or with friends.', 'Bag, number, randomise: how to practise honestly solo or with friends.'],
   ['VIDEOS', 'Classic blind-tasting traps', 'Blind-tasting traps'],
   ['VIDEOS', 'Watch the Nebbiolo comparison come alive: pale color, firm tannin, tomato leaf.', 'Watch the Nebbiolo comparison come alive: pale colour, firm tannin, tomato leaf.'],
-  ['vidView', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, {who} for regions and tasting. Search their names alongside any topic above.', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, and two Masters of Wine for regions and tasting. Search the channels\' names alongside any topic above.']
+  ['vidView', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, {who} for regions and tasting. Search their names alongside any topic above.', 'The panel\'s standing channel picks: GuildSomm for service and theory, Wine Folly for visual fundamentals, and two Masters of Wine for regions and tasting. Search GuildSomm and Wine Folly by their names alongside any topic above.']
 ];
 
 function v90W(key, vars) {
@@ -443,4 +443,21 @@ if (typeof vidView === 'function') {
     '.wrap .v90-src a{overflow-wrap:anywhere}'
   ].join('\n');
   (document.head || document.documentElement).appendChild(css);
+})();
+
+/* =========== the cold address =========== */
+
+/* A reload or bookmark of #/v/olderrooms or #/v/oldproducers: codex32 read the address before this layer
+   registered its views, so it is read again here, once, and the first render replaces (codex56's way). This block
+   stays last. */
+(function () {
+  try {
+    if (typeof V32 === 'undefined' || !V32 || V32.moved || typeof v32Parse !== 'function' || typeof v32Apply !== 'function') return;
+    var hash = (typeof V32.initialHash === 'string' && V32.initialHash) ? V32.initialHash : String((typeof location !== 'undefined' && location && location.hash) || '');
+    if (!/^#\/v\/(olderrooms|oldproducers)(\/|$)/.test(hash)) return;
+    var r = v32Parse(hash);
+    if (!r) return;
+    v32Apply(r, typeof v32CurState === 'function' ? v32CurState() : null);
+    V32.pend = 'replace';
+  } catch (e) { }
 })();
