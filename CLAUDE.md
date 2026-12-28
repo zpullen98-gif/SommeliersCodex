@@ -109,6 +109,30 @@ pack and the list are the Wave 6d edition (WorldTable fd8a46f, edition `2026-12-
   record; the WorldTable lint passes them, the flagship schema's stricter rule refuses "top", and a later pass may
   want each said as its fact. The accept lists still carry the old answers (people's names among them), as graders.
 
+## Older rooms: the old rows folded, the founding typed (codex90, 28 December 2026)
+
+The review's Wave 8, its content half. The owner's rule: nothing is deleted; a room that only repeats a newer one
+comes off the main menus and is kept whole under one Older rooms door in More, and every old address still opens
+it. `.scripts/older-rooms/MEASURE.md` (from `.scripts/older-rooms/measure.cjs`) measures each candidate by count:
+the Terroir Atlas (TERROIR, 61 rows, every one repeated by its region page and the map sheets' guides) and the old
+Producer Codex (PRODUCERS, 75 rows, every one matched in WINE_PRODUCERS) fold; `#/practise` (the Flashcards root,
+66 of its 70 doors nowhere else) and the map tables of js/data-maps.js (all read by `mapRegions`, the sheets hold
+the owner's drawn maps) stay. No data file loses a row; TERROIR and PRODUCERS stay loaded for their live readers.
+
+`js/codex90.js` is loaded after codex89 and before boot (`?v=1`), with `js/data-founding.js` (`FOUNDING`, by join
+key, built by `.scripts/founding/build-founding.cjs`, `--check --complete`) just before it; the worker is
+`codex-v157`. The Older rooms page is `#/v/olderrooms` (a row in More, `#v90-more-row`); the old Producer Codex
+opens whole at `#/v/oldproducers`, drawn by reference.js's own prodView (`_v16ProdView`); each folded room carries
+"An older room, kept whole. Its newer home: ..." with a door. After each draw of Home, the Library, More, the Atlas
+root and the bar's roots, a door to a folded room (`V90_DOORS`) is taken off the page; Find finds the rooms in an
+Older rooms group. The founding line, "Founded {year} by {foundedBy}, {place}" with each empty part left out and
+the note and sources folded beneath, stands on the house producer's page, the Producers index row and the flagship
+page; a print of the same year alone is replaced, a print that says more stays beside it, a print whose year
+differs stays and the line leaves its year out (the differences are listed in MEASURE.md). The Library's voice:
+published layers' shown strings are swapped once each by `V90_VOICE` (a selling word, an American spelling, a
+living person's name); js/reference.js is swept by `.scripts/older-rooms/voice.cjs` (`--check`). Every shown
+string is in `V90_WORDS`, `V90_ROOMS` or `V90_VOICE`. Its gate is `.scripts/check-codex90.js`.
+
 ## Weight: the flagships split (codex89, 28 December 2026)
 
 The review's Wave 8, its engineering half (engineering-03 and 04). Nothing the owner sees changes: every flagship's
