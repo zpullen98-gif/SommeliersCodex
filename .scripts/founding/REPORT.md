@@ -39,7 +39,7 @@ research/05.json to 08.json cover the second half, so no producer is pending.
 - Raúl Pérez: 2003 or 2005.
 - Domaine Raspail-Ay: 1850 or 1854.
 - Domaine Roulot: 1830 or about 1930.
-- Gainey: 1962 (the land) or 1984 (the winery).
+- Gainey: 1963 (the land) or 1984 (the vines).
 - Sandhi: 2009, 2010 or 2011.
 - Pommery: 1836 or the library's 1858.
 - Domaine des Baumard: the library holds 1955, outside pages 1634.
@@ -58,3 +58,10 @@ Ridgeview 1995 (Decanter 1994), Pierre Sparr 1680 (one guide 1634), Ken Wright 1
 - No founding year found: the rest of the empty years (for example Masseto, Mas de Valériole, C.H. Berres, Chapel Down).
 - Several outside pages refuse automated reading (Wikipedia was rate limited); those rest on the search tool's account.
   Single readable confirmation of the year: Frog's Leap, Kosta Browne, Broadbent, La Cigarrera, Paul Pillot, Dr. Hermann, Stein.
+
+## Check pass
+
+Sources were reopened for the roster spread, the listed disagreements and every person named as founder.
+All persons named as founders are long dead. Two changes: the Rare note no longer gives the year it became
+its own house (2018 by one outside account, 2019 by the Liberty Wines page), and the Gainey land year above reads 1963.
+Variant noted and the year kept: Inniskillin 1975 (one account dates the start to 1974).
