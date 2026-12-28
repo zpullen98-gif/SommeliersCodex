@@ -25,7 +25,7 @@ const KINDS = ['estate', 'house', 'grower', 'cooperative', 'négociant', 'compan
 /* the persons long dead a record may name; anyone else is told by family, company or cooperative */
 const LONG_DEAD = ['Florens-Louis Heidsieck', 'Claude Moët', 'Pol Roger', 'Jacob Schram', 'Jean-Jacques Koch',
   'Gaston Hochar', 'Alfred Tubbs', 'Charles-Camille Heidsieck', 'Philippe Clicquot', 'Christopher Rawson Penfold and Mary Penfold',
-  'Eugène-Aimé Salon'];
+  'Eugène-Aimé Salon', 'Joseph Krug', 'Giulio Ferrari', 'George Sandeman', 'Gustave Niebaum'];
 const GROUP = /^(the .*(family|families|brothers|cooperative|growers)|a (family|company|cooperative|group of .*)|[^,]* (family|families|cooperative))$/i;
 const DASH = /[\u2012-\u2015\u2212]|&[mn]dash;|(^|\s)-(\s|$)|--/;
 const WORDS = /(^|[^\p{L}])(best|finest|great|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|renowned|famous|lovely)(?![\p{L}])/iu;
