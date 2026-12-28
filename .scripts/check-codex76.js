@@ -33,12 +33,14 @@ const isPast = (x) => /^\s*Past /.test(String((x && x.section) || ''));
 const SERVED = {}; PACK.wines.filter((w) => !isPast(w)).forEach((w) => { SERVED[w.id] = w; });
 const KV = (x, k) => (x && x[k] && typeof x[k] === 'object' && !Array.isArray(x[k]) && 'value' in x[k]) ? x[k].value : (x ? x[k] : null);
 const fold = (s) => String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[\u2018\u2019'`]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
+const RJ = require(path.join(__dirname, 'flagships', 'rejoin.cjs'));
 const load = (text, name) => { const box = {}; new Function('box', text.replace(new RegExp('^var ' + name + ' ?=', 'm'), 'box.' + name + ' =') + '\n;return box;')(box); return box[name]; };
 const OLD = 'm-web6mt5j';
 const BUILDS = [
   ['champagne', 'champagne/build-champagne.cjs', ['js/data-champagne.js']],
   ['grapes', 'grapes/build-grapes.cjs', ['js/data-grapes-table.js']],
-  ['flagships', 'flagships/build-flagships.cjs', ['js/data-flagships.js']],
+  /* codex89: the flagships are a boot file and one file a group, every one of them served */
+  ['flagships', 'flagships/build-flagships.cjs', ['js/data-flagships.js'].concat(fs.existsSync(path.join(root, 'js', 'flagships')) ? fs.readdirSync(path.join(root, 'js', 'flagships')).filter((x) => /\.js$/.test(x)).sort().map((x) => 'js/flagships/' + x) : [])],
   ['join', 'build-join.cjs', ['js/data-join.js']]
 ];
 const BUILT = {};
@@ -133,7 +135,7 @@ async function run(over, parts, shots) {
       box.Q.length === 576 && !box.Q.some((q) => q.id === OLD) && Array.isArray(box.R) && box.R.some((q) => q.id === OLD && q.retired) && !!repl && repl.id !== OLD && !/ and /.test(repl.ans) && !/\bcult\b/i.test(repl.q),
       ok({ n: box.Q.length, inBank: box.Q.some((q) => q.id === OLD), kept: !!box.R, repl: repl && repl.id }));
     /* the say dictionary */
-    const CH = load(read('js/data-champagne.js'), 'CHAMPAGNE_HOUSES'), GT = load(read('js/data-grapes-table.js'), 'GRAPE_TABLE'), FL = load(read('js/data-flagships.js'), 'FLAGSHIPS'), GS = load(read('js/data-grid.js'), 'GRID_SAY');
+    const CH = load(read('js/data-champagne.js'), 'CHAMPAGNE_HOUSES'), GT = load(read('js/data-grapes-table.js'), 'GRAPE_TABLE'), FL = RJ.load(path.join(root, 'js'), (rel) => read(rel)).FLAGSHIPS, GS = load(read('js/data-grid.js'), 'GRID_SAY');
     const sp = sayProblems(CH, GT, FL, GS);
     check('the say respellings: every word of a Champagne house, a grape or a flagship the dictionary holds is respelled as it says (the Court\'s grid standing)', sp.read >= 10 && sp.out.length === 0, ok(sp));
     /* the grape alias */
@@ -329,7 +331,7 @@ const MUTATIONS = [
   ['the retired record dropped', 'js/data-master.js', 'var MASTER_RETIRED=[\n{"id":"' + OLD + '"', 'var MASTER_RETIRED=[\n{"id":"m-other"', 'the retired stem: ', ['data']],
   ['a say respelling against the dictionary', 'js/data-champagne.js', '"say":"sah-LOHN"', '"say":"sa-LON"', 'the say respellings', ['data']],
   ['the alias left out', 'js/data-grapes-table.js', '"lambrusco marani":"lambrusco",', '', 'the grape alias', ['data']],
-  ['a data file out of date with its build', 'js/data-flagships.js', '"say":"AY-gon MEW-ler, SHARTS-hof-bair-ger"', '"say":"AY-gon MUL-er, SHARTS-hof-bair-ger"', 'every data file is the build', ['data']],
+  ['a data file out of date with its build', 'js/flagships/mosel.js', '"say":"AY-gon MEW-ler, SHARTS-hof-bair-ger"', '"say":"AY-gon MUL-er, SHARTS-hof-bair-ger"', 'every data file is the build', ['data']],
   ['the note shown as the guest\'s sentence', L, "  return '<p class=\"v76-guest\"><span class=\"v76-label\">' + v76Esc(v76W('guestH')) + '</span> ' + v76Esc(pl.guest) + '</p>'", "  return '<p class=\"v76-guest\"><span class=\"v76-label\">' + v76Esc(v76W('guestH')) + '</span> ' + v76Esc(pl.note) + '</p>'", 'the guest\'s sentence on the list', ['page']],
   ['the note open', L, "'<details class=\"v76-note\"><summary>'", "'<details open class=\"v76-note\"><summary>'", 'the guest\'s sentence on the list', ['page']],
   ['the assembled row drawn as a card', L, "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p></section>';", "    + '<p class=\"v76-asmline\">' + v76Esc(a.line) + '</p><button type=\"button\" class=\"btn small gold\" data-v29=\"card\">Open the full card</button></section>';", 'the assembled line: on every row', ['page']],

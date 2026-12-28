@@ -284,6 +284,13 @@ async function bootDevice(opts) {
     try { vm.runInContext(fs.readFileSync(path.join(JS, f), 'utf8'), D.ctx, { filename: f }); }
     catch (e) { console.error('check-champagne: js/' + f + ' failed to load: ' + e.message); process.exit(1); }
   }
+  /* codex89: the flagships' long fields, every group file run as the page's loader would run it, and folded whole */
+  const LONG_DIR = path.join(JS, 'flagships');
+  if (fs.existsSync(LONG_DIR)) fs.readdirSync(LONG_DIR).filter((x) => /\.js$/.test(x)).sort().forEach((x) => {
+    try { vm.runInContext(fs.readFileSync(path.join(LONG_DIR, x), 'utf8'), D.ctx, { filename: 'flagships/' + x }); }
+    catch (e) { console.error('check-champagne: js/flagships/' + x + ' failed to load: ' + e.message); process.exit(1); }
+  });
+  try { D.G('typeof v89Settle === "function" ? v89Settle() : 0'); } catch (e) { }
   try { await D.G('typeof V27_LAST !== "undefined" ? V27_LAST : null'); } catch (e) { }
   try { await D.G('typeof V27_BOOT_PACK !== "undefined" ? V27_BOOT_PACK : null'); } catch (e) { }
   await tick(30);
