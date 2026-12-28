@@ -27,7 +27,7 @@ const LONG_DEAD = ['Florens-Louis Heidsieck', 'Claude Moët', 'Pol Roger', 'Jaco
   'Gaston Hochar', 'Alfred Tubbs', 'Charles-Camille Heidsieck', 'Philippe Clicquot', 'Christopher Rawson Penfold and Mary Penfold',
   'Eugène-Aimé Salon', 'Joseph Krug', 'Giulio Ferrari', 'George Sandeman', 'Gustave Niebaum'];
 const GROUP = /^(the .*(family|families|brothers|cooperative|growers)|a (family|company|cooperative|group of .*)|[^,]* (family|families|cooperative))$/i;
-const DASH = /[\u2012-\u2015\u2212]|&[mn]dash;|(^|\s)-(\s|$)|--/;
+const DASH = /[\u2012-\u2015\u2212]|&[mn]dash;|(^|\s)-(\s|$)|-{2}/;
 const WORDS = /(^|[^\p{L}])(best|finest|great|legendary|iconic|classic|outstanding|exceptional|superb|benchmark|cult|elegant|renowned|famous|lovely)(?![\p{L}])/iu;
 const PRICE = /[$€£]|\bdollars?\b|\beuros?\b/i;
 
@@ -37,7 +37,7 @@ function publisher(url) {
   if (url.indexOf('codex:') === 0) return 'codex';
   const host = url.replace(/^https?:\/\//, '').split(/[/?#]/)[0].toLowerCase().split(':')[0];
   const p = host.split('.');
-  return p.slice(/^(co|com|org|net)$/.test(p[p.length - 2]) ? -3 : -2).join('.');
+  return p.slice(/^(co|com|org|net)$/.test(p.slice(-2, -1)[0]) ? -3 : -2).join('.');
 }
 function prose(where, text) {
   if (DASH.test(text)) fail(where + ': a dash');

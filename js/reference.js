@@ -107,8 +107,8 @@ var PRODUCERS=[
  {p:"Krug",r:"Reims",w:"Grande Cuvée; Clos du Mesnil",t:"Oxidative depth: brioche, hazelnut, dried citrus, endless mousse"},
  {p:"Salon",r:"Le Mesnil-sur-Oger",w:"Cuvée 'S' Blanc de Blancs",t:"Chalk-and-lemon laser that needs 20 years to soften"},
  {p:"Bollinger",r:"Aÿ",w:"La Grande Année; R.D.",t:"Pinot-powered, barrel-fermented: toast, red apple, umami richness"},
- {p:"Jacques Selosse",r:"Avize",w:"Substance (solera BdB)",t:"Sherry-kissed, vinous, polarizing: the grower movement's prophet"},
- {p:"Pol Roger",r:"Épernay",w:"Cuvée Sir Winston Churchill",t:"Classic balance: white flowers, pastry, chalk; Churchill's daily pour"}]},
+ {p:"Jacques Selosse",r:"Avize",w:"Substance (solera BdB)",t:"Sherry-kissed, vinous, polarising: the grower movement's prophet"},
+ {p:"Pol Roger",r:"Épernay",w:"Cuvée Sir Winston Churchill",t:"Balance: white flowers, pastry, chalk; Churchill's daily pour"}]},
 {country:"France: Rhône, Loire, Alsace & South",rows:[
  {p:"E. Guigal",r:"Côte-Rôtie",w:"La Mouline · La Landonne · La Turque",t:"The 'La Las': smoked violets, bacon, new-oak opulence, 42 months in barrel"},
  {p:"Domaine J.L. Chave",r:"Hermitage",w:"Hermitage Rouge & Blanc",t:"Granite Syrah of olive, pepper, and iron; honeyed immortal Marsanne"},
