@@ -2,7 +2,7 @@
 
 The pack draws 202 house producers at #/v/houseproducers, not the 195 the review counted.
 roster.json lists them in the pack's order. research/01.json to 04.json cover the first 101.
-build-founding.cjs writes the other 101 empty and counts them as pending; --complete fails on them.
+build-founding.cjs writes the other 101 empty and counts them as pending; its complete option fails on them.
 
 ## Codex records that disagree, or that outside sources do not bear out
 
