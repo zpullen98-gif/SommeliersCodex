@@ -498,3 +498,22 @@ function v88Click(ev) {
   ].join('\n');
   try { (document.head || document.documentElement).appendChild(css); } catch (e) { }
 })();
+
+/* =========== the cold address =========== */
+
+/* A reload on a Wine class address: codex32 read the address before this
+   layer registered its view, so it is read again here, once, and the first
+   render replaces (codex56's way). This block stays last. */
+(function () {
+  try {
+    if (typeof V32 === 'undefined' || !V32 || V32.moved || typeof v32Parse !== 'function' || typeof v32Apply !== 'function') return;
+    var hash = typeof V32.initialHash === 'string' ? V32.initialHash : '';
+    if (!hash && typeof location !== 'undefined' && location && typeof location.hash === 'string') hash = location.hash;
+    var m = /^#\/v\/([a-z0-9]+)(\/|$)/.exec(hash);
+    if (!m || m[1] !== V88_VIEW) return;
+    var r = v32Parse(hash);
+    if (!r) return;
+    v32Apply(r, typeof v32CurState === 'function' ? v32CurState() : null);
+    V32.pend = 'replace';
+  } catch (e) { }
+})();
