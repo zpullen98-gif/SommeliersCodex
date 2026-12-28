@@ -375,7 +375,7 @@ const MUTATIONS = [
   ['the rules left out of index.html', 'index.html', '<script src="js/data-rules-moved.js?v=1"></script>\n', '', 'index.html loads js/data-rules-moved.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex86.js',\n", '', 'sw.js lists the layer', ['static']],
   ['the rules not listed in sw.js', 'sw.js', "  './js/data-rules-moved.js',\n", '', 'sw.js lists the layer', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v155';", "const CACHE = 'codex-v152';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v156';", "const CACHE = 'codex-v152';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  pageH: 'Rules that moved',", "  pageH: 'Rules " + String.fromCharCode(0x2014) + " moved',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling\n   in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling\n   in this file.', 'no dash', ['static']],
   ['a dash in the build', BR, '/* build-rules-moved: reads', '/* build-rules-moved ' + String.fromCharCode(45, 45) + ' reads', 'no dash', ['static']],

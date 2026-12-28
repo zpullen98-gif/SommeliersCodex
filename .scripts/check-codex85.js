@@ -378,7 +378,7 @@ const MUTATIONS = [
   ['the twins left out of index.html', 'index.html', '<script src="js/data-twins.js?v=1"></script>\n', '', 'index.html loads js/data-compare-pairs.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex85.js',\n", '', 'sw.js lists the layer', ['static']],
   ['the pairs not listed in sw.js', 'sw.js', "  './js/data-compare-pairs.js',\n", '', 'sw.js lists the layer', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v155';", "const CACHE = 'codex-v151';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v156';", "const CACHE = 'codex-v151';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  pairsH: 'Pairs',", "  pairsH: 'Pairs " + String.fromCharCode(0x2014) + " thirty',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BP, '/* build-compare-pairs: js/data-compare-pairs.js', '/* build-compare-pairs ' + String.fromCharCode(45, 45) + ' js/data-compare-pairs.js', 'no dash', ['static']],
