@@ -385,7 +385,8 @@ function fetchAll(urls) {
       const req = new Request(u, { cache: 'no-cache' });
       return fetch(req).then(res => {
         if (!res || !res.ok) throw new Error('install: ' + u + ' answered ' + (res ? res.status : 'nothing'));
-        got.push([req, res]);
+        /* each body is read inside its batch, so no unread answer holds a connection open */
+        return res.blob().then(body => { got.push([req, new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers })]); });
       });
     })).then(next);
   };

@@ -58,11 +58,13 @@ async function workerRun(swText, opts) {
     CodexTeachingCache: { owns: () => false },
     location: { origin: 'http://codex.test', href: 'http://codex.test/codex/sw.js' },
     caches: { open: (n) => Promise.resolve(store(n)), keys: () => Promise.resolve([...names.keys()]), delete: (n) => Promise.resolve(names.delete(n)), match: () => Promise.resolve(undefined) },
+    Response: function (body, init) { this.body = body; this.status = init && init.status; this.ok = !!(init && init.status >= 200 && init.status < 300); },
     fetch: (req) => {
       seen.asked++; seen.inflight++; seen.max = Math.max(seen.max, seen.inflight);
+      seen.unreadMax = Math.max(seen.unreadMax || 0, seen.unread || 0);
       seen.modes[req.cache] = (seen.modes[req.cache] || 0) + 1;
       const bad = o.fail && req.url.indexOf(o.fail) >= 0;
-      return new Promise((resolve) => setTimeout(() => { seen.inflight -= 1; resolve({ ok: !bad, status: bad ? 500 : 200, url: req.url }); }, 1));
+      return new Promise((resolve) => setTimeout(() => { seen.inflight -= 1; seen.unread = (seen.unread || 0) + 1; let read = false; resolve({ ok: !bad, status: bad ? 500 : 200, statusText: '', headers: {}, url: req.url, blob() { if (!read) { read = true; seen.unread -= 1; } return Promise.resolve('body of ' + req.url); } }); }, 1));
     }
   };
   ctx.self = { location: ctx.location, addEventListener: (t, f) => { handlers[t] = f; }, skipWaiting() { }, clients: { claim: () => Promise.resolve() } };
@@ -95,7 +97,7 @@ function serve(over, failGroup) {
     else if (fs.existsSync(file) && fs.statSync(file).isFile()) body = fs.readFileSync(file);
     else { res.writeHead(404); res.end(); return; }
     if (!isShared && rel === 'index.html' && !body.toString().includes('../shared/oot-house.js')) body = Buffer.from(body.toString().replace('<script src="js/data-questions.js', '<script src="../shared/oot-house.js"></script><script src="../shared/oot-house-ui.js"></script>\n<script src="js/data-questions.js'));
-    res.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache' });
+    res.writeHead(200, { 'Content-Type': mime[path.extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-store' });
     res.end(body);
   });
   return new Promise((resolve) => srv.listen(0, '127.0.0.1', () => resolve({ srv, port: srv.address().port })));
@@ -182,6 +184,8 @@ async function run(over, parts, shots) {
     try { w = await workerRun(sw, {}); } catch (e) { w = { why: e.message }; }
     check('the install fetches ASSETS in batches of six or fewer, each with cache no-cache, and stores every one in the new CACHE',
       !!w && w.installed && w.seen.max <= 6 && w.seen.max >= 2 && w.seen.asked === w.ASSETS.length && w.seen.modes['no-cache'] === w.ASSETS.length && w.kept === w.ASSETS.length, ok(w && { installed: w.installed, why: w.why, seen: w.seen, kept: w.kept, n: w.ASSETS && w.ASSETS.length }));
+    check('the install reads every answer inside its batch: no body is left unread when the next batch is asked for',
+      !!w && w.installed && (w.seen.unreadMax || 0) === 0, ok(w && { unreadMax: w.seen.unreadMax }));
     try { f = await workerRun(sw, { fail: '/js/flagships/champagne.js', before: ['codex-v155'] }); } catch (e) { f = { why: e.message }; }
     check('an install with one asset failing keeps no half cache: waitUntil rejects, the new CACHE holds nothing, the old cache stays',
       !!f && f.installed === false && f.kept === 0 && f.names.indexOf('codex-v155') >= 0, ok(f && { installed: f.installed, kept: f.kept, names: f.names }));
@@ -386,6 +390,7 @@ const MUTATIONS = [
   ['the boot file over its size budget', BOOT, 'var FLAGSHIP_GROUPS = [', '/* ' + 'x'.repeat(70000) + ' */\nvar FLAGSHIP_GROUPS = [', 'the boot file within its budget', ['data']],
   ['a built file stale', CH, '   never edited by hand. FLAGSHIP_LONG[group] holds', '   never edited by hand, once. FLAGSHIP_LONG[group] holds', 'the built files the build', ['data']],
   ['a batch larger than six', 'sw.js', 'const BATCH = 6;', 'const BATCH = 7;', 'the install fetches ASSETS in batches of six', ['worker']],
+  ['a body left unread until the last batch', 'sw.js', "        return res.blob().then(body => { got.push([req, new Response(body, { status: res.status, statusText: res.statusText, headers: res.headers })]); });\n", "        got.push([req, res]);\n", 'the install reads every answer inside its batch', ['worker']],
   ['the install asking the HTTP cache', 'sw.js', "const req = new Request(u, { cache: 'no-cache' });", "const req = new Request(u, { cache: 'default' });", 'the install fetches ASSETS in batches of six', ['worker']],
   ['an install that keeps a half cache', 'sw.js', "        if (!res || !res.ok) throw new Error('install: ' + u + ' answered ' + (res ? res.status : 'nothing'));\n", '', 'an install with one asset failing keeps no half cache', ['worker']],
   ['the old CACHE reaped before the install is whole', 'sw.js', "keys.filter(k => k.startsWith('codex-') && k !== CACHE)", "keys.filter(k => k.startsWith('codex') && k !== CACHE)", 'the old CACHE reaped only on activate', ['worker']],
