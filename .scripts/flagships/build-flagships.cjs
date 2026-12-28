@@ -308,8 +308,8 @@ function build(opts, have) {
    other field goes to its group's file, js/flagships/<group>.js, which assigns FLAGSHIP_LONG[group]; codex89 loads it
    before a house page or a group page is drawn. FLAGSHIP_SPLIT names the shipped order of the fields and each group
    file with a stamp of its bytes. The rejoin (.scripts/flagships/rejoin.cjs) runs the texts as written and proves
-   boot and long together are the records, key for key and value for value, and, for the whole build, the whole
-   master held before the split (rejoin.WHOLE_SHA). */
+   boot and long together are the records, key for key and value for value; the writing build and --check also hold
+   the whole build to the whole master held before the split (rejoin.WHOLE_SHA, frozenProblems). */
 const SPLIT_BOOT = ['id', 'key', 'group', 'region', 'producer', 'producerId', 'place', 'wine', 'cards', 'questions'];
 const SPLIT_WINE_BOOT = ['name', 'appellation'];
 function shortSha(t) { return require('crypto').createHash('sha256').update(t).digest('hex').slice(0, 10); }
@@ -362,8 +362,16 @@ function rejoinProblems(text, files, records, opts) {
   const want = {};
   records.forEach((r) => { want[r.id] = r; });
   if (JSON.stringify(got.FLAGSHIPS) !== JSON.stringify(want)) out.push('the rejoin: the boot file and the group files joined are not the records the build made');
-  if (!opts.partial && RJ.sha(want) !== RJ.WHOLE_SHA) out.push('the rejoin: the whole (' + RJ.sha(want).slice(0, 12) + ') is not the frozen whole of master before the split (' + RJ.WHOLE_SHA.slice(0, 12) + '); an edition that changes a record moves rejoin.WHOLE_SHA on purpose');
   return out;
+}
+/* the frozen whole: the records of the whole build against master's before the split (the writing build and --check;
+   an in-memory build, as a gate makes of a changed fragment, is held to the rejoin above alone) */
+function frozenProblems(records, opts) {
+  const RJ = require(path.join(__dirname, 'rejoin.cjs'));
+  if (opts.partial) return [];
+  const want = {};
+  records.forEach((r) => { want[r.id] = r; });
+  return RJ.sha(want) === RJ.WHOLE_SHA ? [] : ['the rejoin: the whole (' + RJ.sha(want).slice(0, 12) + ') is not the frozen whole of master before the split (' + RJ.WHOLE_SHA.slice(0, 12) + '); an edition that changes a record moves rejoin.WHOLE_SHA on purpose'];
 }
 
 /* What keys.v1.json should hold after this build, and what a frozen file forbids. A frozen key the plan no longer
@@ -424,7 +432,7 @@ function fileBatches(text) {
   return meta && Array.isArray(meta.batches) ? meta.batches : (meta ? ['one'] : null);
 }
 
-module.exports = { SPLIT_BOOT, SPLIT_WINE_BOOT, splitFiles, rejoinProblems, build, ship, deal, mint, recordId, itemId, nextKeys, frozenLost, readKeys, keysText, prefixProblems, provePlan, header, summary, shippedBatches, metaBatches, fileBatches, PARTIAL_MARK, KEYS_ABOUT, PREFIX_ALLOWED };
+module.exports = { SPLIT_BOOT, SPLIT_WINE_BOOT, splitFiles, rejoinProblems, frozenProblems, build, ship, deal, mint, recordId, itemId, nextKeys, frozenLost, readKeys, keysText, prefixProblems, provePlan, header, summary, shippedBatches, metaBatches, fileBatches, PARTIAL_MARK, KEYS_ABOUT, PREFIX_ALLOWED };
 
 if (require.main === module) {
   let opts;
@@ -492,6 +500,7 @@ if (require.main === module) {
   r.notes.forEach((n) => console.log('note: ' + n));
   if (r.missing.length) console.log((opts.partial ? 'not written yet (partial build): ' : 'missing: ') + r.missing.length + ' record(s) in ' + r.plan.groups.filter((g) => r.missing.indexOf(g.picks[0].key) >= 0).length + ' group(s)');
   if (!r.problems.length) { next = nextKeys(have, r.keys, r.plan, opts.freeze); next.problems.forEach((p) => r.problems.push(p)); }
+  if (!r.problems.length) frozenProblems(r.records || [], opts).forEach((p) => r.problems.push(p));
   if (r.problems.length) {
     r.problems.forEach((p) => console.log('build-flagships: ' + p));
     console.log('\nbuild-flagships: ' + r.problems.length + ' problem(s), nothing written');
