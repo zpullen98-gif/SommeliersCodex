@@ -6,7 +6,8 @@
    flagships' text reads them through here, never the boot file alone.
 
    merge(boot, long, split): one record whole, its fields in the shipped order (split.order, and split.wine for the
-   wine), each from the boot record where it stands there, else from the long one.
+   wine), each from the boot record where it stands there, else from the long one; a field the order does not name
+   follows, so nothing either part holds is ever dropped.
    load(jsDir, over): runs the boot file and every group file it names in a sandbox (over maps a path under the Codex
    root to a scratch text, or is a function giving a file's text by that path, null when it is missing) and returns { FLAGSHIPS (whole), BOOT, LONG, GROUPS, META, SPLIT, missing }.
    sha(o): sha256 of JSON.stringify(o).
@@ -35,6 +36,8 @@ function merge(boot, long, split) {
     if (own(b, k)) out[k] = b[k];
     else if (own(l, k)) out[k] = l[k];
   });
+  /* a field the order does not name is never dropped: it follows, the boot record's first */
+  [b, l].forEach((x) => Object.keys(x).forEach((k) => { if (!own(out, k)) out[k] = x[k]; }));
   return out;
 }
 function sha(o) { return crypto.createHash('sha256').update(JSON.stringify(o)).digest('hex'); }

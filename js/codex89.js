@@ -75,6 +75,8 @@ function v89Merge(boot, long, split) {
     if (v89Own(b, k)) out[k] = b[k];
     else if (v89Own(l, k)) out[k] = l[k];
   });
+  /* a field the order does not name is never dropped: it follows, the boot record's first */
+  [b, l].forEach(function (x) { Object.keys(x).forEach(function (k) { if (!v89Own(out, k)) out[k] = x[k]; }); });
   return out;
 }
 function v89Whole(id) {
