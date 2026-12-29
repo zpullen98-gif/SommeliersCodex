@@ -24,7 +24,7 @@ for (const name of ['wineGuides', 'componentGuides', 'grapeGuides', 'primerGuide
   check(name + ': every join is nonempty, unique and registered', Object.values(data[name]).every(list => Array.isArray(list) && list.length && new Set(list).size === list.length && list.every(id => ids.includes(id))));
 }
 const wines = house.wines, wineIds = wines.map(w => w.id), components = new Set(house.components.map(x => x.id));
-check('all 305 current house wines are joined by their exact IDs', wineIds.length === 305 && equalSet(Object.keys(data.wineGuides), wineIds));
+check('all 306 current house wines are joined by their exact IDs', wineIds.length === 306 && equalSet(Object.keys(data.wineGuides), wineIds));
 check('every mapped component exists in the current pack', Object.keys(data.componentGuides).length > 0 && Object.keys(data.componentGuides).every(id => components.has(id)));
 check('every house wine gets the bottle verification guide', wineIds.every(id => data.wineGuides[id].includes('service-bottle-check')));
 
@@ -39,7 +39,7 @@ const mixedSections = new Set(['Past menu items']);
 const isSparkling = w => mixedSections.has(w.section) ? reviewedSparkling.has(w.id) : sparklingSections.has(w.section);
 const isReviewed = w => mixedSections.has(w.section) ? reviewedSparkling.has(w.id) || reviewedStill.has(w.id) : sparklingSections.has(w.section) || stillSections.has(w.section);
 const menu = wines.filter(w => w.list !== 'bottle');
-check('the focused menu and featured selection contains 51 wines', menu.length === 51);
+check('the focused menu and featured selection contains 52 wines', menu.length === 52);
 check('all menu sections have a reviewed still or sparkling classification', menu.every(isReviewed));
 for (const wine of menu) {
   const sparkling = isSparkling(wine), expected = sparkling ? 'service-sparkling-control' : 'service-still-opening';
@@ -62,4 +62,4 @@ check('all current wine joins round-trip through the runtime helper', wines.ever
 check('missing wine or identity draws no door', c.v36WineGuides(null).length === 0 && c.v36WineGuides({ name: wines[0].name }).length === 0);
 const oldLayer = fs.readFileSync(path.join(root, 'js', 'codex33.js'), 'utf8');
 check('reference wine cards delegate to the exact mapping helper', /v36WineGuides\(item\)/.test(oldLayer) && !/Rubicon\.\*2010|Chardonnay\|Burgundy\|Bourgogne\|Chablis\|Rubicon/.test(oldLayer));
-console.log('Visual study data: ' + checks + ' checks passed; 14 guides, 305 wine joins, ' + Object.keys(data.componentGuides).length + ' component joins, 51 menu service routes.');
+console.log('Visual study data: ' + checks + ' checks passed; 14 guides, 306 wine joins, ' + Object.keys(data.componentGuides).length + ' component joins, 52 menu service routes.');

@@ -1110,6 +1110,12 @@ var CODEX_VISUAL_STUDIES = {
       "glass-crystals-sediment-cork",
       "bottle-ullage"
     ],
+    "w-vd2rxnay": [
+      "service-bottle-check",
+      "service-still-opening",
+      "glass-crystals-sediment-cork",
+      "bottle-ullage"
+    ],
     "w-haxbm89b": [
       "service-bottle-check",
       "service-still-opening"

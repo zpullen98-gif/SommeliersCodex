@@ -309,7 +309,7 @@ const MUTATIONS = [
   ['the data left out of index.html', 'index.html', '<script src="js/data-guest-court.js?v=1"></script>\n', '', 'index.html loads js/data-guest-court.js', ['static']],
   ['the layer not listed in sw.js', 'sw.js', "  './js/codex84.js',\n", '', 'sw.js lists ./js/data-guest-court.js', ['static']],
   ['the data not listed in sw.js', 'sw.js', "  './js/data-guest-court.js',\n", '', 'sw.js lists ./js/data-guest-court.js', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v157';", "const CACHE = 'codex-v150';", 'sw.js CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v158';", "const CACHE = 'codex-v150';", 'sw.js CACHE moved', ['static']],
   ['a dash in the words', L, "  deckGo: 'Ask me',", "  deckGo: 'Ask me " + String.fromCharCode(0x2014) + " now',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BG, '/* build-guest-court: the guest framed Court questions.', '/* build-guest-court ' + String.fromCharCode(45, 45) + ' the guest framed Court questions.', 'no dash', ['static']],

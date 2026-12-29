@@ -121,7 +121,7 @@ the owner's drawn maps) stay. No data file loses a row; TERROIR and PRODUCERS st
 
 `js/codex90.js` is loaded after codex89 and before boot (`?v=1`), with `js/data-founding.js` (`FOUNDING`, by join
 key, built by `.scripts/founding/build-founding.cjs`, `--check --complete`) just before it; the worker is
-`codex-v157`. The Older rooms page is `#/v/olderrooms` (a row in More, `#v90-more-row`); the old Producer Codex
+`codex-v158` (v157 at the cut; v158 joins the menus of 29 December 2026). The Older rooms page is `#/v/olderrooms` (a row in More, `#v90-more-row`); the old Producer Codex
 opens whole at `#/v/oldproducers`, drawn by reference.js's own prodView (`_v16ProdView`); each folded room carries
 "An older room, kept whole. Its newer home: ..." with a door. After each draw of Home, the Library, More, the Atlas
 root and the bar's roots, a door to a folded room (`V90_DOORS`) is taken off the page; Find finds the rooms in an
