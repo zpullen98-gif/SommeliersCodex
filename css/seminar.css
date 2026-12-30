@@ -34,3 +34,14 @@ body[data-codex-page='home'] .wrap .house-art img{object-position:50% 54%}
 .wrap .v91-fold .v62-before-line{margin:6px 0}
 .wrap #v73-subjects .v91-btn{font-size:15px;text-align:left;white-space:normal;min-width:160px}
 .wrap .v91-answer{border-inline-start:2px solid var(--gold-hi);padding:0 12px;margin:8px 0 12px;font-style:italic;color:var(--parch);line-height:1.55}
+
+.wrap .levels[data-v91] .level{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;min-height:clamp(138px,20vh,220px);text-align:center}
+.wrap .levels[data-v91] .lv-name{margin:0;line-height:1.25}
+.wrap .levels[data-v91] .v91-level{margin:0;font-size:17px;color:inherit}
+.wrap .v91-daily .v73-startrow{margin-bottom:0}
+.wrap .v91-daily .v73-lead{margin-bottom:0}
+.wrap .v91-daily{margin-bottom:12px}
+@media(max-width:600px){
+  .wrap .levels[data-v91] .level{min-height:clamp(110px,19svh,165px);padding:14px 7px}
+  .wrap .levels[data-v91] .lv-name{font-size:clamp(16px,4.6vw,23px)}
+}

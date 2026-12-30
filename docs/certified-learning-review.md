@@ -6,7 +6,7 @@ Home offered a daily sitting, a second start under Your wine study, a level pick
 
 ## The revised sequence
 
-Use Today for mixed retrieval. Its existing sequence and due dates stay in place. Use Certified course for depth in a single subject. The last opened subject supplies the starting point for the existing new-material selector. The course never switches the learner’s chosen level on its own. Choose Village for the Certified chapter bank.
+Home holds four levels. Select a level for Today, its next unread chapter and optional quizzes. Find and Progress live in More. Quick service drills live on the Brennan’s list. Today preserves due reviews and draws fresh material at the selected level. After saying a pairing, the next session prefers other eligible dishes. Use Certified course for depth in a single subject. At Village, the last opened subject supplies the starting point for the existing new-material selector. The course never switches the learner’s chosen level on its own. Choose Village for the Certified chapter bank.
 
 1. Start with a guest decision. Open the guide and locate evidence. Use the chapter, map or cards when available. Explain a cause and a sensory consequence aloud before checking the evidence step.
 2. Answer up to ten questions from the subject without notes. Attempts use the original question history. The next regular round prioritises questions not yet answered in this rotation, then least recently answered. The separate retry action returns missed questions from subject rounds, up to ten per attempt. A correct answer there clears that retry. This list is independent of the app’s general spaced reviews.
@@ -17,7 +17,7 @@ Use Today for mixed retrieval. Its existing sequence and due dates stay in place
 
 The app retains the four banks, primary navigation, full syllabus, long guides, producer links, menus, older rooms, exams and study plan. The subject search covers headings, subject names and mapped region identifiers. The wider Find search covers individual wines and dishes. The two filters serve different questions.
 
-The local key codex.seminar.1 holds the last subject, self-checks, last full round result and identifiers for rotation and retries. These are device bookmarks outside Progress Transfer. No tasting, service or exam marks are awarded for checking a box. Data may be session-only when storage is unavailable. Existing notes, bank selection, grading and card scheduling use their original stores.
+The local key codex.seminar.1 holds level reading bookmarks, recent dish identifiers, the last subject, self-checks, last full round result and identifiers for rotation and retries. These are device bookmarks outside Progress Transfer. No tasting, service or exam marks are awarded for checking a box. Data may be session-only when storage is unavailable. Existing notes, bank selection, grading and card scheduling use their original stores.
 
 Run node .scripts/check-codex91.js against the source or with a published Codex directory as an argument. The browser test uses disposable state. Check the day and night settings, reload offline after installation and verify maps separately. Do not infer a live inventory from a printed list.
 

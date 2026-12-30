@@ -568,7 +568,7 @@ traps:[
 "Big reds with delicate fish is the classic scored error: weight mismatch, and the metallic fishy aftertaste comes from the wine's ferrous iron oxidising the fish's polyunsaturated fats into fishy aldehydes, not from tannin, which is why a low-iron red pairs cleanly.",
 "Sweet wine below the dessert's sweetness tastes thin and sour.",
 "'Red with all cheese' is folklore.",
-"Chilli heat is amplified by alcohol and tannin: reach for off-dry Riesling, not Shiraz."]},
+"A guest wants a dry red with chilli. Ask how hot the dish is, then compare a lightly chilled, low-tannin red with a lower-alcohol white. Explain the trade-off and respect the guest’s preference."]},
 
 {cat:"Business of the Sommelier",
 lead:"The arithmetic that keeps the cellar open, asked as short answer with real numbers. Drill until cost percentage, markup and inventory turns are reflexive.",
@@ -584,5 +584,5 @@ traps:[
 "Cost % and margin are complements: 25% cost is 75% margin.",
 "A 3× markup is not '300% margin'.",
 "Price the glass from wholesale cost, not from the bottle's list price.",
-"Inventory is valued at what you paid, never at menu price."]}
+"Reconcile a count at cost. Opening stock of $1,200 plus $600 in purchases less $900 closing stock gives $900 used before transfers. Against $3,000 in sales that is 30%. Check comps and waste before changing prices."]}
 ];

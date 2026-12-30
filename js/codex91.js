@@ -138,37 +138,130 @@ function v91Course(cms) {
   return panel;
 }
 function v91Home(root) {
-  var today = root.querySelector('.v62-today'), start = root.querySelector('#v73-start');
-  if (!today || !start || root.querySelector('.v91-course')) return;
-  var get = function (selector) { return root.querySelector(selector); };
-  var welcome = get('.v42-welcome'), levels = get('.levels'), before = get('.v62-before');
-  var level = get('.level.on .lv-name'), heading = get('#v62-today-h');
-  if (heading) heading.textContent = 'Today' + (level ? ' · ' + level.textContent : '');
-  start.textContent = 'Start today’s study';
-  var lead = get('.v73-lead');
-  if (lead) lead.textContent = 'Rehearse a pour, review what’s due, learn something new and finish aloud.';
-  root.prepend(today);
-  var tools = v91Tools();
-  today.appendChild(tools);
-  var course = v91Course(false);
-  today.after(course);
-  var levelNames = {1:'Introductory',2:'Certified',3:'Advanced',4:'Master'};
-  if (levels) {
-    levels.querySelectorAll('[data-level]').forEach(function (b) {
-      var t = b.querySelector('.lv-name');
-      if (t && levelNames[b.dataset.level]) t.appendChild(v91Node('span','v91-level',levelNames[b.dataset.level]));
-    });
-    var guide = get('[data-v42="guide"]');
-    var fold = v91Fold('Choose your level','levels',[get('.v42-level-help'),levels,guide]);
-    if (welcome) welcome.remove();
-    if (guide) guide.textContent = 'Guided study paths';
-    var h = get('.v42-level-heading');
-    if (h) h.remove();
-    course.after(fold);
-  }
-  var list = get('.v62-lines'), cont = get('.v62-cont'), sitting = get('.v70-home');
-  if (list) root.appendChild(v91Fold('Review by topic','review',[list,cont,sitting]));
-  if (before) root.appendChild(v91Fold('Brennan’s · Before service','before',[before,get('.v53-home-row')]));
+  var levels = root.querySelector('.levels');
+  if (!levels || levels.dataset.v91) return;
+  levels.dataset.v91 = 'levels';
+  levels.querySelectorAll('[data-level]').forEach(function (button) {
+    var title = button.querySelector('.lv-name');
+    if (!title) return;
+    var level = ['','Introductory','Certified','Advanced','Master'][Number(button.dataset.level)];
+    button.replaceChildren(title,v91Node('span','v91-level',level));
+  });
+  root.replaceChildren(levels);
+}
+function v91Template(html) {
+  var box = v91Node('div');
+  box.innerHTML = html;
+  return box.firstElementChild;
+}
+function v91ChapterKey(p) { return p && (p.id || p.cat); }
+function v91Chapters() {
+  var list = LEVELS[activeLevel].primers.slice();
+  var preferred = activeLevel === 'certified' ? v91Current().chapters.certified || [] : [];
+  var ranked = function (p) {
+    var i = preferred.indexOf(p.cat);
+    if (i >= 0) return i;
+    return p.cat === 'Wine Fundamentals' ? 100 : 101;
+  };
+  return list.sort(function (a,b) { return ranked(a) - ranked(b); });
+}
+function v91Reading() {
+  var state = v91Record('books.' + activeLevel);
+  if (!Array.isArray(state.done)) state.done = [];
+  return state;
+}
+function v91Unread() {
+  var state = v91Reading();
+  var unread = v91Chapters().filter(function (p) { return state.done.indexOf(v91ChapterKey(p)) < 0; });
+  return unread.find(function (p) { return v91ChapterKey(p) === state.resume; }) || unread[0];
+}
+function v91Read(p) {
+  if (!p) { v91Go('primers'); return; }
+  if (activeLevel === 'intro') v53OpenChapter(activeLevel,'',p.id);
+  else v53OpenChapter(activeLevel,p.cat,'');
+}
+function v91Book(root) {
+  var p = v73Primer(), key = v91ChapterKey(p);
+  if (!key || !v91Chapters().some(function (x) { return v91ChapterKey(x) === key; })) return;
+  var state = v91Reading(), done = state.done.indexOf(key) >= 0;
+  if (!done && state.resume !== key) { state.resume = key; v91Save(); }
+  var box = v91Node('section','v91-tools v91-jump');
+  var current = v91Current();
+  var related = V91.state.current && (current.chapters[activeLevel] || []).indexOf(key) >= 0;
+  if (related) root.prepend(v91Link(current,'Return to · '));
+  var mark = function () {
+    if (state.done.indexOf(key) < 0) state.done.push(key);
+    if (state.resume === key) state.resume = '';
+    v91Save();
+  };
+  var more = v91Chapters().some(function (x) { return v91ChapterKey(x) !== key && state.done.indexOf(v91ChapterKey(x)) < 0; });
+  if (related) box.appendChild(v91Btn(done ? 'Practise this case' : 'Mark read & practise this case',function () {
+    mark(); v91Go('cmssubject',current.id);
+  },'read-case',true));
+  box.appendChild(v91Btn(more ? (done ? 'Next unread chapter' : 'Mark read & continue') : (done ? 'Return to level' : 'Finish reading'),function () {
+    mark();
+    var next = v91Unread();
+    if (next) v91Read(next);
+    else v91Go('level');
+  },'finish',!related));
+  if (done) box.appendChild(v91Btn('Return to unread',function () {
+    state.done = state.done.filter(function (id) { return id !== key; });
+    state.resume = key;
+    v91Save();
+    v91Go('level');
+  },'unread'));
+  root.appendChild(box);
+}
+function v91Level(page) {
+  if (!page || page.querySelector('.v91-daily')) return;
+  var sec = page.querySelector('.v32-sec'), today = v91Template(v62TodayHtml());
+  if (!sec || !today) return;
+  var blurb = page.querySelector('.lv-blurb'), stat = page.querySelector('.v32-stat');
+  if (blurb) blurb.remove();
+  if (stat) stat.remove();
+  var extras = sec.querySelector('.v42-today-help');
+  if (extras) extras.remove();
+  var head = sec.querySelector('#v32-today-h');
+  if (head) head.textContent = 'Independent practice';
+  var due = sec.querySelector('#v32-due'), reading = sec.querySelector('#v32-next');
+  var state = v91Reading(), p = v91Unread(), total = v91Chapters().length;
+  if (reading) reading.closest('li').remove();
+  var list = today.querySelector('.v62-lines'), cont = today.querySelector('.v62-cont');
+  var before = today.querySelector('.v62-before');
+  if (before) before.remove();
+  if (due && list) list.prepend(due.closest('li'));
+  today.classList.add('v91-daily');
+  sec.before(today);
+  v73HomeDoor(page);
+  today.querySelector('#v73-start').textContent = 'Start today’s study';
+  today.querySelector('.v73-lead').textContent = 'A pour, due reviews, new material and a pairing aloud.';
+  var topics = v91Fold('Review by topic','review',[list,cont]);
+  var book = v91Node('div','v91-tools');
+  var text = p ? (state.resume === v91ChapterKey(p) ? 'Resume · ' : 'Read · ') + (p.t || p.cat) : 'Revisit the chapters';
+  book.append(v91Btn(text,function () { v91Read(p); },'book'),
+    v91Node('span','v91-hint',state.done.length + ' of ' + total + ' marked read' + (V91.memory ? ' · Session only' : '')));
+  if (activeLevel === 'certified') {
+    var course = v91Course(false);
+    course.appendChild(book);
+    today.after(course,topics);
+  } else today.after(book,topics);
+  var independent = v91Fold('Quizzes, first week & workshop','practice-'+activeLevel,[sec]);
+  if (head) head.hidden = true;
+  topics.after(independent);
+}
+function v91More(root) {
+  var head = root.querySelector('.viewhead');
+  if (head && !root.querySelector('#v66-in')) head.after(v91Template(v66HomeFindHtml()));
+}
+function v91New(seen) {
+  if (activeLevel === 'certified') return _v91NewItems(seen);
+  var target = v91ChapterKey(v91Unread());
+  var bank = LEVELS[activeLevel].bank;
+  var match = function (q) { return (activeLevel === 'intro' ? V25_INTRO_CHAPTERS[q.cat] : q.cat) === target; };
+  var list = bank.filter(function (q) {
+    return q.q && !seen[q.id] && !seen['k:' + v73Key(q)] && v73Unseen(q);
+  }).sort(function (a,b) { return Number(match(b)) - Number(match(a)); });
+  return {sid:'',items:list.slice(0,V73_NEW).map(function (q) { return {t:'q',q:q,src:'level'}; })};
 }
 function v91Norm(s) {
   return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
@@ -299,7 +392,9 @@ function v91Subject(page) {
   var prompt = v91Node('p','v91-prompt',pair[0]);
   var bar = v91Node('div','v91-tools'), rows = page.querySelector('#v53-sec-rows');
   if (rows) bar.appendChild(v91Btn('Study guide',function () { v91Land(rows); },'guide'));
-  if (v70Chapter(page)) bar.appendChild(v91Btn((activeLevel === 'intro' ? 'Introductory' : 'Certified') + ' chapter',function () { v70Study(sid,'chapter'); },'chapter'));
+  var chapter = v70Chapter(page);
+  if (chapter && v91Reading().done.indexOf(chapter.dataset.cat || chapter.dataset.id) < 0) bar.appendChild(v91Btn((activeLevel === 'intro' ? 'Introductory' : 'Certified') + ' chapter',function () { v70Study(sid,'chapter'); },'chapter'));
+  else if (chapter) bar.appendChild(v91Btn('Revisit chapter',function () { v70Study(sid,'chapter'); },'chapter'));
   if (s.regions && s.regions.length) bar.appendChild(v91Btn('Wine Atlas',function () { v70Study(sid,'regions'); },'map'));
   if (s.cards && s.cards.length) bar.appendChild(v91Btn('Cards',function () { v70Study(sid,'cards'); },'cards'));
   var check = v91Node('details','v91-fold');
@@ -376,17 +471,8 @@ function v91After() {
   if (S.view === 'home') v91Home(root);
   if (S.view === 'cms') v91Cms(root.querySelector('.v53-cms'));
   if (S.view === 'cmssubject' && (page = root.querySelector('.v53-subject'))) v91Subject(page);
-  if (S.view === 'level' && typeof activeLevel !== 'undefined' && activeLevel === 'certified' && (page = root.querySelector('.v32-level .v32-sec'))) {
-    page.before(v91Course(false));
-    var reading = page.querySelector('#v32-next');
-    var cat = (v91Current().chapters.certified || [])[0];
-    if (reading && cat && typeof v25HasChapter === 'function' && v25HasChapter(cat,'certified')) {
-      reading.dataset.cat = cat;
-      reading.querySelector('.v25row-name').textContent = 'Course reading';
-      reading.querySelector('.v25row-line').textContent = cat + ' · Village';
-    }
-    page.after(v91Tools());
-  }
+  if (S.view === 'level' || S.view === 'today') v91Level(root.querySelector('.v32-level'));
+  if (S.view === 'more') v91More(root);
   if (S.view === 'grapes' && (page = root.querySelector('.v53-grapes'))) {
     v91Jump(page,[['Tasting practice','#v71-hub'],['At the table','.v57-gtable']]);
   }
@@ -395,15 +481,7 @@ function v91After() {
     current = v91Current();
     if (V91.state.current && current.regions.length) bar.appendChild(v91Btn(current.name,function () { v70Study(current.id,'regions'); },'atlas-topic'));
   }
-  if (S.view === 'primer' && V91.state.current) {
-    var p = v73Primer();
-    current = v91Current();
-    if (p && (current.chapters[activeLevel] || []).indexOf(activeLevel === 'intro' ? p.id : p.cat) >= 0) {
-      var back = v91Node('div','v91-tools v91-jump');
-      back.appendChild(v91Link(current,'Return to · '));
-      root.prepend(back);
-    }
-  }
+  if (S.view === 'primer') v91Book(root);
   if (S.view === 'region' && V91.state.current) {
     current = v91Current();
     if (current.regions.indexOf(S._v39region) >= 0) {
@@ -422,15 +500,50 @@ function v91After() {
     }
   }
   if (S.view === 'brennans' && (page = root.querySelector('.v48-flow .v48-nav'))) {
-    var tools = v91Node('div','v91-tools v91-jump');
-    tools.appendChild(v91Btn('Rehearse service',function () { v91Go('houserehearsal'); },'rehearse'));
-    if (V91.state.current) tools.appendChild(v91Link(v91Current(),'Resume · '));
-    page.after(tools);
+    var before = v91Template(v62TodayHtml()).querySelector('.v62-before');
+    if (before) page.after(v91Fold('Before service · Quick drills','before',[before]));
   }
 }
 if (typeof render === 'function' && typeof v73TestMe === 'function') {
   v91Load();
   if (typeof V73 !== 'undefined' && V91_CASES[V91.state.current]) V73.last = V91.state.current;
+  /* The level landing page holds Continue. Do not bookmark the landing page itself. */
+  var _v91Note = v62Note;
+  v62Note = function () {
+    if (S.view !== 'level' && S.view !== 'today') return _v91Note.apply(this,arguments);
+  };
+  var _v91Aloud = v73AloudItems;
+  v73AloudItems = function () {
+    var house = v73House();
+    if (!house) return _v91Aloud();
+    var recent = Array.isArray(V91.state.pairings) ? V91.state.pairings : [];
+    var live = Object.create(null);
+    v73Wines(house).forEach(function (w) { live[w.id] = true; });
+    var choices = v73Dishes(house).filter(function (d) {
+      var match = v73KV(d,'pairing');
+      return d.id && match && live[match.wineId] && String(match.sayIt || '').trim();
+    });
+    if (!choices.length) return _v91Aloud();
+    var dish = v73Shuffle(choices).sort(function (a,b) { return recent.indexOf(a.id) - recent.indexOf(b.id); })[0];
+    var pairing = v73KV(dish,'pairing');
+    return {items:[{t:'aloud',dish:dish.id,name:dish.name,wine:pairing.wineId,line:String(pairing.sayIt)}],why:'pSkip'};
+  };
+  var _v91NewItems = v73NewItems;
+  v73NewItems = function (seen) { return v91New(seen); };
+  var _v91Lead = v73PartLead;
+  v73PartLead = function (run) {
+    var part = run.parts[run.pi];
+    if (part && part.key === 'new' && !part.sid) {
+      return '<h4 class="v73-h4" id="v73-part" data-part="new">New at this level · ' + (run.ii + 1) + ' of ' + part.items.length + '</h4>';
+    }
+    return _v91Lead.apply(this,arguments);
+  };
+  var _v91Close = v73Close;
+  v73Close = function () {
+    var out = _v91Close.apply(this,arguments);
+    if (S.view === 'level' || S.view === 'today') render();
+    return out;
+  };
   var _v91OldTest = v73TestMe;
   var _v91OldAct = v73Act;
   var _v91OldRender = render;
@@ -457,7 +570,13 @@ if (typeof render === 'function' && typeof v73TestMe === 'function') {
   };
   v73TestMe = function (sid) { return v91Test(sid); };
   v73Act = function () {
+    var item = v73Item(V73.run);
     var out = _v91OldAct.apply(this,arguments);
+    if (item && item.t === 'aloud' && arguments[0] === 'said' && item !== v73Item(V73.run)) {
+      var past = Array.isArray(V91.state.pairings) ? V91.state.pairings : [];
+      V91.state.pairings = past.filter(function (id) { return id !== item.dish; }).concat(item.dish).slice(-500);
+      v91Save();
+    }
     if (['opt','sa','hadit'].indexOf(arguments[0]) >= 0) v91Track();
     return out;
   };

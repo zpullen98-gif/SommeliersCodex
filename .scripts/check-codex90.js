@@ -262,8 +262,8 @@ async function run(over, parts, shots) {
       check('no folded door on a main menu: a door to each folded room planted on Home, the Library, More and the Atlas root is off the page after the draw, the More row kept',
         planted >= 4 && ['home', 'library', 'more', 'worldmap'].every((v) => plantedN[v] >= 1 && left[v] === 0) && kept === 1, ok({ plantedN, left, kept }));
 
-      /* Find */
-      await go(P, { view: 'home', arg: '' });
+      /* Find now lives in More */
+      await go(P, { view: 'more', arg: '' });
       await P.fill('#v66-in', 'terroir'); await wait(P, 500);
       const find = await P.evaluate(() => [...document.querySelectorAll('.v90-hit')].map((n) => ({ room: n.getAttribute('data-room'), t: n.textContent })));
       await shot(P, 'find-terroir');

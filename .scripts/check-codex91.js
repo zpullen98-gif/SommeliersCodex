@@ -14,6 +14,19 @@ async function test() {
     page.setDefaultTimeout(15000);
     const click = selector => page.locator(selector).first().click();
     await page.setViewportSize({width:350,height:800});
+    for (const level of [1,2,3,4]) {
+      assert.equal(await page.locator('#view > *').count(),1);
+      assert.equal(await page.locator('#view .levels button').count(),4);
+      await click('#lv-'+level);
+      await page.waitForSelector('#v73-start');
+      const keys = await page.evaluate(()=>v73Deal().parts[3].items.map(x=>x.q?.id || x.c?.id));
+      assert.ok(keys.length && keys.every(key=>key.startsWith(['','i-','cms:','a-','m-'][level])));
+      await click('#v91-book');
+      const key = await page.evaluate(()=>v91ChapterKey(v73Primer()));
+      await click('#v91-finish');
+      assert.notEqual(await page.evaluate(()=>v91ChapterKey(v73Primer())),key);
+      await click('#nav-home');
+    }
     await click('#nav-cms');
     assert.equal(await page.locator('[data-go="cmssubject"]').count(),44);
     await page.fill('#v91-find','rhone');
@@ -51,9 +64,14 @@ async function test() {
     await page.waitForSelector('.v53-subject[data-subject="alsace"]');
     await click('#nav-home');
     await page.reload();
+    await page.waitForFunction(()=>V32.booted && v32HasHouse());
+    await page.evaluate(()=>Promise.resolve(V27_BOOT_PACK));
+    page.once('dialog', dialog=>dialog.type()==='confirm' ? dialog.accept() : dialog.dismiss());
+    await click('#lv-2');
     await page.waitForSelector('#v91-resume');
     assert.match(await page.innerText('#v91-resume'),/Alsace/);
     assert.match(await page.innerText('.v91-course'),/1 of 44/);
+    await click('#nav-cms');
     await click('#v91-progress');
     await click('tr[data-subject="champagne"] button');
     await page.waitForSelector('#v91-retry');
