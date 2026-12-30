@@ -1,49 +1,49 @@
 /* Certified seminar prompts. These are rehearsal cues, independent of the scored banks. */
 var V91_CASES = {
-  "viticulture": ["Two vineyards grow the same grape. One ripens later. Would you promise a lighter wine?","Compare exposure and heat accumulation. Check harvest date and ripeness before predicting alcohol or acidity. Explain what the guest would taste."],
-  "vinification": ["A guest likes creamy whites but dislikes oak. What would you ask the cellar team?","Separate lees contact and malolactic conversion from barrel influence. Ask about the vessel and new oak before offering a specific bottle."],
-  "bordeaux": ["A guest wants Bordeaux for lean beef and dislikes drying tannins. Is choosing a bank enough?","Compare two communes and their likely blends. Use vintage, development and extraction to qualify the choice. Explain how you would assess the bottle before decanting."],
-  "burgundy": ["A village wine and a premier cru cost the same. How would you break the tie for a guest?","Locate both sites, then compare producers and vintages. Explain what the classification tells you about place and what it leaves open about style."],
-  "loire": ["Someone who loves Sancerre wants to explore Chenin Blanc with a butter sauce. What changes?","Name a suitable appellation, verify sweetness and compare acid, texture and fruit with Sauvignon Blanc. Explain why that texture works with the sauce."],
-  "rhone": ["Two guests want peppery Syrah with lamb. How would you steer them between the northern and southern Rhône?","Name a northern appellation and a southern alternative. Identify likely grapes and check the actual blend. Compare spice, alcohol and weight against the jus."],
-  "champagne": ["A couple wants one bottle for oysters and a rich fish course. How would you choose between two Champagnes?","Compare grapes, dosage and lees character. Explain freshness with the oysters and texture with the fish. Give one alternative within budget and describe your opening sequence."],
-  "alsace": ["A guest fears that every aromatic white tastes sweet. How would you offer an Alsace wine with a spicy dish?","Compare two grapes. Distinguish perfume from residual sugar, verify the sweetness indication and explain how alcohol affects the match."],
-  "south-france": ["A guest wants a southern French rosé substantial enough for grilled fish. How would you narrow the field?","Name two appellations and their likely grapes. Compare body and texture with the dish. Avoid using colour alone as a measure of sweetness."],
-  "piedmont": ["A guest wants Nebbiolo tonight. Would you open a young Barolo or an older Barbaresco?","Compare the actual vintages, structure and stage of development. Account for sediment, time to dinner and the guest’s tolerance for tannin."],
-  "lombardy-emilia-romagna": ["Your table wants Italian bubbles with salumi. How do Franciacorta and Lambrusco change the pairing?","Locate each, name likely grapes and compare production, colour and texture. Verify the specific Lambrusco’s sweetness before recommending it."],
-  "trentino-friuli-veneto": ["A guest wants a Veneto red but finds Amarone too rich. What else do you offer?","Explain drying grapes and its effect on concentration. Contrast a specific Valpolicella with Ripasso and ask whether weight or perceived sweetness is the concern."],
-  "tuscany": ["A guest wants Sangiovese for a tomato braise. How would you compare Chianti Classico and Brunello?","Locate both and distinguish their grape requirements. Compare acidity, tannin and development for two actual examples. Justify the price difference without promising quality."],
-  "central-southern-italy": ["A guest orders Montepulciano. What question prevents an expensive misunderstanding?","Distinguish the Tuscan town from the grape associated with Abruzzo. Name a wine from each, identify the lead grapes and ask which style the guest remembers."],
-  "sicily-sardinia": ["A table orders grilled swordfish. How would you choose between a Sicilian white and a Sardinian one?","Name an appellation and grape for each island. Compare acid and body against the sauce. Support your preference with a specific sensory cue."],
-  "galicia": ["Someone loves Albariño. How would you offer another Galician white without promising the same wine?","Locate Rías Baixas, then give a second appellation and grape. Compare fruit, acidity and texture. Check lees or oak influence on your proposed bottle."],
-  "rioja": ["A guest asks whether a longer ageing designation guarantees stronger oak flavour. What do you say?","Explain time in barrel versus bottle. Compare two designations and check vessel size, wood and producer practice before describing the flavour."],
-  "castilla-y-leon": ["A Rioja drinker wants a bold red from Castilla y León. What would make you choose Ribera del Duero or Toro?","Connect the local grape names to Tempranillo. Compare growing conditions and winemaking. Explain the texture of a specific choice with the dish."],
-  "catalonia": ["Your guest wants a concentrated Catalan red for lamb but is sensitive to alcohol. What do you check?","Place Priorat and Montsant, name likely grapes and compare two labels. Check alcohol and extraction before describing the lighter option."],
-  "spain-other-dos": ["A guest asks for Spanish red beyond Rioja and Ribera. How would you make the unfamiliar feel safe?","Choose two other DOs. Give the dominant grape and a familiar comparison for each. Make a recommendation based on texture and price."],
-  "portugal": ["A guest knows Port and wants a dry red from the same valley. How do you explain the difference?","Identify the Douro and two grapes. Explain fermentation and fortification in plain language, then compare sweetness, alcohol and the point in the meal."],
-  "germany": ["Your guest asks for dry Riesling. Would the word Kabinett alone settle it?","Distinguish ripeness at harvest from sweetness in the glass. Look for trocken or check technical information. Explain how acidity changes perceived sweetness."],
-  "austria": ["A guest wants an Austrian white with green vegetables and browned butter. How would you choose?","Compare Grüner Veltliner with Riesling from a named region. Explain which texture suits the butter and which aromatic cue suits the vegetables."],
-  "hungary": ["Someone loved a dry Furmint. How would you introduce Tokaji Aszú with dessert?","Locate Tokaj, explain the role of noble rot and contrast sweetness and acidity. Match the intensity of the dessert and discuss pour size."],
-  "greece": ["A guest wants a crisp Greek white with fried seafood. What makes your recommendation persuasive?","Name the island or mainland region and variety. Tie acidity to the fried coating and distinguish a tasting impression from a claim about soil."],
-  "california-north-coast": ["A guest says all California Chardonnay is buttery. How would you find a counterexample on the North Coast?","Name two AVAs, compare cooling influences and verify cellar choices. Distinguish oak aroma from malolactic character in a sentence."],
-  "california-central-coast": ["A guest asks for a Central Coast Pinot Noir with freshness. Which site clues would you look for?","Name two AVAs and describe their exposure to marine air. Compare fruit and structure, then explain how you would check those predictions against the vintage."],
-  "new-york": ["A guest likes German Riesling and wants a New York alternative. What will you verify?","Place the Finger Lakes and explain the lakes’ influence. Check sweetness and acidity. Compare the actual wine with the German style the guest enjoys."],
-  "pacific-northwest": ["How would you choose between Oregon Pinot Noir and Washington Syrah for duck with cherry sauce?","Locate a suitable AVA for each. Compare climate, weight and tannin. Ask about the sauce’s sweetness and let that change the recommendation."],
-  "canada": ["A guest asks why Canadian Icewine costs so much for a small bottle. What is the short answer?","Name a region and grape. Explain freezing on the vine, concentrated juice and yield. Balance sweetness, acidity and portion size against dessert."],
-  "mexico": ["A table wants to explore Mexican wine with a smoky dish. How do you move beyond a country name?","Locate a region, name a grower or grape and identify a local growing challenge. Check the actual wine’s alcohol and oak against the heat of the dish."],
-  "chile": ["A guest notices a green pepper note in a Chilean red. Is that enough to call the grape?","Compare Carmenère and Cabernet Sauvignon. Name a valley and use fruit, tannin and ripeness as additional evidence before drawing a conclusion."],
-  "argentina": ["A guest wants Argentine Malbec with freshness. How useful is the elevation on a label?","Compare two growing areas and describe temperature effects. Give a second site or cellar factor and explain how to check your prediction in the glass."],
-  "south-africa": ["A guest likes Loire Chenin Blanc. How would you introduce a South African example?","Name a growing area and compare two styles of Chenin. Verify dryness, oak and lees treatment. Describe a familiar feature and one new sensation."],
-  "new-zealand": ["A guest finds Marlborough Sauvignon Blanc too pungent. What New Zealand alternative might work?","Ask which aroma bothered them. Compare another region or grape and check fermentation vessel and lees treatment before recommending a bottle."],
-  "australia": ["How would you offer Australian Shiraz to a guest who prefers northern Rhône Syrah?","Connect the grape names, compare a cooler area with a warmer one and describe the difference in fruit, spice and body. Check alcohol on the bottle."],
-  "world-sparkling-wines": ["Your guest wants an alternative to Champagne at a lower price. Is every sparkling wine a good substitute?","Compare a traditional method wine with a tank method one. Name origins and grapes. Ask whether the guest wants fresh fruit or lees character."],
-  "sweet-wines": ["A guest asks how three different wines can all taste of dried fruit. What distinguishes them?","Compare noble rot, drying after harvest and fortification. Name an example of each. Use alcohol, acid and texture to support a dessert choice."],
-  "fortified-wines": ["Your table wants a dry aperitif and a sweet finish. How can fortified wine handle both?","Contrast a dry Sherry and a sweet Port. Explain when spirit is added and why residual sugar differs. Give a service plan for each."],
-  "beer": ["A guest wants beer with fried seafood and a hot sauce. What do you ask before choosing?","Compare two named styles for carbonation, bitterness, malt and alcohol. Explain which element refreshes the palate and which could intensify heat."],
-  "sake": ["A guest orders delicate raw fish and asks for your most polished sake. How would you guide them?","Explain what the polishing ratio measures. Compare two styles for aroma and texture, then suggest a temperature and explain the choice."],
-  "spirits-liqueurs": ["Someone wants a warming digestif but dislikes sweet drinks. How do you steer the order?","Contrast a named aged spirit and a liqueur. Explain base ingredient, maturation and added sweetness. Ask about strength and serve preference."],
-  "cocktails": ["A guest wants a whiskey cocktail with less sweetness and no citrus juice. What would you suggest?","Compare a Manhattan with an Old Fashioned. Identify the sweetening element and aromatic components in each, and verify the house recipe before offering changes."],
-  "business-of-the-sommelier": ["A 750 ml bottle costs $30. At five equal pours and a target beverage cost of 25%, what is the minimum price per glass?","Each 150 ml pour costs $6. Divide $6 by 0.25 for $24 a glass. If only four pours sell, cost rises to $7.50 each and the same target requires $30."]
+  "viticulture": ["Two vineyards grow the same grape. One ripens later. Would you promise a lighter wine?","Compare exposure and heat accumulation. Check harvest date and ripeness before predicting alcohol or acidity. Explain what the guest would taste.","I’d look for the wine with brighter fruit and a lighter finish. A cooler site is a clue, but I’d check how ripe the grapes were when picked before I promised you that style."],
+  "vinification": ["A guest likes creamy whites but dislikes oak. What would you ask the cellar team?","Separate lees contact and malolactic conversion from barrel influence. Ask about the vessel and new oak before offering a specific bottle.","You can have that creamy feel without a toasted flavour. I’d look for a white that rested on its yeast in tank. Would you like a buttery note too, or just the texture?"],
+  "bordeaux": ["A guest wants Bordeaux for lean beef and dislikes drying tannins. Is choosing a bank enough?","Compare two communes and their likely blends. Use vintage, development and extraction to qualify the choice. Explain how you would assess the bottle before decanting.","I’d look at a mature, Merlot-led Saint-Émilion for that lean cut. I’ll check how the vintage is drinking so the finish feels supple alongside the beef."],
+  "burgundy": ["A village wine and a premier cru cost the same. How would you break the tie for a guest?","Locate both sites, then compare producers and vintages. Explain what the classification tells you about place and what it leaves open about style.","At the same price, I’d choose the bottle that’s showing best tonight. The premier cru tells us about the vineyard. Who made it and how it has aged help me judge what you’ll taste."],
+  "loire": ["Someone who loves Sancerre wants to explore Chenin Blanc with a butter sauce. What changes?","Name a suitable appellation, verify sweetness and compare acid, texture and fruit with Sauvignon Blanc. Explain why that texture works with the sauce.","May I suggest a dry Vouvray? It’s Chenin Blanc. You’ll keep that refreshing lift you enjoy in Sancerre, with a little more apple and roundness for the butter."],
+  "rhone": ["Two guests want peppery Syrah with lamb. How would you steer them between the northern and southern Rhône?","Name a northern appellation and a southern alternative. Identify likely grapes and check the actual blend. Compare spice, alcohol and weight against the jus.","For the peppery side of Syrah, I’d start with Saint-Joseph in the north. If you’d like softer, riper fruit with that lamb, I can also check a southern blend for you."],
+  "champagne": ["A couple wants one bottle for oysters and a rich fish course. How would you choose between two Champagnes?","Compare grapes, dosage and lees character. Explain freshness with the oysters and texture with the fish. Give one alternative within budget and describe your opening sequence.","I’d look for a Chardonnay-led brut with a little bottle age. The bright finish lifts the oysters, and a hint of toast carries through to the richer fish. What range would you like me to stay within?"],
+  "alsace": ["A guest fears that every aromatic white tastes sweet. How would you offer an Alsace wine with a spicy dish?","Compare two grapes. Distinguish perfume from residual sugar, verify the sweetness indication and explain how alcohol affects the match.","That lovely perfume can come with a dry finish. I’d check the sweetness on an Alsace Riesling. If you like a little softness with the spice, I have another style in mind too."],
+  "south-france": ["A guest wants a southern French rosé substantial enough for grilled fish. How would you narrow the field?","Name two appellations and their likely grapes. Compare body and texture with the dish. Avoid using colour alone as a measure of sweetness.","I’d start in Bandol for a rosé with enough body for the grill. Do you like a savoury finish or something more fruit led?"],
+  "piedmont": ["A guest wants Nebbiolo tonight. Would you open a young Barolo or an older Barbaresco?","Compare the actual vintages, structure and stage of development. Account for sediment, time to dinner and the guest’s tolerance for tannin.","How soon would you like to drink it? If we’re pouring with the next course, I’d check the older Barbaresco first for softer tannins and those lovely dried rose notes."],
+  "lombardy-emilia-romagna": ["Your table wants Italian bubbles with salumi. How do Franciacorta and Lambrusco change the pairing?","Locate each, name likely grapes and compare production, colour and texture. Verify the specific Lambrusco’s sweetness before recommending it.","I’d choose a dry Lambrusco for the salumi. The lively red fruit works beautifully with the salt. If you prefer something more delicate and toasty, I’d look at Franciacorta."],
+  "trentino-friuli-veneto": ["A guest wants a Veneto red but finds Amarone too rich. What else do you offer?","Explain drying grapes and its effect on concentration. Contrast a specific Valpolicella with Ripasso and ask whether weight or perceived sweetness is the concern.","Let’s try a Valpolicella Classico for a fresher cherry flavour. If you’d still like a bit of Amarone’s richness, Ripasso sits nicely between the two."],
+  "tuscany": ["A guest wants Sangiovese for a tomato braise. How would you compare Chianti Classico and Brunello?","Locate both and distinguish their grape requirements. Compare acidity, tannin and development for two actual examples. Justify the price difference without promising quality.","With that tomato braise I’d lean toward a bright Chianti Classico. If you’re after a longer, deeper finish, I’d compare a Brunello from Montalcino."],
+  "central-southern-italy": ["A guest orders Montepulciano. What question prevents an expensive misunderstanding?","Distinguish the Tuscan town from the grape associated with Abruzzo. Name a wine from each, identify the lead grapes and ask which style the guest remembers.","Do you remember seeing Abruzzo or Tuscany on the label? In Abruzzo, Montepulciano is the grape. Vino Nobile di Montepulciano takes its name from the Tuscan town and centres on Sangiovese."],
+  "sicily-sardinia": ["A table orders grilled swordfish. How would you choose between a Sicilian white and a Sardinian one?","Name an appellation and grape for each island. Compare acid and body against the sauce. Support your preference with a specific sensory cue.","For swordfish with lemon I’d try a lively Vermentino di Sardegna. With a richer sauce I’d also consider a fuller Grillo from Sicily."],
+  "galicia": ["Someone loves Albariño. How would you offer another Galician white without promising the same wine?","Locate Rías Baixas, then give a second appellation and grape. Compare fruit, acidity and texture. Check lees or oak influence on your proposed bottle.","If you enjoy Albariño’s freshness, try a Godello from Valdeorras. I’d look for one with a rounder orchard fruit character so you have something new to explore."],
+  "rioja": ["A guest asks whether a longer ageing designation guarantees stronger oak flavour. What do you say?","Explain time in barrel versus bottle. Compare two designations and check vessel size, wood and producer practice before describing the flavour.","The ageing category tells us about time. A seasoned barrel can be quite gentle, so I’d check the producer’s oak choices if you’d prefer the fruit to lead."],
+  "castilla-y-leon": ["A Rioja drinker wants a bold red from Castilla y León. What would make you choose Ribera del Duero or Toro?","Connect the local grape names to Tempranillo. Compare growing conditions and winemaking. Explain the texture of a specific choice with the dish.","I’d start with Ribera del Duero. You’ll recognise Tempranillo from Rioja. If you’d like something even more powerful, we could look at Toro together."],
+  "catalonia": ["Your guest wants a concentrated Catalan red for lamb but is sensitive to alcohol. What do you check?","Place Priorat and Montsant, name likely grapes and compare two labels. Check alcohol and extraction before describing the lighter option.","Let’s compare a Montsant and a Priorat. I’ll check the alcohol on both and look for the one that gives you dark fruit without too much warmth on the finish."],
+  "spain-other-dos": ["A guest asks for Spanish red beyond Rioja and Ribera. How would you make the unfamiliar feel safe?","Choose two other DOs. Give the dominant grape and a familiar comparison for each. Make a recommendation based on texture and price.","If you like fresh reds, I’d try Mencía from Bierzo. If you prefer something fuller with the roast, I’d look for Monastrell from Jumilla. Which sounds closer?"],
+  "portugal": ["A guest knows Port and wants a dry red from the same valley. How do you explain the difference?","Identify the Douro and two grapes. Explain fermentation and fortification in plain language, then compare sweetness, alcohol and the point in the meal.","I’d love to show you a dry Douro red. You’ll recognise some of the dark fruit you love in Port, but the wine ferments through for a much drier finish with dinner."],
+  "germany": ["Your guest asks for dry Riesling. Would the word Kabinett alone settle it?","Distinguish ripeness at harvest from sweetness in the glass. Look for trocken or check technical information. Explain how acidity changes perceived sweetness.","Kabinett tells us about the grapes at harvest. I’ll look for trocken on the label so you get the dry finish you asked for."],
+  "austria": ["A guest wants an Austrian white with green vegetables and browned butter. How would you choose?","Compare Grüner Veltliner with Riesling from a named region. Explain which texture suits the butter and which aromatic cue suits the vegetables.","I’d try Grüner Veltliner from the Kamptal. Its gentle peppery note works with the greens, and a crisp finish refreshes your palate after the browned butter."],
+  "hungary": ["Someone loved a dry Furmint. How would you introduce Tokaji Aszú with dessert?","Locate Tokaj, explain the role of noble rot and contrast sweetness and acidity. Match the intensity of the dessert and discuss pour size.","You know Furmint’s bright acidity. In Tokaji Aszú that freshness runs through much richer apricot and honey flavours. May I suggest a small glass with dessert?"],
+  "greece": ["A guest wants a crisp Greek white with fried seafood. What makes your recommendation persuasive?","Name the island or mainland region and variety. Tie acidity to the fried coating and distinguish a tasting impression from a claim about soil.","Try an Assyrtiko from Santorini. I’m looking for a lemony lift that refreshes after each bite of the crisp coating."],
+  "california-north-coast": ["A guest says all California Chardonnay is buttery. How would you find a counterexample on the North Coast?","Name two AVAs, compare cooling influences and verify cellar choices. Distinguish oak aroma from malolactic character in a sentence.","Let’s look for a bright, tank-raised Chardonnay from Sonoma. I’ll check how it was made, since butter and toasted oak come from different choices in the cellar."],
+  "california-central-coast": ["A guest asks for a Central Coast Pinot Noir with freshness. Which site clues would you look for?","Name two AVAs and describe their exposure to marine air. Compare fruit and structure, then explain how you would check those predictions against the vintage.","I’d look to the Sta. Rita Hills, where the ocean helps keep things cool. I’ll check the vintage for the lively red fruit you’re after."],
+  "new-york": ["A guest likes German Riesling and wants a New York alternative. What will you verify?","Place the Finger Lakes and explain the lakes’ influence. Check sweetness and acidity. Compare the actual wine with the German style the guest enjoys.","I’d love to show you a Finger Lakes Riesling. Do you prefer a very dry finish or a little sweetness with that lively acidity?"],
+  "pacific-northwest": ["How would you choose between Oregon Pinot Noir and Washington Syrah for duck with cherry sauce?","Locate a suitable AVA for each. Compare climate, weight and tannin. Ask about the sauce’s sweetness and let that change the recommendation.","I’d lean toward Willamette Valley Pinot Noir if the duck sauce is tart and bright. If it’s a deeper, peppery reduction, I’d also consider Washington Syrah."],
+  "canada": ["A guest asks why Canadian Icewine costs so much for a small bottle. What is the short answer?","Name a region and grape. Explain freezing on the vine, concentrated juice and yield. Balance sweetness, acidity and portion size against dessert.","The grapes are picked frozen and yield very little concentrated juice. A small pour of Niagara Icewine brings lovely sweetness and freshness to a fruit dessert."],
+  "mexico": ["A table wants to explore Mexican wine with a smoky dish. How do you move beyond a country name?","Locate a region, name a grower or grape and identify a local growing challenge. Check the actual wine’s alcohol and oak against the heat of the dish.","I’d start with a Grenache from the Valle de Guadalupe. Is it the smoke you love or the chile heat? That will guide how much richness I’d suggest."],
+  "chile": ["A guest notices a green pepper note in a Chilean red. Is that enough to call the grape?","Compare Carmenère and Cabernet Sauvignon. Name a valley and use fruit, tannin and ripeness as additional evidence before drawing a conclusion.","That fresh pepper note is a useful clue. I’d compare Carmenère with Cabernet and look at how firm the wine feels before settling on the grape."],
+  "argentina": ["A guest wants Argentine Malbec with freshness. How useful is the elevation on a label?","Compare two growing areas and describe temperature effects. Give a second site or cellar factor and explain how to check your prediction in the glass.","I’d explore the Uco Valley for that fresh style of Malbec. I’ll look for a bottle where the dark fruit stays lively and the oak is subtle."],
+  "south-africa": ["A guest likes Loire Chenin Blanc. How would you introduce a South African example?","Name a growing area and compare two styles of Chenin. Verify dryness, oak and lees treatment. Describe a familiar feature and one new sensation.","I’d try a dry Chenin from the Swartland. You’ll recognise the fresh apple character. We could explore a richer, more textured example if you’d like."],
+  "new-zealand": ["A guest finds Marlborough Sauvignon Blanc too pungent. What New Zealand alternative might work?","Ask which aroma bothered them. Compare another region or grape and check fermentation vessel and lees treatment before recommending a bottle.","Was it the grassy aroma or the sharp finish? If it was the aroma, I’d try a restrained Chardonnay from Hawke’s Bay."],
+  "australia": ["How would you offer Australian Shiraz to a guest who prefers northern Rhône Syrah?","Connect the grape names, compare a cooler area with a warmer one and describe the difference in fruit, spice and body. Check alcohol on the bottle.","Shiraz is the same grape you know as Syrah. I’d look for a cooler Yarra Valley example with pepper and fresh dark fruit to echo the wines you enjoy."],
+  "world-sparkling-wines": ["Your guest wants an alternative to Champagne at a lower price. Is every sparkling wine a good substitute?","Compare a traditional method wine with a tank method one. Name origins and grapes. Ask whether the guest wants fresh fruit or lees character.","If it’s the toasty side of Champagne you love, I’d look at a bottle-fermented Cava. If you’d prefer fresh pear and a softer impression, I’d suggest Prosecco."],
+  "sweet-wines": ["A guest asks how three different wines can all taste of dried fruit. What distinguishes them?","Compare noble rot, drying after harvest and fortification. Name an example of each. Use alcohol, acid and texture to support a dessert choice.","That raisiny flavour can come from drying the grapes, among other things. Do you like a lighter finish with dessert, or would you enjoy the warmth of a fortified wine?"],
+  "fortified-wines": ["Your table wants a dry aperitif and a sweet finish. How can fortified wine handle both?","Contrast a dry Sherry and a sweet Port. Explain when spirit is added and why residual sugar differs. Give a service plan for each.","I’d begin with a chilled Fino Sherry for a crisp, savoury start. With dessert, a small glass of ruby Port brings rich dark fruit and sweetness."],
+  "beer": ["A guest wants beer with fried seafood and a hot sauce. What do you ask before choosing?","Compare two named styles for carbonation, bitterness, malt and alcohol. Explain which element refreshes the palate and which could intensify heat.","I’d look for a crisp lager with gentle bitterness and lively bubbles. How spicy are you planning to take the sauce?"],
+  "sake": ["A guest orders delicate raw fish and asks for your most polished sake. How would you guide them?","Explain what the polishing ratio measures. Compare two styles for aroma and texture, then suggest a temperature and explain the choice.","The polishing figure tells us how much rice remains after milling. For that delicate fish I’d choose a gently fragrant sake served cool, so it leaves room for the fish."],
+  "spirits-liqueurs": ["Someone wants a warming digestif but dislikes sweet drinks. How do you steer the order?","Contrast a named aged spirit and a liqueur. Explain base ingredient, maturation and added sweetness. Ask about strength and serve preference.","I’d suggest a small pour of Cognac. You may pick up dried fruit and vanilla on the nose. Would you prefer it neat or with a little water alongside?"],
+  "cocktails": ["A guest wants a whiskey cocktail with less sweetness and no citrus juice. What would you suggest?","Compare a Manhattan with an Old Fashioned. Identify the sweetening element and aromatic components in each, and verify the house recipe before offering changes.","I’d suggest an Old Fashioned with a light touch of sugar. Would you like the aroma of an orange twist, or would you prefer to leave out citrus entirely?"],
+  "business-of-the-sommelier": ["A 750 ml bottle costs $30. At five equal pours and a target beverage cost of 25%, what is the minimum price per glass?","Each 150 ml pour costs $6. Divide $6 by 0.25 for $24 a glass. If only four pours sell, cost rises to $7.50 each and the same target requires $30.","For the pre-shift briefing, I’d quote $24 a glass on five pours. If we regularly lose a pour, we need $30 or a better preservation plan to meet the same target."]
 };
 
 /* One route through the existing lessons. Preserve bank selection, marks and history. */
@@ -127,7 +127,7 @@ function v91Course(cms) {
   var s = v91Current(), rec = v91Record(s.id), all = v91Subjects();
   var done = all.filter(function (sub) { return v91Complete(sub.id); }).length;
   var panel = v91Node('section','card v91-course');
-  var cue = !rec.read ? 'Explore the lesson' : !rec.test ? 'Recall without notes' : !rec.say ? 'Advise a guest' : 'Revisit your case';
+  var cue = (rec.missed || []).length ? 'Retry missed questions' : !rec.read ? 'Explore the lesson' : !rec.test ? 'Recall without notes' : !rec.say ? 'Advise a guest' : 'Revisit your case';
   panel.append(v91Node('h3','secgroup','Certified course'),v91Node('p','v91-hint',cue + ' · ' + done + ' of ' + all.length + ' rehearsed'));
   var bar = v91Node('div','v91-tools');
   bar.appendChild(v91Link(s, V91.state.current ? 'Resume · ' : 'Begin · '));
@@ -161,6 +161,7 @@ function v91Home(root) {
     var guide = get('[data-v42="guide"]');
     var fold = v91Fold('Choose your level','levels',[get('.v42-level-help'),levels,guide]);
     if (welcome) welcome.remove();
+    if (guide) guide.textContent = 'Guided study paths';
     var h = get('.v42-level-heading');
     if (h) h.remove();
     course.after(fold);
@@ -251,12 +252,19 @@ function v91Round(s) {
 }
 function v91Test(sid) {
   var s = v70SubjectData(sid);
-  if (!s || !V91_CASES[sid]) return v91OldTest.apply(this,arguments);
+  if (!s || !V91_CASES[sid]) return _v91OldTest.apply(this,arguments);
   var qs = v91Round(s);
-  if (!qs.length) return v91OldTest.apply(this,arguments);
-  var run = v73Quick(v73W('testH'),v73W('testLine',{name:s.name}),qs,'village');
+  if (!qs.length) return _v91OldTest.apply(this,arguments);
+  var run = v73Quick(v73W('testH'),s.name + ' · ' + qs.length + ' Certified questions. Each answer counts in your question history.',qs,'village');
   V91.test = {sid:sid,run:run};
   return run;
+}
+function v91Retry(s) {
+  var rec = v91Record(s.id);
+  var qs = v73VillageQs(rec.missed || []).slice(0,V73_TEST);
+  if (!qs.length) return;
+  var run = v73Quick('Retry missed questions',s.name + ' · Explain the correction before choosing an answer. These attempts count in your history.',qs,'village');
+  V91.test = {sid:s.id,run:run,retry:true};
 }
 function v91Track() {
   var t = V91.test;
@@ -265,7 +273,9 @@ function v91Track() {
   var ids = log.map(function (q) { return q.id; });
   var old = Array.isArray(rec.recent) ? rec.recent : [];
   rec.recent = old.filter(function (id) { return ids.indexOf(id) < 0; }).concat(ids);
-  if (log.length && log.length === t.run.parts[0].items.length) {
+  var missed = Array.isArray(rec.missed) ? rec.missed : [];
+  rec.missed = missed.filter(function (id) { return ids.indexOf(id) < 0; }).concat(log.filter(function (q) { return !q.ok; }).map(function (q) { return q.id; }));
+  if (!t.retry && log.length && log.length === t.run.parts[0].items.length) {
     rec.test = log.filter(function (q) { return q.ok; }).length + '/' + log.length;
   }
   v91Save();
@@ -289,12 +299,12 @@ function v91Subject(page) {
   var prompt = v91Node('p','v91-prompt',pair[0]);
   var bar = v91Node('div','v91-tools'), rows = page.querySelector('#v53-sec-rows');
   if (rows) bar.appendChild(v91Btn('Study guide',function () { v91Land(rows); },'guide'));
-  if (v70Chapter(page)) bar.appendChild(v91Btn('Chapter',function () { v70Study(sid,'chapter'); },'chapter'));
+  if (v70Chapter(page)) bar.appendChild(v91Btn((activeLevel === 'intro' ? 'Introductory' : 'Certified') + ' chapter',function () { v70Study(sid,'chapter'); },'chapter'));
   if (s.regions && s.regions.length) bar.appendChild(v91Btn('Wine Atlas',function () { v70Study(sid,'regions'); },'map'));
   if (s.cards && s.cards.length) bar.appendChild(v91Btn('Cards',function () { v70Study(sid,'cards'); },'cards'));
   var check = v91Node('details','v91-fold');
   check.id = 'v91-key';
-  check.append(v91Node('summary','','Check your recommendation'),v91Node('p','',pair[1]));
+  check.append(v91Node('summary','','Check your recommendation'),v91Node('p','',pair[1]),v91Node('h4','',sid === 'business-of-the-sommelier' ? 'Pre-shift example' : 'One way to say it'),v91Node('blockquote','v91-answer',pair[2]),v91Node('p','v91-hint','Practice example · Verify the bottle, price and availability before service.'));
   var wine = v91Example(sid);
   if (wine) {
     check.append(v91Node('p','v91-hint','Compare with a regional example from Brennan’s. Confirm the current list before quoting a price.'),
@@ -330,6 +340,9 @@ function v91Subject(page) {
   }
   var test = v91Btn('Test me',function () { v73TestMe(sid); },'test',true);
   var recall = v91Node('div','v91-tools');
+  if (rec.missed && rec.missed.length) {
+    recall.appendChild(v91Btn('Retry missed · ' + rec.missed.length,function () { v91Retry(s); },'retry'));
+  }
   recall.append(test,v91Node('span','v91-hint','Up to 10 Certified questions · scored'));
   check.appendChild(mark('say','I rehearsed the answer'));
   lesson.append(v91Node('h3','secgroup','At the table'),prompt,
@@ -364,7 +377,15 @@ function v91After() {
   if (S.view === 'cms') v91Cms(root.querySelector('.v53-cms'));
   if (S.view === 'cmssubject' && (page = root.querySelector('.v53-subject'))) v91Subject(page);
   if (S.view === 'level' && typeof activeLevel !== 'undefined' && activeLevel === 'certified' && (page = root.querySelector('.v32-level .v32-sec'))) {
-    page.after(v91Course(false),v91Tools());
+    page.before(v91Course(false));
+    var reading = page.querySelector('#v32-next');
+    var cat = (v91Current().chapters.certified || [])[0];
+    if (reading && cat && typeof v25HasChapter === 'function' && v25HasChapter(cat,'certified')) {
+      reading.dataset.cat = cat;
+      reading.querySelector('.v25row-name').textContent = 'Course reading';
+      reading.querySelector('.v25row-line').textContent = cat + ' · Village';
+    }
+    page.after(v91Tools());
   }
   if (S.view === 'grapes' && (page = root.querySelector('.v53-grapes'))) {
     v91Jump(page,[['Tasting practice','#v71-hub'],['At the table','.v57-gtable']]);
@@ -373,6 +394,15 @@ function v91After() {
     var bar = v91Jump(page,[['Map drills','#v69-rootmore'],['Vintages','#v78-atlas-door'],['Classifications','#v81-atlas'],['Rule changes','#v86-atlas']]);
     current = v91Current();
     if (V91.state.current && current.regions.length) bar.appendChild(v91Btn(current.name,function () { v70Study(current.id,'regions'); },'atlas-topic'));
+  }
+  if (S.view === 'primer' && V91.state.current) {
+    var p = v73Primer();
+    current = v91Current();
+    if (p && (current.chapters[activeLevel] || []).indexOf(activeLevel === 'intro' ? p.id : p.cat) >= 0) {
+      var back = v91Node('div','v91-tools v91-jump');
+      back.appendChild(v91Link(current,'Return to · '));
+      root.prepend(back);
+    }
   }
   if (S.view === 'region' && V91.state.current) {
     current = v91Current();
@@ -385,7 +415,7 @@ function v91After() {
   if (S.view === 'houserehearsal' && (page = root.querySelector('.v48-flow'))) {
     var nav = page.querySelector('.v48-nav'), head = page.querySelector('.viewhead');
     if (head && nav) {
-      var jumps = v91Jump(page,[['Before service','#v65-before'],['Guest drills','#v65-doors'],['List drills','#v80-rehearse'],['Practical','#v72-rdoor'],['Courses','#v88-rehearse']]);
+      v91Jump(page,[['Before service','#v65-before'],['Guest drills','#v65-doors'],['List drills','#v80-rehearse'],['Practical','#v72-rdoor'],['Courses','#v88-rehearse']]);
       head.after(nav);
       var drills = page.querySelector('#v80-rehearse'), doors = page.querySelector('#v65-doors');
       if (doors && drills) doors.after(drills);
@@ -401,15 +431,38 @@ function v91After() {
 if (typeof render === 'function' && typeof v73TestMe === 'function') {
   v91Load();
   if (typeof V73 !== 'undefined' && V91_CASES[V91.state.current]) V73.last = V91.state.current;
-  var v91OldTest = v73TestMe, v91OldAct = v73Act, v91OldRender = render;
-  v73TestMe = v91Test;
+  var _v91OldTest = v73TestMe;
+  var _v91OldAct = v73Act;
+  var _v91OldRender = render;
+  var _v91OldDraw = v73Draw;
+  v73Draw = function () {
+    var out = _v91OldDraw.apply(this,arguments);
+    var doc = v73Doc();
+    if (!doc || !doc.querySelector || !V73.panel) return out;
+    var done = doc.querySelector('#v73-done'), table = doc.querySelector('#v73-subjects');
+    if (done && done.nodeType === 1 && V91.test && V91.test.run === V73.run && V73.run.log.length) {
+      var log = V73.run.log, correct = log.filter(function (q) { return q.ok; }).length;
+      var msg = correct + ' of ' + log.length + ' correct. ' + (correct < log.length ? 'Close to retry what you missed, then explain the correction aloud.' : 'Close and give the guest your recommendation.');
+      done.insertBefore(v91Node('p','v73-lead',msg),done.querySelector('button'));
+    }
+    if (table && table.nodeType === 1) {
+      Array.from(table.querySelectorAll('tr[data-subject]')).forEach(function (row) {
+        var id = row.dataset.subject, cell = row.cells[0], rec = v91Record(id);
+        if (!cell || !V91_CASES[id]) return;
+        var text = cell.textContent + (rec.missed && rec.missed.length ? ' · Retry ' + rec.missed.length : v91Complete(id) ? ' · Rehearsed' : '');
+        cell.replaceChildren(v91Btn(text,function () { v73Close(); v91Go('cmssubject',id); }));
+      });
+    }
+    return out;
+  };
+  v73TestMe = function (sid) { return v91Test(sid); };
   v73Act = function () {
-    var out = v91OldAct.apply(this,arguments);
+    var out = _v91OldAct.apply(this,arguments);
     if (['opt','sa','hadit'].indexOf(arguments[0]) >= 0) v91Track();
     return out;
   };
   render = function () {
-    var out = v91OldRender.apply(this,arguments);
+    var out = _v91OldRender.apply(this,arguments);
     v91After();
     return out;
   };

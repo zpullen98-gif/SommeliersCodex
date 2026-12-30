@@ -108,7 +108,7 @@ async function run(over, parts, shots) {
     check('codex90.js declares with var and function only, no arrow', src.length > 0 && !/(^|[^\w.'"])(let|const|class)\s/.test(code) && code.indexOf('=>') < 0);
     const changed = PUBLISHED.filter((f) => { const was = atBase(f); return was === null || was !== read(f); });
     check('the published layers untouched: every layer and data file codex90 wraps or reads, as master holds it', changed.length === 0, ok(changed));
-    const mapFresh = WRAPMAP.build(root, read), mapHad = read('docs/wrap-map.json') || '';
+    const mapFresh = WRAPMAP.build(root, (rel) => read(rel.split(path.sep).join('/'))), mapHad = read('docs/wrap-map.json') || '';
     check('the wrap map: docs/wrap-map.json is the chain\'s own (node .scripts/wrap-map.cjs)', mapFresh === mapHad, 'stale');
     check('the edition is documented: CLAUDE.md has the codex90 section and its gate', /## Older rooms: the old rows folded, the founding typed \(codex90/.test(doc) && /check-codex90/.test(doc));
   }
@@ -133,7 +133,7 @@ async function run(over, parts, shots) {
     try {
       fs.mkdirSync(path.join(tmp, 'js'));
       fs.writeFileSync(path.join(tmp, 'js', 'data-founding.js'), String(read(F) || ''));
-      fs.symlinkSync(path.join(root, '.scripts'), path.join(tmp, '.scripts'));
+      fs.symlinkSync(path.join(root, '.scripts'), path.join(tmp, '.scripts'), process.platform === 'win32' ? 'junction' : 'dir');
       const r = cp.spawnSync(process.execPath, [path.join(root, BF), '--check', '--complete', tmp], { encoding: 'utf8' });
       stale = r.status === 0 && /pending 0/.test(r.stdout) ? '' : (r.stderr || r.stdout || '').trim().slice(0, 200);
     } catch (e) { stale = e.message; } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
