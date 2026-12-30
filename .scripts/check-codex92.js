@@ -35,7 +35,9 @@ async function check() {
     await page.waitForSelector('#v92-verdict');
     await page.click('#v91-shift-again');
     assert.deepEqual(await page.evaluate(()=>V92.s.retry),['dbz9e960']);
-    await page.evaluate(()=>v92Select('R'));
+    await page.evaluate(()=>v91Go('level'));
+    await page.getByRole('button',{name:/Revisit service cases/}).click();
+    assert.equal(await page.evaluate(()=>V92.s.group),'R');
     await page.selectOption('#v92-pick','nb66m5o8');
     await page.fill('#v92-price','30');
     await page.click('.v92-form button');

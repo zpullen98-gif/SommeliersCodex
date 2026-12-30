@@ -307,7 +307,7 @@ function v92After() {
   if (typeof document === 'undefined' || !document.getElementById || typeof S === 'undefined' || !S) return;
   var root = document.getElementById('view');
   if (!root || root.nodeType !== 1 || !root.querySelector) return;
-  var v = S.view, head = root.querySelector('.viewhead'), wine = root.querySelector('#v28-h');
+  var v = S.view, head = root.querySelector(v === 'level' ? '.v91-daily' : '.viewhead'), wine = root.querySelector('#v28-h');
   if (v === 'cellar' && wine && !wine.dataset.v92) {
     wine.dataset.v92 = '1';
     var pour = v92Cases().find(function (c) { return c.w.id === v28State().open; });
