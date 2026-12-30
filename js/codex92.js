@@ -82,7 +82,8 @@ function v92Select(group,id) {
 }
 function v92Entry(label,group,id) {
   return v91Btn(label,function () {
-    if (group) v92Select(group,id);
+    if (id && id === V92.s.id && V92.s.result && S.view !== 'shift') v91Go('shift');
+    else if (group) v92Select(group,id);
     else v91Go('shift');
   });
 }
@@ -115,6 +116,9 @@ function v92Prompt(box,c,all) {
   form.addEventListener('submit',function (e) {
     e.preventDefault();
     V92.s.result = {pick:pick.value,total:Number(total.value)};
+    if ((pick.value !== c.id || Number(total.value) !== Math.round(v92Price(c.w)*c.qty*100)/100) && V92.s.retry.indexOf(c.id) < 0) {
+      V92.s.retry.push(c.id);
+    }
     v92Save(); render(); v91Land(document.getElementById('v92-verdict'));
   });
   box.append(v91Node('p','v91-hint','Say the wine, year or NV, a reason tied to the plate and your total before opening the list.'),form);
@@ -126,12 +130,62 @@ function v92Mark(c,ok) {
   if (!ok) s.retry.push(c.id);
   v92Select(s.group);
 }
+/* Reuse the house's existing pairing ladder. Do not infer size or stock from price. */
+function v92Bottle(d) {
+  var h = v73House(), pair = v73KV(d,'pairing'), choices = pair && pair.bottles;
+  if (!choices) return null;
+  var wines = v73Wines(h);
+  var options = ['value','classic'].map(function (key) {
+    var link = choices[key], w = link && wines.find(function (wine) { return link.wineId === wine.id; });
+    if (!w || !/^\$\d+(\.\d\d)?$/.test(w.bottle)) return null;
+    return {w:w, price:Number(w.bottle.slice(1)), reason:link.why};
+  });
+  if (!options[0] || !options[1] || options[0].price >= options[1].price) return null;
+  var low = options[0], high = options[1], cap = Math.floor((low.price + high.price)/2);
+  var fold = v91Node('details','v91-fold v92-bottle');
+  fold.append(v91Node('summary','','Bottle challenge · '+v92Cash(cap)+' limit'),
+    v91Node('p','','The host now wants one bottle for this dish. Which fits? Quote the price, explain the pairing and calculate the difference between bottles.'));
+  var answers = v91Node('div','v92-index'), key = v91Node('div','v92-result');
+  key.setAttribute('aria-live','polite');
+  v73Shuffle(options).forEach(function (opt) {
+    var btn = v91Btn(opt.w.name,function () {
+      key.replaceChildren(v91Node('strong','',opt === low ? 'Within budget' : v92Cash(high.price-cap)+' over budget'),
+        v91Node('p','',low.w.name+' · '+v92Cash(low.price)+'. '+low.reason),
+        v91Node('p','',high.w.name+' · '+v92Cash(high.price)+'. Difference · '+v92Cash(high.price-low.price)+'.'),
+        v91Node('p','v91-hint','This is a new request. Confirm the change of style, size, vintage and price with the person ordering. Check stock before offering the bottle.'),
+        v92Bar(v91Btn('Open bottle',function () { v32OpenWine(low.w.id); }),v91Btn('Compare',function () { v32OpenWine(high.w.id); })));
+      Array.from(answers.children).forEach(function (b) { b.disabled = true; });
+      v91Land(key);
+    });
+    answers.appendChild(btn);
+  });
+  fold.append(answers,key);
+  return fold;
+}
+function v92Practical(c) {
+  var items = [
+    ['The host changes the order','Pause before opening. Confirm the new selection and price with the person who placed the order. Present the replacement and repeat its name and vintage.'],
+    ['The bottle arrives in a different vintage','Stop. Explain what changed, verify the price and invite the host to approve it or hear a comparable alternative. Present the agreed bottle before opening.'],
+    ['The host hesitates after tasting','Ask what they notice. Give them time and check condition discreetly with the team. Wait for approval before serving the table.'],
+    ['The host asks for bottle service','Rehearse with equipment. Set clean stemware, confirm the label and year, open quietly, offer the host a taste and wait for approval. Follow the service sequence and check back.']
+  ];
+  var i = V92_CASES.findIndex(function (r) { return r[0] === c.id; });
+  var task = items[i % items.length], p = v91Node('details','v91-fold');
+  var drink = c.group === 'B' ? 'Sunrise brings orange, mango and turmeric. Ask whether the guest enjoys fruit or prefers a less sweet option.' :
+    c.group === 'S' ? 'Check whether the guest wants caffeine. The dark roast and chicory in New Orleans Style Coffee can contrast the sweetness of dessert.' :
+    'Little Mary combines fig with cream and vanilla. It is quite rich. Ask whether they would prefer something lighter and check options with the bar.';
+  p.append(v91Node('summary','','Service · '+task[0]),v91Node('p','',task[1]),
+    v91Node('h4','','Another guest wants a spirit-free option'),v91Node('p','',drink),
+    v91Node('p','v91-hint','Confirm ingredients, meal availability and any restrictions before promising a match.'),
+    v92Links([c.group === 'D' ? 0 : 1,7]));
+  return p;
+}
 function v92Answer(box,c,all) {
   var r = V92.s.result, price = v92Price(c.w), sum = Math.round(price*c.qty*100)/100;
   var chosen = all.find(function (x) { return x.id === r.pick; });
   var correct = r.pick === c.id && r.total === sum;
   var report = v91Node('section','v92-feedback');
-  var title = v91Node('h3','',''+(correct ? 'Wine and total correct' : r.pick === c.id ? 'Right wine · check your total' : 'Revisit the guest’s brief'));
+  var title = v91Node('h3','',(correct ? 'Wine and total correct' : r.pick === c.id ? 'Right wine · check your total' : 'Revisit the guest’s brief'));
   title.id = 'v92-verdict';
   report.append(title,v91Node('strong','',c.w.name),v91Node('p','',c.label+' · '+c.qty+' × '+v92Cash(price)+' = '+v92Cash(sum)));
   if (!correct && chosen) {
@@ -146,13 +200,16 @@ function v92Answer(box,c,all) {
     follow.append(v91Node('h4','','If the wine is unavailable'),v91Node('p','','Compare '+c.other.name+' · '+v92Cash(alt)+' for the table. '+
       (alt > c.max ? 'That exceeds the limit. Ask before discussing a higher price.' : 'Within budget. Which preference would have to change?')+' Confirm the change before pouring.'));
   }
-  var actions = v92Bar(v91Btn(correct ? 'I defended it · Next' : 'Save for retry · Next',function () { v92Mark(c,correct); },'shift-next',true));
+  var actions = v92Bar(v91Btn(correct ? 'I defended it · Next' : 'Saved for retry · Next',function () { v92Mark(c,correct); },'shift-next',true));
   if (correct) actions.appendChild(v91Btn('Needs work',function () { v92Mark(c,false); },'shift-again'));
   var study = v92Bar(v91Btn('Wine',function () { v32OpenWine(c.w.id); }),
     v91Btn('Dish',function () { v91Go('housedish',c.d.id); }),
     c.region && v91Btn('Atlas',function () { v91Go('region',c.region); }),
     c.subject && v91Btn('Theory · '+c.subject.name,function () { v91Go('cmssubject',c.subject.id); }));
-  report.append(follow,v91Node('p','v91-hint','Answer the follow-up aloud, check the reasoning, then rate yourself.'),actions,study);
+  report.appendChild(follow);
+  var bottle = v92Bottle(c.d);
+  if (bottle) report.appendChild(bottle);
+  report.append(v92Practical(c),v91Node('p','v91-hint','Answer the follow-up aloud, check the reasoning, then rate yourself.'),actions,study);
   box.appendChild(report);
 }
 function v92Shift() {
@@ -250,7 +307,12 @@ function v92After() {
   if (typeof document === 'undefined' || !document.getElementById || typeof S === 'undefined' || !S) return;
   var root = document.getElementById('view');
   if (!root || root.nodeType !== 1 || !root.querySelector) return;
-  var head = root.querySelector('.viewhead'), v = S.view;
+  var v = S.view, head = root.querySelector('.viewhead'), wine = root.querySelector('#v28-h');
+  if (v === 'cellar' && wine && !wine.dataset.v92) {
+    wine.dataset.v92 = '1';
+    var pour = v92Cases().find(function (c) { return c.w.id === v28State().open; });
+    if (pour) wine.after(v92Bar(v92Entry('Rehearse this pour','A',pour.id)));
+  }
   if (!head || head.dataset.v92) return;
   head.dataset.v92 = '1';
   v92Exam(root);
@@ -267,9 +329,27 @@ function v92After() {
       }
     } else nav.after(v92Bar(button));
   }
+  if (v === 'housedish') {
+    var dish = root.querySelector('[data-dish].v64-dish');
+    var d = dish && v73Dishes(v73House()).find(function (x) { return x.id === dish.dataset.dish; });
+    var bottle = d && v92Bottle(d);
+    if (bottle) (root.querySelector('.v48-intro') || head).after(bottle);
+  }
+  if (v === 'level' && V92.s.retry.length) {
+    var daily = root.querySelector('.v91-daily');
+    if (daily) daily.appendChild(v92Bar(v92Entry('Revisit service cases · '+V92.s.retry.length,'R')));
+  }
   if (v === 'cms') {
     var bar = root.querySelector('.v91-course .v91-tools');
-    if (bar) bar.appendChild(v91Btn('Exam format',function () { v91Go('cmsday'); }));
+    if (bar) bar.appendChild(v91Btn('Exam day',function () { v91Go('cmsday'); }));
+    var first = root.querySelector('.v91-fold summary');
+    if (first && first.textContent === 'Readiness & exam format') first.textContent = 'Readiness by section';
+    var guidance = [
+      'A theory question counts once after two consecutive correct answers at Village.',
+      'Choose a blind white or red with every grape of that colour available. Six-choice drills are warm-ups.',
+      'Evaluate the sale, wine knowledge, physical service and welcome. Brennan’s practice stays separate.'
+    ];
+    root.querySelectorAll('.v70-what').forEach(function (x,i) { if (guidance[i]) x.textContent = guidance[i]; });
   }
   if (v === 'cmssubject' || v === 'region' || v === 'grape') {
     var lesson = root.querySelector('.v53-subject');
@@ -289,26 +369,39 @@ function v92After() {
   }
   if (v === 'worldmap' && jump) {
     var wines = v92Cases();
+    var intro = root.querySelector('.v32-line');
+    if (intro && intro.textContent.includes('Every region opens')) intro.textContent = 'Locate a vineyard, explain what shapes the wine, then connect it to a dish.';
     if (wines.length) jump.after(v92Index(wines,'Find a Brennan’s pour on the map'));
+  }
+  if (v === 'champagne') {
+    var lead = root.querySelector('.v48-lead');
+    if (lead) lead.textContent = 'Name the house and prestige cuvée. Distinguish the first vintage from the release date, then compare the bottles on our list.';
+  }
+  if (v === 'houserehearsal') {
+    var cue = root.querySelector('.v48-lead');
+    if (cue) cue.textContent = 'Start with a guest case. For a shift, open the lineup below. For exam practice, choose Practical.';
+  }
+  if (v === 'brennans') {
+    var empty = root.querySelector('.v28-progress');
+    if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'New to the list? Choose On the floor to practise a first order.';
   }
   if (v === 'more') {
     var door = root.querySelector('#v73-prog-door');
     if (door && V92.s.retry.length) door.after(v92Bar(v92Entry('Retry service cases · '+V92.s.retry.length,'R')));
     root.querySelectorAll('.secgroup').forEach(function (x) {
-      if (x.textContent.trim() === 'Older rooms') x.textContent = 'Archive';
+      var headings = {'Older rooms':'Archive','The Maître d’':'Assistant settings','Practise and the Library':'Practice & reading'};
+      if (headings[x.textContent.trim()]) x.textContent = headings[x.textContent.trim()];
     });
   }
   if (v === 'flashcards') {
-    var heading = root.querySelector('h2');
-    if (heading) heading.textContent = 'Practice';
     head.after(v92Bar(button,v92Flight()));
   }
-  if (v === 'quizzes') {
+  if (v === 'quizzes' && activeLevel === 'certified') {
     head.after(v92Bar(v91Btn('Certified exam format',function () { v91Go('cmsday'); }),v91Btn('Subject review',function () { v91Go('cms'); })));
   }
   if (v === 'library') {
-    var lead = Array.from(root.querySelectorAll('p')).find(function (x) { return x.textContent.includes('then read in the reading rooms'); });
-    if (lead) lead.textContent = 'Look up a dish, wine or region. Open a chapter for a deeper read.';
+    var library = Array.from(root.querySelectorAll('p')).find(function (x) { return x.textContent.includes('then read in the reading rooms'); });
+    if (library) library.textContent = 'Use search for a service question or choose a chapter to study.';
   }
 }
 if (typeof render === 'function' && typeof v91Node === 'function') {
@@ -319,4 +412,10 @@ if (typeof render === 'function' && typeof v91Node === 'function') {
     v92After();
     return out;
   };
+}
+
+/* The first route parse precedes registration of the house rooms. */
+if (typeof V32 !== 'undefined' && V32 && !V32.moved && /^#\/v\/shift\/?$/.test(V32.initialHash || '')) {
+  v32Apply({view:'shift'},null);
+  V32.pend = 'replace';
 }

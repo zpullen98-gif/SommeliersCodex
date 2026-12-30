@@ -17,3 +17,6 @@
 .wrap .v92-index .btn.v91-btn{white-space:normal;min-height:44px;text-align:left;padding:7px;overflow-wrap:anywhere;line-height:1.35;letter-spacing:normal;text-transform:none;font-size:16px}
 .wrap .v92-index .btn.v91-btn:first-child{border:none}
 .wrap .v92-shift :focus-visible,.wrap .v92-index button:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.wrap .v92-bottle .v92-index button.btn.v91-btn{width:100%;border:1px solid var(--line);margin-bottom:6px}
+.wrap .v92-bottle .v92-index button.btn.v91-btn:disabled{opacity:.65}
+.wrap .v92-result{scroll-margin-top:90px}
