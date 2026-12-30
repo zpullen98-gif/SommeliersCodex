@@ -46,7 +46,7 @@
  *      grape in the address; a marked glass is kept per device in
  *      oot-codex-courtgrid-v1, never in codexStats
  *   7. the Village tasting on the Court's grid: four glasses, two whites then
- *      two reds, four different grapes, the clock at 1800 seconds; the first
+ *      two reds, four different grapes, the clock at 2700 seconds; the first
  *      draw stores the end time and a render never resets it; leaving holds
  *      what is left
  *
@@ -295,14 +295,14 @@ tryG('S.view = "grapes";');
 const ok = tryG('v53TastingStart()');
 if (canRun) {
   const tg = J('(function () { var t = S._v53tg; return { n: t.deck.length, colours: t.deck.map(function (g) { return g.colour; }), clock: t.clock, idx: t.idx, view: S.view, distinct: new Set(t.deck.map(function (g) { return g.grape; })).size, own: t.deck.every(function (g) { return g.choices.indexOf(g.grape) >= 0; }) }; })()');
-  check('the run deals four glasses, two whites then two reds, four different grapes, at 1800 seconds', ok === true && !!tg && tg.n === 4 && tg.colours.join() === 'white,white,red,red' && tg.distinct === 4 && tg.own && tg.clock === 1800 && tg.view === 'courttasting' && tg.idx === 0, JSON.stringify(tg));
+  check('the run deals four glasses, two whites then two reds, four different grapes, at 2700 seconds', ok === true && !!tg && tg.n === 4 && tg.colours.join() === 'white,white,red,red' && tg.distinct === 4 && tg.own && tg.clock === 2700 && tg.view === 'courttasting' && tg.idx === 0, JSON.stringify(tg));
   const g1 = tryG('v53CourtTastingHtml()') || '';
   const end1 = tryG('S._v53tg.clockEnd');
-  check('the first draw stores the end time, the clock reads 30:00 and the glass is Glass 1 of 4, white', typeof end1 === 'number' && g1.indexOf('30:00 left') >= 0 && g1.indexOf('Glass 1 of 4') >= 0 && !CH.cleanProblem(g1), (g1.match(/v53-clock[^<]*/) || [''])[0]);
+  check('the first draw stores the end time, the clock reads 45:00 and the glass is Glass 1 of 4, white', typeof end1 === 'number' && g1.indexOf('45:00 left') >= 0 && g1.indexOf('Glass 1 of 4') >= 0 && !CH.cleanProblem(g1), (g1.match(/v53-clock[^<]*/) || [''])[0]);
   tryG('v53CourtTastingHtml()');
   check('a render never resets the clock', tryG('S._v53tg.clockEnd') === end1);
   tryG('S.view = "grapes"; render();');
-  check('leaving the run holds what is left and drops the end time', tryG('S._v53tg.clockEnd') === null && tryG('S._v53tg.clock') === 1800);
+  check('leaving the run holds what is left and drops the end time', tryG('S._v53tg.clockEnd') === null && tryG('S._v53tg.clock') === 2700);
   tryG('v53ClockStop()');
 } else {
   cover('the reads hold two whites and two reds, so the run can deal its four glasses', false, 'v53TastingStart() returned ' + ok + ' and the start screen says the reads are not on the device');
