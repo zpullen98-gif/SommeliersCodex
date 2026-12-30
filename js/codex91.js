@@ -126,7 +126,7 @@ function v91Link(s, prefix) {
 function v91Course(cms) {
   var s = v91Current(), rec = v91Record(s.id), all = v91Subjects();
   var done = all.filter(function (sub) { return v91Complete(sub.id); }).length;
-  var panel = v91Node('section','card v91-course');
+  var panel = v91Node('section','v91-course');
   var cue = (rec.missed || []).length ? 'Retry missed questions' : !rec.read ? 'Explore the lesson' : !rec.test ? 'Recall without notes' : !rec.say ? 'Advise a guest' : 'Revisit your case';
   panel.append(v91Node('h3','secgroup','Certified course'),v91Node('p','v91-hint',cue + ' · ' + done + ' of ' + all.length + ' rehearsed'));
   var bar = v91Node('div','v91-tools');
@@ -294,7 +294,7 @@ function v91Subject(page) {
   if (!s || !pair) return;
   V91.state.current = sid;
   v91Save();
-  var rec = v91Record(sid), lesson = v91Node('section','card v91-lesson');
+  var rec = v91Record(sid), lesson = v91Node('section','v91-lesson');
   lesson.id = 'v91-lesson';
   var prompt = v91Node('p','v91-prompt',pair[0]);
   var bar = v91Node('div','v91-tools'), rows = page.querySelector('#v53-sec-rows');
