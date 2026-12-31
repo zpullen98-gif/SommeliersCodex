@@ -9,6 +9,9 @@ var V93 = {
     glass:['Brennan’s · Check the list','https://www.brennansneworleans.com/menus/cocktails/'],
     rose:['Comité Champagne · Rosé','https://www.champagne.fr/en/champagne-tasting/choosing-your-champagne/champagne-rose'],
     krug:['Krug · Grande Cuvée 172ème','https://www.krug.com/en-us/champagne/krug-grande-cuvee-172eme-edition'],
+    press:['Comité Champagne · Press fractions (PDF)','https://www.champagne.fr/system/files/2022-10/The%20Champagne-making%20process.pdf'],
+    rd:['Bollinger · R.D.','https://www.champagne-bollinger.com/en/the-collection/bollinger-rd'],
+    clos:['Krug · Clos d’Ambonnay','https://www.krug.com/fr/krug-clos-dambonnay'],
     harvest:['Comité Champagne · 2025 harvest','https://www.champagne.fr/fr/approfondir/mediaroom/communique-presse-champagne/la-champagne-confiante-et-responsable']
   },
   rounds: {}, changed: []
@@ -40,19 +43,23 @@ var V93 = {
     'c-pw3yylcr':{q:'An operator produces or buys 10,000 L of wine from one Champagne harvest. What volume can carry the vintage at most under the 80% rule?',opts:['10,000 L','8,000 L','2,000 L','5,000 L'],exp:'Multiply the operator’s volume from that year by 0.80. This limits how much can be declared. The base blend within each vintage bottle still comes from that harvest alone.'},
     'c-xgpxxw4s':{q:'Two bottles from one tirage were disgorged eight years ago and last month respectively. Which comparison can you defend before tasting?',opts:['The recent release is necessarily more evolved','The older disgorgement has gained sugar','Their aromas will be identical','The first has aged longer off lees and may show more mature notes'],exp:'Two clocks matter. Longer on lees allows more time for autolysis. Oxygen exposure, closure and storage can influence development after disgorgement. Taste before promising a particular aroma.'},
     'c-8m9lyct2':{exp:'Fromenteau is a local name for Pinot Gris. Count them once. '+grapes},
-    'c-j1q6661e':{exp:'Arbane is a late ripener associated with the Aube. '+grapes},
+    'c-j1q6661e':{exp:'Arbane is a late ripener associated with the Aube. Compare it with the other historic rarities, Petit Meslier, Pinot Blanc and Pinot Gris. '+grapes},
     'c-x7wv6kko':{q:'The same Champagne base is released in two versions, Brut and Brut Nature. What should you check before attributing differences to dosage?',opts:['Which bottle has the taller punt','Final sugar, disgorgement date and storage history','Which version is always more alcoholic','The assumption that Brut must have more than 6 g/L'],exp:'Compare like with like. The sugar bands overlap, and time in bottle after disgorgement can also change how the wines show.'},
     'a-zaksjdys':{q:'Vintage Champagne. Give minimum months before disgorgement and minimum total months to release, in that order (two numbers).',ex:1,accept:['12 36','12 and 36','12 months 36 months','12 months and 36 months','12 months lees 36 total','12 on lees 3 years total','12 months on lees 36 months total','12 months 3 years'],ans:'12, 36',exp:timing},
     'a-pnip9bif':{q:'Besides Chardonnay, Pinot Noir and Meunier, name two other principal varieties in the 2025 Champagne specification. Separate with commas.',list:1,items:rare,need:2,ans:'Arbane, Petit Meslier, Pinot Blanc, Pinot Gris, Chardonnay rose',accept:[],exp:grapes+' Fromenteau counts as Pinot Gris.'},
-    'a-206dpbh5':{q:'Name three distinct Grand Cru villages of Champagne. Separate with commas.',list:1,items:cru,need:3,ans:cru.map(function(x){return x.split(' (')[0];}).join(', '),accept:[],exp:'Build a mental route. Try Avize and Cramant in the Côte des Blancs, then Bouzy on the Montagne de Reims. Oger and Le Mesnil-sur-Oger count separately.'},
+    'a-206dpbh5':{q:'Name three distinct Grand Cru villages of Champagne. Separate with commas.',list:1,items:cru,need:3,ans:cru.map(function(x){return x.split(' (')[0];}).join(', '),accept:[],exp:'Build a mental route. Try Avize and Cramant for Chardonnay in the Côte des Blancs, then Bouzy for Pinot Noir on the Montagne de Reims. Oger and Le Mesnil-sur-Oger count separately.'},
     'a-dyyfizu5':{q:'A finished Champagne is exactly 6 g/L. What is the narrowest EU sweetness band it qualifies for?',ex:1,accept:['extra brut','extrabrut'],ans:'Extra Brut',exp:nature},
-    'a-ubyyg5my':{q:'Rosé d’assemblage blends red and white base wines. Name the alternative that draws pink must from black grapes after brief skin contact.',ex:1,accept:['saignee','rose de saignee','bleeding','saignee method','la saignee'],ans:'Rosé de saignée',exp:'Colour and some phenolics extract during maceration. In assemblage the cellar master blends in still red wine before tirage. The shade in the glass cannot prove which route was used.'},
+    'a-ubyyg5my':{q:'Rosé d’assemblage blends red and white base wines. Name the alternative that draws pink must from black grapes after brief skin contact.',ex:1,accept:['saignee','rose de saignee','bleeding','saignee method','la saignee'],ans:'Rosé de saignée',exp:'Colour and some phenolics extract during maceration. In assemblage the cellar master blends in still red wine such as Pinot Noir before tirage. The shade in the glass cannot prove which route was used.'},
     'a-ilmo2vk1':{exp:'Extra Dry sits at 12 to 17 g/L, above Brut (under 12). Sec spans 17 to 32, Demi-Sec 32 to 50 and Doux over 50. '+nature},
     'm-i9si96sy':{q:'Which post-disgorgement liqueur can adjust sweetness, and which label term requires under 3 g/L with no sugar added after secondary fermentation? Give both in order.',ex:1,accept:['liqueur d expedition brut nature','liqueur d expedition and brut nature','expedition liqueur brut nature','liqueur d expedition dosage zero','liqueur d expedition pas dose'],ans:'Liqueur d’expédition, Brut Nature',exp:'Distinguish the liqueur de tirage, used to initiate secondary fermentation. '+nature},
     'm-6f0suvfm':{q:'Which house built the 172ème Édition of its Grande Cuvée around the 2016 harvest, blending 146 wines from 11 years?',ex:1,accept:['krug','maison krug','champagne krug'],ans:'Krug',exp:'A base year can anchor a multi-year blend. The edition number identifies a particular composition. It is not a vintage declaration.'},
     'm-pgwwavp3':{q:'Champagne AOC, chapter I §VIII. Give the base rendement then the rendement butoir in kg/ha. Enter two figures in order.',ex:1,accept:['12400 15500','12,400 15,500','12400 and 15500','12,400 and 15,500','12400 kg/ha 15500 kg/ha','12,400 kg/ha 15,500 kg/ha'],ans:'12,400 and 15,500 kg/ha',exp:'The base is 12,400 kg/ha and the absolute ceiling 15,500 kg/ha. Distinguish the annual marketable yield, set at 9,000 kg/ha in 2025.'},
     'm-3sbkvxbg':{q:'A Champagne has 2 g/L residual sugar. One gram was added after disgorgement. Which stricter category is excluded by the addition despite the low final sugar?',ex:1,accept:['brut nature','dosage zero','pas dose','zero dosage','non dose'],ans:'Brut Nature',exp:nature+' The category alone cannot predict oxidation or longevity.'},
     'm-y8fyb7c0':{q:'A Champagne producer declares 2012. What percentage of the base wine can come from a 2011 reserve, excluding liqueurs?',ex:1,accept:['0','0 percent','zero','zero percent','none'],ans:'0%',exp:'The decision belongs to each producer. The 80% limit on volume eligible for declaration never permits a 20% reserve component from another harvest.'},
+    'm-cqhxhhdw':{q:'Two bottles share a tirage date. Which cellar event ends bottle ageing on the lees and starts the interval to compare under the final closure?',ex:1,accept:['disgorgement','degorgement','disgorging','le degorgement'],ans:'Disgorgement',exp:'Consider Bollinger R.D. The house releases an older vintage soon after removing the lees. Compare the date with the earlier release, then ask about storage and taste the bottle. An earlier disgorgement alone cannot set a drink-by date.'},
+    'm-d2cd41kj':{q:'A Champagne blend draws only from Grand Cru sites and one Premier Cru village outside the Grand Cru list. Which of those two designations may it carry based on origin?',ex:1,accept:['premier cru','1er cru','premier cru only'],ans:'Premier Cru',exp:'The 17 Grand Cru villages also qualify for Premier Cru, along with 42 other villages. The rating applies at village level. A named parcel gives more precise origin, while grower, exposure and cellar choices help explain differences in the glass.'},
+    'm-d077yslc':{q:'You have 25 standard press loads of 4,000 kg. Give the maximum total litres of cuvée, then taille. Enter two figures in order.',ex:1,accept:['51250 12500','51,250 12,500','51250 and 12500','51,250 and 12,500','51250 L 12500 L','51,250 L 12,500 L'],ans:'51,250 L and 12,500 L',exp:'Multiply 2,050 L and 500 L separately by 25. Check your answer against 25 × 2,550 L, or 63,750 L. This is the volume of eligible must before cellar losses.'},
+    'm-39jq4qg6':{q:'A guest enjoyed Krug Clos du Mesnil. For the house’s other walled single parcel on the Montagne de Reims, give the grape and village in that order.',ex:1,accept:['pinot noir ambonnay','pinot noir and ambonnay','pinot noir from ambonnay','pinot noir clos d ambonnay','pinot noir in ambonnay'],ans:'Pinot Noir, Ambonnay',exp:'Clos d’Ambonnay is a 0.68 ha parcel of Pinot Noir. Contrast the Chardonnay of Clos du Mesnil. Both are single-parcel, single-vintage wines, unlike the multi-year Grande Cuvée.'},
     'm-wdl1vpqr':{q:'If warmer conditions advance grape maturity, in which direction might a Champagne grower move the picking date to retain acidity?',ex:1,accept:['earlier','pick earlier','harvest earlier','earlier harvest','earlier picking'],ans:'Earlier',exp:'Taste for flavour development alongside sugar, acidity and fruit health. A warmer season cannot tell you the final dosage. That decision follows tasting of the wine.'}
   };
   Object.keys(LEVELS).forEach(function (level) {
@@ -82,6 +89,35 @@ if (typeof gradeList === 'function' && typeof saListSpec === 'function' && typeo
       else missed.push(item);
     });
     return {hit:hit,missed:missed,n:hit.length,need:sp.need,total:sp.items.length,ok:hit.length>=sp.need};
+  };
+}
+
+/* Reference links belong after the answer, and stay out of exam mode. */
+function v93References(keys) {
+  var refs=v91Node('p','v91-hint');
+  keys.forEach(function(id,i){
+    var r=V93.sources[id], link=v91Node('a','',r[0]);
+    link.href=r[1];link.target='_blank';link.rel='noopener noreferrer';
+    if (i) refs.append(' · ');
+    refs.append(link);
+  });
+  return refs;
+}
+function v93Reading(id) {
+  if (['i-z88a3ihg','c-ghgq460f','c-fgcif6ll','a-dyyfizu5','a-ilmo2vk1','m-i9si96sy','m-3sbkvxbg','c-x7wv6kko'].includes(id)) return ['sugar'];
+  if (['i-8gg0tktu','i-bi2eqb47','m-d077yslc'].includes(id)) return ['press'];
+  if (['m-cqhxhhdw','i-7ic0tewj','c-xgpxxw4s','i-40g3jww6'].includes(id)) return ['rd'];
+  return ({'m-39jq4qg6':['clos'],'m-6f0suvfm':['krug'],'a-ubyyg5my':['rose'],'m-pgwwavp3':['aoc','harvest'],'m-wdl1vpqr':[]})[id] || ['aoc'];
+}
+if (typeof revealBlock === 'function' && typeof v52ExamInProgress === 'function') {
+  var _v93Reveal=revealBlock;
+  revealBlock=function(q){
+    var box=_v93Reveal.apply(this,arguments);
+    if (q && V93.changed.includes(q.id) && !v52ExamInProgress()) {
+      var refs=v93Reading(q.id), exp=box.querySelector('.exp');
+      if (exp && refs.length) exp.after(v93References(refs));
+    }
+    return box;
   };
 }
 
@@ -117,11 +153,11 @@ function v93Cases() {
     'Separate a base year from a declared vintage. If an operator buys or produces 10,000 L in one year, at most 8,000 L can be declared vintage. The other 20% is not an allowance for older wine in that bottle.', ['krug','aoc']);
   add('The examiner follows up','A grower quotes 9,000 kg/ha for 2025. A colleague says 12,400 and another says 15,500. Reconcile all three. Then give the standard press limit per 4,000 kg.',
     '9,000 kg/ha was the 2025 marketable yield. The specification sets the base at 12,400 kg/ha and the absolute ceiling at 15,500 kg/ha.',
-    'Switch units at the press. A 4,000 kg marc gives at most 2,550 L of eligible must at 102 L per 160 kg. Separate 2,050 L of cuvée from 500 L of taille. A vineyard yield cannot tell you the final bottle count.', ['aoc','harvest']);
+    'Switch units at the press. A 4,000 kg marc gives at most 2,550 L of eligible must at 102 L per 160 kg. Separate 2,050 L of cuvée from 500 L of taille. A vineyard yield cannot tell you the final bottle count.', ['aoc','press','harvest']);
   return cards;
 }
 
-function v93Mount(root,anchor) {
+function v93Mount(anchor) {
   var cards = v93Cases(), key = cards.map(function(x){return x.title;}).join('|');
   var round = V93.rounds[key] || (V93.rounds[key]={queue:cards.map(function(_,i){return i;}),show:false});
   var box = v91Node('section','v91-lesson');
@@ -130,6 +166,7 @@ function v93Mount(root,anchor) {
   anchor.after(fold);
   function draw(focus) {
     var c = cards[round.queue[0]], title = v91Node('h3','secgroup',c ? c.title : 'Round complete');
+    title.style.scrollMarginTop='76px';
     box.replaceChildren(title);
     if (!c) {
       box.append(v91Node('p','','You cleared all '+cards.length+' challenges. Try a guest case without a script.'),
@@ -141,13 +178,7 @@ function v93Mount(root,anchor) {
       if (!round.show) box.append(v91Btn('Reveal answer',function(){round.show=true;draw(true);},'reveal93',true));
       else {
         box.append(v91Node('h4','secgroup','Model answer'),v91Node('p','',c.a),v91Node('h4','secgroup','Why it works'),v91Node('p','',c.why));
-        var refs=v91Node('p','v91-hint');
-        c.refs.forEach(function(id,i){
-          var r=V93.sources[id], link=v91Node('a','',r[0]);
-          link.href=r[1];link.target='_blank';link.rel='noopener noreferrer';
-          if (i) refs.append(' · ');
-          refs.append(link);
-        });
+        var refs=v93References(c.refs);
         var next = function(retry){
           var n=round.queue.shift();
           if (retry) round.queue.push(n);
@@ -171,7 +202,7 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
     var anchor;
     if (S.view==='champagne') anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
     if (S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="champagne"]')) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
-    if (anchor) v93Mount(root,anchor);
+    if (anchor) v93Mount(anchor);
     return result;
   };
 }
