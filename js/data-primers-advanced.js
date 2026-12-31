@@ -14,10 +14,10 @@ var ADV_PRIMERS=[
 lead:"At Certified you learned the pyramid. At Advanced you are expected to walk the slope: which grand cru sits in which commune, who owns the monopoles, what a climat is, and why Mazoyères may call itself Charmes. Most questions here stop offering options.",
 exam:"Grand cru rosters by village, monopoles and their owners, the Chablis seven, yields by tier, Beaujolais crus, négociant versus domaine, and the vocabulary: climat, lieu-dit, Tastevinage, Trois Glorieuses.",
 facts:[
-["Memorise by commune","Gevrey nine, Morey five, Chambolle two, Vougeot one, Vosne six (Flagey's Échezeaux pair counted separately), Aloxe-Corton's hill. Recite them as a list, not a map."],
+["Memorise by commune","Gevrey nine, Morey five, Chambolle two, Vougeot one, Vosne six (Flagey's Échezeaux pair counted separately), Aloxe-Corton's hill. Trace them north to south. Count Bonnes-Mares once across Morey and Chambolle."],
 ["Monopoles worth naming","Romanée-Conti and La Tâche (DRC), La Romanée (Comte Liger-Belair), La Grande Rue (Lamarche), Clos de Tart (bought by Artémis in 2017), Clos des Lambrays (near-monopole, LVMH since 2014), Musigny's white (de Vogüé)."],
-["Yields as law","Côte d'Or grand cru red ~35 hl/ha, white ~40; village 40 to 45. Chablis is a different scale: grand cru 54, premier cru 58, Chablis and Petit Chablis 60. Advanced expects the number, not the concept."],
-["Chablis","Seven grand cru climats on one slope (Les Clos the largest), La Moutonne the honorary eighth held by Long-Depaquit. Kimmeridgian marl below, Portlandian above for Petit Chablis."],
+["Read a yield table","Specify the appellation, colour and whether you mean rendement or rendement butoir. For Corton, study the red pair 42 and 49 hl/ha, then the white pair 48 and 54."],
+["Chablis","Seven grand cru climats on one slope (Les Clos the largest), La Moutonne of Long-Depaquit crosses two of the seven. Kimmeridgian marl is common on the slopes. Petit Chablis is often on higher Portlandian ground."],
 ["Beaujolais' ten crus","Learn them by character, not alphabet: Moulin-à-Vent (structured, pink granite), Morgon's Côte du Py (decomposed schist, 'roche pourrie', iron and manganese), Fleurie (floral), Brouilly (largest), Côte de Brouilly (volcanic blue stone)."],
 ["The trade","Domaine bottles its own; maison/négociant buys. Micro-négoce (Leroux, Lucien Le Moine) now rivals domaines: the old quality assumption is dead."]],
 traps:[

@@ -113,8 +113,9 @@ if (typeof revealBlock === 'function' && typeof v52ExamInProgress === 'function'
   var _v93Reveal=revealBlock;
   revealBlock=function(q){
     var box=_v93Reveal.apply(this,arguments);
-    if (q && V93.changed.includes(q.id) && !v52ExamInProgress()) {
-      var refs=v93Reading(q.id), exp=box.querySelector('.exp');
+    var reading=q && typeof V94!=='undefined' && V94.refs[q.id];
+    if (q && (reading || V93.changed.includes(q.id)) && !v52ExamInProgress()) {
+      var refs=reading || v93Reading(q.id), exp=box.querySelector('.exp');
       if (exp && refs.length) exp.after(v93References(refs));
     }
     return box;
@@ -157,12 +158,13 @@ function v93Cases() {
   return cards;
 }
 
-function v93Mount(anchor) {
-  var cards = v93Cases(), key = cards.map(function(x){return x.title;}).join('|');
+function v93Mount(anchor,burgundy) {
+  var region=burgundy ? "Burgundy" : "Champagne", number=burgundy ? "94" : "93";
+  var cards = burgundy ? v94Cases() : v93Cases(), key = region + cards.map(function(x){return x.title;}).join('|');
   var round = V93.rounds[key] || (V93.rounds[key]={queue:cards.map(function(_,i){return i;}),show:false});
   var box = v91Node('section','v91-lesson');
-  box.id='v93-practical';
-  var fold = v91Fold('Champagne at the table · '+cards.length+' challenges','champagne-practical',[box],false);
+  box.id='v'+number+'-practical';
+  var fold = v91Fold(region+' at the table · '+cards.length+' challenges',region.toLowerCase()+'-practical',[box],false);
   anchor.after(fold);
   function draw(focus) {
     var c = cards[round.queue[0]], title = v91Node('h3','secgroup',c ? c.title : 'Round complete');
@@ -175,7 +177,7 @@ function v93Mount(anchor) {
         })));
     } else {
       box.append(v91Node('p','v91-hint',(cards.length-round.queue.length)+' of '+cards.length+' cleared · Answer aloud'),v91Node('p','',c.q));
-      if (!round.show) box.append(v91Btn('Reveal answer',function(){round.show=true;draw(true);},'reveal93',true));
+      if (!round.show) box.append(v91Btn('Reveal answer',function(){round.show=true;draw(true);},'reveal'+number,true));
       else {
         box.append(v91Node('h4','secgroup','Model answer'),v91Node('p','',c.a),v91Node('h4','secgroup','Why it works'),v91Node('p','',c.why));
         var refs=v93References(c.refs);
@@ -184,9 +186,10 @@ function v93Mount(anchor) {
           if (retry) round.queue.push(n);
           round.show=false;draw(true);
         };
-        box.append(refs,v92Bar(v91Btn(round.queue.length===1?'Finish':'Got it · Next',function(){next(false);},'got93',true),
-          v91Btn(round.queue.length===1?'Try again':'Review later',function(){next(true);},'retry93'),
+        box.append(refs,v92Bar(v91Btn(round.queue.length===1?'Finish':'Got it · Next',function(){next(false);},'got'+number,true),
+          v91Btn(round.queue.length===1?'Try again':'Review later',function(){next(true);},'retry'+number),
           c.pour && v92Entry('Rehearse this pour','A',c.pour)));
+        if (c.links && c.links.length) box.append(v92Bar.apply(null,c.links));
       }
     }
     if (focus) v91Land(title);
@@ -198,14 +201,14 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
   render=function(){
     var result=_v93Render.apply(this,arguments);
     var root=typeof document !== 'undefined' && document.getElementById && document.getElementById('view');
-    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical')) return result;
-    var anchor;
-    if (S.view==='champagne') anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
-    if (S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="champagne"]')) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
+    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical,#v94-practical')) return result;
+    var anchor, burgundy=typeof v94Cases==='function' && (S.view==='brennans' || (S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="burgundy"]')));
+    if (S.view==='champagne' || (burgundy && S.view==='brennans')) anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
+    if (S.view==='cmssubject' && (burgundy || root.querySelector('.v53-subject[data-subject="champagne"]'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
     if (anchor) {
       // A direct link to Certified can paint before the restaurant data arrives.
       var mount=function(){
-        if (anchor.isConnected && !root.querySelector('#v93-practical')) v93Mount(anchor);
+        if (anchor.isConnected && !root.querySelector('#v93-practical,#v94-practical')) v93Mount(anchor,!!burgundy);
       };
       if (!v73House() && typeof V27_BOOT_PACK !== 'undefined' && V27_BOOT_PACK) Promise.resolve(V27_BOOT_PACK).then(mount,mount);
       else if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);
