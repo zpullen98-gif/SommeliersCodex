@@ -129,20 +129,19 @@ old hard ground of the Massif Armoricain, schist and granite; east of it begins
 the soft limestone of the Paris Basin, the tuffeau that built the châteaux and
 now holds the cellars.</p>
 
-<h4>Mouth to source</h4>
-<p>Around Nantes, Melon de Bourgogne makes Muscadet: dry, low in alcohol and
-often bottled straight off its fine lees, which leaves a faint prickle and a
-yeasty texture and earns the term sur lie. Anjou and Saumur are Chenin Blanc
-country, austere and bone dry on the dark schist of Savennières, sweet on the
-Layon slopes where autumn mist brings noble rot, and sparkling in the quarried
-tuffeau. Cabernet Franc is the red grape from here through Touraine, leafy and
-raspberry-scented on light tannin, at Saumur-Champigny, Chinon and Bourgueil.
-Vouvray and Montlouis take Chenin across the full range from dry to sweet to
-sparkling, the grower choosing once the autumn has shown its hand. Upstream in
-the Centre, Sauvignon Blanc on chalky marl, stony limestone and flint gives
-Pouilly-Fumé, which is white and nothing else, and Sancerre, which adds Pinot
-Noir for red and rose. Pouilly-Fumé is not Pouilly-Fuissé, the Chardonnay of
-southern Burgundy: one shared word, two grapes, two regions.</p>
+<h4>Follow the river upstream</h4>
+<p>Start near Nantes. Muscadet is a dry white from Melon de Bourgogne.
+Time on fine lees can add texture. A slight prickle can come from retained gas.
+Near Angers, ask how sweet the guest wants their Chenin Blanc. Savennières is
+often dry. On the Layon, fruit can concentrate by noble rot or by drying on the vine.</p>
+<p>At Saumur, look for sparkling wine aged in cellars cut from tuffeau.
+Follow Cabernet Franc from Saumur-Champigny to Chinon and Bourgueil. Think
+raspberry and leafy aromas, with grip that varies by site and producer. Near Tours,
+Vouvray and Montlouis-sur-Loire both make still and sparkling Chenin. For a still
+bottle, try reading sec as dry, demi-sec as off-dry and moelleux as sweet.</p>
+<p>In the Centre, ask for colour. Sancerre blanc is Sauvignon Blanc, rouge and
+rosé are Pinot Noir. Pouilly-Fumé is Sauvignon Blanc, Pouilly-sur-Loire is
+Chasselas and Pouilly-Fuissé takes you to Chardonnay in southern Burgundy.</p>
 
 <p>Chenin's acidity is what makes that range possible, and it is why the sweet
 wines of ${INTRO_CHIP('Coteaux du Layon')}${INTRO_CHIP('Quarts de Chaume')}${INTRO_CHIP('Bonnezeaux')}

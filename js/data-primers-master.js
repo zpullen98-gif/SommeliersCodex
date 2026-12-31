@@ -63,17 +63,18 @@ traps:[
 "Forgetting the five rare grapes when asked to name all eight: Chardonnay rosé joined the seven traditional grapes in July 2025."]},
 
 {cat:"Loire",
-lead:"The Loire's breadth is the test. An examiner will walk you downstream and expect grape, style and sweetness at every stop.",
-exam:"Appellation-to-grape across the whole river, Chenin's dry-versus-sweet map, Sancerre's soils, Muscadet's crus, the sweet vintages.",
+lead:"Design a Loire flight that tests one claim at a time. Explain which differences you can attribute to place and which remain open.",
+exam:"Give the producer, site, vintage and style of each wine. Name a factor you could control better in a second flight.",
 facts:[
-["Walk the river","Muscadet (Melon), then Anjou-Saumur (Chenin, Cabernet Franc, Grolleau), then Touraine (Chenin, Cab Franc, Côt), then Centre (Sauvignon, Pinot Noir)."],
-["Sweet Chenin's hierarchy","Coteaux du Layon, with Quarts de Chaume (the Loire's only Grand Cru, 2011) and Bonnezeaux inside it. 1947 is the mythical vintage."],
-["Producers","Huet (Le Haut-Lieu, Le Mont, Clos du Bourg), Joly's Coulée de Serrant, Clos Rougeard (Le Clos, Les Poyeux, Le Bourg), Dagueneau's Silex, Joguet's Dioterie."],
-["Modern pressure","Repeated spring frosts (2016, 2019, 2021) and unreliable botrytis are reshaping the sweet appellations while warming benefits Cabernet Franc."]],
+["West to east","Trace the river upstream. Compare Melon near Nantes, Chenin and Cabernet Franc in Anjou-Saumur and Touraine, then Sauvignon Blanc and Pinot Noir in the Centre. Explain the change in Atlantic influence."],
+["Control for sweetness","At Huet, compare Le Haut-Lieu, Le Mont and Clos du Bourg in the same year and sweetness category. Then hold site constant and change sweetness. Première Trie describes a selection of fruit."],
+["Control for producer","Compare Le Clos, Les Poyeux and Le Bourg from Clos Rougeard. Check vine age and barrel treatment before explaining tannin by site. Keep Brézé for a separate white flight."],
+["Control for concentration","Compare Coteaux du Layon Premier Cru Chaume, Bonnezeaux and Quarts de Chaume Grand Cru. Request the harvest method, finished sugar and acidity before predicting which will taste sweetest."],
+["Challenge the vintage story","A warmer season may help Cabernet Franc ripen. Early budbreak still exposes a crop to frost. Ask when the frost occurred, how much fruit survived and how the grower selected it."]],
 traps:[
-"Pouilly-Fumé versus Pouilly-Fuissé, still, at this level, under pressure.",
-"Calling Sancerre rouge Cabernet Franc.",
-"Forgetting Romorantin's Cour-Cheverny and its 1519 origin."]},
+"A single bottle from 1947 can illustrate longevity. It cannot establish the condition of another bottle.",
+"State what would change your blind call. Flint aromas alone cannot establish Pouilly-Fumé.",
+"Treat the royal origin story of Romorantin as a tradition. The verifiable pairing to remember is Cour-Cheverny and Romorantin."]},
 
 {cat:"Alsace",
 lead:"Alsace rewards the candidate who can explain why its own classification underperforms, a market question dressed as a wine question.",

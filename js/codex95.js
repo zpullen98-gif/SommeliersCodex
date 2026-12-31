@@ -220,7 +220,7 @@ function v95Cases(){
 if (typeof matchSA==='function' && typeof gradeList==='function') {
   var _v95Match=matchSA;
   matchSA=function(q,text){
-    if (q && q.list && (V95.refs[q.id] || (typeof V96!=='undefined' && V96.refs[q.id]))) return gradeList(saListSpec(q),text).ok;
+    if (q && q.list && (V95.refs[q.id] || (typeof V97!=='undefined' && V97.refs[q.id]) || (typeof V96!=='undefined' && V96.refs[q.id]))) return gradeList(saListSpec(q),text).ok;
     return _v95Match.apply(this,arguments);
   };
 }
@@ -230,7 +230,7 @@ if (typeof v73Draw==='function') {
     var result=_v95Draw.apply(this,arguments);
     if (!V73.panel || !V73.run || v73Over(V73.run) || V73.run.st.ok==null || v52ExamInProgress()) return result;
     var it=v73Item(V73.run), q=it && it.q, doc=v73Doc();
-    var keys=q && ((typeof V96!=='undefined' && V96.refs[q.id]) || V95.refs[q.id] || (typeof V94!=='undefined' && V94.refs[q.id]) ||
+    var keys=q && ((typeof V97!=='undefined' && V97.refs[q.id]) || (typeof V96!=='undefined' && V96.refs[q.id]) || V95.refs[q.id] || (typeof V94!=='undefined' && V94.refs[q.id]) ||
       (V93.changed.includes(q.id) && v93Reading(q.id)));
     if (keys && keys.length && doc && doc.querySelector) {
       var line=doc.querySelector('#v73-item .v73-exp');
