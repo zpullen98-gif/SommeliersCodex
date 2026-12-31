@@ -19,8 +19,8 @@ Object.assign(V93.sources,{
     "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/volnay%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9NDA0Jnw%3D"
   ],
   "gev": [
-    "Gevrey · Grand Crus",
-    "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/mazoyeres-chambertin%2C2458%2C9253.html?args=Y29tcF9pZD0yMjc4JmFjdGlvbj12aWV3RmljaGUmaWQ9MzQ1Jnw%3D"
+    "Gevrey · Nine Grand Crus (PDF)",
+    "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/79294/79886.pdf"
   ],
   "vos": [
     "Vosne · Sites",
@@ -93,6 +93,14 @@ Object.assign(V93.sources,{
   "wine94": [
     "Brennan’s · Bottle list",
     "https://www.brennansneworleans.com/menus/wine-menu/"
+  ],
+  "vosgc": [
+    "Vosne · Six Grand Crus (PDF)",
+    "https://www.bourgogne-wines.com/wine-and-terroir/bourgogne-and-its-appellations/gallery_files/site/321/402/57644/57709.pdf"
+  ],
+  "beze": [
+    "Clos de Bèze · Winebow (PDF)",
+    "https://winebow-files.s3.amazonaws.com/public/vintage/techsheets/606552_Domaine-Pierre-Gelin_Domaine-Pierre-Gelin-Chambertin-Clos-de-Bze_2020.pdf?VersionId=s4Gf2NM3VvlM75LkNmfPgX_RO9hjNtLg"
   ]
 });
 (function(){
@@ -131,7 +139,7 @@ Object.assign(V93.sources,{
   revise('c-agkw1ym9','meur',{exp:'If the sites all qualify and the wine meets the requirements, the producer can retain Meursault Premier Cru. Blending several sites gives no right to name one as the origin of the entire blend.'});
   revise('c-pxs19dyd','bivb chgc',{q:'How many Grand Cru AOCs does the Bourgogne trade body count, treating Chablis Grand Cru as a single appellation?',exp:'Count 32 in the Côte d’Or and one in Chablis. The seven Chablis Grand Cru climats are contained in that single AOC.'});
   revise('c-5t5lcoh0','meur',{q:'Meursault Les Tillets has a site name but no Premier Cru wording. Which term describes this named locality without implying an upgrade?',opts:['A lieu-dit','A monopole by definition','A Grand Cru','A Premier Cru by definition'],exp:'The Meursault register lists Les Tillets as a lieu-dit and Genevrières as Premier Cru. Look for the explicit rank on the label before quoting it.'});
-  revise('c-d10sq7dm','gev',{q:'Which of these Gevrey Grand Crus can also use the shorter appellation Chambertin?',exp:'Chambertin-Clos de Bèze can use Chambertin. Keep both names in a roll call of the nine Gevrey Grand Cru AOCs.'});
+  revise('c-d10sq7dm','beze gev',{q:'Which of these Gevrey Grand Crus can also use the shorter appellation Chambertin?',exp:'Chambertin-Clos de Bèze can use Chambertin. Keep both names in a roll call of the nine Gevrey Grand Cru AOCs.'});
   revise('c-m4k47iq7','vol meur',{q:'Which Volnay Premier Cru name takes Pinot Noir grown across the commune line in Meursault?',exp:'Santenots is the bridge. The wine can carry the Volnay name even though the vines are in Meursault. Meursault itself permits red and white.'});
   revise('c-u3xkhtov','cort gev',{q:'Which red Grand Cru permits the site names Les Bressandes, Le Clos du Roi and Les Renardes after its appellation?',exp:'Corton Les Bressandes gives the appellation and then the site. By contrast, Charmes-Chambertin and Chambertin are distinct Grand Cru appellations.'});
   revise('c-qc1jctt5','chclim chgc',{q:'Which bank of the Serein contains every Chablis Grand Cru climat, and where are the Premier Cru sites?',opts:['Left bank, Premier Cru on the right only','Left bank, Premier Cru on both banks','Right bank, Premier Cru on both banks','Right bank, Premier Cru on the left only'],exp:'Place all seven Grand Cru sites on the right. Premier Cru spans 40 climats, 24 left and 16 right. Across both banks, 17 principal names can represent groups of sites. Montmains and Vaillons are both on the left.'});
@@ -139,13 +147,13 @@ Object.assign(V93.sources,{
   revise('c-3seiuffu','bouz',{q:'In Bouzeron, what local two-word name describes the golden form of Aligoté?',ans:'Aligoté Doré',exp:'Doré describes the golden colour of ripe berries. The village appellation tells you Aligoté. Avoid turning a traditional selection into a separate legal variety or a promise of quality.'});
 
   roster('a-kpyi8t6m','mon','Name both Grand Crus shared by Puligny-Montrachet and Chassagne-Montrachet.',['Montrachet','Bâtard-Montrachet'],'Both cross the boundary. Place Criots on the Chassagne side and Chevalier and Bienvenues on the Puligny side.');
-  roster('a-bg3f0jo1','drc vos','Give both Grand Cru monopoles of Domaine de la Romanée-Conti.',['Romanée-Conti','La Tâche'],'Monopole describes a single owner. Richebourg has several producers. The name of the domaine and the name of one monopole happen to coincide.');
+  roster('a-bg3f0jo1','drc vosgc','Give both Grand Cru monopoles of Domaine de la Romanée-Conti.',['Romanée-Conti','La Tâche'],'Monopole describes a single owner. Richebourg has several producers. The name of the domaine and the name of one monopole happen to coincide.');
   roster('a-62mb28xz','vos','Name any two distinct Premier Cru climats of Vosne-Romanée.',['Au-dessus des Malconsorts','Aux Brûlées','Aux Malconsorts','Aux Reignots (Aux Raignots)','Clos des Réas','Cros Parantoux','En Orveaux','La Croix Rameau','Les Beaux Monts (Les Beaumonts)','Les Chaumes','Les Gaudichots','Les Petits Monts','Les Rouges','Les Suchots'],'Use the official Premier Cru list. Strong demand for a wine such as Cros Parantoux does not change its rank.',2);
   roster('a-jecxigqb','charl','Name all three communes of Corton-Charlemagne.',['Aloxe-Corton (Aloxe)','Pernand-Vergelesses (Pernand)','Ladoix-Serrigny (Ladoix)'],'Anchor Le Charlemagne in Aloxe-Corton and En Charlemagne in Pernand-Vergelesses. Add Ladoix-Serrigny to complete the hill.');
   revise('a-0jbek27m','cort',{q:'For red Corton, give the rendement then the rendement butoir in hl/ha. Enter two numbers in that order.',ex:1,accept:['42 49','42 and 49','42 hl/ha 49 hl/ha','42 49 hl/ha','42 and 49 hl/ha'],ans:'42, 49',exp:'Chapter I, section VIII gives 42 hl/ha and the ceiling of 49 for red. The white figures are 48 and 54. Always specify appellation and colour when citing a yield.'});
   revise('a-563hnfr3','pomm',{q:'Which pair contains two named Pommard Premier Cru climats?',opts:['Les Rugiens Bas and Les Grands Épenots','Clos des Mouches and Les Grèves','Les Amoureuses and Les Charmes','Perrières and Genevrières'],exp:'Courcel’s Les Grands Épenots is a Premier Cru. Grand in the site name adds no rank. Les Petits Épenots and Clos des Epeneaux are distinct sites.'});
   revise('a-6rgrc7n0','cort',{q:'In a red Corton parcel, what is the combined limit on interplanted Chardonnay, Pinot Blanc and Pinot Gris vines?',exp:'Section V sets a combined 15% of plants per parcel. Section IX calls for vinifying the grapes together. This gives no permission to add 15% finished Chardonnay to Pinot Noir.'});
-  roster('m-efo2as8e','vos','Recite all six Grand Crus in the commune of Vosne-Romanée.',['Romanée-Conti','La Tâche','Richebourg','Romanée-Saint-Vivant','La Romanée','La Grande Rue'],'Separate the village appellation area from the commune. Échezeaux and Grands Échezeaux lie in Flagey-Échezeaux.');
+  roster('m-efo2as8e','vosgc','Recite all six Grand Crus in the commune of Vosne-Romanée.',['Romanée-Conti','La Tâche','Richebourg','Romanée-Saint-Vivant','La Romanée','La Grande Rue'],'Separate the village appellation area from the commune. Échezeaux and Grands Échezeaux lie in Flagey-Échezeaux.');
   roster('m-o0uj0uoy','gev','Name all nine Gevrey-Chambertin Grand Cru appellations in full.',['Chambertin','Chambertin-Clos de Bèze (Clos de Bèze)','Chapelle-Chambertin','Charmes-Chambertin','Griotte-Chambertin','Latricières-Chambertin','Mazis-Chambertin','Mazoyères-Chambertin','Ruchottes-Chambertin'],'Keep Chambertin separate from Chambertin-Clos de Bèze. A permitted alternative label does not remove the original appellation from the list.');
   revise('m-h6gxgouz','mac mac24',{q:'Which Mâconnais appellation gained 22 Premier Cru climats in 2020, four years before its two Pouilly neighbours?',ex:1,accept:['pouilly fuisse','pouilly fuisse 22 premiers crus'],ans:'Pouilly-Fuissé',exp:'2020 was the first eligible harvest. In 2024 Pouilly-Loché added one climat and Pouilly-Vinzelles three. Check both the site and the vintage when reading an older bottle.'});
 })();
