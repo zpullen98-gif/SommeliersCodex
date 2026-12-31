@@ -52,6 +52,7 @@ traps:[
 lead:"Numbers and history in equal measure. Master examiners ask for press fractions in litres and then for the year of the riots.",
 exam:"Press fractions, ageing minimums, dosage bands, the eight principal grapes (Chardonnay rosé added in July 2025), the 1911 riots and 1927 delimitation, prestige cuvées and single-vineyard bottlings.",
 facts:[
+["Vineyard yield","Base 12,400 kg/ha. Absolute ceiling 15,500 kg/ha. The annual marketable figure varies, for example 9,000 kg/ha in 2025."],
 ["The press","4,000 kg marc gives 2,050 L cuvée + 500 L taille; rebêche to distillation. Coquard basket press."],
 ["Single vineyards","Clos des Goisses (Philipponnat, 1935), Clos du Mesnil and Clos d'Ambonnay (Krug), Salon's Le Mesnil sourcing."],
 ["Modern change","Dosages falling as base wines ripen; harvests weeks earlier than mid-century; Voltis approved on trial as a disease-resistant variety."],

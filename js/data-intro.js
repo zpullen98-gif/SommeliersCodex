@@ -1880,7 +1880,7 @@ var INTRO_CLASS=[
   {n:"Alsace: Grand Cru",d:"51 named single vineyards (lieux-dits). Otherwise Alsace labels by grape variety."}
  ],
  aging:[
-  {t:"Champagne dosage (driest to sweetest, g/L)",d:"Brut Nature/Zéro (0 to 3) › Extra Brut (0 to 6) › Brut (0 to 12) › Extra Dry (12 to 17) › Sec (17 to 32) › Demi-Sec (32 to 50) › Doux (50+). TRAP: 'Extra Dry' is SWEETER than 'Brut'."},
+  {t:"Champagne dosage (driest to sweetest, g/L)",d:"Brut Nature/Zéro (under 3, no sugar added after secondary fermentation) › Extra Brut (0 to 6) › Brut (under 12) › Extra Dry (12 to 17) › Sec (17 to 32) › Demi-Sec (32 to 50) › Doux (over 50). TRAP: 'Extra Dry' is SWEETER than 'Brut'."},
   {t:"Alsace sweetness",d:"Vendange Tardive (late harvest) and the sweeter, rarer Sélection de Grains Nobles (botrytis)."}
  ],
  terms:[
@@ -2334,7 +2334,7 @@ var INTRO_WINE=[
   {t:"Lees ageing (autolysis)",d:"Months to years resting on the dead yeast develops brioche, biscuit and toast complexity."},
   {t:"Riddling (remuage)",d:"Bottles are gradually tilted and turned so the lees slide into the neck."},
   {t:"Disgorgement (dégorgement)",d:"The neck is frozen and the plug of lees is ejected under pressure."},
-  {t:"Dosage",d:"Topped up with 'liqueur d'expédition' (wine + sugar): this sets the final sweetness. Scale (g/L): Brut Nature 0 to 3 · Extra Brut 0 to 6 · Brut 0 to 12 · Extra Dry 12 to 17 · Sec 17 to 32 · Demi-Sec 32 to 50 · Doux 50+."}
+  {t:"Dosage",d:"Topped up with 'liqueur d'expédition' (wine + sugar): this sets the final sweetness. Scale (g/L): Brut Nature under 3 with no sugar added after secondary fermentation · Extra Brut 0 to 6 · Brut under 12 · Extra Dry 12 to 17 · Sec 17 to 32 · Demi-Sec 32 to 50 · Doux over 50."}
  ],
  terms:[
   {t:"Tank (Charmat) method",d:"Second fermentation in a pressurised tank, as for Prosecco and Lambrusco; fresh and fruity, no autolysis character."},

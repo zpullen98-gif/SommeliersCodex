@@ -70,7 +70,7 @@ exam:"The traditional method's steps in order, the sweetness levels, the styles 
 facts:[
 ["The method, in order","Base wines blended (assemblage); the tirage, wine with sugar and yeast (liqueur de tirage), starts a second fermentation in bottle; ageing on the lees; riddling (remuage) gathers the sediment in the neck; disgorgement (dégorgement) removes it; dosage (liqueur d'expédition) sets the sweetness; then cork and wire cage (muselet)."],
 ["Ageing minimums","Non-vintage: 15 months from tirage, 12 of them on the lees. Vintage: three years. Large houses often go well beyond both."],
-["Sweetness ladder","In grams of sugar a litre: Brut Nature (under 3, no dosage), Extra Brut (up to 6), Brut (under 12), Extra Dry (12 to 17), Sec (17 to 32), Demi-Sec (32 to 50), Doux (over 50). Extra Dry is sweeter than Brut."],
+["Sweetness ladder","In grams of sugar a litre: Brut Nature (under 3, no sugar added after secondary fermentation), Extra Brut (up to 6), Brut (under 12), Extra Dry (12 to 17), Sec (17 to 32), Demi-Sec (32 to 50), Doux (over 50). Extra Dry is sweeter than Brut."],
 ["Styles","Blanc de Blancs: white grapes only, almost always Chardonnay. Blanc de Noirs: white wine from black grapes. Rosé: by blending red and white wine (allowed here) or by saignée."],
 ["Subregions","Montagne de Reims: Pinot Noir. Vallée de la Marne: Meunier. Côte des Blancs: Chardonnay on the purest chalk. Côte des Bar, in the Aube: Pinot Noir on Kimmeridgian marl, nearer Chablis than Reims. Seventeen villages are rated Grand Cru and some forty Premier Cru."],
 ["The grapes","Chardonnay, Pinot Noir and Meunier make almost all of it; Pinot Blanc, Pinot Gris, Arbane and Petit Meslier are legal but rare. The still wines are Coteaux Champenois and the rosé of Les Riceys, Rosé des Riceys."],
@@ -447,7 +447,7 @@ facts:[
 ["Ancestral / pét-nat","One fermentation, bottled before it finishes, so the last of the sugar makes the bubbles; often crown-capped and sometimes cloudy. The oldest method: Limoux claims 1531, and Blanquette de Limoux Méthode Ancestrale, Clairette de Die and Bugey Cerdon keep it in their rules."],
 ["Crémant map","Alsace, Bourgogne, Loire, Jura, Limoux, Die, Savoie and Bordeaux: traditional method, local grapes, at least 9 months on the lees and 12 before release."],
 ["The minimums","Champagne non-vintage 15 months from tirage (12 on the lees), vintage 3 years. Cava de Guarda 9 months; Cava de Guarda Superior, created in 2020, covers Reserva 18, Gran Reserva 30 and Paraje Calificado 36. Franciacorta 18 months on the lees, Satèn and Rosé 24, Millesimato 30, Riserva 60."],
-["Sweetness words","Brut Nature 0 to 3 g/L, Extra Brut 0 to 6, Brut under 12, Extra Dry 12 to 17, Sec 17 to 32, Demi-Sec 32 to 50, Doux over 50."],
+["Sweetness words","Brut Nature under 3 g/L with no sugar added after secondary fermentation, Extra Brut 0 to 6, Brut under 12, Extra Dry 12 to 17, Sec 17 to 32, Demi-Sec 32 to 50, Doux over 50."],
 ["England & elsewhere","The chalk of Sussex, Kent and Hampshire belongs to the same Anglo-Paris basin as Champagne's (Nyetimber, Ridgeview), planted to Champagne's grapes; Tasmania, California's Anderson Valley and Trentodoc round out the serious set."],
 ["Reading pressure","Fully sparkling wine runs at about 5 to 6 atmospheres in Champagne (the EU minimum is 3 bar); semi-sparkling (frizzante, pétillant, Perlwein) at 1 to 2.5. Spumante against frizzante, mousseux against pétillant, appear as label questions."]],
 traps:[
