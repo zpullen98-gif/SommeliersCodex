@@ -202,7 +202,14 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
     var anchor;
     if (S.view==='champagne') anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
     if (S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="champagne"]')) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
-    if (anchor) v93Mount(anchor);
+    if (anchor) {
+      // A direct link to Certified can paint before the restaurant data arrives.
+      var mount=function(){
+        if (anchor.isConnected && !root.querySelector('#v93-practical')) v93Mount(anchor);
+      };
+      if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);
+      else mount();
+    }
     return result;
   };
 }

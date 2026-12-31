@@ -60,6 +60,9 @@ async function test(){
     await p.evaluate(()=>v91Go('cmssubject','champagne'));
     await p.waitForSelector('.v53-subject #v93-practical');
     assert.equal(await box.count(),1);
+    await p.reload();
+    await p.waitForSelector('.v53-subject details:has(#v93-practical)>summary');
+    assert.match(await summary.innerText(),/7 challenges/);
     assert.deepEqual(await p.evaluate(()=>{
       const q=LEVELS.certified.bank.find(x=>x.id==='c-fgcif6ll');
       const test=mode=>{
