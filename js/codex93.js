@@ -207,7 +207,8 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
       var mount=function(){
         if (anchor.isConnected && !root.querySelector('#v93-practical')) v93Mount(anchor);
       };
-      if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);
+      if (!v73House() && typeof V27_BOOT_PACK !== 'undefined' && V27_BOOT_PACK) Promise.resolve(V27_BOOT_PACK).then(mount,mount);
+      else if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);
       else mount();
     }
     return result;

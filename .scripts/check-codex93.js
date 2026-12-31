@@ -73,6 +73,9 @@ async function test(){
     }),[true,false,false,false]);
     await p.evaluate(()=>v91Go('home'));
     assert.equal(await box.count(),0);
+    const fresh=await D.device(browser,{root,shared,errors,hash:'#/v/cmssubject/champagne'});
+    await fresh.page.waitForSelector('.v53-subject details:has(#v93-practical)>summary',{timeout:8000});
+    assert.match(await fresh.page.innerText('details:has(#v93-practical)>summary'),/7 challenges/);
     assert.deepEqual(errors,[]);
     console.log('Passed 33 question checks, positive and negative answers, seven cases, retry, first pour, Back, Certified and Home.');
   } finally {await browser.close();}
