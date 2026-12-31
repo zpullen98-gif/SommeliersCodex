@@ -88,7 +88,9 @@ if (typeof gradeList === 'function' && typeof saListSpec === 'function' && typeo
       if (!denied && names.some(function (s) { return entries.includes(s); })) hit.push(item);
       else missed.push(item);
     });
-    return {hit:hit,missed:missed,n:hit.length,need:sp.need,total:sp.items.length,ok:hit.length>=sp.need};
+    var exact=typeof V95!=='undefined' && V95.sets.includes(sp.items.join('|'));
+    var extra=exact && entries.length>hit.length;
+    return {hit:hit,missed:missed,n:hit.length,need:sp.need,total:sp.items.length,extra:extra,ok:hit.length>=sp.need && !extra};
   };
 }
 
@@ -113,7 +115,11 @@ if (typeof revealBlock === 'function' && typeof v52ExamInProgress === 'function'
   var _v93Reveal=revealBlock;
   revealBlock=function(q){
     var box=_v93Reveal.apply(this,arguments);
-    var reading=q && typeof V94!=='undefined' && V94.refs[q.id];
+    if (q && typeof V95!=='undefined' && V95.refs[q.id] && S.saList && S.saList.extra && box.querySelector('.listgrade')) {
+      var verdict=box.querySelector('.verdict');
+      if (verdict) verdict.textContent='Check for a repeated, misspelled or extra name.';
+    }
+    var reading=q && ((typeof V95!=='undefined' && V95.refs[q.id]) || (typeof V94!=='undefined' && V94.refs[q.id]));
     if (q && (reading || V93.changed.includes(q.id)) && !v52ExamInProgress()) {
       var refs=reading || v93Reading(q.id), exp=box.querySelector('.exp');
       if (exp && refs.length) exp.after(v93References(refs));
@@ -158,9 +164,8 @@ function v93Cases() {
   return cards;
 }
 
-function v93Mount(anchor,burgundy) {
-  var region=burgundy ? "Burgundy" : "Champagne", number=burgundy ? "94" : "93";
-  var cards = burgundy ? v94Cases() : v93Cases(), key = region + cards.map(function(x){return x.title;}).join('|');
+function v93Mount(anchor,region,number,cards) {
+  var key = region + cards.map(function(x){return x.title;}).join('|');
   var round = V93.rounds[key] || (V93.rounds[key]={queue:cards.map(function(_,i){return i;}),show:false});
   var box = v91Node('section','v91-lesson');
   box.id='v'+number+'-practical';
@@ -201,14 +206,22 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
   render=function(){
     var result=_v93Render.apply(this,arguments);
     var root=typeof document !== 'undefined' && document.getElementById && document.getElementById('view');
-    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical,#v94-practical')) return result;
-    var anchor, burgundy=typeof v94Cases==='function' && (S.view==='brennans' || (S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="burgundy"]')));
-    if (S.view==='champagne' || (burgundy && S.view==='brennans')) anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
-    if (S.view==='cmssubject' && (burgundy || root.querySelector('.v53-subject[data-subject="champagne"]'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
+    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical,#v94-practical,#v95-practical')) return result;
+    var anchor, house=S.view==='brennans';
+    function subject(id) {
+      return S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="'+id+'"]');
+    }
+    var burgundy=typeof v94Cases==='function' && (house || subject('burgundy'));
+    var bordeaux=typeof v95Cases==='function' && (house || subject('bordeaux'));
+    if (S.view==='champagne' || house) anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
+    if (S.view==='cmssubject' && (burgundy || bordeaux || subject('champagne'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
     if (anchor) {
       // A direct link to Certified can paint before the restaurant data arrives.
       var mount=function(){
-        if (anchor.isConnected && !root.querySelector('#v93-practical,#v94-practical')) v93Mount(anchor,!!burgundy);
+        if (!anchor.isConnected || root.querySelector('#v93-practical,#v94-practical,#v95-practical')) return;
+        if (burgundy) v93Mount(anchor,'Burgundy',94,v94Cases());
+        if (bordeaux) v93Mount(anchor,'Bordeaux',95,v95Cases());
+        if (!house && !burgundy && !bordeaux) v93Mount(anchor,'Champagne',93,v93Cases());
       };
       if (!v73House() && typeof V27_BOOT_PACK !== 'undefined' && V27_BOOT_PACK) Promise.resolve(V27_BOOT_PACK).then(mount,mount);
       else if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);

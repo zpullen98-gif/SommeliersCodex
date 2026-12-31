@@ -35,7 +35,7 @@ facts:[
 ["Graves 1959","The only Bordeaux classification covering red AND dry white; single tier 'Cru Classé'. Haut-Brion appears in both 1855 and 1959."],
 ["The trade chain","Château to courtier (broker, ~2%) to négociant to the world. En primeur buys barrel-stage wine two years ahead. La Place now sells Opus One, Masseto and Almaviva too."],
 ["Soil logic","Left Bank gravel croupes (drainage, heat, Cabernet); Right Bank clay and limestone (Merlot). Pétrus' smectite blue clay rations water; the Saint-Émilion côte's limestone buffers it."],
-["Climate varieties (2021)","Touriga Nacional, Marselan, Castets, Arinarnoa (red); Alvarinho, Liliorila, Petit Manseng (white). Capped at 5% of plantings, 10% of blend."]],
+["Climate varieties (2021)","Touriga Nacional, Marselan, Castets, Arinarnoa (red); Alvarinho and Liliorila (white). Six approved in 2021. Petit Manseng was proposed only. Together capped at 5% of plantings and 10% of the blend."]],
 traps:[
 "Haut-Brion is a First Growth from Graves: the 1855 list is otherwise entirely Médoc.",
 "Saint-Émilion 'Grand Cru' on its own is an appellation tier near the bottom, not a classification rank.",
