@@ -214,3 +214,32 @@ function v95Cases(){
     'Pauillac remains a red appellation. The estate address, colour, vintage and printed AOC each answer a different question.','white95 med95');
   return cards;
 }
+
+/* Short Certified sessions use matchSA directly rather than submitSA.
+   Reuse the full quiz's roster rules and reading links in that sheet. */
+if (typeof matchSA==='function' && typeof gradeList==='function') {
+  var _v95Match=matchSA;
+  matchSA=function(q,text){
+    if (q && q.list && V95.refs[q.id]) return gradeList(saListSpec(q),text).ok;
+    return _v95Match.apply(this,arguments);
+  };
+}
+if (typeof v73Draw==='function') {
+  var _v95Draw=v73Draw;
+  v73Draw=function(){
+    var result=_v95Draw.apply(this,arguments);
+    if (!V73.panel || !V73.run || v73Over(V73.run) || V73.run.st.ok==null || v52ExamInProgress()) return result;
+    var it=v73Item(V73.run), q=it && it.q, doc=v73Doc();
+    var keys=q && (V95.refs[q.id] || (typeof V94!=='undefined' && V94.refs[q.id]) ||
+      (V93.changed.includes(q.id) && v93Reading(q.id)));
+    if (keys && keys.length && doc && doc.querySelector) {
+      var line=doc.querySelector('#v73-item .v73-exp');
+      if (line && line.nodeType===1 && !line.parentNode.querySelector('.v95-reading')) {
+        var refs=v93References(keys);
+        refs.classList.add('v95-reading');
+        line.after(refs);
+      }
+    }
+    return result;
+  };
+}
