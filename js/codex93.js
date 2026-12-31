@@ -88,7 +88,7 @@ if (typeof gradeList === 'function' && typeof saListSpec === 'function' && typeo
       if (!denied && names.some(function (s) { return entries.includes(s); })) hit.push(item);
       else missed.push(item);
     });
-    var exact=typeof V95!=='undefined' && V95.sets.includes(sp.items.join('|'));
+    var exact=(typeof V95!=='undefined' && V95.sets.includes(sp.items.join('|'))) || (typeof V96!=='undefined' && V96.sets.includes(sp.items.join('|')));
     var extra=exact && entries.length>hit.length;
     return {hit:hit,missed:missed,n:hit.length,need:sp.need,total:sp.items.length,extra:extra,ok:hit.length>=sp.need && !extra};
   };
@@ -115,11 +115,11 @@ if (typeof revealBlock === 'function' && typeof v52ExamInProgress === 'function'
   var _v93Reveal=revealBlock;
   revealBlock=function(q){
     var box=_v93Reveal.apply(this,arguments);
-    if (q && typeof V95!=='undefined' && V95.refs[q.id] && S.saList && S.saList.extra && box.querySelector('.listgrade')) {
+    if (q && ((typeof V95!=='undefined' && V95.refs[q.id]) || (typeof V96!=='undefined' && V96.refs[q.id])) && S.saList && S.saList.extra && box.querySelector('.listgrade')) {
       var verdict=box.querySelector('.verdict');
       if (verdict) verdict.textContent='Check for a repeated, misspelled or extra name.';
     }
-    var reading=q && ((typeof V95!=='undefined' && V95.refs[q.id]) || (typeof V94!=='undefined' && V94.refs[q.id]));
+    var reading=q && ((typeof V96!=='undefined' && V96.refs[q.id]) || (typeof V95!=='undefined' && V95.refs[q.id]) || (typeof V94!=='undefined' && V94.refs[q.id]));
     if (q && (reading || V93.changed.includes(q.id)) && !v52ExamInProgress()) {
       var refs=reading || v93Reading(q.id), exp=box.querySelector('.exp');
       if (exp && refs.length) exp.after(v93References(refs));
@@ -206,22 +206,24 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
   render=function(){
     var result=_v93Render.apply(this,arguments);
     var root=typeof document !== 'undefined' && document.getElementById && document.getElementById('view');
-    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical,#v94-practical,#v95-practical')) return result;
+    if (!root || root.nodeType!==1 || !root.querySelector || root.querySelector('#v93-practical,#v94-practical,#v95-practical,#v96-practical')) return result;
     var anchor, house=S.view==='brennans';
     function subject(id) {
       return S.view==='cmssubject' && root.querySelector('.v53-subject[data-subject="'+id+'"]');
     }
     var burgundy=typeof v94Cases==='function' && (house || subject('burgundy'));
+    var rhone=typeof v96Cases==='function' && (house || subject('rhone'));
     var bordeaux=typeof v95Cases==='function' && (house || subject('bordeaux'));
     if (S.view==='champagne' || house) anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
-    if (S.view==='cmssubject' && (burgundy || bordeaux || subject('champagne'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
+    if (S.view==='cmssubject' && (burgundy || bordeaux || rhone || subject('champagne'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
     if (anchor) {
       // A direct link to Certified can paint before the restaurant data arrives.
       var mount=function(){
-        if (!anchor.isConnected || root.querySelector('#v93-practical,#v94-practical,#v95-practical')) return;
+        if (!anchor.isConnected || root.querySelector('#v93-practical,#v94-practical,#v95-practical,#v96-practical')) return;
         if (burgundy) v93Mount(anchor,'Burgundy',94,v94Cases());
         if (bordeaux) v93Mount(anchor,'Bordeaux',95,v95Cases());
-        if (!house && !burgundy && !bordeaux) v93Mount(anchor,'Champagne',93,v93Cases());
+        if (rhone) v93Mount(anchor,'Rhône',96,v96Cases());
+        if (!house && !burgundy && !bordeaux && !rhone) v93Mount(anchor,'Champagne',93,v93Cases());
       };
       if (!v73House() && typeof V27_BOOT_PACK !== 'undefined' && V27_BOOT_PACK) Promise.resolve(V27_BOOT_PACK).then(mount,mount);
       else if (!v73House() && typeof V27_LAST !== 'undefined' && V27_LAST) Promise.resolve(V27_LAST).then(mount,mount);

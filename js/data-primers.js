@@ -120,17 +120,17 @@ traps:[
 "Pinot Noir is Alsace's only red, and since the 2022 vintage it can be Grand Cru: an older card that says no red may be is out of date."]},
 
 {cat:"Rhône",
-lead:"Two valleys under one name. The north: Syrah alone on steep granite terraces from Côte-Rôtie to Cornas, with Viognier at home in Condrieu. The south: Mediterranean blends led by Grenache, crowned by Châteauneuf-du-Pape and its thirteen permitted varieties.",
+lead:"Two valleys under one name. Syrah is the north’s only black grape in these crus. Which white grapes can join it depends on the appellation. The south: Mediterranean blends led by Grenache, crowned by Châteauneuf-du-Pape and its thirteen permitted varieties.",
 exam:"The northern crus and their grape rules (Viognier co-fermented in Côte-Rôtie, none in Cornas), Hermitage against Côte-Rôtie, Châteauneuf's grapes and stones, the southern ladder and its crus, Tavel, and the Vins Doux Naturels of Beaumes-de-Venise and Rasteau.",
 facts:[
 ["Northern crus","Côte-Rôtie (Syrah with up to 20 per cent Viognier, co-fermented, on the Côte Brune and Côte Blonde), Condrieu and Château-Grillet (Viognier alone), Saint-Joseph, Crozes-Hermitage (the largest), Hermitage (the hill of power), Cornas (Syrah alone, no white grapes allowed) and Saint-Péray (still and sparkling white from Marsanne and Roussanne)."],
 ["Hermitage","Syrah for decades of ageing, and great whites from Marsanne and Roussanne. Jaboulet's 'La Chapelle', Chave and Chapoutier are the names."],
 ["Châteauneuf-du-Pape","Grenache-led blends with Syrah and Mourvèdre, many grown over galets roulés, round stones that store the day's heat. Thirteen varieties are allowed, eighteen if each colour form counts, whites among them. Its growers' rules of the 1920s were a model for France's AOC system. Many bottles are embossed with the papal keys. Rayas is all Grenache; Beaucastel uses all thirteen."],
-["The southern ladder","Côtes du Rhône, then Côtes du Rhône Villages, then Villages with a named commune (Séguret, Sablet), then the crus: Châteauneuf-du-Pape, Gigondas, Vacqueyras, Vinsobres, Rasteau, Cairanne, Beaumes-de-Venise, Lirac, Tavel and Laudun, raised to cru for the 2024 vintage."],
+["The southern ladder","Côtes du Rhône, then Côtes du Rhône Villages, then Villages with a geographical name (Séguret, Plan de Dieu), then the crus: Châteauneuf-du-Pape, Gigondas, Vacqueyras, Vinsobres, Rasteau, Cairanne, Beaumes-de-Venise, Lirac, Tavel and Laudun, raised to cru for the 2024 vintage. White Gigondas began in 2023 with a minimum 70% Clairette Blanche."],
 ["Tavel","Rosé only: Grenache-based, deep in colour, dry and made for the table. Lirac, beside it, makes all three colours."],
 ["Sweet and fortified","Muscat de Beaumes-de-Venise (a Vin Doux Naturel from Muscat) and Rasteau's Vin Doux Naturel (Grenache): mutage, a dose of grape spirit, stops the fermentation and keeps the sugar."],
 ["Climate and grapes","The north is continental, on steep slopes; the south is Mediterranean, dried and cleaned by the mistral, a cold north wind. Southern reds: Grenache, Syrah, Mourvèdre, Cinsault, Carignan. Whites: Viognier and Marsanne in the north, Grenache Blanc, Clairette and Bourboulenc in the south, Roussanne in both."],
-["Structure signature","North: savoury, peppery, floral Syrah (the pepper is rotundone). South: raspberry, garrigue and warmth, with Grenache's alcohol."]],
+["Taste blind","Start with fruit, acidity, tannin and alcohol. Pepper from rotundone can support Syrah. Test Côte-Rôtie, Saint-Joseph and Crozes-Hermitage against Australian Shiraz. For ripe red fruit with warmth, test Grenache from Gigondas or Châteauneuf-du-Pape. Give one observation that could change your call."]],
 traps:[
 "Cornas is the all-Syrah cru; Côte-Rôtie may co-ferment Viognier: the pair is reversed on many a failed card.",
 "Château-Grillet is a single-estate AOP inside Condrieu.",

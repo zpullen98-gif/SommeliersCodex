@@ -159,8 +159,8 @@ of that gap the climate, the soil, the training and the blend all differ.</p>
 <h4>The granite north</h4>
 <p>North of the gap the climate is continental, so a cool year and a warm one
 give noticeably different wine. The slopes are steep enough that terraces need
-dry stone walls and each vine may be tied to its own wooden stake. Soils are
-thin and granitic. The only black grape is Syrah, peppery and firm, at
+dry stone walls and each vine may be tied to its own wooden stake. Granite is common, but Crozes-Hermitage also includes broad stony terraces.
+The only black grape in the northern crus is Syrah, peppery and firm, at
 Côte-Rôtie above Ampuis, on the granite hill of Hermitage behind Tain, and at
 Crozes-Hermitage, Saint-Joseph and Cornas. White vines were long interplanted
 among the black and picked with them, so most of these appellations still allow
@@ -183,10 +183,11 @@ varieties, and part of its ground is covered in galets, rounded stones that
 hold the day's heat into the night. Rules its growers drew up for themselves in
 the 1920s became a model for France's national appellation law.
 Labels climb a ladder from Côtes du Rhône to Villages, then Villages with a
-named commune, then the crus, which drop the regional name entirely:
+geographical name, then the crus, which use their own names:
 ${INTRO_CHIP('Gigondas')}${INTRO_CHIP('Vacqueyras')}${INTRO_CHIP('Tavel')}${INTRO_CHIP('Lirac')}${INTRO_CHIP('Rasteau')}
-Tavel makes rose and nothing else, while Rasteau and Beaumes-de-Venise also
-fortify sweet wine.</p>
+Tavel makes only rosé. Look for the word Muscat in Muscat de Beaumes-de-Venise.
+It signals a sweet fortified wine. Beaumes-de-Venise on its own is dry red.
+At Rasteau, check whether the guest wants dry red or vin doux naturel.</p>
  `},
  {g:"France", id:"champagne", t:"Champagne", body:`
 <p>Champagne sits near the northern limit at which grapes ripen at all, around

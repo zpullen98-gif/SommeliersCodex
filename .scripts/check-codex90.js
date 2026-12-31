@@ -97,7 +97,7 @@ async function run(over, parts, shots) {
     const at = (f) => scripts.indexOf(f);
     const once = (s, t) => s.split(t).length === 2;
     check('index.html loads js/data-founding.js and js/codex90.js straight after codex89.js and before boot.js, once each with ?v=1',
-      once(index, 'js/codex90.js?v=1"') && once(index, 'js/data-founding.js?v=1"') && at('data-founding.js') === at('codex89.js') + 1 && at('codex90.js') === at('data-founding.js') + 1 && at('codex91.js') === at('codex90.js') + 1 && at('codex92.js') === at('codex91.js') + 1 && at('codex93.js') === at('codex92.js') + 1 && at('codex94.js') === at('codex93.js') + 1 && at('codex95.js') === at('codex94.js') + 1 && at('boot.js') === at('codex95.js') + 1, ok(scripts.slice(-5)));
+      once(index, 'js/codex90.js?v=1"') && once(index, 'js/data-founding.js?v=1"') && at('data-founding.js') === at('codex89.js') + 1 && at('codex90.js') === at('data-founding.js') + 1 && at('codex91.js') === at('codex90.js') + 1 && at('codex92.js') === at('codex91.js') + 1 && at('codex93.js') === at('codex92.js') + 1 && at('codex94.js') === at('codex93.js') + 1 && at('codex95.js') === at('codex94.js') + 1 && at('codex96.js') === at('codex95.js') + 1 && at('boot.js') === at('codex96.js') + 1, ok(scripts.slice(-5)));
     const asset = (f) => sw.indexOf("'./js/" + f + "'");
     const cache = Number((sw.match(/const CACHE = '(?:oot-)?codex-v(\d+)';/) || [])[1] || 0);
     check('the layer in sw.js and CACHE moved: data-founding.js and codex90.js after ./js/codex89.js and before ./js/boot.js, once each, CACHE codex-v157 or later',
@@ -345,7 +345,7 @@ const MUTATIONS = [
   ['the layer left out of index.html', 'index.html', '<script src="js/codex90.js?v=1"></script>\n', '', 'index.html loads js/data-founding.js and js/codex90.js', ['static']],
   ['the founding data left out of index.html', 'index.html', '<script src="js/data-founding.js?v=1"></script>\n', '', 'index.html loads js/data-founding.js and js/codex90.js', ['static']],
   ['the layer not in sw.js', 'sw.js', "  './js/codex90.js',\n", '', 'the layer in sw.js and CACHE moved', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v164';", "const CACHE = 'codex-v156';", 'the layer in sw.js and CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v165';", "const CACHE = 'codex-v156';", 'the layer in sw.js and CACHE moved', ['static']],
   ['a dash in the layer', L, "  olderH: 'Older rooms',", "  olderH: 'Older rooms " + String.fromCharCode(0x2014) + "',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BF, '/* build-founding: the typed founding facts', '/* build-founding ' + String.fromCharCode(45, 45) + ' the typed founding facts', 'no dash', ['static']],

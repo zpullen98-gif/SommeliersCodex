@@ -95,11 +95,11 @@ lead:"Two valleys, one name, and an examiner who wants to know which cru forbids
 exam:"Northern cru rules and producers, Hermitage climats, Châteauneuf's grape count and galets, the southern cru ladder, Tavel, VDNs.",
 facts:[
 ["North, cru by cru","Côte-Rôtie (Syrah + up to 20% Viognier co-fermented), Condrieu and Château-Grillet (Viognier), Saint-Joseph, Crozes-Hermitage (largest), Hermitage, Cornas (Syrah only, no white permitted), Saint-Péray (white/sparkling only)."],
-["Hermitage's climats","Les Bessards (granite, structure), Le Méal, L'Ermite, Les Greffieux. Chapoutier bottles them separately; Chave blends on principle."],
+["Read the blend rule","Hermitage rouge requires at least 85% Syrah. Saint-Joseph rouge requires 90%. In each, Marsanne and Roussanne share the remaining allowance and are vinified with Syrah. Trace Les Bessards on the granite west of Hermitage and compare Le Méal, L’Ermite and Les Greffieux."],
 ["Châteauneuf's count","Thirteen traditionally; eighteen if colour variants are counted separately. Galets roulés store heat; Rayas ignores them (sand, pure Grenache); Beaucastel plants all thirteen."],
 ["The southern ladder","Côtes du Rhône, then Villages, then Villages with a geographical name (Séguret, Sablet, Plan de Dieu), then cru (Châteauneuf-du-Pape, Gigondas, Vacqueyras, Rasteau, Cairanne, Vinsobres, Lirac, Tavel, Beaumes-de-Venise, and Laudun from the 2024 vintage)."],
 ["Fortified","Muscat de Beaumes-de-Venise and Rasteau VDN: mutage with 96% spirit, unlike Port's 77%."],
-["Producers","Guigal's La-Las (Mouline, Landonne, Turque), Chave, Jaboulet's La Chapelle, Clape and Allemand in Cornas, Vernay in Condrieu."]],
+["Producers","At Côte-Rôtie, compare Jamet’s multi-site wine with Guigal’s original trio of La Mouline, La Landonne and La Turque. Guigal also names La Reynarde as its fourth. At Hermitage recall Chave and Jaboulet’s La Chapelle. Connect Clape and Allemand to Cornas and Vernay to Condrieu."]],
 traps:[
 "Cornas is the all-Syrah cru; Côte-Rôtie is the one permitting Viognier. Candidates reverse them constantly.",
 "Château-Grillet is a single-estate AOP inside Condrieu, bought by Artémis in 2011.",

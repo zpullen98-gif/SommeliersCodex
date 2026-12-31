@@ -93,9 +93,9 @@ lead:"North and south are two examinations sharing a name. Know which cru forbid
 exam:"Cru rules and producers, Hermitage climats, Châteauneuf's varieties and estates, the southern ladder, VDN mutage strength.",
 facts:[
 ["Absolute rules","Cornas: Syrah only, no white permitted. Saint-Péray: white and sparkling only. Tavel: rosé only. Côte-Rôtie: up to 20% Viognier co-fermented."],
-["Hermitage climats","Les Bessards, Le Méal, L'Ermite, Les Greffieux: Chapoutier bottles separately, Chave blends by conviction."],
-["Châteauneuf","Thirteen varieties traditionally, eighteen counting colour variants. Rayas is pure Grenache on cool sand; Beaucastel plants all thirteen and briefly heats the destemmed berries before fermentation."],
-["The brett conversation","High-pH warm Grenache is brett-prone; be ready to discuss where terroir ends and fault begins without sneering at either camp."]],
+["Read the producer sheet","Compare Les Bessards, Le Méal, L’Ermite and Les Greffieux on Hermitage hill. Then move to Côte-Rôtie. Jamet lists 20 parcels across 15 named sites. Explain why parcel and site counts can differ."],
+["Châteauneuf","Thirteen varieties traditionally, eighteen counting colour variants. Rayas is pure Grenache on cool sand; Beaucastel’s 2007 sheet gives Grenache and Mourvèdre equal shares of 30% each. Distinguish vineyard plantings from a vintage blend."],
+["The brett conversation","A medicinal note can suggest 4-ethylphenol. Check a fresh glass and sample, listen to the guest and involve the sommelier. Avoid diagnosing a fault from the producer’s reputation."]],
 traps:[
 "Reversing Cornas and Côte-Rôtie on the white-grape question.",
 "Quoting VDN mutage at 77%: that is Port; VDN uses 96%.",
