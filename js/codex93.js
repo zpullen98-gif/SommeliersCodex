@@ -225,6 +225,21 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
         if (bordeaux) v93Mount(anchor,'Bordeaux',95,v95Cases());
         if (rhone) v93Mount(anchor,'Rhône',96,v96Cases());
         if (loire) v93Mount(anchor,'Loire',97,v97Cases());
+        if (house) {
+          // Keep the individual rounds and their reveal state independent.
+          var rows=Array.from(root.querySelectorAll('.v91-lesson[id$="-practical"]'));
+          if (rows.length) {
+            var regionList=v91Node('section','regional-service');
+            regionList.setAttribute('aria-label','Regional service challenges');
+            anchor.after(regionList);
+            rows.reverse().forEach(function(row){
+              var fold=row.closest('details');
+              var summary=fold.querySelector('summary');
+              summary.textContent=summary.textContent.replace(' at the table','');
+              regionList.appendChild(fold);
+            });
+          }
+        }
         if (!house && !burgundy && !bordeaux && !rhone && !loire) v93Mount(anchor,'Champagne',93,v93Cases());
       };
       if (!v73House() && typeof V27_BOOT_PACK !== 'undefined' && V27_BOOT_PACK) Promise.resolve(V27_BOOT_PACK).then(mount,mount);

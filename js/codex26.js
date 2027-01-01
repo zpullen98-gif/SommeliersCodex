@@ -14,10 +14,17 @@ topbar = function () {
   picture.className = 'house-art';
   picture.setAttribute('aria-hidden', 'true');
   var image = document.createElement('img');
-  image.src = 'assets/codex-library-v1.webp';
+  var owner = typeof v25NavWord === 'function' ? v25NavWord() : 'home';
+  var scene = { brennans:'courtyard', cms:'tasting', grapes:'grapes', worldmap:'atlas', more:'observatory' }[owner];
+  if (owner === 'more' || !scene) {
+    if (/^(flashcards|quizzes|quiz|practice|test|study|review|exam)$/.test(S.view)) scene = 'study';
+    if (/^(library|primer|workshop|producers|producer|reference|glossary)$/.test(S.view)) scene = 'library';
+  }
+  if (scene) mast.setAttribute('data-scene', scene);
+  image.src = scene ? 'assets/scene-' + scene + '-v1.webp' : 'assets/codex-library-v1.webp';
   image.alt = '';
   image.width = 1536;
-  image.height = 1024;
+  image.height = scene ? 240 : 1024;
   image.decoding = 'async';
   image.setAttribute('fetchpriority', 'high');
   picture.appendChild(image);

@@ -147,3 +147,30 @@
   .wrap .fcard,.wrap .fcard.flip,.wrap .fface{transform:none;min-height:0;display:block;backface-visibility:visible}
   .wrap .fface[aria-hidden='true'],.wrap .fcbtns,.wrap .fctools{display:none!important}
 }
+
+@media screen {
+  html body .wrap .house-topbar .house-masthead[data-scene] {
+    min-height:clamp(118px,16vw,184px);height:auto;
+    padding:calc(32px + env(safe-area-inset-top)) 8px 18px;
+  }
+  html body .wrap .house-masthead[data-scene]::before {
+    background:radial-gradient(ellipse at 50% 55%,#041610d9,transparent 68%),linear-gradient(#03120d55,transparent 60%,#04160f8c);
+  }
+  html body .wrap .house-masthead[data-scene] .brand h1 { color:#fff3ce;text-shadow:0 2px 5px #030b06,0 0 18px #030b06 }
+  html body[data-codex-page='home'] .wrap .house-masthead { height:clamp(235px,64vw,500px) }
+  @media(max-width:640px) {
+    html body[data-codex-page='home'] .wrap .house-masthead .brand h1 { font-size:clamp(1.35rem,6.4vw,1.8rem) }
+    .house-masthead[data-scene] .house-art img { object-position:21% center }
+    .house-masthead[data-scene="courtyard"] .house-art img { object-position:36% center }
+    .house-masthead[data-scene="atlas"] .house-art img { object-position:73% center }
+  }
+  .wrap .regional-service { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px 8px;margin:6px 0 }
+  .wrap .regional-service details.v91-fold { margin:0;min-width:0 }
+  .wrap .regional-service details.v91-fold[open] { grid-column:1/-1 }
+  .wrap .regional-service details.v91-fold>summary { font-size:1rem;line-height:1.45;padding:8px;min-height:46px }
+  .wrap .v53-grapes .v53-jumps { margin:12px 0 }
+  .wrap .v53-grapes .v91-fold .v32-sec { margin:10px 0 }
+  .wrap .v55-hub .v55-find { margin-top:10px }
+  .wrap .v55-hub .v55-findcount:empty { display:none }
+  .wrap .v55-hub .v55-find input { width:100% }
+}

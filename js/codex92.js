@@ -431,9 +431,40 @@ function v92After() {
     }
   }
   if (v === 'grapes' && jump) {
+    var grapeTitle = head.querySelector('.sub');
+    if (grapeTitle) grapeTitle.textContent = 'Start with the Certified twenty or search by grape and synonym.';
+    var cardsLine = root.querySelector('#v68-cards-door .v25row-line');
+    if (cardsLine) cardsLine.textContent = 'Practise by colour, by variety or at the table.';
+    var other = root.querySelector('[aria-labelledby="v53-g-every"]');
+    if (other) {
+      var line = root.querySelector('#v57-filterline');
+      var extra = v91Fold('More grapes by colour','grape-index',[]);
+      other.before(extra);
+      extra.appendChild(other);
+      if (line && !line.hidden) extra.open = true;
+      var jumps = root.querySelector('.v53-jumps');
+      if (jumps) jumps.addEventListener('click',function(e){
+        if (e.target.closest('[data-to="v53-g-every"],[data-to="v53-g-whites"],[data-to="v53-g-reds"]')) extra.open = true;
+      },true);
+    }
     jump.replaceChildren(v92Flight(),v91Btn('Exam regions & styles',function () { v91Go('cmstasting'); }));
   }
   if (v === 'worldmap' && jump) {
+    var hub = root.querySelector('#v55-hub');
+    var finder = hub && hub.querySelector('.v55-find'), regions = hub && hub.querySelector('.v55-regions');
+    if (finder && regions) {
+      // The same results, labels and event handlers serve browsing and searching.
+      var slot = document.createComment('region directory');
+      regions.before(slot);
+      head.after(finder);
+      var field = finder.querySelector('input');
+      function arrangeRegions() {
+        if (field.value.trim()) finder.after(regions);
+        else slot.after(regions);
+      }
+      field.addEventListener('input',arrangeRegions);
+      arrangeRegions();
+    }
     var wines = v92Cases();
     var intro = root.querySelector('.v32-line');
     if (intro && intro.textContent.includes('Every region opens')) intro.textContent = 'Locate a vineyard, explain what shapes the wine, then connect it to a dish.';
@@ -450,9 +481,13 @@ function v92After() {
   if (v === 'brennans') {
     if (nav) v92DinnerUpdate(nav);
     var empty = root.querySelector('.v28-progress');
-    if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'New to the list? Choose On the floor to practise a first order.';
+    if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'Try a first order in On the floor, then rehearse the pour.';
   }
   if (v === 'more') {
+    var reading = root.querySelector('.v55-libgroup'), find = root.querySelector('.v66-find');
+    if (reading && find) find.after(reading);
+    var oldRooms = root.querySelector('.v90-moregroup');
+    if (oldRooms) oldRooms.parentElement.appendChild(oldRooms);
     var door = root.querySelector('#v73-prog-door');
     if (door && V92.s.retry.length) door.after(v92Bar(v92Entry('Retry service cases · '+V92.s.retry.length,'R')));
     root.querySelectorAll('.secgroup').forEach(function (x) {
