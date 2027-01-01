@@ -244,9 +244,9 @@ function v96Cases(){
       amp=wine('wltf5551',/Rostaing.*Ampodium.*2012/), mouline=wine('lyikt99y',/Guigal.*Mouline.*2012/),
       crau=wine('cgr8tm7k',/Télégraphe.*Crau.*2014/), beau=wine('u1c2oiey',/Beaucastel.*2007/),
       pegau=wine('qzla8l47',/Pegau.*Réservée.*2020/);
-  if(red) add('The two Durbans','“Two glasses of the Durban with our Creole-spiced hanger steak.” Clarify the order, quote the training total and handle a guest who remembers a different price.',
-    '“Would you like the dry 2024 Beaumes-de-Venise red? We also list a sweet Muscat from Durban. I’d suggest the red for its generous fruit with the steak. Let me verify the price before I pour.” Two glasses at '+price(red)+' come to '+price(red,2)+' before tax and tip.',
-    'Ask about heat tolerance. Alcohol can make the spice feel hotter. The by-the-glass page and the full list have shown different prices. Check the current service list and confirm the amount with the guest.','glass wine94 bdv durban',red);
+  if(red) add('The two Durbans','“Two glasses of the Durban with our lamb shank en croûte.” Clarify the order, quote the training total and handle a guest who remembers a different price.',
+    '“Would you like the dry 2024 Beaumes-de-Venise red? We also list a sweet Muscat from Durban. I’d suggest the red for its generous fruit with the lamb and the orange in the jus. Let me verify the price before I pour.” Two glasses at '+price(red)+' come to '+price(red,2)+' before tax and tip.',
+    'Here the jus brings star anise, orange and cinnamon. Describe the aromas without implying chilli heat. The by-the-glass page and the full list have shown different prices. Check the current service list and confirm the amount with the guest.','glass wine94 bdv durban',red);
   add('Blind flight · Glass one','Dry red. Deep ruby, violet, black pepper, blackberry and a hint of cured meat. Fresh acidity, firm fine tannins, moderate alcohol. Give a grape, region, two possible Certified appellations and one reason to reconsider.',
     'My first call is Syrah from the northern Rhône. Pepper and violet support the dark fruit, while the freshness and moderate warmth push me north. Côte-Rôtie and Saint-Joseph fit. Crozes-Hermitage is another possibility.',
     'Test Australian Shiraz as a competing explanation. More overt oak, fruit ripeness and heat would make me reconsider. Pepper alone cannot prove origin. The CMS Americas Certified list names those three northern French Syrah examples.','cmsRh rotie crozes');

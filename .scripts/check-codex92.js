@@ -20,6 +20,8 @@ async function check() {
         v73Dishes(v73House()).filter(d=>v92Bottle(d)).length];
     });
     assert.deepEqual(checkList,[21,21,true,21,39]);
+    const dinner = await page.evaluate(()=>v92Cases().filter(c=>['vd2rxnay','j69emzt9'].includes(c.id)).map(c=>[c.id,c.d.name,c.group]));
+    assert.deepEqual(dinner,[['vd2rxnay','Gulf Fish Amandine','D'],['j69emzt9','Lamb Shank en Croûte','D']]);
     await page.evaluate(()=>v92Select('A','dbz9e960'));
     await page.selectOption('#v92-pick','dbz9e960');
     await page.fill('#v92-price','60');
