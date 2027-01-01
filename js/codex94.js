@@ -192,8 +192,8 @@ function v94Cases(){
       'Locate Pommard in the Côte de Beaune. Price can reflect producer, site and maturity. Ask whether the guest wants savoury development or fresh fruit. One glass of each Pinot would total '+v92Cash(martin.price+courcel.price)+' before tax and tip.','pomm glass',courcel);
   }
   if(jadot){
-    add('A mature white at the pass','Swordfish Grenobloise is coming. A guest wants one mature white Burgundy. Quote the pour, connect it to two ingredients and handle a glass that smells tired.',
-      '“I’d suggest Louis Jadot’s 2007 Meursault Premier Cru Genevrières at '+price(jadot)+'. I’m looking for texture with the brown butter and enough freshness for the lemon and capers. Let me check how the wine is showing.”',
+    add('A mature white at the pass','Gulf Fish Amandine is coming. A guest wants one mature white Burgundy. Quote the pour, connect it to two ingredients and handle a glass that smells tired.',
+      '“I’d suggest Louis Jadot’s 2007 Meursault Premier Cru Genevrières at '+price(jadot)+'. I’m looking for texture with the Marcona almond crumble and enough freshness for the preserved lemon butter. Let me check how the wine is showing.”',
       'Assess the sample under house procedure. Nutty development alone need not signal a fault. If the fruit seems gone and the finish flat, pause service and involve the wine lead. Confirm any replacement and price with the guest. Coravin describes the service system, never a guarantee of condition.','meur glass',jadot);
   }
   if(half && village){

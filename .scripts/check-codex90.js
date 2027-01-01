@@ -345,7 +345,7 @@ const MUTATIONS = [
   ['the layer left out of index.html', 'index.html', '<script src="js/codex90.js?v=1"></script>\n', '', 'index.html loads js/data-founding.js and js/codex90.js', ['static']],
   ['the founding data left out of index.html', 'index.html', '<script src="js/data-founding.js?v=1"></script>\n', '', 'index.html loads js/data-founding.js and js/codex90.js', ['static']],
   ['the layer not in sw.js', 'sw.js', "  './js/codex90.js',\n", '', 'the layer in sw.js and CACHE moved', ['static']],
-  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v166';", "const CACHE = 'codex-v156';", 'the layer in sw.js and CACHE moved', ['static']],
+  ['the CACHE not moved', 'sw.js', "const CACHE = 'codex-v167';", "const CACHE = 'codex-v156';", 'the layer in sw.js and CACHE moved', ['static']],
   ['a dash in the layer', L, "  olderH: 'Older rooms',", "  olderH: 'Older rooms " + String.fromCharCode(0x2014) + "',", 'no dash', ['static']],
   ['a dash in the gate', G, 'No dash of any spelling in this file.', 'No dash ' + String.fromCharCode(0x2013) + ' of any spelling in this file.', 'no dash', ['static']],
   ['a dash in the build', BF, '/* build-founding: the typed founding facts', '/* build-founding ' + String.fromCharCode(45, 45) + ' the typed founding facts', 'no dash', ['static']],

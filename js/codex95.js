@@ -176,8 +176,8 @@ function v95Cases(){
       car=wine('cw8fjt2q',/Carbonnieux.*Blanc.*2016/), hb=wine('tc7erq13',/Haut-Brion Blanc.*2019/),
       bell=wine('p4vku3eb',/Bellegrave.*Pomerol.*2019/), cad=wine('qv76ehtx',/Cadrans.*2021/),
       cli=wine('w9xyj78j',/Climens.*2010/), y15=wine('1n1xbilu',/Yquem.*2015.*375/), y16=wine('5liij0w3',/Yquem.*2016.*375/);
-  if(moulin) add('The first pour','Two guests want “the Margaux by the glass” with hanger steak. They remember 2023. What do you check, what do you say and what is the total on the training list?',
-    '“Our Moulin d’Issan is Bordeaux Supérieur. I’d suggest it for the dark fruit and grip alongside the steak. Let me confirm the vintage on the open bottle.” At '+price(moulin)+' each, two glasses total '+price(moulin,2)+' before tax and tip.',
+  if(moulin) add('The first pour','Two guests want “the Margaux by the glass” with the dinner filet. They remember 2023. What do you check, what do you say and what is the total on the training list?',
+    '“Our Moulin d’Issan is Bordeaux Supérieur. I’d suggest it for the dark fruit and grip alongside the filet. Let me confirm the vintage on the open bottle.” At '+price(moulin)+' each, two glasses total '+price(moulin,2)+' before tax and tip.',
     'The training record says 2021. Public menus have shown different years. Check the bottle, price and guest approval. The same estate also makes a classified Margaux. Keep the two labels distinct.','iss95 glass wine94',moulin);
   if(cad && bell) add('Two Right Bank labels','A guest thinks Grand Cru guarantees a higher rank than Pomerol. Compare Les Cadrans 2021 and Bellegrave 2019 without using price as a quality score.',
     '“Les Cadrans at '+price(cad)+' carries the Saint-Émilion Grand Cru appellation. Bellegrave at '+price(bell)+' comes from Pomerol, where estates have no official ranking. Would you prefer a softer texture or a firmer finish?”',

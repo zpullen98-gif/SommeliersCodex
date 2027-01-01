@@ -303,6 +303,45 @@ function v92Exam(root) {
   }
 }
 function v92Flight() { return v91Btn('Four-wine flight',function () { v91Go('courttasting'); }); }
+// Keep the short list tied to the active house. The pairing and prices belong to the dish and wine records.
+function v92DinnerUpdate(anchor) {
+  function show() {
+    if (!anchor.isConnected || document.getElementById('dinner-pairings')) return;
+    var h=v73House(), dishes=v73Dishes(h);
+    if (!h || !dishes.some(function(d){return d.id==='d-e1tmhdoq';})) return;
+    var tasting=(h.tastings||[]).find(function(t){return t.id==='t-unzf3tmf';});
+    var fold=v91Fold('Dinner changes · Glass & bottle pairings','dinner-changes',[]);
+    fold.id='dinner-pairings';
+    function group(title,ids) {
+      var list=v91Node('ul','v25rows v64-rows');
+      ids.forEach(function(id) {
+        var d=dishes.find(function(x){return x.id===id;});
+        var p=v73KV(d,'pairing');
+        if(!p || !p.bottles || !p.bottles.classic) return;
+        var g=v64Wine(h,p.wineId), b=v64Wine(h,p.bottles.classic.wineId);
+        if(!g || !b) return;
+        var li=v91Node('li'), btn=v91Node('button','v25row v64-dishrow');
+        btn.type='button';
+        btn.append(v91Node('span','v25row-name',d.name),
+          v91Node('span','v25row-line','Glass · '+g.name+' · '+g.glass),
+          v91Node('span','v25row-line','Bottle · '+b.name+' · '+b.bottle));
+        btn.addEventListener('click',function(){ v91Go('housedish',id); });
+        li.appendChild(btn); list.appendChild(li);
+      });
+      if(list.childElementCount) fold.append(v91Node('h4','v28-eyebrow',title),list);
+    }
+    fold.appendChild(v91Node('p','v91-hint','Choose a dish for the pairing rationale, service language and four bottle options. Check prices, vintages and availability at lineup.'));
+    group('À la carte',['d-vkj3174r','d-px8l7owr','d-uvvfcgyf','d-00p5tuen','d-hc5kkjlm','d-szzugxzi']);
+    fold.appendChild(v91Node('p','v91-hint','Confirm the fish for Trout Amandine and the filet preparation. The amandine has almonds and crumble. The papillote has changed. Check restrictions with the kitchen and offer the vegetarian option verbally.'));
+    if(tasting) {
+      group('Dinner tasting · In course order',tasting.courses.flatMap(function(c){return c.dishIds;}));
+      fold.appendChild(v91Node('p','v91-hint','Study suggestions only. Confirm the tasting price, wine supplement and pour sizes before quoting.'));
+    }
+    anchor.after(fold);
+  }
+  show();
+  if (!v73House() && typeof V27_BOOT_PACK!=='undefined') Promise.resolve(V27_BOOT_PACK).then(show,show);
+}
 function v92After() {
   if (typeof document === 'undefined' || !document.getElementById || typeof S === 'undefined' || !S) return;
   var root = document.getElementById('view');
@@ -382,6 +421,7 @@ function v92After() {
     if (cue) cue.textContent = 'Start with a guest case. For a shift, open the lineup below. For exam practice, choose Practical.';
   }
   if (v === 'brennans') {
+    if (nav) v92DinnerUpdate(nav);
     var empty = root.querySelector('.v28-progress');
     if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'New to the list? Choose On the floor to practise a first order.';
   }
