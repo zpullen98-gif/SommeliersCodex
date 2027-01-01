@@ -371,6 +371,33 @@ function v92After() {
   if (v === 'housedish') {
     var dish = root.querySelector('[data-dish].v64-dish');
     var d = dish && v73Dishes(v73House()).find(function (x) { return x.id === dish.dataset.dish; });
+    if (d) {
+      var pair = v73KV(d,'pairing'), intro = root.querySelector('.v48-intro') || head;
+      var details = [];
+      function note(title,body) {
+        if (body) details.push(v91Node('h4','v28-eyebrow',title),v91Node('p','',body));
+      }
+      note('Kitchen notes',v73KV(d,'origin'));
+      note('Check before service',d.serviceNote);
+      if (details.length) intro.after(v91Fold('Know the dish · Preparation & service','dish-'+d.id,details));
+      details = [];
+      if (pair) {
+        note('First glass',pair.whyThisWine || pair.why);
+        note('Taste the dish',pair.palate);
+        note('Second glass',pair.secondWhy);
+        note('Service',pair.serve);
+        note('Watch for',pair.avoid);
+        var glass = root.querySelector('#v64-glass');
+        if (glass && details.length) glass.appendChild(v91Fold('Why these glasses work','glass-'+d.id,details));
+        root.querySelectorAll('#v64-bottles [data-tier]').forEach(function(row){
+          var choice = pair.bottles && pair.bottles[row.dataset.tier];
+          if (!choice || !choice.why) return;
+          var content=[v91Node('p','',choice.why)];
+          if (choice.sayIt) content.push(v91Node('p','v64-line',choice.sayIt));
+          row.appendChild(v91Fold('Why this bottle','wine-'+d.id+'-'+row.dataset.tier,content));
+        });
+      }
+    }
     var bottle = d && v92Bottle(d);
     if (bottle) (root.querySelector('.v48-intro') || head).after(bottle);
   }

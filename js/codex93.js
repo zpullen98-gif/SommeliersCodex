@@ -215,7 +215,7 @@ if (typeof render === 'function' && typeof v92Cases === 'function') {
     var loire=typeof v97Cases==='function' && (house || subject('loire'));
     var rhone=typeof v96Cases==='function' && (house || subject('rhone'));
     var bordeaux=typeof v95Cases==='function' && (house || subject('bordeaux'));
-    if (S.view==='champagne' || house) anchor=root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
+    if (S.view==='champagne' || house) anchor=root.querySelector('#dinner-pairings') || root.querySelector('.v48-nav + .v91-tools') || root.querySelector('.v48-nav');
     if (S.view==='cmssubject' && (burgundy || bordeaux || rhone || loire || subject('champagne'))) anchor=root.querySelector('#v91-lesson') || root.querySelector('.viewhead');
     if (anchor) {
       // A direct link to Certified can paint before the restaurant data arrives.
