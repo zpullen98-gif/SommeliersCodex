@@ -822,6 +822,7 @@ function v28RoomsCheck() {
       return next();
     };
     Promise.all([ask('table', ['/table/shell.html']), ask('ledger', ['/ledger/index.html', '/ledger/'])]).then(function () {
+      if (typeof refreshMenuLinks === 'function') refreshMenuLinks();
       if (!v28Online() && S && S.view === 'cellar') { try { render(); } catch (e) { } }
     }).catch(function () { });
   } catch (e) { }

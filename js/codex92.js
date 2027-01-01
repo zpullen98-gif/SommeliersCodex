@@ -479,6 +479,22 @@ function v92After() {
     if (cue) cue.textContent = 'Start with a guest case. For a shift, open the lineup below. For exam practice, choose Practical.';
   }
   if (v === 'brennans') {
+    if (nav && typeof V28_SUITE !== 'undefined' && V28_SUITE) {
+      var menu = v91Node('nav','house-switch');
+      menu.setAttribute('aria-label','Brennan’s menus');
+      function other(room,label,url){
+        var a = v91Node('a','',label);
+        a.dataset.room = room;
+        a.dataset.label = label;
+        a.dataset.destination = url;
+        return a;
+      }
+      var here = v91Node('span','','Wine');
+      here.setAttribute('aria-current','true');
+      menu.append(other('table','Food','/table/menu'),other('ledger','Drinks','/ledger/#/menu'),here);
+      nav.before(menu);
+      refreshMenuLinks();
+    }
     if (nav) v92DinnerUpdate(nav);
     var empty = root.querySelector('.v28-progress');
     if (empty && empty.textContent.includes('Nothing studied yet')) empty.textContent = 'Try a first order in On the floor, then rehearse the pour.';
@@ -520,4 +536,26 @@ if (typeof render === 'function' && typeof v91Node === 'function') {
 if (typeof V32 !== 'undefined' && V32 && !V32.moved && /^#\/v\/shift\/?$/.test(V32.initialHash || '')) {
   v32Apply({view:'shift'},null);
   V32.pend = 'replace';
+}
+
+function refreshMenuLinks(){
+  if(typeof document === 'undefined' || !document.querySelector) return;
+  const menu = document.querySelector('.house-switch');
+  if(!menu || !menu.querySelectorAll) return;
+  menu.querySelectorAll('[data-room]').forEach(function(link){
+    const room = link.dataset.room;
+    const enabled = v28Online() || V28_ROOMS[room] === true;
+    if(enabled) {
+      link.setAttribute('href',link.dataset.destination);
+      link.removeAttribute('aria-disabled');
+    } else {
+      link.removeAttribute('href');
+      link.setAttribute('aria-disabled','true');
+    }
+    link.textContent = link.dataset.label + (enabled ? '' : ' · offline');
+  });
+}
+if(typeof window !== 'undefined' && window.addEventListener){
+  window.addEventListener('online',refreshMenuLinks);
+  window.addEventListener('offline',refreshMenuLinks);
 }
