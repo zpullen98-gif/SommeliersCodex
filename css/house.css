@@ -190,7 +190,7 @@
 }
 @media screen {
   .wrap .v48-flow nav.v48-nav.v63-chips:has(#v91-wine-find) { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); padding:6px 0; margin-bottom:12px }
-  .wrap .v48-flow nav.v48-nav.v63-chips:has(#v91-wine-find)>button { min-width:0; font-size:.88rem; padding:6px 2px; min-height:44px; white-space:normal; line-height:1.3 }
+  .wrap .v48-flow nav.v48-nav.v63-chips:has(#v91-wine-find)>button { grid-column:auto; min-width:0; font-size:.88rem; padding:6px 2px; min-height:44px; white-space:normal; line-height:1.3 }
   .wrap .v48-flow nav.v48-nav.v63-chips #v91-wine-find { order:0; letter-spacing:normal; text-transform:none }
   @media(max-width:750px) {
     .wrap .v48-flow nav.v48-nav.v63-chips:has(#v91-wine-find) {grid-template-columns:repeat(3,minmax(0,1fr))}
