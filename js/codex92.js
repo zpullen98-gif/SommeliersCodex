@@ -366,6 +366,16 @@ function v92After() {
         var fold = v91Fold('Lineup checks & five pours','lineup',[]);
         before.before(fold); fold.appendChild(before);
       }
+    } else if (v === 'brennans' && root.querySelector('#v28-q')) {
+      var findWine = v91Btn('Find a wine',function(){
+        var field = root.querySelector('#v28-q');
+        if (field) {
+          field.focus({preventScroll:true});
+          field.scrollIntoView({block:'center'});
+        }
+      },'wine-find');
+      nav.after(v92Bar(button));
+      nav.prepend(findWine);
     } else nav.after(v92Bar(button));
   }
   if (v === 'housedish') {
